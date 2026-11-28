@@ -9,35 +9,60 @@
   const mq = window.matchMedia ? window.matchMedia.bind(window) : null;
   const SEL = '.novel-card,.stack-card,.stat-card,.chapter-card,.grid-item,.terminal,.playlist,.code-block,.dict-result,nav.top,.section-heading,.section-badge,.page-header h2,.chapter-body';
 
-  function attach(el, signal) {
-    el.classList.add('spot');
-
-    function track(e) {
-      const r = el.getBoundingClientRect();
-      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    }
-
-    el.addEventListener('pointermove', track, { signal });
-    // Touch has no hover: light the panel under the finger and hold it while
-    // pressed (`.touching` forces the overlay to full opacity).
-    el.addEventListener('pointerdown', (e) => {
-      track(e);
-      el.classList.add('touching');
-    }, { signal });
-    const release = () => el.classList.remove('touching');
-    el.addEventListener('pointerup', release, { signal });
-    el.addEventListener('pointercancel', release, { signal });
-    el.addEventListener('pointerleave', release, { signal });
-  }
-
   function init() {
     if (mq && mq('(hover: none), (pointer: coarse)').matches) return null;
     if (mq && mq('(prefers-reduced-motion: reduce)').matches) return null;
 
     const ac = new AbortController();
-    document.querySelectorAll(SEL).forEach((el) => attach(el, ac.signal));
-    return function destroy() { ac.abort(); };
+    const signal = ac.signal;
+    let touching = null;
+
+    document.querySelectorAll(SEL).forEach((el) => el.classList.add('spot'));
+
+    function spotFrom(e) {
+      const target = e.target;
+      if (!target || !target.closest) return null;
+      return target.closest('.spot');
+    }
+
+    function track(e, el) {
+      const r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    }
+
+    document.addEventListener('pointermove', (e) => {
+      const el = spotFrom(e);
+      if (el) track(e, el);
+    }, { signal });
+
+    document.addEventListener('pointerdown', (e) => {
+      const el = spotFrom(e);
+      if (!el) return;
+      track(e, el);
+      el.classList.add('touching');
+      touching = el;
+    }, { signal });
+
+    function release() {
+      if (touching) touching.classList.remove('touching');
+      touching = null;
+    }
+
+    document.addEventListener('pointerup', release, { signal });
+    document.addEventListener('pointercancel', release, { signal });
+    document.addEventListener('pointerout', (e) => {
+      const el = spotFrom(e);
+      if (!el) return;
+      if (e.relatedTarget && el.contains(e.relatedTarget)) return;
+      el.classList.remove('touching');
+      if (touching === el) touching = null;
+    }, { signal });
+
+    return function destroy() {
+      ac.abort();
+      release();
+    };
   }
 
   let cleanup = null;

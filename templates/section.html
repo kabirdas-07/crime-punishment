@@ -114,7 +114,7 @@
     <span class="chapter-result-count" data-chapter-count aria-live="polite">{{ list_count }} shown</span>
   </div>
   {% endif %}
-  <div class="chapter-grid">
+  <div class="chapter-grid{% if list_count > 100 %} chapter-grid--long{% endif %}">
     {% if section.subsections %}
       {% for sub in section.subsections | sort %}
         {% set sub_sec = get_section(path=sub) %}

@@ -17,6 +17,7 @@
   // continuous motion at display refresh is what reads as "buttery" on 60Hz.
   if (!window.Lenis) return;
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (window.matchMedia && window.matchMedia('(hover: none), (pointer: coarse)').matches) return;
 
   const lenis = new window.Lenis({
     lerp: 0.11,        // a touch snappier than Lenis' 0.1 default

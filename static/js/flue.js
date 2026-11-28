@@ -39,6 +39,7 @@ uniform float uContrast, uMidpoint, uGlow, uSink;
 uniform float uCoolFloor;
 uniform float uGrain, uDither, uVignette;
 uniform float uPointerRadius, uDraft, uPointerStrength, uParallax;
+uniform float uPointerOn;
 #define OCTAVES 3
 #define TRAIL_TAPS 6
 vec2 hash2(vec2 p) {
@@ -153,7 +154,8 @@ void main() {
   vec2 uv = (gl_FragCoord.xy - 0.5 * iResolution) / iResolution.y;
   float t = iTime * uSpeed;
 
-  float tr = trail(uv, uPointerRadius);
+  float tr = 0.0;
+  if (uPointerOn > 0.5) tr = trail(uv, uPointerRadius);
 
   vec2 p = (uv - iMouse * uParallax) * uScale;
 
@@ -199,8 +201,10 @@ void main() {
   col += uColorD * uGlow * pow(f, 4.0);
   col = mix(uBgColor, col, smoothstep(0.0, max(0.01, uSink), f) * 0.90 + 0.10);
   col *= 1.0 - uVignette * dot(uv, uv);
-  { float hgL = clamp(dot(col, vec3(0.299, 0.587, 0.114)), 0.0, 1.0);
-    col += houseGrain(gl_FragCoord.xy) * uGrain * mix(1.0, 4.0 * hgL * (1.0 - hgL), 0.6); }
+  if (uGrain > 0.0) {
+    float hgL = clamp(dot(col, vec3(0.299, 0.587, 0.114)), 0.0, 1.0);
+    col += houseGrain(gl_FragCoord.xy) * uGrain * mix(1.0, 4.0 * hgL * (1.0 - hgL), 0.6);
+  }
   col += triDither(gl_FragCoord.xy) * uDither;
 
   fragColor = vec4(clamp(col, 0.0, 1.0), 1.0);
@@ -294,6 +298,7 @@ void main() {
       if (k === 'maxDpr') continue;
       u1f('u' + k.charAt(0).toUpperCase() + k.slice(1), SETTINGS[k]);
     }
+    u1f('uPointerOn', pointerOn ? 1 : 0);
     resize();
   }
 

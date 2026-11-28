@@ -2539,6 +2539,10 @@ body.reading .chapter-body {
   grid-template-columns: repeat(2, 1fr);
   gap: 16px;
 }
+.chapter-grid--long .chapter-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 96px;
+}
 .chapter-card, .chapter-grid .grid-item {
   display: flex;
   flex-direction: column;
