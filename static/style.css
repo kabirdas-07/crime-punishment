@@ -679,10 +679,21 @@ nav.top {
      what keeps scrolling content from reading as mush. */
   backdrop-filter: blur(12px) saturate(var(--sat, 155%));
   -webkit-backdrop-filter: blur(12px) saturate(var(--sat, 155%));
-  border-bottom: 1px solid color-mix(in srgb, var(--fg) 14%, transparent);
-  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.3), inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+  border-bottom: 0;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.3);
   display: flex; justify-content: space-between; align-items: center;
   gap: 16px;
+}
+nav.top::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--divider-rule);
+  opacity: 0.85;
+  pointer-events: none;
 }
 nav.top .logo {
   color: var(--fg);
@@ -1101,6 +1112,18 @@ html.grid-live body:has(#grid-canvas)::before { opacity: 0; }
   background: var(--flare-filament);
   opacity: 0.45;
   pointer-events: none;
+}
+#hero .terminal-bar,
+.terminal-dict .terminal-bar {
+  border-bottom-color: transparent;
+}
+#hero .terminal-bar::after,
+.terminal-dict .terminal-bar::after {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: var(--divider-rule);
+  opacity: 0.85;
 }
 .terminal-dots {
   display: inline-flex;
@@ -1969,6 +1992,7 @@ body.reading .chapter-body {
    index link and the arrow pair. The title no longer sits in its own boxed
    header, which keeps the first line of prose right below the fold. */
 .chapter-bar {
+  position: relative;
   max-width: var(--content-w-read);
   margin: 26px auto 16px;
   padding: 12px 0 14px;
@@ -1976,7 +2000,18 @@ body.reading .chapter-body {
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
   align-items: center;
   gap: 16px;
-  border-bottom: 1px solid color-mix(in srgb, var(--fg) 18%, transparent);
+  border-bottom: 0;
+}
+.chapter-bar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--divider-rule);
+  opacity: 0.85;
+  pointer-events: none;
 }
 .chapter-bar-index {
   justify-self: start;
@@ -2052,7 +2087,7 @@ body.reading .chapter-body {
     grid-template-columns: minmax(0, 1fr) auto auto auto minmax(0, 1fr);
     align-items: center;
     column-gap: 6px;
-    border-bottom: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+    border-bottom: 0;
     /* Thin glass: the page reads straight through it, like the chapter cards. */
     background: color-mix(in srgb, var(--bg-panel) 18%, transparent);
     backdrop-filter: blur(12px) saturate(var(--sat, 155%));
@@ -4659,72 +4694,29 @@ body.chapter-page .chapter-bar {
   body.chapter-page .chapter-head { transition: none; }
 }
 
-/* ── Original divider language ──
-   Three hand-built seams replace the supplied samples:
-   a split plate edge, a thread-and-bead hero connector, and a diamond
-   lumen under chapter names. Structural edges keep the original hairline. */
+/* ── Section labels ──
+   Plain text only. The static hero connector carries the divider, with no
+   plate background, sheen, or scan flare behind the labels. */
 .section-header { min-width: 0; }
-.section-heading,
-.section-badge {
+.section-header .section-heading,
+.section-header .section-badge {
   position: relative;
-  overflow: hidden;
-  background: var(--glass-bg);
+  overflow: visible;
+  background: none;
+  background-image: none;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
   text-shadow: none;
-  border-color: color-mix(in srgb, var(--fg) 12%, transparent);
-  box-shadow: inset 0 1px 0 var(--glass-hi), 0 12px 30px -28px rgba(0, 0, 0, 0.95);
+  padding: 0;
 }
-.section-heading { padding: 7px 15px 8px; }
-.section-badge { padding: 5px 11px 6px; letter-spacing: 0.1em; }
-/* A single sheen crosses each plate when it arrives, then again on hover. */
-.section-heading::before,
-.section-badge::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  width: 62%;
-  background: linear-gradient(90deg,
-    transparent 0%,
-    color-mix(in srgb, var(--fg) 16%, transparent) 40%,
-    color-mix(in srgb, var(--accent-bright) 28%, transparent) 52%,
-    transparent 100%);
-  transform: translateX(-190%) skewX(-14deg);
-  opacity: 0;
-  pointer-events: none;
-  z-index: 2;
-}
-.section-header.is-sheen .section-heading::before {
-  animation: plate-sheen 1.05s cubic-bezier(0.16, 1, 0.3, 1) 1;
-}
-.section-header.is-sheen .section-badge::before {
-  animation: plate-sheen 1.05s cubic-bezier(0.16, 1, 0.3, 1) 0.12s 1;
-}
-@keyframes plate-sheen {
-  0% { transform: translateX(-190%) skewX(-14deg); opacity: 0; }
-  18%, 78% { opacity: 0.65; }
-  100% { transform: translateX(250%) skewX(-14deg); opacity: 0; }
-}
-/* Split plate edge: two lit segments with a quiet gap at the centre. */
-.section-heading::after,
-.section-badge::after {
-  content: "";
-  position: absolute;
-  left: 10px;
-  right: 10px;
-  bottom: 0;
-  height: 1px;
-  background: linear-gradient(90deg,
-    transparent 0%,
-    color-mix(in srgb, var(--accent) 48%, transparent) 16%,
-    color-mix(in srgb, var(--accent-bright) 78%, transparent) 38%,
-    transparent 46%,
-    transparent 54%,
-    color-mix(in srgb, var(--accent-bright) 78%, transparent) 62%,
-    color-mix(in srgb, var(--accent) 48%, transparent) 84%,
-    transparent 100%);
-  opacity: 0.82;
-  pointer-events: none;
+.section-header .section-heading::before,
+.section-header .section-heading::after,
+.section-header .section-badge::before,
+.section-header .section-badge::after {
+  content: none;
+  display: none;
 }
 
 .stat-card {
@@ -4733,17 +4725,7 @@ body.chapter-page .chapter-bar {
   border-color: color-mix(in srgb, var(--fg) 11%, transparent);
   box-shadow: inset 0 1px 0 var(--glass-hi), 0 16px 38px -34px rgba(0, 0, 0, 0.95);
 }
-.stat-card::after {
-  height: 1px;
-  background: var(--divider-rule);
-  opacity: 0.55;
-  clip-path: inset(0 34% 0 34%);
-  transition: clip-path 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
-}
-.stat-card:hover::after {
-  clip-path: inset(0 0 0 0);
-  opacity: 1;
-}
+.stat-card::after { display: none; }
 .stat-top-bar {
   position: relative;
   gap: 0;
@@ -4803,25 +4785,6 @@ body.chapter-page .chapter-bar {
     color-mix(in srgb, var(--accent) 28%, transparent));
   box-shadow: 0 0 13px color-mix(in srgb, var(--accent) 52%, transparent);
 }
-.hero-rule::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 4;
-  pointer-events: none;
-  background: linear-gradient(90deg,
-    transparent 38%,
-    color-mix(in srgb, var(--accent-bright) 52%, transparent) 50%,
-    transparent 62%);
-  opacity: 0.6;
-  transform: translateX(-100%);
-  animation: hero-scan 7s linear infinite;
-}
-@keyframes hero-scan {
-  from { transform: translateX(-100%); }
-  to { transform: translateX(100%); }
-}
-
 /* Chapter seam: three stepped nodes feeding a short glass line. The line is
    deliberately thinner than the nodes so it reads as a fade, not a bar. */
 body.chapter-page .chapter-name {
@@ -4890,12 +4853,9 @@ body.chapter-page .chapter-name {
 }
 @media (prefers-reduced-motion: reduce) {
   .chapter-divider .cd-line::after { animation: none; opacity: 0; }
-  .hero-rule::after,
   .footer::after,
   nav.top .logo > .logo-orbit { animation: none; opacity: 0; }
   .live-dot { animation: none; opacity: 0.8; transform: none; box-shadow: none; }
-  .section-heading::before,
-  .section-badge::before { animation: none; opacity: 0; }
 }
 
 body.chapter-page .chapter-head {
@@ -5130,7 +5090,7 @@ html.is-animating #swup.transition-content {
    than desktop. The canvases freeze during scroll, so the remaining blur has
    the frame budget to itself. */
 @media (max-width: 768px), (hover: none) and (pointer: coarse) {
-  html:not([data-design="new"]) :is(
+  :is(
     .terminal,
     .novel-card,
     .stack-card,
@@ -5147,14 +5107,14 @@ html.is-animating #swup.transition-content {
     -webkit-backdrop-filter: blur(5px) saturate(var(--sat, 155%));
     backdrop-filter: blur(5px) saturate(var(--sat, 155%));
   }
-  html:not([data-design="new"]) :is(
+  :is(
     nav.top,
     body.chapter-page .chapter-bar
   ) {
     -webkit-backdrop-filter: blur(8px) saturate(var(--sat, 155%));
     backdrop-filter: blur(8px) saturate(var(--sat, 155%));
   }
-  html:not([data-design="new"]) body.chapter-page .chapter-head {
+  body.chapter-page .chapter-head {
     background:
       linear-gradient(180deg, rgba(255, 255, 255, 0.05), transparent 54%),
       linear-gradient(180deg,
@@ -5165,7 +5125,6 @@ html.is-animating #swup.transition-content {
   }
   html.is-scrolling .footer::after,
   html.is-scrolling .chapter-divider .cd-line::after,
-  html.is-scrolling .hero-rule::after,
   html.is-scrolling nav.top .logo > .logo-orbit {
     animation-play-state: paused;
   }

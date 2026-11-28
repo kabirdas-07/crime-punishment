@@ -25,7 +25,7 @@
         text: (card.getAttribute('data-chapter-text') || card.textContent || '').toLowerCase()
       };
     });
-    if (!cards.length || !search || !sortBtn || !count) return null;
+    if (!cards.length || !sortBtn || !count) return null;
 
     var ac = new AbortController();
     var signal = ac.signal;
@@ -38,7 +38,7 @@
     }
 
     function applyFilter() {
-      var q = (search.value || '').trim().toLowerCase();
+      var q = search ? (search.value || '').trim().toLowerCase() : '';
       var shown = 0;
       cards.forEach(function (card) {
         var match = !q || card.text.indexOf(q) !== -1;
@@ -80,15 +80,17 @@
       applySort();
     }, { signal: signal });
 
-    search.addEventListener('input', queueFilter, { signal: signal });
+    if (search) {
+      search.addEventListener('input', queueFilter, { signal: signal });
 
-    document.addEventListener('keydown', function (e) {
-      if (e.key !== '/' || e.defaultPrevented) return;
-      var tag = (document.activeElement && document.activeElement.tagName) || '';
-      if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
-      e.preventDefault();
-      search.focus();
-    }, { signal: signal });
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== '/' || e.defaultPrevented) return;
+        var tag = (document.activeElement && document.activeElement.tagName) || '';
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
+        e.preventDefault();
+        search.focus();
+      }, { signal: signal });
+    }
 
     var sorted = true;
     for (var i = 1; i < cards.length; i++) {
