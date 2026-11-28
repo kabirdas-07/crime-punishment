@@ -254,13 +254,20 @@
         y: y,
         radius: 0,
         maxRadius: Math.max(logicalWidth, logicalHeight) * 0.85,
-        speed: 4.8,
-        strength: 1.0
+        speed: 5.2,
+        strength: 0.9,
+        born: performance.now(),
+        life: 700
       });
     }
 
-    canvas.addEventListener('mousemove', (e) => updateCursor(e.clientX, e.clientY), { signal });
-    canvas.addEventListener('mouseleave', clearCursor, { signal });
+    const coarsePointer = window.matchMedia &&
+      window.matchMedia('(hover: none), (pointer: coarse)').matches;
+
+    if (!coarsePointer) {
+      canvas.addEventListener('mousemove', (e) => updateCursor(e.clientX, e.clientY), { signal });
+      canvas.addEventListener('mouseleave', clearCursor, { signal });
+    }
 
     canvas.addEventListener('touchstart', (e) => {
       if (e.touches.length > 0) {
@@ -277,6 +284,10 @@
     canvas.addEventListener('touchcancel', clearCursor, { signal });
 
     canvas.addEventListener('click', (e) => {
+      if (coarsePointer) {
+        clearCursor();
+        return;
+      }
       const rect = canvas.getBoundingClientRect();
       const cx = (e.clientX - rect.left) * (logicalWidth / rect.width);
       const cy = (e.clientY - rect.top) * (logicalHeight / rect.height);
@@ -302,7 +313,8 @@
         const rp = ripples[ri];
         rp.radius += rp.speed;
         rp.strength *= 0.94;
-        if (rp.strength < 0.03 || rp.radius > rp.maxRadius) {
+        if (rp.strength < 0.03 || rp.radius > rp.maxRadius ||
+            performance.now() - rp.born > rp.life) {
           ripples.splice(ri, 1);
         }
       }

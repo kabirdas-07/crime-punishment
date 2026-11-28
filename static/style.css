@@ -1114,10 +1114,12 @@ html.grid-live body:has(#grid-canvas)::before { opacity: 0; }
   pointer-events: none;
 }
 #hero .terminal-bar,
+#dictionary .terminal-bar,
 .terminal-dict .terminal-bar {
   border-bottom-color: transparent;
 }
 #hero .terminal-bar::after,
+#dictionary .terminal-bar::after,
 .terminal-dict .terminal-bar::after {
   bottom: 0;
   left: 0;
@@ -4695,28 +4697,40 @@ body.chapter-page .chapter-bar {
 }
 
 /* ── Section labels ──
-   Plain text only. The static hero connector carries the divider, with no
-   plate background, sheen, or scan flare behind the labels. */
+   Restore the glass plates and split lower edge. The live sheen stays retired;
+   the static hero connector carries the divider. */
 .section-header { min-width: 0; }
-.section-header .section-heading,
-.section-header .section-badge {
+.section-heading,
+.section-badge {
   position: relative;
-  overflow: visible;
-  background: none;
-  background-image: none;
-  border: 0;
-  box-shadow: none;
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
+  overflow: hidden;
+  background: var(--glass-bg);
   text-shadow: none;
-  padding: 0;
+  border-color: color-mix(in srgb, var(--fg) 12%, transparent);
+  box-shadow: inset 0 1px 0 var(--glass-hi), 0 12px 30px -28px rgba(0, 0, 0, 0.95);
 }
-.section-header .section-heading::before,
-.section-header .section-heading::after,
-.section-header .section-badge::before,
-.section-header .section-badge::after {
-  content: none;
-  display: none;
+.section-heading { padding: 7px 15px 8px; }
+.section-badge { padding: 5px 11px 6px; letter-spacing: 0.1em; }
+/* Split plate edge: two lit segments with a quiet gap at the centre. */
+.section-heading::after,
+.section-badge::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--accent) 48%, transparent) 16%,
+    color-mix(in srgb, var(--accent-bright) 78%, transparent) 38%,
+    transparent 46%,
+    transparent 54%,
+    color-mix(in srgb, var(--accent-bright) 78%, transparent) 62%,
+    color-mix(in srgb, var(--accent) 48%, transparent) 84%,
+    transparent 100%);
+  opacity: 0.82;
+  pointer-events: none;
 }
 
 .stat-card {
@@ -4770,7 +4784,6 @@ body.chapter-page .chapter-bar {
   height: 3px;
   border-radius: 99px;
   background: color-mix(in srgb, var(--accent) 58%, transparent);
-  box-shadow: 0 0 7px color-mix(in srgb, var(--accent) 42%, transparent);
 }
 .hero-rule .rule-core {
   flex: 0 1 48px;
@@ -4783,7 +4796,6 @@ body.chapter-page .chapter-bar {
     color-mix(in srgb, var(--accent-bright) 100%, transparent) 50%,
     color-mix(in srgb, var(--accent) 92%, transparent) 72%,
     color-mix(in srgb, var(--accent) 28%, transparent));
-  box-shadow: 0 0 13px color-mix(in srgb, var(--accent) 52%, transparent);
 }
 /* Chapter seam: three stepped nodes feeding a short glass line. The line is
    deliberately thinner than the nodes so it reads as a fade, not a bar. */
