@@ -1,5 +1,5 @@
 +++
-title = "Chapter 202: Plum Blossom Sword Master Reincarnated in a Baron's Family"
+title = "Chapter 202: Plum Blossom Sword Master Reincarnated in a Baron's Family 18+"
 weight = 202
 [extra]
 chapter = 202

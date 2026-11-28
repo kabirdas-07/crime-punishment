@@ -1,5 +1,5 @@
 +++
-title = "Chapter 1494: Paladin: Journey of Evil Extermination"
+title = "Chapter 1494: Paladin: Journey of Evil Extermination 18+"
 weight = 1494
 [extra]
 chapter = 1494

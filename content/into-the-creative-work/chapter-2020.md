@@ -1,5 +1,5 @@
 +++
-title = "Chapter 2020: New Type"
+title = "Chapter 2020: New Type 18+"
 weight = 2020
 [extra]
 chapter = 2020

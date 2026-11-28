@@ -1,5 +1,5 @@
 +++
-title = "Chapter 2008: Newtype"
+title = "Chapter 2008: Newtype 18+"
 weight = 2008
 [extra]
 chapter = 2008

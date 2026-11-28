@@ -1,5 +1,5 @@
 +++
-title = "Chapter 2480: God's Atlantis"
+title = "Chapter 2480: God's Atlantis 18+"
 weight = 2480
 [extra]
 chapter = 2480

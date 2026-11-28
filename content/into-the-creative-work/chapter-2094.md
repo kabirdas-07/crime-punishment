@@ -1,5 +1,5 @@
 +++
-title = "Chapter 2094: Guangming Ascension Map"
+title = "Chapter 2094: Guangming Ascension Map 18+"
 weight = 2094
 [extra]
 chapter = 2094

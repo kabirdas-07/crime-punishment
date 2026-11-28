@@ -1,5 +1,5 @@
 +++
-title = "Chapter 1207: Gwangmyeong Ascending to Heaven"
+title = "Chapter 1207: Gwangmyeong Ascending to Heaven 18+"
 weight = 1207
 [extra]
 chapter = 1207
