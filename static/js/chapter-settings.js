@@ -19,12 +19,13 @@
     var mq = window.matchMedia('(max-width: 768px)');
     var onChange = function() { if (!mq.matches) close(false); };
 
-    var FONTS = ['maple', 'iosevka', 'space'];
+    var FONTS = ['maple', 'iosevka', 'space', 'pragmasevka'];
     var THEMES = (window.__THEMES__ && window.__THEMES__.length)
       ? window.__THEMES__.slice()
       : ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctophobia', 'toxic'];
     var WEIGHTS = {
       regular: { weight: '400', stroke: '0.35px' },
+      medium: { weight: '400', stroke: '0.7px' },
       bold: { weight: '700', stroke: '0px' }
     };
 
@@ -33,7 +34,6 @@
     var weightBtns = panel.querySelectorAll('[data-weight-choice]');
     var sizeBtns = panel.querySelectorAll('[data-size-step]');
     var sizeOut = document.getElementById('cs-size-out');
-    var blurToggle = document.getElementById('cs-blur');
 
     function store(key, value) {
       try { localStorage.setItem(key, String(value)); } catch (e) {}
@@ -115,15 +115,6 @@
       paintSize();
     }
 
-    /* ── Blur ──
-       The sheet and scrim default to a light blur. The switch drops both to a
-       near-flat pane so the chapter stays legible instead of turning to fog. */
-    function setBlur(on) {
-      root.classList.toggle('blur-reduced', on);
-      store('rblur', on ? '1' : '0');
-      if (blurToggle) blurToggle.checked = on;
-    }
-
     /* ── Popup ── */
     function isOpen() { return panel.classList.contains('is-open'); }
 
@@ -155,7 +146,6 @@
     setFont(root.getAttribute('data-font') || load('font') || 'iosevka', false);
     setTheme(root.getAttribute('data-theme') || load('theme') || 'safelight', false);
     setWeight(load('rweight') || 'regular', false);
-    setBlur(load('rblur') === '1');
     paintSize();
 
     btn.addEventListener('click', function(e) {
@@ -206,10 +196,6 @@
         setTheme(this.dataset.themeChoice, true);
       }, { signal: signal });
     }
-    if (blurToggle) {
-      blurToggle.addEventListener('change', function() { setBlur(this.checked); }, { signal: signal });
-    }
-
     window.addEventListener('pagehide', function() { close(false); }, { signal: signal });
 
     // Desktop never shows the popup; if a resize crosses the breakpoint with it

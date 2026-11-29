@@ -53,6 +53,26 @@
   src: url("/fonts/SpaceMono-BoldItalic.woff2") format("woff2");
   font-weight: 700; font-style: italic; font-display: swap;
 }
+@font-face {
+  font-family: "Pragmasevka NF";
+  src: url("/fonts/PragmasevkaNF-Regular.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: block;
+}
+@font-face {
+  font-family: "Pragmasevka NF";
+  src: url("/fonts/PragmasevkaNF-Bold.woff2") format("woff2");
+  font-weight: 700; font-style: normal; font-display: block;
+}
+@font-face {
+  font-family: "Pragmasevka NF";
+  src: url("/fonts/PragmasevkaNF-Italic.woff2") format("woff2");
+  font-weight: 400; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Pragmasevka NF";
+  src: url("/fonts/PragmasevkaNF-BoldItalic.woff2") format("woff2");
+  font-weight: 700; font-style: italic; font-display: swap;
+}
 
 /* Smooth scrolling with sticky header offset */
 html {
@@ -132,10 +152,10 @@ html.lenis, html.lenis body { height: auto; }
   --content-w: 720px;
   --content-w-wide: 1100px;
   --content-w-list: 960px;
-  /* Reading measure. All three reading fonts are monospace, so a fixed px
-     width holds every one of them inside 64–75 chars/line (measured:
-     maple 65, iosevka 74.6, space 63.7). Going wider breaks the 75 ceiling
-     on Iosevka, whose advance is narrower. */
+  /* Reading measure. The three monospace faces plus Pragmasevka (whose
+     average advance matches Iosevka) stay inside 64–75 chars/line at this
+     fixed px width (measured: maple 65, iosevka 74.6, space 63.7,
+     pragmasevka ~72). Going wider breaks the 75 ceiling on Iosevka. */
   --content-w-read: 760px;
   /* ── Motion & physics tokens (emil-design-eng & extract-design-system) ── */
   --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
@@ -241,6 +261,11 @@ html[data-font="space"] {
   font-size: 110%;
   --font-mono: "Space Mono", monospace;
   --font-read: "Space Mono", monospace;
+}
+html[data-font="pragmasevka"] {
+  font-size: 110%;
+  --font-mono: "Pragmasevka NF", monospace;
+  --font-read: "Pragmasevka NF", monospace;
 }
 
 /* Themes: amber, zeel, safelight, tungsten, nyctophobia, ocean, toxic. */
@@ -2163,8 +2188,8 @@ body.reading .chapter-body {
     -webkit-text-stroke: var(--read-stroke, 0.35px) currentColor;
   }
 
-  /* The sheet defaults to a light blur; the switch in the panel drops it
-     further so the chapter behind the top gap stays readable, not fogged. */
+  /* A light blur and a mostly opaque sheet keep the chapter behind the top
+     gap readable instead of fogged. */
   :root {
     --cs-scrim-blur: 3px;
     --cs-panel-blur: 9px;
@@ -2172,11 +2197,6 @@ body.reading .chapter-body {
     --cs-panel-bg:
       linear-gradient(180deg, rgba(255, 255, 255, 0.045), transparent 38%),
       color-mix(in srgb, var(--bg-panel) 82%, transparent);
-  }
-  html.blur-reduced {
-    --cs-scrim-blur: 0px;
-    --cs-panel-blur: 4px;
-    --cs-scrim-bg: rgba(2, 6, 10, 0.36);
   }
 
   /* ── Reading settings popup ──
@@ -2206,11 +2226,6 @@ body.reading .chapter-body {
     visibility: visible;
     pointer-events: auto;
     transition: opacity 0.2s ease, visibility 0s;
-  }
-  /* Skip the backdrop pass entirely when the reader asks for less blur. */
-  html.blur-reduced .chapter-settings-scrim {
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
   }
   .chapter-settings {
     display: flex;
@@ -2310,18 +2325,18 @@ body.reading .chapter-body {
     text-transform: uppercase;
     color: var(--fg-dim);
   }
-  /* Weight: a two-stop segmented control. The faces only ship 400 and 700,
-     so there is no fake middle weight to sell. */
+  /* Weight: three stops. The faces only ship 400 and 700, so Medium is the
+     same 400 cut with a heavier reading stroke between Regular and Bold. */
   .cs-weights {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
     background: color-mix(in srgb, var(--bg-panel-alt) 55%, transparent);
     box-shadow: inset 0 1px 0 color-mix(in srgb, var(--fg) 12%, transparent);
   }
   .cs-weights button {
     min-height: 46px;
-    padding: 0 12px;
+    padding: 0 8px;
     border: 0;
     border-radius: 0;
     background: transparent;
@@ -2397,67 +2412,6 @@ body.reading .chapter-body {
     color: var(--fg);
   }
 
-  /* Blur switch: a square track to match the sheet's corners. */
-  .cs-toggle {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    min-height: 44px;
-    color: var(--fg);
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    cursor: pointer;
-    touch-action: manipulation;
-    user-select: none;
-  }
-  .cs-toggle input {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    margin: -1px;
-    padding: 0;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-    border: 0;
-  }
-  .cs-switch {
-    position: relative;
-    display: block;
-    flex: 0 0 auto;
-    width: 42px;
-    height: 24px;
-    border: 1px solid color-mix(in srgb, var(--fg) 22%, transparent);
-    background: color-mix(in srgb, var(--bg-panel-alt) 70%, transparent);
-    transition: border-color 0.15s ease, background-color 0.15s ease;
-  }
-  .cs-switch::after {
-    content: "";
-    position: absolute;
-    top: 3px;
-    left: 3px;
-    width: 16px;
-    height: 16px;
-    background: var(--fg-dim);
-    transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.15s ease;
-  }
-  .cs-toggle input:checked + .cs-switch {
-    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
-    background: color-mix(in srgb, var(--accent) 14%, transparent);
-  }
-  .cs-toggle input:checked + .cs-switch::after {
-    transform: translateX(18px);
-    background: var(--accent);
-  }
-  .cs-toggle input:focus-visible + .cs-switch {
-    outline: 1px solid var(--accent);
-    outline-offset: 3px;
-  }
-
   /* Typeface rows: two columns, matching the theme buttons. */
   .cs-faces {
     display: grid;
@@ -2513,6 +2467,7 @@ body.reading .chapter-body {
   .cs-faces button[data-font-choice="maple"] b { font-family: "Maple Mono NF", monospace; }
   .cs-faces button[data-font-choice="iosevka"] b { font-family: "Iosevka", monospace; }
   .cs-faces button[data-font-choice="space"] b { font-family: "Space Mono", monospace; }
+  .cs-faces button[data-font-choice="pragmasevka"] b { font-family: "Pragmasevka NF", monospace; }
 
   /* Theme rows: two columns of labelled glass buttons. */
   .cs-themes {
@@ -2579,9 +2534,7 @@ body.reading .chapter-body {
     .cs-weights button,
     .cs-step,
     .cs-faces button,
-    .cs-themes button,
-    .cs-switch,
-    .cs-switch::after { transition: none; }
+    .cs-themes button { transition: none; }
   }
 
 }

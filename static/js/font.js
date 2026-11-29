@@ -2,8 +2,8 @@
   var html = document.documentElement;
   var btn = document.getElementById('font-btn');
   if (!btn) return;
-  var VALID = ['maple', 'iosevka', 'space'];
-  var LABELS = { maple: 'Maple Mono', iosevka: 'Iosevka', space: 'Space Mono' };
+  var VALID = ['maple', 'iosevka', 'space', 'pragmasevka'];
+  var LABELS = { maple: 'Maple Mono', iosevka: 'Iosevka', space: 'Space Mono', pragmasevka: 'Pragmasevka Nerd Font' };
   var current = html.getAttribute('data-font') || 'iosevka';
   if (VALID.indexOf(current) < 0) {
     current = 'iosevka';
