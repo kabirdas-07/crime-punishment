@@ -1,8 +1,9 @@
 /* Reading settings for phones.
-   The site nav is hidden on chapter pages at <=768px, so the theme and font
-   controls live in a glass popup here. Everything writes to the same storage
-   keys the desktop buttons use and fires the same events the canvas layers
-   listen for, which keeps a phone and a laptop on one set of preferences. */
+   The site nav is hidden on chapter pages at <=768px, so the weight, size,
+   typeface, colour and blur controls live in a glass sheet here. Everything
+   writes to the same storage keys the desktop buttons use and fires the same
+   events the canvas layers listen for, which keeps a phone and a laptop on one
+   set of preferences. */
 (function() {
   var cleanup = null;
 
@@ -22,17 +23,17 @@
     var THEMES = (window.__THEMES__ && window.__THEMES__.length)
       ? window.__THEMES__.slice()
       : ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctophobia', 'toxic'];
+    var WEIGHTS = {
+      regular: { weight: '400', stroke: '0.35px' },
+      bold: { weight: '700', stroke: '0px' }
+    };
 
     var fontBtns = panel.querySelectorAll('[data-font-choice]');
     var themeBtns = panel.querySelectorAll('[data-theme-choice]');
-    var range = document.getElementById('cs-size');
+    var weightBtns = panel.querySelectorAll('[data-weight-choice]');
+    var sizeBtns = panel.querySelectorAll('[data-size-step]');
     var sizeOut = document.getElementById('cs-size-out');
-    var themeName = document.getElementById('cs-theme-name');
-    var THEME_LABELS = {
-      amber: 'Amber', zeel: 'Zeel', safelight: 'Safelight',
-      tungsten: 'Tungsten', ocean: 'Ocean Blue', nyctophobia: 'Nyctophobia',
-      toxic: 'Toxic'
-    };
+    var blurToggle = document.getElementById('cs-blur');
 
     function store(key, value) {
       try { localStorage.setItem(key, String(value)); } catch (e) {}
@@ -55,14 +56,29 @@
       if (announce) document.dispatchEvent(new Event('fontchange'));
     }
 
+    /* ── Weight ──
+       The faces ship 400 and 700 only. Regular keeps the hairline stroke the
+       reading column has always used; Bold uses the real bold cut and drops
+       the stroke so it does not over-thicken. */
+    function paintWeight(name) {
+      for (var i = 0; i < weightBtns.length; i++) {
+        weightBtns[i].setAttribute('aria-pressed', weightBtns[i].dataset.weightChoice === name ? 'true' : 'false');
+      }
+    }
+    function setWeight(name, announce) {
+      if (!WEIGHTS[name]) name = 'regular';
+      var face = WEIGHTS[name];
+      root.style.setProperty('--read-weight', face.weight);
+      root.style.setProperty('--read-stroke', face.stroke);
+      store('rweight', name);
+      paintWeight(name);
+      if (announce) document.dispatchEvent(new Event('fontchange'));
+    }
+
     /* ── Theme ── */
     function paintTheme(name) {
       for (var i = 0; i < themeBtns.length; i++) {
         themeBtns[i].setAttribute('aria-pressed', themeBtns[i].dataset.themeChoice === name ? 'true' : 'false');
-      }
-      if (themeName) {
-        var active = panel.querySelector('[data-theme-choice="' + name + '"]');
-        themeName.textContent = (active && active.getAttribute('data-label')) || THEME_LABELS[name] || name;
       }
     }
     function setTheme(name, announce) {
@@ -76,24 +92,36 @@
     }
 
     /* ── Size ──
-       One CSS variable, scoped to the chapter column on phones. The rail runs
-       85–130% in 5% steps; the output is the readout. */
-    var MIN = 85, MAX = 130, DEF = 100;
+       A stepper, not a rail: 5% steps, 48px targets, and a tabular readout.
+       One CSS variable is scoped to the chapter column on phones. */
+    var MIN = 85, MAX = 130, STEP = 5, DEF = 100;
     var size = parseInt(load('rsize'), 10);
     if (isNaN(size)) size = DEF;
     size = Math.min(MAX, Math.max(MIN, size));
 
     function paintSize() {
       root.style.setProperty('--read-scale', String(size / 100));
-      if (range) range.value = String(size);
       if (sizeOut) sizeOut.textContent = size + '%';
+      for (var i = 0; i < sizeBtns.length; i++) {
+        var next = size + Number(sizeBtns[i].dataset.sizeStep);
+        sizeBtns[i].disabled = next < MIN || next > MAX;
+      }
     }
     function setSize(next) {
-      next = Math.min(MAX, Math.max(MIN, Math.round(next / 5) * 5));
+      next = Math.min(MAX, Math.max(MIN, Math.round(next / STEP) * STEP));
       if (next === size) return;
       size = next;
       store('rsize', size);
       paintSize();
+    }
+
+    /* ── Blur ──
+       The sheet and scrim default to a light blur. The switch drops both to a
+       near-flat pane so the chapter stays legible instead of turning to fog. */
+    function setBlur(on) {
+      root.classList.toggle('blur-reduced', on);
+      store('rblur', on ? '1' : '0');
+      if (blurToggle) blurToggle.checked = on;
     }
 
     /* ── Popup ── */
@@ -126,6 +154,8 @@
 
     setFont(root.getAttribute('data-font') || load('font') || 'iosevka', false);
     setTheme(root.getAttribute('data-theme') || load('theme') || 'safelight', false);
+    setWeight(load('rweight') || 'regular', false);
+    setBlur(load('rblur') === '1');
     paintSize();
 
     btn.addEventListener('click', function(e) {
@@ -156,19 +186,28 @@
       }
     }, { signal: signal });
 
-    for (var i = 0; i < fontBtns.length; i++) {
-      fontBtns[i].addEventListener('click', function() {
+    for (var i = 0; i < weightBtns.length; i++) {
+      weightBtns[i].addEventListener('click', function() {
+        setWeight(this.dataset.weightChoice, true);
+      }, { signal: signal });
+    }
+    for (var j = 0; j < sizeBtns.length; j++) {
+      sizeBtns[j].addEventListener('click', function() {
+        setSize(size + Number(this.dataset.sizeStep));
+      }, { signal: signal });
+    }
+    for (var k = 0; k < fontBtns.length; k++) {
+      fontBtns[k].addEventListener('click', function() {
         setFont(this.dataset.fontChoice, true);
       }, { signal: signal });
     }
-    for (var j = 0; j < themeBtns.length; j++) {
-      themeBtns[j].addEventListener('click', function() {
+    for (var l = 0; l < themeBtns.length; l++) {
+      themeBtns[l].addEventListener('click', function() {
         setTheme(this.dataset.themeChoice, true);
       }, { signal: signal });
     }
-    if (range) {
-      range.addEventListener('input', function() { setSize(Number(this.value)); }, { signal: signal });
-      range.addEventListener('change', function() { setSize(Number(this.value)); }, { signal: signal });
+    if (blurToggle) {
+      blurToggle.addEventListener('change', function() { setBlur(this.checked); }, { signal: signal });
     }
 
     window.addEventListener('pagehide', function() { close(false); }, { signal: signal });
@@ -181,7 +220,7 @@
     return function destroy() {
       close(false);
       if (mq.removeEventListener) mq.removeEventListener('change', onChange);
-      else if (mq.removeListener) mq.removeListener(onChange);
+      else if (mq.removeListener) mq.removeListener('change', onChange);
       root.classList.remove('settings-open');
       ac.abort();
     };

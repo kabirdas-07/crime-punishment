@@ -2159,6 +2159,24 @@ body.reading .chapter-body {
 
   body.chapter-page .chapter-body {
     font-size: calc(1rem * var(--read-scale, 1));
+    font-weight: var(--read-weight, 400);
+    -webkit-text-stroke: var(--read-stroke, 0.35px) currentColor;
+  }
+
+  /* The sheet defaults to a light blur; the switch in the panel drops it
+     further so the chapter behind the top gap stays readable, not fogged. */
+  :root {
+    --cs-scrim-blur: 3px;
+    --cs-panel-blur: 9px;
+    --cs-scrim-bg: rgba(2, 6, 10, 0.46);
+    --cs-panel-bg:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.045), transparent 38%),
+      color-mix(in srgb, var(--bg-panel) 82%, transparent);
+  }
+  html.blur-reduced {
+    --cs-scrim-blur: 0px;
+    --cs-panel-blur: 4px;
+    --cs-scrim-bg: rgba(2, 6, 10, 0.36);
   }
 
   /* ── Reading settings popup ──
@@ -2174,9 +2192,9 @@ body.reading .chapter-body {
     position: fixed;
     inset: 0;
     z-index: 60;
-    background: rgba(2, 6, 10, 0.55);
-    -webkit-backdrop-filter: blur(6px) saturate(var(--sat, 155%));
-    backdrop-filter: blur(6px) saturate(var(--sat, 155%));
+    background: var(--cs-scrim-bg);
+    -webkit-backdrop-filter: blur(var(--cs-scrim-blur)) saturate(var(--sat, 155%));
+    backdrop-filter: blur(var(--cs-scrim-blur)) saturate(var(--sat, 155%));
     touch-action: none;
     opacity: 0;
     visibility: hidden;
@@ -2188,6 +2206,11 @@ body.reading .chapter-body {
     visibility: visible;
     pointer-events: auto;
     transition: opacity 0.2s ease, visibility 0s;
+  }
+  /* Skip the backdrop pass entirely when the reader asks for less blur. */
+  html.blur-reduced .chapter-settings-scrim {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
   .chapter-settings {
     display: flex;
@@ -2204,17 +2227,12 @@ body.reading .chapter-body {
     padding: 0;
     overflow: hidden;
     overscroll-behavior: contain;
-    border: 1px solid color-mix(in srgb, var(--fg) 16%, transparent);
-    border-bottom: 0;
+    border: 0;
     border-radius: 0;
-    background: var(--glass-bg);
-    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--sat, 155%));
-    backdrop-filter: blur(var(--glass-blur)) saturate(var(--sat, 155%));
-    box-shadow:
-      0 -1px 0 color-mix(in srgb, var(--fg) 12%, transparent),
-      0 -24px 60px rgba(0, 0, 0, 0.62),
-      inset 0 1px 0 color-mix(in srgb, var(--fg) 24%, transparent),
-      0 -14px 40px -18px color-mix(in srgb, var(--accent) 35%, transparent);
+    background: var(--cs-panel-bg);
+    -webkit-backdrop-filter: blur(var(--cs-panel-blur)) saturate(var(--sat, 155%));
+    backdrop-filter: blur(var(--cs-panel-blur)) saturate(var(--sat, 155%));
+    box-shadow: 0 -24px 60px rgba(0, 0, 0, 0.55);
     opacity: 0;
     visibility: hidden;
     transform: translateY(105%);
@@ -2227,13 +2245,39 @@ body.reading .chapter-body {
     transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.25s ease, visibility 0s;
   }
   .chapter-settings:focus { outline: none; }
+  /* The sheet's edge borrows the chapter bar's hairline instead of a flat
+     border, so the two pieces of chrome read as one system. */
+  .chapter-settings::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: var(--divider-rule);
+    opacity: 0.9;
+    pointer-events: none;
+    z-index: 2;
+  }
   @supports not (backdrop-filter: blur(1px)) {
     .chapter-settings { background: var(--bg-panel); }
   }
   .cs-head {
+    position: relative;
     flex: 0 0 auto;
-    padding: 10px 20px 0;
+    padding: 14px 20px 12px;
     touch-action: none;
+  }
+  .cs-head::after {
+    content: "";
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 0;
+    height: 1px;
+    background: var(--divider-rule);
+    opacity: 0.7;
+    pointer-events: none;
   }
   .cs-title {
     display: block;
@@ -2266,66 +2310,152 @@ body.reading .chapter-body {
     text-transform: uppercase;
     color: var(--fg-dim);
   }
-  .cs-label output {
+  /* Weight: a two-stop segmented control. The faces only ship 400 and 700,
+     so there is no fake middle weight to sell. */
+  .cs-weights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+    background: color-mix(in srgb, var(--bg-panel-alt) 55%, transparent);
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--fg) 12%, transparent);
+  }
+  .cs-weights button {
+    min-height: 46px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--fg-dim);
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: color 0.15s ease, background-color 0.15s ease;
+  }
+  .cs-weights button + button {
+    border-left: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+  }
+  .cs-weights button:hover { color: var(--fg); }
+  .cs-weights button[aria-pressed="true"] {
     color: var(--accent);
-    letter-spacing: 0.04em;
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+  .cs-weights button:active { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+  .cs-weights button:focus-visible {
+    outline: 1px solid var(--accent);
+    outline-offset: -1px;
   }
 
-  /* Size rail */
-  .cs-size {
+  /* Size: two 48px targets around a tabular readout. */
+  .cs-stepper {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr) 52px;
+    min-height: 48px;
+    border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+    background: color-mix(in srgb, var(--bg-panel-alt) 55%, transparent);
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--fg) 12%, transparent);
+  }
+  .cs-step {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--fg);
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: color 0.15s ease, background-color 0.15s ease, opacity 0.15s ease;
+  }
+  .cs-step:first-child { border-right: 1px solid color-mix(in srgb, var(--fg) 12%, transparent); }
+  .cs-step:last-child { border-left: 1px solid color-mix(in srgb, var(--fg) 12%, transparent); }
+  .cs-step:hover:not(:disabled) {
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+  }
+  .cs-step:active:not(:disabled) { background: color-mix(in srgb, var(--accent) 15%, transparent); }
+  .cs-step:disabled { opacity: 0.3; cursor: default; }
+  .cs-step:focus-visible {
+    outline: 1px solid var(--accent);
+    outline-offset: -1px;
+  }
+  .cs-step-value {
     display: flex;
     align-items: center;
-    gap: 12px;
-    height: 30px;
-  }
-  .cs-a {
+    justify-content: center;
     font-family: var(--font-mono);
-    color: var(--fg-dim);
-    line-height: 1;
+    font-size: 0.9rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+    color: var(--fg);
+  }
+
+  /* Blur switch: a square track to match the sheet's corners. */
+  .cs-toggle {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 44px;
+    color: var(--fg);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    touch-action: manipulation;
     user-select: none;
   }
-  .cs-a-min { font-size: 0.625rem; }
-  .cs-a-max { font-size: 1.0625rem; }
-  .cs-range {
-    -webkit-appearance: none;
-    appearance: none;
-    flex: 1 1 auto;
-    min-width: 0;
-    height: 26px;
-    margin: 0;
-    background: transparent;
-    cursor: pointer;
-  }
-  .cs-range:focus-visible { outline: none; }
-  .cs-range::-webkit-slider-runnable-track {
-    height: 2px;
-    background: color-mix(in srgb, var(--fg) 22%, transparent);
-  }
-  .cs-range::-webkit-slider-thumb {
-    -webkit-appearance: none;
-    appearance: none;
-    width: 10px;
-    height: 22px;
-    margin-top: -10px;
+  .cs-toggle input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
     border: 0;
-    border-radius: 0;
+  }
+  .cs-switch {
+    position: relative;
+    display: block;
+    flex: 0 0 auto;
+    width: 42px;
+    height: 24px;
+    border: 1px solid color-mix(in srgb, var(--fg) 22%, transparent);
+    background: color-mix(in srgb, var(--bg-panel-alt) 70%, transparent);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .cs-switch::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 16px;
+    height: 16px;
+    background: var(--fg-dim);
+    transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.15s ease;
+  }
+  .cs-toggle input:checked + .cs-switch {
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+  }
+  .cs-toggle input:checked + .cs-switch::after {
+    transform: translateX(18px);
     background: var(--accent);
-    box-shadow: 0 0 14px var(--accent);
   }
-  .cs-range::-moz-range-track {
-    height: 2px;
-    background: color-mix(in srgb, var(--fg) 22%, transparent);
-  }
-  .cs-range::-moz-range-thumb {
-    width: 10px;
-    height: 22px;
-    border: 0;
-    border-radius: 0;
-    background: var(--accent);
-    box-shadow: 0 0 14px var(--accent);
-  }
-  .cs-range:focus-visible::-webkit-slider-thumb {
-    box-shadow: 0 0 0 2px var(--bg-panel), 0 0 0 3px var(--accent);
+  .cs-toggle input:focus-visible + .cs-switch {
+    outline: 1px solid var(--accent);
+    outline-offset: 3px;
   }
 
   /* Typeface rows: two columns, matching the theme buttons. */
@@ -2446,8 +2576,12 @@ body.reading .chapter-body {
   @media (prefers-reduced-motion: reduce) {
     .chapter-settings,
     .chapter-settings-scrim,
+    .cs-weights button,
+    .cs-step,
     .cs-faces button,
-    .cs-themes button { transition: none; }
+    .cs-themes button,
+    .cs-switch,
+    .cs-switch::after { transition: none; }
   }
 
 }
@@ -2464,9 +2598,12 @@ body.reading .chapter-body {
   .chapter-bar-arrow.is-off { width: 32px; height: 32px; }
   .chapter-bar-tools { min-width: 32px; height: 32px; padding: 0 6px; font-size: 0.75rem; }
   .chapter-settings { max-height: 82dvh; }
-  .cs-head { padding: 8px 14px 0; }
+  .cs-head { padding: 12px 14px 10px; }
+  .cs-head::after { left: 14px; right: 14px; }
   .cs-body { padding: 12px 14px calc(20px + env(safe-area-inset-bottom, 0px)); }
-  .cs-size { gap: 10px; }
+  .cs-stepper { grid-template-columns: 46px minmax(0, 1fr) 46px; }
+  .cs-step-value { font-size: 0.85rem; }
+  .cs-weights button { min-height: 44px; }
   .cs-faces { gap: 6px; }
   .cs-faces b { font-size: 1.05rem; }
   .cs-themes { gap: 6px; }
