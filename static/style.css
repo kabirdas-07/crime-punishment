@@ -89,10 +89,10 @@ html.lenis, html.lenis body { height: auto; }
 
 /* ── Base: amber (fallback when JS disabled, matches default theme) ── */
 :root {
-  --bg: #0B0906;
-  --bg-elev: #14100A;
-  --bg-panel: #14100A;
-  --bg-panel-alt: #251A0E;
+  --bg: #000000;
+  --bg-elev: #0A0603;
+  --bg-panel: #0C0703;
+  --bg-panel-alt: #160E06;
   --border: rgba(255, 138, 77, .22);
   --border-strong: rgba(255, 160, 110, .5);
   --fg: #F2E3CC;
@@ -106,11 +106,11 @@ html.lenis, html.lenis body { height: auto; }
   --link: #FF7A3D;
   --link-hover: #FFB07A;
   --focus-ring: #FF8A4D;
-  --grid-fade: #0B0906;
+  --grid-fade: #000000;
   --grid-line: rgba(255, 138, 77, .09);
   --grid-dot: rgba(255, 138, 77, .30);
-  --bg-glow: #14100A;
-  --bg-core: #060503;
+  --bg-glow: #070300;
+  --bg-core: #000000;
   --bar-a: #FF8A4D;
   --bar-b: #FF7A3D;
   --bar-c: #FFB07A;
@@ -252,8 +252,8 @@ html[data-font="space"] {
 }
 /* ── amberglass — DEC VT220 phosphor behind smoked glass. Warm, low-glare, easy at 2am. ── */
 html[data-theme="amber"] {
-  --bg: #0B0906;
-  --bg-elev: #14100A;
+  --bg: #000000;
+  --bg-elev: #0A0603;
   --fg: #F2E3CC;
   --fg-dim: #9C876A;
   --accent: #FF8A4D;
@@ -269,10 +269,10 @@ html[data-theme="amber"] {
   --halo-b: rgba(210, 80, 20, .13);
   --blur: 14px;
   --sat: 140%;
-  --bg-panel: #14100A;
-  --bg-panel-alt: #251A0E;
-  --bg-glow: #14100A;
-  --bg-core: #060503;
+  --bg-panel: #0C0703;
+  --bg-panel-alt: #160E06;
+  --bg-glow: #070300;
+  --bg-core: #000000;
   --fg-muted: #907756;
   --border: var(--line);
   --border-strong: var(--line-hi);
@@ -282,7 +282,7 @@ html[data-theme="amber"] {
   --link: #FF7A3D;
   --link-hover: #FFB07A;
   --focus-ring: #FF8A4D;
-  --grid-fade: #0B0906;
+  --grid-fade: #000000;
   --grid-line: rgba(255, 138, 77, .09);
   --grid-dot: rgba(255, 138, 77, .30);
   --bar-a: #FF8A4D;
@@ -303,8 +303,8 @@ html[data-theme="amber"] {
 /* ── zeel — Liquid violet drawn from Zeel_Gradient_liquid: near-black plum,
    orchid, periwinkle and petal pink. ── */
 html[data-theme="zeel"] {
-  --bg: #080513;
-  --bg-elev: #0F0A22;
+  --bg: #000000;
+  --bg-elev: #070414;
   --fg: #EFE9FF;
   --fg-dim: #AA9ACD;
   --accent: #B38BD1;
@@ -320,10 +320,10 @@ html[data-theme="zeel"] {
   --halo-b: rgba(209, 116, 216, .10);
   --blur: 18px;
   --sat: 150%;
-  --bg-panel: #0F0A22;
-  --bg-panel-alt: #1B1240;
-  --bg-glow: #0C0820;
-  --bg-core: #05030D;
+  --bg-panel: #080416;
+  --bg-panel-alt: #120A24;
+  --bg-glow: #040109;
+  --bg-core: #000000;
   --fg-muted: #7C6C9E;
   --border: var(--line);
   --border-strong: var(--line-hi);
@@ -333,7 +333,7 @@ html[data-theme="zeel"] {
   --link: #8FA2FF;
   --link-hover: #E2C7FF;
   --focus-ring: #B38BD1;
-  --grid-fade: #080513;
+  --grid-fade: #000000;
   --grid-line: rgba(179, 139, 209, .09);
   --grid-dot: rgba(209, 116, 216, .30);
   --bar-a: #B38BD1;
@@ -366,8 +366,8 @@ html[data-theme="zeel"] {
 
 /* ── safelight — Darkroom red. Almost no blue light in it, and the dimmest of the six. ── */
 html[data-theme="safelight"] {
-  --bg: #0B0406;
-  --bg-elev: #15070B;
+  --bg: #000000;
+  --bg-elev: #0A0305;
   --fg: #F2D9DC;
   --fg-dim: #9A6B72;
   --accent: #FF4D6A;
@@ -383,10 +383,10 @@ html[data-theme="safelight"] {
   --halo-b: rgba(150, 15, 70, .14);
   --blur: 15px;
   --sat: 155%;
-  --bg-panel: #15070B;
-  --bg-panel-alt: #221016;
-  --bg-glow: #15070B;
-  --bg-core: #060203;
+  --bg-panel: #0C0306;
+  --bg-panel-alt: #16070C;
+  --bg-glow: #060103;
+  --bg-core: #000000;
   --fg-muted: #A06A76;
   --border: var(--line);
   --border-strong: var(--line-hi);
@@ -396,7 +396,7 @@ html[data-theme="safelight"] {
   --link: #C9285C;
   --link-hover: #FF4D6A;
   --focus-ring: #FF4D6A;
-  --grid-fade: #0B0406;
+  --grid-fade: #000000;
   --grid-line: rgba(255, 100, 125, .09);
   --grid-dot: rgba(255, 77, 106, .30);
   --bar-a: #FF4D6A;
@@ -417,8 +417,8 @@ html[data-theme="safelight"] {
 
 /* ── tungsten — No hue at all. Filament white on steel, with contrast doing every job. ── */
 html[data-theme="tungsten"] {
-  --bg: #0A0A0C;
-  --bg-elev: #121317;
+  --bg: #000000;
+  --bg-elev: #07080A;
   --fg: #E8EAEF;
   --fg-dim: #858B97;
   --accent: #F2F5FA;
@@ -437,10 +437,10 @@ html[data-theme="tungsten"] {
   --halo-b: rgba(80, 110, 170, .12);
   --blur: 20px;
   --sat: 120%;
-  --bg-panel: #121317;
-  --bg-panel-alt: #1A1C22;
-  --bg-glow: #121317;
-  --bg-core: #050506;
+  --bg-panel: #08090B;
+  --bg-panel-alt: #121419;
+  --bg-glow: #040506;
+  --bg-core: #000000;
   --fg-muted: #747C8E;
   --border: var(--line);
   --border-strong: var(--line-hi);
@@ -450,7 +450,7 @@ html[data-theme="tungsten"] {
   --link: #9FB0C4;
   --link-hover: #F2F5FA;
   --focus-ring: #F2F5FA;
-  --grid-fade: #0A0A0C;
+  --grid-fade: #000000;
   --grid-line: rgba(255, 255, 255, .09);
   --grid-dot: rgba(190, 205, 230, .22);
   --bar-a: #7FB0FF;
@@ -471,8 +471,8 @@ html[data-theme="tungsten"] {
 
 /* ── nyctophobia — fear of the dark — near-black blue cut by salmon and christmas red. ── */
 html[data-theme="nyctophobia"] {
-  --bg: #0C1118;
-  --bg-elev: #121822;
+  --bg: #000000;
+  --bg-elev: #06090E;
   --fg: #F6D7D4;
   --fg-dim: #D08A8A;
   --accent: #EA5562;
@@ -488,10 +488,10 @@ html[data-theme="nyctophobia"] {
   --sat: 140%;
   --halo-a: rgba(234, 85, 98, .16);
   --halo-b: rgba(73, 17, 28, .35);
-  --bg-panel: #161A24;
-  --bg-panel-alt: #211A24;
-  --bg-glow: #161A24;
-  --bg-core: #05080C;
+  --bg-panel: #080B10;
+  --bg-panel-alt: #121018;
+  --bg-glow: #040609;
+  --bg-core: #000000;
   --fg-muted: #B97F82;
   --border: var(--line);
   --border-strong: var(--line-hi);
@@ -501,7 +501,7 @@ html[data-theme="nyctophobia"] {
   --link: #FB8076;
   --link-hover: #F6D7D4;
   --focus-ring: #EA5562;
-  --grid-fade: #0C1118;
+  --grid-fade: #000000;
   --grid-line: rgba(234, 85, 98, .09);
   --grid-dot: rgba(251, 128, 118, .30);
   --bar-a: #EA5562;
@@ -575,8 +575,8 @@ html[data-theme="ocean"] {
 /* ── toxic — Acid-washed black: mustard, lime, and toxic green over a
    near-black petri dish, with cyan as the clean counter-light. ── */
 html[data-theme="toxic"] {
-  --bg: #030A00;
-  --bg-elev: #04140D;
+  --bg: #000000;
+  --bg-elev: #020A06;
   --fg: #E5EAE1;
   --fg-dim: #8FA89B;
   --accent: #06F4B9;
@@ -592,10 +592,10 @@ html[data-theme="toxic"] {
   --halo-b: rgba(2, 160, 84, .10);
   --blur: 16px;
   --sat: 150%;
-  --bg-panel: #04140D;
-  --bg-panel-alt: #08231A;
-  --bg-glow: #02100B;
-  --bg-core: #010805;
+  --bg-panel: #03100A;
+  --bg-panel-alt: #07180F;
+  --bg-glow: #010502;
+  --bg-core: #000000;
   --fg-muted: #5E7A6A;
   --border: var(--line);
   --border-strong: var(--line-hi);
@@ -605,7 +605,7 @@ html[data-theme="toxic"] {
   --link: #06F4B9;
   --link-hover: #CEFFEA;
   --focus-ring: #06F4B9;
-  --grid-fade: #030A00;
+  --grid-fade: #000000;
   --grid-line: rgba(6, 244, 185, .09);
   --grid-dot: rgba(2, 160, 84, .28);
   --bar-a: #06F4B9;
