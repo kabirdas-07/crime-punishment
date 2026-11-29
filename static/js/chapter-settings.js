@@ -11,7 +11,6 @@
     var btn = document.getElementById('chapter-settings-btn');
     var panel = document.getElementById('chapter-settings');
     var scrim = document.getElementById('chapter-settings-scrim');
-    var closeBtn = document.getElementById('chapter-settings-close');
     if (!btn || !panel || !scrim) return null;
 
     var ac = new AbortController();
@@ -108,19 +107,15 @@
       btn.setAttribute('aria-expanded', 'true');
       root.classList.add('settings-open');
       if (window.__lenis) window.__lenis.stop();
-      if (closeBtn) {
-        panel.style.visibility = 'visible';
-        closeBtn.focus({ preventScroll: true });
-        requestAnimationFrame(function() {
-          if (isOpen()) closeBtn.focus({ preventScroll: true });
-        });
-      }
+      panel.focus({ preventScroll: true });
+      requestAnimationFrame(function() {
+        if (isOpen()) panel.focus({ preventScroll: true });
+      });
     }
 
     function close(returnFocus) {
       if (!isOpen()) return;
       panel.classList.remove('is-open');
-      panel.style.visibility = '';
       scrim.classList.remove('is-open');
       panel.setAttribute('aria-hidden', 'true');
       btn.setAttribute('aria-expanded', 'false');
@@ -138,7 +133,6 @@
       if (isOpen()) close(); else open();
     }, { signal: signal });
 
-    if (closeBtn) closeBtn.addEventListener('click', function() { close(); }, { signal: signal });
     scrim.addEventListener('click', function() { close(); }, { signal: signal });
 
     document.addEventListener('keydown', function(e) {
