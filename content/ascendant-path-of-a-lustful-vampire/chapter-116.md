@@ -1,5 +1,5 @@
 +++
-title = "Chapter 116: I know. I can feel it {R-18}"
+title = "Chapter 116: I know. I can feel it [18+]"
 weight = 116
 [extra]
 chapter = 116

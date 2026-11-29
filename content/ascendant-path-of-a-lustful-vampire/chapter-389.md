@@ -1,5 +1,5 @@
 +++
-title = "Chapter 389: Confirmation bias {R-18}"
+title = "Chapter 389: Confirmation bias [18+]"
 weight = 389
 [extra]
 chapter = 389

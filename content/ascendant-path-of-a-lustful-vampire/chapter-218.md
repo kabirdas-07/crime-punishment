@@ -1,5 +1,5 @@
 +++
-title = "Chapter 218: Understatement of the millennia {R-18}"
+title = "Chapter 218: Understatement of the millennia [18+]"
 weight = 218
 [extra]
 chapter = 218

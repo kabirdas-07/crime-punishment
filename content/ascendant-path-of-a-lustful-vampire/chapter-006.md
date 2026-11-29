@@ -1,5 +1,5 @@
 +++
-title = "Chapter 6: Evolution Trigger **"
+title = "Chapter 6: Evolution Trigger [18+]"
 weight = 6
 [extra]
 chapter = 6

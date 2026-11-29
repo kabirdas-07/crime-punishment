@@ -1,5 +1,5 @@
 +++
-title = "Chapter 173: Acceptable margin of error *"
+title = "Chapter 173: Acceptable margin of error [18+]"
 weight = 173
 [extra]
 chapter = 173

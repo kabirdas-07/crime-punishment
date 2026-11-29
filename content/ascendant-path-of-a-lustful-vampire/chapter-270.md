@@ -1,5 +1,5 @@
 +++
-title = "Chapter 270: Senses at the Fourth Circle **"
+title = "Chapter 270: Senses at the Fourth Circle [18+]"
 weight = 270
 [extra]
 chapter = 270
