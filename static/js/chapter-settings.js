@@ -19,7 +19,7 @@
     var mq = window.matchMedia('(max-width: 768px)');
     var onChange = function() { if (!mq.matches) close(false); };
 
-    var FONTS = ['maple', 'iosevka', 'space', 'pragmasevka'];
+    var FONTS = ['maple', 'iosevka', 'space', 'pragmasevka', 'atkinson', 'literata'];
     var THEMES = (window.__THEMES__ && window.__THEMES__.length)
       ? window.__THEMES__.slice()
       : ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctophobia', 'toxic'];

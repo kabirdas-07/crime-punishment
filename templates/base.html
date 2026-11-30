@@ -17,7 +17,7 @@
     if (theme === 'mallow') theme = 'zeel';
     if (themes.indexOf(theme) < 0) theme = 'safelight';
     root.setAttribute('data-theme', theme);
-    var fonts = ['maple', 'iosevka', 'space', 'pragmasevka'];
+    var fonts = ['maple', 'iosevka', 'space', 'pragmasevka', 'atkinson', 'literata'];
     var font = get('font');
     if (!font) { try { font = localStorage.getItem('font'); } catch (e) {} }
     if (fonts.indexOf(font) < 0) font = 'iosevka';
@@ -26,7 +26,9 @@
       maple: ['MapleMono-NF-Regular.woff2', 'MapleMono-NF-Bold.woff2'],
       iosevka: ['Iosevka-Regular.woff2', 'Iosevka-Bold.woff2'],
       space: ['SpaceMono-Regular.woff2', 'SpaceMono-Bold.woff2'],
-      pragmasevka: ['PragmasevkaNF-Regular.woff2', 'PragmasevkaNF-Bold.woff2']
+      pragmasevka: ['PragmasevkaNF-Regular.woff2', 'PragmasevkaNF-Bold.woff2'],
+      atkinson: ['AtkinsonHyperlegible-Regular.woff2', 'AtkinsonHyperlegible-Bold.woff2'],
+      literata: ['Literata-VF.woff2']
     }[font];
     for (var i = 0; i < files.length; i++) {
       var link = document.createElement('link');
@@ -51,7 +53,7 @@
     apply();
   };</script>
   <title>{% block title %}{{ config.title }}{% endblock title %}</title>
-  <link rel="stylesheet" href="/style.css?v=20261129g">
+  <link rel="stylesheet" href="/style.css?v=20261129h">
   <script>(function(){
     var root = document.documentElement;
     try {
@@ -114,12 +116,12 @@
 <script defer src="/js/page-lifecycle.js?v=20261127a"></script>
 <script defer src="/js/copy.js?v=20261127a"></script>
 <script defer src="/js/theme.js?v=20261128b"></script>
-<script defer src="/js/font.js?v=20261129a"></script>
+<script defer src="/js/font.js?v=20261129b"></script>
 <script defer src="/js/anim.js?v=20261128a"></script>
 <script defer src="/js/spotlight.js?v=20261128a"></script>
 <script defer src="/js/flue.js?v=20261128g"></script>
 {% block extrascripts %}<script defer src="/js/grid.js?v=20261127c"></script>{% endblock extrascripts %}
-<script defer src="/js/chapter-settings.js?v=20261129d"></script>
+<script defer src="/js/chapter-settings.js?v=20261129e"></script>
 <script defer src="/js/chapter-bar.js?v=20261127a"></script>
 <script defer src="/js/chapter-tools.js?v=20261128b"></script>
 <script defer src="/js/home.js?v=20261127a"></script>
