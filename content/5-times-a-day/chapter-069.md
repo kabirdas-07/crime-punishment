@@ -1,5 +1,5 @@
 +++
-title = "Chapter 69: Hole Mother?"
+title = "Chapter 69: Hole Mother? [R18]"
 weight = 69
 [extra]
 chapter = 69
