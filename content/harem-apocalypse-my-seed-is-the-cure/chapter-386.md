@@ -77,7 +77,7 @@ chapter = 386
 <p>I turned it over quickly.</p>
 <p>"We split up," I said.</p>
 <p>Rachel looked at me like I had said something in a different language.</p>
-<p>"Ryan—"</p>
+<p>"Ryan "</p>
 <p>"Lucy, Sydney, and I go straight to the twelfth. You four sweep the floors between here and there, check for the Nexon Battery while you move. Cindy and Rachel should both be able to feel it if it’s close. We cover more ground without losing time on either possibility."</p>
 <p>"Separating is dangerous," Cindy said.</p>
 <p>"So is letting Callighan’s people move Zakthar while we’re being thorough," I said. "If he’s on the top floor, Lucy and I can confirm it fast and come back down to you. If he’s not, we meet you on the way down and work the remaining floors together. Either way we converge."</p>

@@ -19,11 +19,11 @@ chapter = 321
 <p>"He didn’t, not exactly," Christopher replied, pushing himself up slightly in the chair. "What he actually said was, use the fact that I saved her life as leverage. Play on her guilt. Make her feel like she owes us enough to work with us." He let out a short, dry laugh. "So you know. Basically that."</p>
 <p>"Yes!" Sydney sat bolt upright, suddenly fully alive again, like someone had flipped a switch. "That’s the Ryan I want to see more of! The hard one!" She pressed a hand to her chest like she was really moved. "I’m so proud."</p>
 <p>"I’m not listening to this," Cindy said.</p>
-<p>"Look, it’s not the worst idea," Sydney continued, undeterred. "Cindy, you’d agree if you weren’t so busy defending him all the—"</p>
+<p>"Look, it’s not the worst idea," Sydney continued, undeterred. "Cindy, you’d agree if you weren’t so busy defending him all the "</p>
 <p>"I said I’m not listening," Cindy repeated, sharper.</p>
-<p>"Careful, Cindy, this could be the beginning of Ryan’s dark hero arc and you’re going to want to be on the right side of history when—"</p>
+<p>"Careful, Cindy, this could be the beginning of Ryan’s dark hero arc and you’re going to want to be on the right side of history when "</p>
 <p>"Sydney."</p>
-<p>"Fine, fine." Sydney raised her hands, though the grin stayed put. She turned it toward Christopher instead. "How about the other ongoing arc? Enemies to lovers, Christopher and Lucy? The tension is already there, I can feel it from here, it’s palpable, honestly—"</p>
+<p>"Fine, fine." Sydney raised her hands, though the grin stayed put. She turned it toward Christopher instead. "How about the other ongoing arc? Enemies to lovers, Christopher and Lucy? The tension is already there, I can feel it from here, it’s palpable, honestly "</p>
 <p>Christopher was on his feet before she finished the sentence.</p>
 <p>"Right." He said it like a door closing. "I’m going up there. I’m talking to her. Right now."</p>
 <p>"Oh, I am definitely coming," Sydney said, already standing.</p>
@@ -59,7 +59,7 @@ chapter = 321
 <p>"You’re asking me to betray them," she said carefully.</p>
 <p>"They betrayed you first, if I’m remembering correctly," Cindy said from behind, raising a brow. "That’s not exactly ancient history."</p>
 <p>"That was Gaspar," Lucy said. "Not Callighan."</p>
-<p>"This woman—" Sydney pressed two fingers to the bridge of her nose and exhaled sharply through her teeth. "I swear on everything, she has a thing for him. I genuinely believe that."</p>
+<p>"This woman " Sydney pressed two fingers to the bridge of her nose and exhaled sharply through her teeth. "I swear on everything, she has a thing for him. I genuinely believe that."</p>
 <p>"Do you remember what happened just the other night or what?" Christopher asked then.</p>
 <p>"You saved my life," Lucy said, her gaze moving to Christopher. "I haven’t forgotten that."</p>
 <p>"Then let it mean something," Christopher replied, holding her gaze. He wasn’t backing down from it, but he wasn’t pushing too hard either. "We have someone we need back. You have someone you need back. We’re not asking you to burn everything down. We’re asking you to help us get our people out, and we get your brother out at the same time. That’s the whole deal."</p>

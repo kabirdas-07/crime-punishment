@@ -35,7 +35,7 @@ chapter = 285
 <p>"I’m not even done with the list," I said.</p>
 <p>She smiled, then the smile softened into something more honest.</p>
 <p>"I’ve been waiting," she said. "I didn’t say anything before because I didn’t want to make it into a thing, but, I’ve been waiting for something like this for a while. Watching Sydney, and Rachel, and Elena with what they could do." She paused. "I was jealous. Not bitterly, not in a way that felt bad exactly. Just this quiet wondering of when my turn was. Whether there even was a turn for me."</p>
-<p>"Cindy—"</p>
+<p>"Cindy "</p>
 <p>"I know," she said, quickly. "I know it doesn’t work on a schedule and it wasn’t guaranteed and I was still useful without it. I know all of that." Her hands found mine, still resting against her face, and she wrapped her fingers around them and held them there. Her blue eyes came up to mine and stayed. "But what I wanted, what I actually wanted was to be able to contribute something real. Something that could protect people. Protect you." She squeezed my hands. "I wanted to matter in that specific way. Does that make sense?"</p>
 <p>I looked at her for a moment.</p>
 <p>"You’ve always mattered in that way," I said. I brought one hand up and settled it back against her cheek, and she let me. "Your presence, right here, next to me, being the person you are that has never been the lesser version of anything. Your mere presence is enough for me. I need you to understand that and actually believe it, not just hear me say it."</p>
@@ -43,7 +43,7 @@ chapter = 285
 <p>"I’m working on believing it," she said quietly.</p>
 <p>"Work faster," I said giving her a stern stare.</p>
 <p>She giggled, properly, head coming up. The tension that had been sitting in her shoulders since the ability hit dissolved the rest of the way.</p>
-<p>"This one does seem more useful than a fighting ability though," she admitted, looking almost surprised by her own conclusion. "If I’d awakened something that just made me hit harder like an offensive one like Elena I’d have been happy. But this—"</p>
+<p>"This one does seem more useful than a fighting ability though," she admitted, looking almost surprised by her own conclusion. "If I’d awakened something that just made me hit harder like an offensive one like Elena I’d have been happy. But this "</p>
 <p>"This changes a lot for us," I said nodding my head and giving her a very serious look. "No more blind corners. No more wondering if a building is clear. No more getting caught out because someone came up quiet behind us whenever we kiss."</p>
 <p>Cindy laughed and wrapped her arms around my neck, closing the remaining distance between us.</p>
 <p>"That does change a lot of things," she said.</p>
@@ -53,16 +53,16 @@ chapter = 285
 <p>She kissed me back. Gentle at first, then warmer, her fingers finding the back of my neck and staying there. I felt her smile against my mouth once, briefly, and then the smile dissolved into something more focused.</p>
 <p>My hands moved to her back, finding the curve of it, pulling her closer by increments.</p>
 <p>A few seconds of that and I became very aware that this was moving in a direction that the current location was not equipped to support, and I pulled back.</p>
-<p>"I think we should probably—hm—"</p>
+<p>"I think we should probably hm "</p>
 <p>She kissed me again before the sentence finished existing.</p>
 <p>When I opened my eyes she was looking at me with her hands flat against my chest, and something in her expression had made a decision that the rest of her was catching up to. Her cheeks were pink. Her eyes were steady despite it.</p>
 <p>"I...okay," I said, which was not a sentence.</p>
-<p>"You’re going to be staying here for a week maybe," she said. "So — before you do. Let’s have sex."</p>
+<p>"You’re going to be staying here for a week maybe," she said. "So before you do. Let’s have sex."</p>
 <p>I looked at her.</p>
 <p>"Are you serious?" I asked, and my voice came out with more of a nervous laugh in it than I’d intended.</p>
 <p>"I am," she said. She looked slightly nervous and certain at the same time, which was a combination I hadn’t seen on her before. "And it makes practical sense too. You stabilize us... you know that. The ability just woke up and everything is still loud, and too much, and you help with that. You always have."</p>
 <p>"You want me to stabilize you," I repeated slowly.</p>
-<p>"In a general sense, yes," she said, with a smile that was trying very hard to be composed and not entirely succeeding. "The Dullahan connection, the Host dynamic, the—"</p>
+<p>"In a general sense, yes," she said, with a smile that was trying very hard to be composed and not entirely succeeding. "The Dullahan connection, the Host dynamic, the "</p>
 <p>"Cindy."</p>
 <p>"What?"</p>
 <p>"You’re using the Dullahan as a justification."</p>
@@ -77,7 +77,7 @@ chapter = 285
 <p>A staff room. Long and narrow, lockers running down both walls, a rectangular utility table in the center that had probably held lunch boxes and paperwork once upon a time. Clean enough. Quiet. A window near the ceiling letting in the afternoon light.</p>
 <p>"There’s actually space," she said, turning back to me with something in her voice that was both delighted and slightly surprised.</p>
 <p>She started to turn back toward me.</p>
-<p>"Where should we—hmm—"</p>
+<p>"Where should we hmm "</p>
 <p>I crossed the distance and closed her question with my mouth, hands finding her hips in the same motion, and her arms came up around me as I walked her backward until the backs of her thighs met the edge of the table. She made a small sound against my lips, hands fisting in my shirt.</p>
 <p>I lifted Cindy up onto the table’s edge with ease, her skirt shifting and riding up slightly with the movement. She settled there naturally, her hands still fisted in my shirt, pulling me closer with her, refusing to let me retreat even an inch.</p>
 <p>For a moment we just looked at each other in the thin afternoon light filtering through the dusty windows.</p>
@@ -119,7 +119,7 @@ chapter = 285
 <p>"Oh god! Oh fuck! Ryan!"</p>
 <p>I could feel her getting closer, could taste fresh arousal flooding against my tongue, could feel the way her inner muscles were starting to flutter and clench. Her hand in my hair tightened almost painfully, her other hand gripping the edge of the table for support.</p>
 <p>I doubled down on my efforts, sucking, licking, occasionally grazing her clit very gently with my teeth in a way that made her entire body jerk.</p>
-<p>"I’m... I’m going to... Ryan, I’m—"</p>
+<p>"I’m... I’m going to... Ryan, I’m "</p>
 <p>Her orgasm hit suddenly and powerfully. Her thighs clamped around my head, her pussy pulsed rhythmically, and fresh wetness flooded my tongue as I continued to lick her through it, prolonging the pleasure for as long as possible.</p>
 <p>"AHHH! YES! RYAN!"</p>
 <p>Her cries filled the empty room, completely uninhibited, any concern about being heard forgotten in the overwhelming pleasure.</p>

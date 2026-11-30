@@ -78,7 +78,7 @@ chapter = 371
 <p>"You aren’t bothering anyone," Carmen said at once.</p>
 <p>Shannon nodded hard beside me, already ready to push the idea further. "Exactly. We both want you here. Honestly, you should just sleep here too, Ryan."</p>
 <p>I nearly choked.</p>
-<p>"W—What?"</p>
+<p>"W What?"</p>
 <p>She said it so casually, like she was suggesting I take another piece of bread.</p>
 <p>"I mean it," she went on. "I saw where you’ve been sleeping. On the floor, in that empty shop. It’s cold, it’s depressing, and you don’t even have a proper bed. You could just stay here. We’ve got enough rooms."</p>
 <p>"N...No, that would be too much," I said, and I hated that I stuttered a little.</p>

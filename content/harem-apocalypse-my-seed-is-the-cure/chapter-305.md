@@ -24,7 +24,7 @@ chapter = 305
 <p>The wound, when cleaned and examined properly in better light, wasn’t as catastrophic as the room had suggested. Deep, yes. Real, yes. But not the kind of thing that ended a person.</p>
 <p>Cindy let out a long, slow breath from somewhere in the middle of her chest that she’d apparently been holding since the lobby.</p>
 <p>Sydney’s frown deepened.</p>
-<p>"Nuhh—"</p>
+<p>"Nuhh "</p>
 <p>Christopher was awake. Or something close enough to awake that it counted. His eyes were open, barely, and his color was still somewhere in the neighborhood of a blank wall, but he was looking at the ceiling with a unfocused gaze.</p>
 <p>"Don’t talk," Ivy said, not looking up.</p>
 <p>Christopher closed his mouth.</p>
@@ -53,12 +53,12 @@ chapter = 305
 <p>"I mean it. We don’t know why Penny went for her exactly. There’s something we’re missing." She looked at Rachel steadily. "She might know something."</p>
 <p>"Ryan told us Penny was being controlled," Rachel said. "That’s all this was."</p>
 <p>"Then why would Gaspar use his own controlled woman to kill someone on his own side?!" Sydney asked, and the question sat there with no comfortable answer attached to it. "That makes no sense!"</p>
-<p>"Sydney—"</p>
+<p>"Sydney "</p>
 <p>Cindy’s hand closed around Sydney’s arm, gently.</p>
 <p>Sydney stopped.</p>
 <p>She looked down at the floor. At Penny. At the stillness of her, at her dead body.</p>
 <p>Something in Sydney’s face moved. The muscle at the corner of her mouth. The line of her jaw tightening and then releasing. Her lips pressed together once before she turned and walked away, back toward the door, passing through it into the dark outside without another word.</p>
-<p>"Sydney—" Cindy took half a step.</p>
+<p>"Sydney " Cindy took half a step.</p>
 <p>"Cindy." Rachel’s voice stopped her.</p>
 <p>Cindy looked at her.</p>
 <p>Rachel shook her head slowly.</p>
@@ -77,12 +77,12 @@ chapter = 305
 <p>"What do you mean you’re not going?" Rebecca straightened up from the floor, something flaring in her voice immediately. "That’s what you wanted, we’re giving you back!"</p>
 <p>"It was what I wanted," Lucy said gritting her teeth. "Until Penny told me what she told me before she died." She looked at them. "Gaspar threatened to kill my brother if I come back."</p>
 <p>A shocked silence fell as they heard that.</p>
-<p>"He—" Rachel stopped herself. Started again. "He threatened to kill your brother." She said it slowly, turning it over, looking for the shape that made sense. "Why? Why would he do that?"</p>
+<p>"He " Rachel stopped herself. Started again. "He threatened to kill your brother." She said it slowly, turning it over, looking for the shape that made sense. "Why? Why would he do that?"</p>
 <p>"I don’t know!" The composure cracked, just for a second, just enough to show the terror running underneath all the hardness. "I don’t know what he wants, I can’t get inside his head, I just know that he used Penny’s last breath to make sure I heard it clearly." Her hands were balled into fists at her sides, her voice fighting to stay level. "He wanted me dead tonight so the exchange couldn’t happen. Callighan agreed to the deal, Gaspar didn’t, that’s all!"</p>
 <p>"Aren’t they on the same side?" Rebecca asked.</p>
 <p>"They’re not actually on the same side," Lucy said. "Not really. Gaspar does what Gaspar wants."</p>
 <p>"He is a monster," she continued. "And if I walk back into Brigantine right now, Keith is dead before I make it through the door. Gaspar will make sure of it because that monster won’t lose." She looked at Rebecca directly. "I’m not going back."</p>
-<p>"But Mei—" Rebecca’s voice climbed, the frustration and helplessness both riding it. "We need to get Mei back, we can’t—"</p>
+<p>"But Mei " Rebecca’s voice climbed, the frustration and helplessness both riding it. "We need to get Mei back, we can’t "</p>
 <p>"I know," Lucy said quietly. "I know she matters to you guys. I know what I’m costing you. But Keith, my brother has never hurt anyone. He has never killed anyone, never worked for anyone, never been part of any of this. He is the only person I’ve been fighting to protect through all of it. I will not trade his life."</p>
 <p>Cindy and Rebecca looked at each other. Neither of them had an answer for that.</p>
 <p>An innocent life. A brother who had nothing to do with any of this, sitting somewhere under Gaspar’s thumb, alive only because Lucy had been useful. Send her back and that usefulness ended. And with it, Keith.</p>

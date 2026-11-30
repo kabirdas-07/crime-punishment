@@ -7,9 +7,9 @@ chapter = 341
 
 <p>I caught her slender pale arm and before she could pull away I drew her in gently but without hesitation, and she collided with my chest like something that weighed almost nothing, and I wrapped my arms around her and held on gently.</p>
 <p>She stiffened immediately.</p>
-<p>"L... let g—"</p>
+<p>"L... let g "</p>
 <p>"Listen to me," I said quietly, cutting across it.</p>
-<p>"Move—!" She pushed against my chest, but there wasn’t much force behind it.</p>
+<p>"Move !" She pushed against my chest, but there wasn’t much force behind it.</p>
 <p>"Just listen to me," I said, loosening my hold slightly, enough to give her space, not enough to let her walk away from the conversation entirely. I kept a careful distance, just enough that she wasn’t pressed uncomfortably close, but my hands stayed at her shoulders. "Listen, and then I’ll move. I promise."</p>
 <p>She stopped fighting it. Barely. Her jaw was tight and her eyes were fixed somewhere below my collarbone, refusing to come up and meet mine.</p>
 <p>"You were born the way you were born," I said. "That’s all. Your mother was a Starakian, she came to Earth for whatever reasons she had, and somewhere along the way she fell in love with your father and they built a life together in Jackson Township. They had you. You grew up there. You are from there." I said, not soft exactly, just steady. "None of that is a choice you made. None of it is something you can be held responsible for. You didn’t choose your blood any more than I chose my height."</p>
@@ -18,7 +18,7 @@ chapter = 341
 <p>"It’s not the same thing," she said quietly, eyes still down.</p>
 <p>I exhaled slowly.</p>
 <p>"Wanda." I waited until I was sure she was listening. "I have Dullahan inside me. An SClass Symbiote, one of the highest priority targets on whatever threat scale the Starakians use. One of the most hunted, most dangerous things they’re actively looking for, and it’s living inside my body." I let that sit for a second. "I attract just as much danger as you do. Maybe more. And I’m not willing to stand here and tell you that your existence was the main reason Jackson Township burned, because I don’t believe that’s true."</p>
-<p>"Don’t try to—"</p>
+<p>"Don’t try to "</p>
 <p>"I’m not trying to make you feel better," I said firmly. "That’s not what this is."</p>
 <p>She went quiet.</p>
 <p>"I don’t know every detail of how the timeline lined up," I continued. "But we found one of their artifacts, a Matrix. And after that I played a direct part in destroying the Fire Spitter and the Frost Walker. The Screamer incident followed almost immediately after that. I pushed something into motion. I triggered it." I said it plainly, without softening it. "You don’t know that they would have moved on Jackson Township regardless. And neither do I. But I know what I did."</p>
@@ -54,7 +54,7 @@ chapter = 341
 <p>I felt her shudder once, and I kept my arms around her and my gaze forward and gave her the time she needed.</p>
 <p>A minute passed.</p>
 <p>Maybe a little more.</p>
-<p>"Ryan, you’re here—?!"</p>
+<p>"Ryan, you’re here ?!"</p>
 <p>I turned at the voice.</p>
 <p>Maribel was standing a few feet away, eyes wide, blinking at the two of us like she’d walked into a room she hadn’t expected to find occupied.</p>
 <p>I didn’t even get a word out.</p>

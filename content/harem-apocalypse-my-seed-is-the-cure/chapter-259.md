@@ -8,7 +8,7 @@ chapter = 259
 <p>Once inside the room with the door locked securely behind us, I carried Rachel in my arms toward the bed before carefully releasing her onto the mattress. She bounced slightly on the soft surface, looking up at me with a mixture of nervousness and anticipation.</p>
 <p>I placed my flashlight on the TV shelf directly across from the bed, the beam casting long shadows across the room.</p>
 <p>"I’m kind of very nervous..." Rachel admitted softly as she sat up on the bed, quickly removing her shoes and outer shirt to reveal a simple sleeveless undershirt that clung to her curves.</p>
-<p>"Everyone seems busy right now," I reassured her as I removed my own shoes, setting them aside neatly. "Let’s just take advantage of this opportunity. And these walls seem pretty thick—Rebecca and Daisy won’t hear us from their rooms."</p>
+<p>"Everyone seems busy right now," I reassured her as I removed my own shoes, setting them aside neatly. "Let’s just take advantage of this opportunity. And these walls seem pretty thick Rebecca and Daisy won’t hear us from their rooms."</p>
 <p>We were at the opposite end of the floor, after all.</p>
 <p>"What about Sydney and Cindy though?" Rachel asked nervously, her fingers fidgeting with the hem of her shirt. "They have enhanced hearing like us. What if they..."</p>
 <p>"Sydney is probably occupied bullying Kunta right now," I said with a knowing smile as I shrugged off my jacket. "And Cindy’s likely watching over her to make sure she doesn’t go too far. They won’t come by anytime soon, and if they do..." I paused, my smile turning more intimate. "I think they’ll respect our privacy and leave us alone."</p>
@@ -24,10 +24,10 @@ chapter = 259
 <p>I was already moving to climb onto the bed when Rachel’s hand shot out, stopping me midmotion.</p>
 <p>I looked at her with obvious disappointment and confusion.</p>
 <p>"You don’t want to anymore?" I asked, trying to keep the dejection out of my voice.</p>
-<p>I wouldn’t force her obviously—consent was paramount—but my body and mind were both already fully committed to this!</p>
-<p>"N—No, it’s not that..." Rachel shook her head quickly, getting up on her knees on the bed and staring directly at the obvious bulge in my briefs. "I just... I want to help you first..."</p>
+<p>I wouldn’t force her obviously consent was paramount but my body and mind were both already fully committed to this!</p>
+<p>"N No, it’s not that..." Rachel shook her head quickly, getting up on her knees on the bed and staring directly at the obvious bulge in my briefs. "I just... I want to help you first..."</p>
 <p>"Help me?" I asked, genuinely confused about what she meant.</p>
-<p>"Y—Yeah... help you to get ready and... hard," she said, her voice barely above a whisper.</p>
+<p>"Y Yeah... help you to get ready and... hard," she said, her voice barely above a whisper.</p>
 <p>Understanding dawned on my face.</p>
 <p>"Rachel... I’m already hard," I said plainly, gesturing to the tent in my underwear that made the fact quite obvious.</p>
 <p>"You know what I mean..." Rachel said, sulking slightly at my obtuseness. "Like Sydney did for you... ugh... I mean a blowjob!" She finally sputtered out the words, her face burning with embarrassment.</p>
@@ -47,23 +47,23 @@ chapter = 259
 <p>"I know the basics," Rachel nodded, her eyes never leaving my cock. "I’m not a child, Ryan."</p>
 <p>She reached out tentatively, her hand hovering for just a moment before wrapping her soft fingers around my thick shaft.</p>
 <p>"Oh..." I groaned involuntarily, the sensation of her cool palm against my heated flesh sending pleasure straight up my spine.</p>
-<p>Rachel began stroking immediately, but her pace was too fast, too urgent—the inexperienced eagerness of someone trying to replicate something they’d only heard described.</p>
+<p>Rachel began stroking immediately, but her pace was too fast, too urgent the inexperienced eagerness of someone trying to replicate something they’d only heard described.</p>
 <p>"W...Wait, Rachel, just slow down..." I managed to say through gritted teeth, placing my hand gently over hers to guide her rhythm.</p>
 <p>Rachel looked up at me with those expressive eyes and nodded obediently, slowing her strokes to a more measured pace. I silently prayed I wouldn’t embarrass myself by cumming immediately from her touch alone.</p>
 <p>My cock hardened even further inside her palm, growing thicker and longer until it reached its full impressive size. A clear bead of precum formed at the tip, glistening in the flashlight’s glow.</p>
 <p>Seeing it appear, Rachel stopped stroking and stared at the fluid with obvious fascination and embarrassment.</p>
-<p>It was her first time witnessing the formation of my precum up close and personal like this. Until now, she’d only felt it entering inside her when we’d had sex, or seen it spilling out of her pussy afterward—but never like this, never this close where she could see every detail.</p>
+<p>It was her first time witnessing the formation of my precum up close and personal like this. Until now, she’d only felt it entering inside her when we’d had sex, or seen it spilling out of her pussy afterward but never like this, never this close where she could see every detail.</p>
 <p>"Is this... normal?" She asked softly.</p>
 <p>"Very normal," I assured her with a gentle smile. "It means you’re doing everything right. It’s my body’s way of preparing for... well, for more."</p>
 <p>Rachel nodded, processing this information. Then, with visible determination, she leaned forward slightly.</p>
 <p>Her tongue emerged, barely clearing her teeth and she licked. One small, uncertain stripe across the head, catching the bead of precum directly.</p>
-<p>"Fuck—"</p>
-<p>The sound tore out of me before I could stop it. Rachel pulled back an inch, eyes darting up, startled more by my reaction than anything she’d done. I opened my mouth to tell her she didn’t have to, that there was no obligation here —</p>
+<p>"Fuck "</p>
+<p>The sound tore out of me before I could stop it. Rachel pulled back an inch, eyes darting up, startled more by my reaction than anything she’d done. I opened my mouth to tell her she didn’t have to, that there was no obligation here</p>
 <p>She looked back down and licked again.</p>
 <p>Slower this time. A full, flat drag of her tongue from beneath the crown up through the slit, her brow furrowing the way it always did when she was genuinely trying to understand something. She licked along the underside next, an unsteady wandering stroke, too much pressure and slightly the wrong angle, the inexperience written openly into every motion. She corrected. Tried again.</p>
 <p>My hand found her hair, fingers spreading through the soft red strands, feeling the silky texture against my palm.</p>
 <p>Rachel looked up when she felt my touch, her eyes finding mine over the length of me. She was still flushed beautifully, cheeks pink with arousal and nervousness, still clearly figuring out what she was doing, but completely unashamed of either the act or her inexperience.</p>
-<p>"You really don’t have to—" I started to say, wanting to give her one more out.</p>
+<p>"You really don’t have to " I started to say, wanting to give her one more out.</p>
 <p>"I know," she said against the head of my cock, her words warm and halfmuffled by proximity, breath ghosting across my sensitive flesh. And before she even finished speaking, she opened her mouth and took me inside.</p>
 <p>"Hmm~"</p>
 <p>The wet seal of her lips closing around me made me draw a sharp breath. The warmth spread through me, hitting somewhere behind my sternum and radiating outward.</p>
@@ -72,7 +72,7 @@ chapter = 259
 <p>Small bobs at first, and cautiously. Her lips slid down maybe an inch before drawing back, the suction inconsistent at this stage releasing and rebuilding as she tried to find the right rhythm. A soft "slhck" escaped from the corner of her mouth on the upstroke, a wet sound she clearly didn’t realize she was making. Her hand gripped the base of my shaft tightly, knuckles turning pale from the pressure.</p>
 <p>"Hmphh~~hmmmf~~hmmm~~"</p>
 <p>Her breathing came through her nose in shallow, measured bursts. Beneath those sounds, I could hear the small adjustments she was making, the learning happening in realtime as she tried to figure out what worked, what felt good, what she could handle.</p>
-<p>"Rachel..." Her name came out rough and strained from my lips. "Keep going... that feels—"</p>
+<p>"Rachel..." Her name came out rough and strained from my lips. "Keep going... that feels "</p>
 <p>She pushed a fraction deeper than she’d intended, perhaps emboldened by my encouragement.</p>
 <p>"Hmppff!"</p>
 <p>Her throat caught around the head of me unexpectedly and she lurched back immediately, eyes watering from the reflex, a thin string of saliva pulling from her lip to the tip of my cock before it broke and fell.</p>
@@ -83,7 +83,7 @@ chapter = 259
 <p>Then she went back down.</p>
 <p>Shallower this time.</p>
 <p>She’d learned from that momentary setback. Her lips sealed around me just past the crown, working the upper half of my length while her fist stroked the rest in coordination. The soft "hmmp" she made around me sent vibrations traveling up the full length of my shaft, making my hips twitch involuntarily.</p>
-<p>"God..." I breathed out roughly. "Rachel—"</p>
+<p>"God..." I breathed out roughly. "Rachel "</p>
 <p>She registered the sound I made, the pleasure in my voice and something shifted in her eyes when she glanced up briefly. The nervousness still lived there, still colored her movements, but something steadier, more confident was growing alongside it.</p>
 <p>Her pace gradually found something closer to an actual rhythm.</p>
 <p>"Hmfff~~hmmmm~~hhhhufff~~Slchuck~~"</p>
@@ -96,7 +96,7 @@ chapter = 259
 <p>The wet, lewd sounds of her lips moving along my member and my cock hitting the inside of her warm mouth continued echoing in the quiet room, mixing with our heavy breathing. Rachel’s cheeks hollowed noticeably as she increased her suction, trying to take more of my length, pushing her own limits.</p>
 <p>I felt a dark urge rising inside me, the desire to grab her head firmly and start thrusting into her mouth, to chase my pleasure more aggressively. But I held that impulse back with significant effort, my fingers flexing in her hair but not pulling or pushing.</p>
 <p>Like anger, lust could sometimes drive me to do things I’d regret later. And I would never, ever hurt Rachel. She was precious to me, and this was her first time attempting this.</p>
-<p>Just when I thought I couldn’t hold back much longer, that my restraint was reaching its absolute limit—</p>
+<p>Just when I thought I couldn’t hold back much longer, that my restraint was reaching its absolute limit</p>
 <p>"R...Rachel..." I groaned out in warning, my voice strained almost beyond recognition.</p>
 <p>Her warm, wet mouth was completely undoing me, melting my resolve in the damp heat and soft suction she was providing.</p>
 <p>"Hmppffh~"</p>

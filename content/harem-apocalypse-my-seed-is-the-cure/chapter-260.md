@@ -47,26 +47,26 @@ chapter = 260
 <p>"Oh... Ryaaan... haaah~" Her voice was breathy and broken.</p>
 <p>"It’s so tight..." I groaned, amazed as always at how incredible she felt. "You’re squeezing me so hard..."</p>
 <p>I pulled back slightly and began thrusting properly, establishing a rhythm.</p>
-<p>"Haaan—yess~" Rachel moaned, and her legs immediately crossed behind my back, locking me in place, pulling me deeper with each thrust.</p>
+<p>"Haaan yess~" Rachel moaned, and her legs immediately crossed behind my back, locking me in place, pulling me deeper with each thrust.</p>
 <p>Then I noticed her hips beginning to move as well, rising to meet each of my thrusts, grinding against me, clearly seeking more depth, more friction, more everything.</p>
 <p>She was more eager and assertive than I’d anticipated, but damn...</p>
 <p>I gritted my teeth and met her enthusiasm with my own, increasing my pace, driving deeper.</p>
 <p>Pah! Pah! Pah!</p>
 <p>The sound of our bodies colliding filled the room, mixing with our heavy breathing and her increasingly loud moans.</p>
-<p>"Haaahn! Haaa~haaaa~Gooddd~~Ryaaan—hmm!"</p>
+<p>"Haaahn! Haaa~haaaa~Gooddd~~Ryaaan hmm!"</p>
 <p>Rachel’s moans were continuous now, her usual attempts at restraint completely abandoned. Her breasts bounced beneath her thin shirt with each impact, the fabric clinging to her sweatdampened skin.</p>
 <p>I leaned forward, changing the angle slightly, and was rewarded with a sharp cry as I hit something particularly sensitive inside her.</p>
 <p>"There! Right there!" She gasped desperately.</p>
 <p>I maintained that angle, targeting that spot repeatedly while my hand slid between our bodies to find her clit. The moment my fingers made contact with that sensitive bundle, Rachel’s entire body jolted.</p>
-<p>"Haaan! Ryan! Too much! I’m—"</p>
+<p>"Haaan! Ryan! Too much! I’m "</p>
 <p>Her warning dissolved into incoherent moaning as I rubbed firm circles against her clit while continuing to thrust deep inside her. The dual stimulation was clearly overwhelming her, driving her rapidly toward climax.</p>
-<p>"I’m—I’m going to—Ryan!" Rachel’s voice broke on my name.</p>
+<p>"I’m I’m going to Ryan!" Rachel’s voice broke on my name.</p>
 <p>Her orgasm crashed through her with devastating force. Her pussy clamped down on my cock in powerful rhythmic pulses, her inner walls contracting and releasing like she was trying to milk me dry. Her back arched sharply off the bed, her spine curving beautifully as her head pressed back into the pillow. Her legs tightened around my waist almost painfully, locking me deep inside her.</p>
 <p>"Fuck, Rachel!" I groaned, the sensation of her coming around me nearly triggering my own release.</p>
 <p>But I held back through sheer force of will, gritting my teeth against the overwhelming pleasure, determined to make this last longer, to give her more.</p>
 <p>I didn’t slow my pace even as she trembled through the aftershocks of her climax. If anything, I fucked her harder, driving deeper, my hips snapping forward with increased force. Each thrust prolonged her orgasm, pushed her higher, wrung every last drop of pleasure from her spasming body.</p>
 <p>PAH! PAH! PAH!</p>
-<p>"Too much! Ryan! I just—ahhh!" Her protests dissolved into more moans as another wave hit her.</p>
+<p>"Too much! Ryan! I just ahhh!" Her protests dissolved into more moans as another wave hit her.</p>
 <p>"You can take more," I told her with a smile. "You’re going to give me another one."</p>
 <p>I leaned down to capture her lips in a deep, consuming kiss. She kissed back desperately, her mouth opening for me immediately, her tongue meeting mine with messy enthusiasm. I could taste her desperation, her need, her complete surrender to the pleasure.</p>
 <p>When I pulled back, I kept my face close to hers, our lips barely separated, sharing the same heated air.</p>
@@ -97,11 +97,11 @@ chapter = 260
 <p>I leaned forward more, changing the angle slightly while maintaining my grip on her breasts. The new position let me thrust even deeper, the head of my cock hitting her cervix with each stroke.</p>
 <p>"Oh god! Oh fuck! Ryan! Right there! Don’t stop! Haaahn!"</p>
 <p>Rachel’s arms finally gave out completely. She collapsed forward onto her forearms, her face pressing into the pillow, her ass still raised high for me. The new angle made her even tighter, the squeeze around my cock almost unbearable in the best way.</p>
-<p>"Yes! I’m going to! I’m—RYAN!"</p>
+<p>"Yes! I’m going to! I’m RYAN!"</p>
 <p>Her second orgasm hit even harder than the first. Her entire body went rigid before shaking violently, her pussy clamping down on my cock with vicelike intensity. Fresh arousal flooded around my length, making everything even wetter, even more obscene.</p>
 <p>"Fuck yes," I groaned, fucking her through it, my pace never faltering despite how tight she’d become.</p>
 <p>But I could feel my own release building rapidly now, pressure coiling at the base of my spine, in my heavy balls that slapped against her clit with each thrust.</p>
-<p>"Rachel... I’m close... where should I—"</p>
+<p>"Rachel... I’m close... where should I "</p>
 <p>"Inside!" She gasped immediately, not even needing to think about it. "Inside me! Fill me up! Please!"</p>
 <p>For a moment I was speechless hearing Rachel speaking like that but it only turned me on more.</p>
 <p>Those desperate words combined with another powerful squeeze of her stillpulsing pussy finally pushed me over the edge.</p>

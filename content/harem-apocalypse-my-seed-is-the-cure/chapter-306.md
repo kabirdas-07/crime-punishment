@@ -20,7 +20,7 @@ chapter = 306
 <p>Her eyes dropped to my right hand. "What happened there?"</p>
 <p>I raised it and looked at it properly for the first time since the previous day. The lacerations ran across the back of my hand and up toward my wrist in the irregular, overlapping pattern of something that had struck more than once from different angles. Penny’s tentacles, two separate hits that I’d caught while trying to cover ground between her and somewhere else, the skin broken and the tissue underneath bruised dark at the edges. The regeneration had already been working on it through the night, the edges of the wounds had started to close, the color pulling back from the worst of the bruising but it wasn’t the kind of thing that disappeared overnight. The marks were still clearly there.</p>
 <p>"Fight with Penny," I said, tugging the sleeve down slightly. "It’s nothing serious. It’s already closing."</p>
-<p>Maribel looked at it for a moment longer than the comment probably warranted. "Right," she said. "I keep forgetting you’re not—" She paused. "Well. Normal."</p>
+<p>Maribel looked at it for a moment longer than the comment probably warranted. "Right," she said. "I keep forgetting you’re not " She paused. "Well. Normal."</p>
 <p>"I’m still human," I said. "Just different."</p>
 <p>She tilted her head, something shifting in her expression. "You said the Symbiote has been in you since you were born?"</p>
 <p>"Since I was a baby, yeah," I said. "It entered me then. Dormant. I grew up with it just... sitting there, not doing anything. When I got bitten, it woke up."</p>

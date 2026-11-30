@@ -42,13 +42,13 @@ chapter = 309
 <p>"About Lucy." He gave me the wry halfsmile, the one that meant he already had a guess and was checking it against the real answer. "Because I know you. And you’re not the kind of person who sends someone back into a threat without a second thought just because the math happens to work out in your favor. Not even for Mei."</p>
 <p>I was quiet.</p>
 <p>"I’m probably the worst kind of leader," I said after a moment.</p>
-<p>"Ryan—"</p>
+<p>"Ryan "</p>
 <p>"No, let me finish." I cut him off gently but clearly. "I mean it. Objectively. If you look at the situation, Mei is one of ours, she’s being held, and I have the leverage to get her back. The logical thing, the thing any competent leader would do without losing sleep over it, is use that leverage. Send Lucy back regardless of what Gaspar threatened. Accept that you can’t protect everyone from every consequence and get your person home." I paused. "I can’t do that. I’m sitting here trying to find a way around it instead of just making the call, and that hesitation could cost us."</p>
 <p>"Maybe," Christopher said. "Or maybe you’re right to hesitate. Because think about itk say you send Lucy back, Gaspar follows through on his threat, her brother gets hurt or worse. Mei comes home." He looked at me. "You think Mei’s going to be okay with that? You think she’s going to settle back in knowing someone paid that price for her return? She may look like selfish and arrogant but her real self showed itself when she chose to intervene for Rebecca. And honestly?" He shifted slightly. "It’s not like you either. You’d wreck yourself over it too, you’d just do it quietly."</p>
 <p>The laugh that came out of me had no humor in it. "That’s the problem. It’s not like me. That’s the exact problem."</p>
 <p>"Then stop wearing it like a character flaw and start working the problem," Christopher said, with a faint exasperation. "You’ve got a mind. Use it. Find another angle."</p>
 <p>"You’re right." I leaned my head back against the chair and stared up at the ceiling, letting the lines of it go soft while I thought. The water stains, the cracks, the texture of a ceiling in a building that had seen better years.</p>
-<p>"We could try to move on her during the exchange meeting itself. Sydney’s fast, if anyone could pull it off cleanly—"</p>
+<p>"We could try to move on her during the exchange meeting itself. Sydney’s fast, if anyone could pull it off cleanly "</p>
 <p>"Too risky," I said, before he’d even finished the sentence, because I’d already been there. "They’ll have people ready for exactly that. They know someone with Symbiote capabilities is coming. They’ll have contingencies. We push during the exchange and someone gets hurt, or worse, we lose Mei in the chaos."</p>
 <p>Christopher nodded slowly, chewing on it. "So we need something they’re not prepared for."</p>
 <p>"Actually," I said, "I don’t think we go to the meeting to do the exchange at all. I don’t think we go there to do anything."</p>
@@ -66,7 +66,7 @@ chapter = 309
 <p>"I know."</p>
 <p>"Like, impressively insane."</p>
 <p>"I know," I said again, and I could feel the faint smirk pulling at my face despite everything. "But it’s also the only play that gets Mei home without Gaspar having any opportunity to move against her in the window between us agreeing to terms and us actually getting her back. If we do this right, he never sees it coming. No negotiation table, no exchange window, no moment where she’s in transit and vulnerable. We go in, we take her, we’re out."</p>
-<p>Christopher tilted his head, the smile fading slightly. "That’s a good idea in principle. It’s a great idea in principle. But you’re talking about moving on Brigantine, a location we know almost nothing about. The layout, the security, how many people, where they’re keeping her—" He spread his hands. "We’re working blind."</p>
+<p>Christopher tilted his head, the smile fading slightly. "That’s a good idea in principle. It’s a great idea in principle. But you’re talking about moving on Brigantine, a location we know almost nothing about. The layout, the security, how many people, where they’re keeping her " He spread his hands. "We’re working blind."</p>
 <p>"We’re not," I said. "Lucy knows that place."</p>
 <p>He paused. "Lucy already shut that door. She wasn’t interested in giving us anything."</p>
 <p>"That was before Gaspar put a death threat over her brother’s head," I said, meeting his eyes. "Before she understood that staying quiet doesn’t protect him, it just leaves him sitting inside Brigantine with a man who has already decided he’s disposable collateral. You think she still wants her brother in that place? You think she’s still willing to protect Callighan’s operation knowing what Gaspar is?"</p>

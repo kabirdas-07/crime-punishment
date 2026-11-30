@@ -75,13 +75,13 @@ chapter = 350
 <p>Theo and Paul moved instinctively toward him. Romero’s men were faster, hands locking around both of them from behind, hauling them back, holding them still.</p>
 <p>Romero stopped in front of Josh and looked at him smiling.</p>
 <p>"You’re scared," he said pleasantly.</p>
-<p>"IIf you’re using us as leverage, bringing us into a building like this is, it’s stupid, it’s a waste, you’ll lose your own men before—"</p>
+<p>"IIf you’re using us as leverage, bringing us into a building like this is, it’s stupid, it’s a waste, you’ll lose your own men before "</p>
 <p>"Yeah, yeah." Romero cut him off softly, almost gently, like he was tired of a conversation he’d already finished having in his own head. He pressed the muzzle of his gun lightly against Josh’s chest. "I hear you. But honestly? We’ve got enough hostages already."</p>
 <p>Josh’s breath caught.</p>
 <p>Romero’s smile spread slowly.</p>
 <p>He grabbed a fistful of Josh’s shirt.</p>
 <p>"Open the doors."</p>
-<p>"W... wait, what — WAIT—!!"</p>
+<p>"W... wait, what WAIT !!"</p>
 <p>Josh’s voice cracked into panic as Romero dragged him forward. The men holding the doors obeyed without hesitation, pulling them open. The Infected on the other side surged immediately through the gap, hands reaching, and Romero shoved Josh directly into them with a single hard push.</p>
 <p>The doors swung shut again.</p>
 <p>"GYAGHHH!!!"</p>

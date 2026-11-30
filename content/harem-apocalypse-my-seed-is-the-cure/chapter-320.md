@@ -66,7 +66,7 @@ chapter = 320
 <p>"Christopher got hit by a Symbiote tentacle, Malcolm," Sydney said, not looking up from the crisps. "Give the Hero some break."</p>
 <p>"I’m not talking about Christopher!" Malcolm turned to her. "I’m talking about you!"</p>
 <p>Sydney reached into the bag again. "Well, I’m the one who killed the tentacle monster, so technically you should be thanking me." Crunch. "You’re welcome, by the way."</p>
-<p>"That is your third pack!" Malcolm’s voice pitched upward slightly."Third! We have to make what we have last until Margaret gets the garden going, food is a resource, Sydney, a finite resource—"</p>
+<p>"That is your third pack!" Malcolm’s voice pitched upward slightly."Third! We have to make what we have last until Margaret gets the garden going, food is a resource, Sydney, a finite resource "</p>
 <p>Sydney slowly turned to look at him with an expression of mild, almost clinical disgust. "Are you really arguing with me over crisps, Malcolm?"</p>
 <p>Malcolm opened his mouth, closed it, looked briefly at the ceiling, and then made the wise decision to simply walk away. Some battles weren’t worth the cost of entry, and he seemed to have done the math on this one.</p>
 <p>He nearly walked straight into Cindy on his way out. He stopped, looked at her with the hollow eyes of a man seeking solidarity, and sighed deeply before moving past her without a word.</p>
@@ -81,7 +81,7 @@ chapter = 320
 <p>"I’m fine," he said. "Everyone keeps looking at me like I’m about to fall apart. I didn’t get shot, I’m fine."</p>
 <p>"You got hit by a Symbiote tentacle, Chris!" Sydney said, louder than necessary. "That is objectively worse than getting shot and everyone here knows it!"</p>
 <p>"My point exactly," Cindy said.</p>
-<p>"Look—" Christopher gestured vaguely at himself with the fork. "I’m sitting here eating. I’m upright. I can walk. I’m recovering, that’s all there is to it."</p>
+<p>"Look " Christopher gestured vaguely at himself with the fork. "I’m sitting here eating. I’m upright. I can walk. I’m recovering, that’s all there is to it."</p>
 <p>Sydney narrowed her eyes at him in a way that was less skeptical and more curious. "Actually... that is a bit strange. You’re healing faster than you should be." She tapped the side of her jaw slowly. "Makes you wonder."</p>
 <p>"Wonder what," Christopher said resuming eating though his tone made it clear he wasn’t sure he wanted the answer.</p>
 <p>"Well, Ryan’s Curing technically works on women, that’s always been the assumption," Sydney said. "But what if some residual effect worked on you too, Christopher? What if you’ve got a bit of the accelerated regeneration going? And you got cured too?"</p>

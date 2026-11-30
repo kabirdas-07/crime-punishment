@@ -23,11 +23,11 @@ chapter = 361
 <p>She didn’t know because she really didn’t.</p>
 <p>I reached down between us, my thumb finding her clit where it peeked out above her glistening folds.</p>
 <p>I pressed against it.</p>
-<p>"HAAAHnnnn—whwhat—haaahn!"</p>
+<p>"HAAAHnnnn whwhat haaahn!"</p>
 <p>Her reaction was strong. Her pussy clamped down on my cock in powerful rhythmic contractions as she came hard, her entire body arching, the sound she made far louder than anything she’d produced before. Her hands flew to her own mouth a halfsecond too late.</p>
 <p>Her face was completely flushed, her eyes snapping open, glazed and unfocused with pleasure, seeing something that wasn’t quite the ceiling above her.</p>
 <p>I used that timing and raised my pace immediately.</p>
-<p>"HAaahh! W—Wait... ahhnn! Haaah—ohh... god... haaann!"</p>
+<p>"HAaahh! W Wait... ahhnn! Haaah ohh... god... haaann!"</p>
 <p>She gasped and moaned in rapid succession as I fucked her now with real intent, her pussy midorgasm around me, still clenching rhythmically, still pulsing, but so slippery now that each thrust went deeper with less resistance. I could feel my cock thickening further inside her, hitting maximum hardness as I drove deeper than I’d managed before.</p>
 <p>My arms wrapped around her knees, securing them, holding her open and angled perfectly as I watched my cock disappear inside her small entrance with each thrust, watched her delicate flesh stretch around my girth and close again as I withdrew.</p>
 <p>"HAaaahnn... haaah... hmmnff!!"</p>
@@ -44,14 +44,14 @@ chapter = 361
 <p>I leaned forward and let my lips brush against hers before moving to her jaw, her chin.</p>
 <p>"Hannghh!" Maribel’s head tilted back involuntarily, throat exposed, that long caramel column catching the torchlight beautifully.</p>
 <p>I pressed my lips against her neck and licked, tasting salt and warmth and something uniquely her and felt her hands fly up to my hair, fingers tangling, gripping, pressing my face against her throat rather than pushing it away.</p>
-<p>"Ma... Maribel, I—"</p>
+<p>"Ma... Maribel, I "</p>
 <p>My voice came out strained and broken. The warning was barely coherent but she heard it.</p>
 <p>I gritted my teeth and pulled back enough to grip her hips firmly, repositioning slightly. Then I thrust forward with everything I had, driving as deep as physically possible until I felt the resistance of my tip pressing against the very end of her, against her cervix, against the entrance of her womb.</p>
-<p>"HAAA—HAAHNNN—OH GOD!!!!"</p>
+<p>"HAAA HAAHNNN OH GOD!!!!"</p>
 <p>Maribel’s eyes snapped completely open, wider than I’d seen them, and her head arched back as her entire body went rigid. Her hands tightened in my hair with extraordinary force, pressing my face against her chest, against her sweatdrenched tank top, her heartbeat hammering beneath it, as her orgasm detonated through her.</p>
 <p>I kept my face buried there against her chest and let go.</p>
 <p>My own release crashed through me with weeks of accumulated pressure behind it. My cock pulsed powerfully, once, twice, again and again, emptying deep inside her, ropes of cum shooting directly into the deepest part of her pussy, reaching places that had been untouched minutes ago.</p>
-<p>"Haa—aah..." Maribel breathed out in a long, shuddering exhale as she felt the heat of it filling her, felt the liquid warmth of my cum pouring into her womb in wave after pulsing wave.</p>
+<p>"Haa aah..." Maribel breathed out in a long, shuddering exhale as she felt the heat of it filling her, felt the liquid warmth of my cum pouring into her womb in wave after pulsing wave.</p>
 <p>Her legs stayed locked behind my back through both our orgasms, holding me in place, keeping me buried as deep as I’d gone. Only when the last aftershocks moved through her did her feet lower slowly back to the carpet, the lock releasing, her body finally going completely still.</p>
 <p>The quiet of the empty cinema settled back around us.</p>
 <p>Just our breathing. Just the faint ambient sounds of the building existing around us indifferently.</p>

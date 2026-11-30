@@ -27,26 +27,26 @@ chapter = 16
 <p>"Alright," I conceded, leaning back against the sofa.</p>
 <p>For some reason, it was clear that Rebecca’s dislike for me ran deep, a sentiment that I struggled to understand. We sat in silence, the minutes ticking by, Rebecca’s worry for her sister evident in the way she fidgeted, her eyes darting towards Rachel’s room.</p>
 <p>Just as I was about to reassure her once more, the door to Rachel’s room creaked open. She stood there. Dressed in fresh clothes, her hair and face clean, she was certainly different to the vulnerable girl I had met entering her room or when I had left the room, leaving her all wrecked on the bed filled with our passion. The transformation was remarkable...</p>
-<p>"S—Sister?" Rebecca’s voice was filled with shock and relief. "What happened?"</p>
+<p>"S Sister?" Rebecca’s voice was filled with shock and relief. "What happened?"</p>
 <p>Rachel smiled, her arms enveloping her sister in a gentle embrace. "I don’t know either," she said softly. "I think the bite mark was too shallow."</p>
 <p>Rebecca’s gaze flickered towards me. "Like what happened to his friend?"</p>
 <p>Well, that was a lie.</p>
 <p>As long as you were bitten by one of those things, it was over.</p>
-<p>Unless you managed to sever the infected limb within minutes—and even then, survival wasn’t guaranteed—the virus might spread through your bloodstream like wildfire.</p>
+<p>Unless you managed to sever the infected limb within minutes and even then, survival wasn’t guaranteed the virus might spread through your bloodstream like wildfire.</p>
 <p>But I had used a different method entirely. Something cleaner, more reliable, though infinitely more dangerous for me to reveal.</p>
 <p>Anyway I was troubled by Rachel a bit.</p>
 <p>Did she truly believe she had recovered so miraculously? Did she think the infection had been nothing more than a shallow wound that caused temporary pain before healing completely?</p>
 <p>No, I thought, looking at her face as she moved about the room. She’s not that naive.</p>
 <p>"Maybe yes," Rachel’s voice cut through my thoughts. She had turned to face Rebecca, but her gaze cold, shifted toward me.</p>
 <p>Strange...</p>
-<p>Perhaps she didn’t believe I had directly intervened in her healing, which presented a doubleedged sword. On one hand, it meant she wouldn’t discover my ability—a secret that could either make me invaluable or mark me as a target. On the other hand, it meant I had taken advantage of her vulnerability which labelled me clearly as a scumbag.</p>
+<p>Perhaps she didn’t believe I had directly intervened in her healing, which presented a doubleedged sword. On one hand, it meant she wouldn’t discover my ability a secret that could either make me invaluable or mark me as a target. On the other hand, it meant I had taken advantage of her vulnerability which labelled me clearly as a scumbag.</p>
 <p>"It’s time to leave. Did you pack your bags?" Rachel asked.</p>
 <p>"Yes!" Rebecca’s response was immediate and enthusiastic. She had been crying tears of joy after learning her sister had nothing dangerous eventually.</p>
 <p>Rachel’s eyebrows rose with concern. "It looks quite heavy. Are you sure you can manage it, Rebecca?"</p>
 <p>"I can handle it," Rebecca insisted. "Besides, Ryan said he has a car waiting for us."</p>
 <p>"Right," Rachel nodded slowly, her gaze drifting to me once more. Then she reached for her own bag, a sleek black pack that looked militarygrade, and slung it over her shoulders with ease.</p>
 <p>"Are you ready?" She then asked me.</p>
-<p>"I am," I replied, forcing what I hoped was a smile. I grabbed my own bag—lighter than theirs, packed with only the essentials I’d need for survival—and moved toward the door.</p>
+<p>"I am," I replied, forcing what I hoped was a smile. I grabbed my own bag lighter than theirs, packed with only the essentials I’d need for survival and moved toward the door.</p>
 <p>I pressed my ear against the door, listening for any sounds of movement in the hallway beyond.</p>
 <p>After a moment of careful listening, I slowly opened the door and peered out.</p>
 <p>No signs of the infected as expected unless they knew how to open doors.</p>
@@ -56,12 +56,12 @@ chapter = 16
 <p>I approached the stairwell door with careful steps and opened it slightly;</p>
 <p>The three infected I had dealt with earlier aren’t here but...</p>
 <p>I took the first step down, then another, my knife held ready.</p>
-<p>By the time we reached the ground level, we were moving almost by feel alone. It was then that I saw them—the three infected I had encountered before, now lying in a tangled heap at the bottom of the stairwell.</p>
+<p>By the time we reached the ground level, we were moving almost by feel alone. It was then that I saw them the three infected I had encountered before, now lying in a tangled heap at the bottom of the stairwell.</p>
 <p>Their bodies were twisted at unnatural angles, bones clearly broken from their fall down the concrete steps. But they were still alive. Their eyes tracked our movement with hungry intensity, and low growls rumbled from their throats.</p>
-<p>One of them—a woman in what had once been a business suit—began dragging herself up the stairs using only her arms. Her legs trailed uselessly behind her.</p>
+<p>One of them a woman in what had once been a business suit began dragging herself up the stairs using only her arms. Her legs trailed uselessly behind her.</p>
 <p>Rebecca let out a sharp intake of breath and stumbled backward into her sister. "Oh God," she whispered.</p>
 <p>Rachel’s face had gone pale, but she maintained her composure. I could see her calculating our options. Fight or flee? The narrow stairwell offered little room for maneuvering, and the infected woman was already halfway up the steps.</p>
-<p>Without hesitation, I moved forward. The first infected—a middleaged man with a torn throat—reached for my ankle with grasping fingers. I brought my knife down hard, the blade penetrating his skull with a wet crunch. He went still immediately.</p>
+<p>Without hesitation, I moved forward. The first infected a middleaged man with a torn throat reached for my ankle with grasping fingers. I brought my knife down hard, the blade penetrating his skull with a wet crunch. He went still immediately.</p>
 <p>The second one, a teenager whose face was halfeaten away, tried to bite my leg as I stepped over the first body. My blade found its mark again, sliding between his eyes and into his brain.</p>
 <p>The woman on the stairs had nearly reached us, her fingernails leaving bloody scratches on the concrete as she pulled herself forward. For a moment, I hesitated. Even transformed, she retained some semblance of her former humanity. But mercy was a luxury we couldn’t afford.</p>
 <p>I ended her suffering quickly.</p>
@@ -71,8 +71,8 @@ chapter = 16
 <p>I moved to the door that led to the ground floor lobby, pressing my ear against it once more. The sound of shuffling feet and low moans drifted through the thin wood. At least four, maybe five infected wandering the main hall.</p>
 <p>"What is it?" Rachel asked, noticing my hesitation.</p>
 <p>I closed my eyes. There was no choice but to use my ability again.</p>
-<p>My fingers found the hourglass tattoo on my hand, and I pressed it gently. The world around me froze instantly—Rachel’s concerned expression locked in place, Rebecca’s fearful eyes unblinking.</p>
-<p>In this stolen moment between seconds, I opened the door and stepped into the lobby. Four infected stood scattered across the space—a security guard, two office workers, and a child who couldn’t have been more than eight years old. They were frozen like statues, their mouths open in silent snarls.</p>
+<p>My fingers found the hourglass tattoo on my hand, and I pressed it gently. The world around me froze instantly Rachel’s concerned expression locked in place, Rebecca’s fearful eyes unblinking.</p>
+<p>In this stolen moment between seconds, I opened the door and stepped into the lobby. Four infected stood scattered across the space a security guard, two office workers, and a child who couldn’t have been more than eight years old. They were frozen like statues, their mouths open in silent snarls.</p>
 <p>I moved quickly, my blade finding its mark in each of their skulls. The security guard first, then the two office workers. When I reached the child, I paused. Even transformed, she looked so young, so innocent. But I knew what she had become, what she would do to Rachel and Rebecca if given the chance.</p>
 <p>I closed my eyes and ended her suffering.</p>
 <p>The effort of stopping time left me drained, sweat beading on my forehead as I returned to the stairwell. I touched the tattoo again, and time resumed its normal flow.</p>
@@ -82,7 +82,7 @@ chapter = 16
 <p>"No, I took the elevator from the underground floor," I replied shortly.</p>
 <p>But Rachel said nothing, but I caught the way her gaze lingered on me, then on the bodies, then back to me again.</p>
 <p>She’s starting to piece it together or am I just overthinking?</p>
-<p>I pushed the thought aside and led them across the lobby to another door—this one leading to the stairwell that would take us down to the underground parking garage.</p>
+<p>I pushed the thought aside and led them across the lobby to another door this one leading to the stairwell that would take us down to the underground parking garage.</p>
 <p>The parking garage was a gamble. If Sydney had was patient, she would be waiting there with a vehicle. If not... well, we’d cross that bridge when we came to it.</p>
 <p>An hour had passed since I’d last spoken with her. I could only hope she hadn’t given up on me.</p>
 <p>Maybe I was expecting too much from her.</p>
@@ -95,7 +95,7 @@ chapter = 16
 <p>"Is that...?" Rebecca started to ask, but I was already moving.</p>
 <p>I rushed toward the red car, my footsteps quickening to an almostrun. Once reaching it I pressed my face against the driver’s side window, peering through the slightly tinted glass.</p>
 <p>Sydney was sleeping.</p>
-<p>And not just sleeping—she had reclined the driver’s seat all the way back into what looked like the most comfortable sleeping position imaginable. Her legs were propped up on the dashboard, crossed at the ankles. Her dark hair had fallen across her face, and she was breathing deeply and evenly, completely oblivious to our approach.</p>
+<p>And not just sleeping she had reclined the driver’s seat all the way back into what looked like the most comfortable sleeping position imaginable. Her legs were propped up on the dashboard, crossed at the ankles. Her dark hair had fallen across her face, and she was breathing deeply and evenly, completely oblivious to our approach.</p>
 <p>A small smile tugged at the corner of my mouth despite everything. Thank the Gods she was a weirdo who didn’t seem to really take seriously the apocalypse going on around us.</p>
 <p>Rachel and Rebecca caught up to me, both of them staring at the sleeping figure in the car with expressions of bewilderment.</p>
 <p>"She’s... sleeping?" Rebecca whispered, as if she couldn’t quite believe what she was seeing.</p>

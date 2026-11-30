@@ -48,7 +48,7 @@ chapter = 376
 <p>"There’s even a door here," she said.</p>
 <p>I turned sharply.</p>
 <p>In the dark, with all the shelves and boxes, neither of us had paid attention to it at first. It sat halfhidden in the wall behind a stand of plastic decorations. A plain door. Probably a staff room.</p>
-<p>"Wait—"</p>
+<p>"Wait "</p>
 <p>I was too late.</p>
 <p>She had already reached for the handle and pulled it open.</p>
 <p>The infected came out so fast it looked like it had been pressed against the other side waiting for a body to throw itself at.</p>

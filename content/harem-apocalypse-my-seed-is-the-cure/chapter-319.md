@@ -33,7 +33,7 @@ chapter = 319
 <p>Sydney snorted, then let the grin settle into something more selfsatisfied. "Alright, alright. So, finally heading to go find your beloved Lucy?"</p>
 <p>Christopher didn’t dignify that with a glance.</p>
 <p>"I still can’t believe Ryan actually told you to seduce her," Sydney continued, glowing with approval. "Honestly, I’m proud of him. Real growth."</p>
-<p>"He never said anything like that!" Christopher spun around midstep to glare at her. "We’re just using the fact that she’s obsessed with her brother. That’s it. We leverage that, we get what we need. It’s manipulation, not—"</p>
+<p>"He never said anything like that!" Christopher spun around midstep to glare at her. "We’re just using the fact that she’s obsessed with her brother. That’s it. We leverage that, we get what we need. It’s manipulation, not "</p>
 <p>"Manipulate whom?"</p>
 <p>The word landed like a stone dropped into still water.</p>
 <p>They both stopped.</p>
@@ -55,7 +55,7 @@ chapter = 319
 <p>"I pity Ryan..." Christopher muttered, and turned to walk the other direction, down the stairs, away from where Lucy had gone.</p>
 <p>"Hey... hey!" Sydney spun around after him. "Where are you going? We’re supposed to be going up! The plan, Lucy, the guilt, the leverage, what happened to all of that?!"</p>
 <p>"I’m hungry," Christopher called back, not slowing down. "I need food before I deal with anyone."</p>
-<p>"Deal with her, okay I don’t know why that came out sounding vaguely erotic but please keep it professional, Christopher, we need her functional—"</p>
+<p>"Deal with her, okay I don’t know why that came out sounding vaguely erotic but please keep it professional, Christopher, we need her functional "</p>
 <p>"Why aren’t you at the Boardwalk with Ryan?" He asked flatly, hitting the bottom of the stairs. "Remind me."</p>
 <p>The question landed. There was a brief, uncharacteristic pause from Sydney, just a beat too long.</p>
 <p>"He refused," she said, sighing. "Said he’d rather stay with that warrior girl." She sighed through her nose. "Maribel. Though honestly, give it a week. She’ll be head over heels and I’ll be completely unsurprised."</p>

@@ -7,7 +7,7 @@ chapter = 231
 
 <p>An Alien Device. Another containment box identical in general design to the one we’d found in Jackson Township.</p>
 <p>"This..."</p>
-<p>The box appeared to be similar in size and construction to the previous one—roughly two feet on each side, made of that distinctive alien metallic material that seemed to absorb light rather than reflecting it.</p>
+<p>The box appeared to be similar in size and construction to the previous one roughly two feet on each side, made of that distinctive alien metallic material that seemed to absorb light rather than reflecting it.</p>
 <p>"Another Alien Box?" Rachel muttered in disbelief as she approached cautiously, her eyes widening as she scanned the object. "There are more of these things scattered around?"</p>
 <p>The last time we found one things had turned really wrong, I wasn’t really reassured to see another one of these things.</p>
 <p>"You’ve encountered something like this before?" The Starakian girl asked sharply, frowning with obvious concern and suspicion.</p>
@@ -74,7 +74,7 @@ chapter = 231
 <p>The windows were completely shattered, but not from the recent loud sound that had drawn us here, judging by the weathering and debris patterns. This damage was weeks old, maybe even a month or more. Furniture had been overturned and scattered. Scorch marks marred the walls in several places. Deep gouges that looked like claw marks or blade strikes scarred the floor and ceiling.</p>
 <p>Something intense had happened in this room, and Kunta was avoiding explaining what.</p>
 <p>What had she actually been doing here during those three months? Had she really been unconscious the entire time, or was that a convenient lie to cover up activities she didn’t want to discuss?</p>
-<p>Regardless of the gaps in her story, the core facts seemed relatively clear: she claimed to have been knocked unconscious by Zakthar until waking three days ago. Since regaining consciousness, she’d been worried about her missing companion but didn’t know how to reach out to him without risking being discovered by other Starakians—specifically the one who’d been officially tasked with capturing me.</p>
+<p>Regardless of the gaps in her story, the core facts seemed relatively clear: she claimed to have been knocked unconscious by Zakthar until waking three days ago. Since regaining consciousness, she’d been worried about her missing companion but didn’t know how to reach out to him without risking being discovered by other Starakians specifically the one who’d been officially tasked with capturing me.</p>
 <p>Which meant there were potentially two different Starakians operating in Atlantic City right now. One unauthorized and missing, one officially sanctioned and presumably still actively hunting.</p>
 <p>What the actual hell had this city become? A covert battleground for competing alien interests?</p>
 <p>But despite the disturbing implications, I felt a measure of relief settling over me.</p>
@@ -91,9 +91,9 @@ chapter = 231
 <p>Kunta fell completely silent at my question, her gaze dropping to the floor.</p>
 <p>That silence told me everything I needed to know, but I wanted to hear her say it out loud.</p>
 <p>I took several steps toward her, my expression hardening. "Answer me."</p>
-<p>"A host who has their Symbiote forcefully extracted rarely survives the ordeal," she finally said. "The bonding process creates dependencies—biological, neurological, sometimes even spiritual. Severing that connection violently causes catastrophic system failures in most cases. Survival rate is... extremely low."</p>
+<p>"A host who has their Symbiote forcefully extracted rarely survives the ordeal," she finally said. "The bonding process creates dependencies biological, neurological, sometimes even spiritual. Severing that connection violently causes catastrophic system failures in most cases. Survival rate is... extremely low."</p>
 <p>"You people really are exactly as terrible as I expected," I said, and I genuinely wanted to laugh at the absurdity of it all. "Worse, actually, because at least open enemies don’t pretend to be protecting the people they’re killing."</p>
-<p>"You don’t understand anything!" Kunta snapped back, her voice rising defensively as she glared at me. "We ARE trying to protect your world by capturing Dullahan! He’s classified as ClassS for a reason—he’s ruthless, unpredictable, and one of the single most dangerous Symbiotes in existence! If he achieves full manifestation or decides to stop hiding, he could destroy entire cities! We’re trying to prevent that catastrophe!"</p>
+<p>"You don’t understand anything!" Kunta snapped back, her voice rising defensively as she glared at me. "We ARE trying to protect your world by capturing Dullahan! He’s classified as ClassS for a reason he’s ruthless, unpredictable, and one of the single most dangerous Symbiotes in existence! If he achieves full manifestation or decides to stop hiding, he could destroy entire cities! We’re trying to prevent that catastrophe!"</p>
 <p>"I couldn’t care less about your justifications," I said coldly. "I won’t let you touch me or any of the people I care about under your false pretense of caring about humanity’s welfare. Because ultimately, your ’protection’ ends with us dead anyway. You’re just killing us more slowly and calling it mercy."</p>
 <p>"Ryan..." Rachel’s voice came from behind me as she grasped my arm gently, her touch showing concern about how far I was pushing this confrontation.</p>
 <p>I glanced back at her briefly, seeing the worry in her expression, before returning my attention to Kunta.</p>

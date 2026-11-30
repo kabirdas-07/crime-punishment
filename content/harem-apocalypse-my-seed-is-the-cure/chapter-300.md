@@ -32,8 +32,8 @@ chapter = 300
 <p>Because they knew it was true.</p>
 <p>"Symbiotes," Martin said, mostly to himself, letting the word sit in the air for a moment like he was still getting used to the shape of it. He shook his head slowly. "I’ve seen enough at this point that I can’t say it’s unbelievable. But it’s still, it’s hard to fully wrap your head around. That any of this is real."</p>
 <p>"I feel like I’m the one who dragged you all into it," I said.</p>
-<p>"Stop that," Martin said immediately. "Ryan. Symbiotes were here long before you showed up. Long before any of us were born, apparently. And the Starakians—" he gestured vaguely at the world outside, at all of it, at the dead walking and the cities emptied and everything that used to be normal, "—they’re the reason the Earth is in the state it’s in. You didn’t cause this. We’re all just people living on a planet that got pulled into something bigger than any of us. That’s not on you."</p>
-<p>"He’s right," Margaret nodded. "You carry too much, Ryan. Nobody here in this community blames you for Jackson Township. Not for any of it." A small smile crossed her face, warm and unhurried. "And Wanda — she belongs to us. She’s a child of this community and we’re not abandoning her. That was never going to be a question."</p>
+<p>"Stop that," Martin said immediately. "Ryan. Symbiotes were here long before you showed up. Long before any of us were born, apparently. And the Starakians " he gestured vaguely at the world outside, at all of it, at the dead walking and the cities emptied and everything that used to be normal, " they’re the reason the Earth is in the state it’s in. You didn’t cause this. We’re all just people living on a planet that got pulled into something bigger than any of us. That’s not on you."</p>
+<p>"He’s right," Margaret nodded. "You carry too much, Ryan. Nobody here in this community blames you for Jackson Township. Not for any of it." A small smile crossed her face, warm and unhurried. "And Wanda she belongs to us. She’s a child of this community and we’re not abandoning her. That was never going to be a question."</p>
 <p>I hadn’t even needed to spell out the situation fully for Margaret to understand what I’d meant when I’d mentioned Wanda. She’d just gotten there on her own, which was exactly the kind of person she was. I was more grateful for that than I knew how to say properly.</p>
 <p>"Thank you," I said, and I meant it with more behind it than the words could really carry. "Both of you."</p>
 <p>Then remembering I continued.</p>
@@ -59,6 +59,6 @@ chapter = 300
 <p>"Cindy and Daisy have probably convinced themselves I’m dead by now," I said. "I need to get back to them."</p>
 <p>"They’re fine," Sydney said, crossing her arms. "Probably."</p>
 <p>"Sydney," Rachel said quietly.</p>
-<p>"I’m just saying—"</p>
+<p>"I’m just saying "</p>
 <p>"It’s fine," Rachel said, and she looked at me and smiled. "Tomorrow we get Mei back."</p>
 <p>"Yeah," I said, and I smiled back. "We are."</p>

@@ -41,9 +41,9 @@ chapter = 382
 <p>"Wait," I said. "Everyone, this wasn’t the plan."</p>
 <p>Martin’s smile faded a little, not in a bad way, just enough to show he was done joking.</p>
 <p>"We already made our decision, Ryan."</p>
-<p>"I can’t just let you—"</p>
+<p>"I can’t just let you "</p>
 <p>"I’m not sitting on my ass in here while a bunch of kids go throw themselves into something like that," he cut in.</p>
-<p>"It doesn’t concern—"</p>
+<p>"It doesn’t concern "</p>
 <p>"It does concern us," he said, sharper now.</p>
 <p>That stopped me.</p>
 <p>Martin stepped a little closer, still holding the gun loosely.</p>
@@ -57,7 +57,7 @@ chapter = 382
 <p>Rachel stepped in then, concern written all over her face. "You don’t have to do this, Martin. Marlon is already bringing a lot of people."</p>
 <p>Martin shook his head at once.</p>
 <p>"You all have already done enough for us since Jackson Township," he said. "Now it’s our turn to help. Especially when it’s something that affects all of us living here."</p>
-<p>"Martin—"</p>
+<p>"Martin "</p>
 <p>"Don’t waste your breath, Ryan," he said, looking at me directly now. "Respect our decision."</p>
 <p>I clenched my fists.</p>
 <p>I hated this.</p>

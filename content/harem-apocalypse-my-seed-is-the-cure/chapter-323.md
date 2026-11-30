@@ -37,7 +37,7 @@ chapter = 323
 <p>"His babysitter," Petra said, the grin spreading further.</p>
 <p>"I am here to watch over him," she said, crossing her arms.</p>
 <p>"You are watching him quite closely, I’ll give you that," Petra agreed pleasantly.</p>
-<p>"I am going to hit you, Petra—"</p>
+<p>"I am going to hit you, Petra "</p>
 <p>I tuned them out.</p>
 <p>I was looking out through the depot’s open front at the sky above the Boardwalk, properly blue today, the kind of blue that felt almost out of place against everything happening underneath it. The broken city, the barricades, the constant low hum of people trying to hold something together with whatever they had left. And up above all of it, just blue.</p>
 <p>A kiss, huh.</p>
@@ -84,7 +84,7 @@ chapter = 323
 <p>Her foot hit the broom handle.</p>
 <p>That was what I call karma.</p>
 <p>"Haa!" It happened in the space between one second and the next, her weight shifted wrong, her balance went, and her hand shot out instinctively toward the nearest solid thing. Which was me.</p>
-<p>I’d seen it coming, barely, just enough to start reaching for her arm — but she grabbed mine first, full weight behind it, and the momentum pulled me off balance before I could brace properly. My knees hit the floor with a dull thud.</p>
+<p>I’d seen it coming, barely, just enough to start reaching for her arm but she grabbed mine first, full weight behind it, and the momentum pulled me off balance before I could brace properly. My knees hit the floor with a dull thud.</p>
 <p>I got my hands down fast, catching myself, and ended up looking directly down at Maribel where she’d landed beneath me. She was flat on her back, one hand still gripping my forearm.</p>
 <p>There was a beat of complete silence.</p>
 <p>"That was a pretty embarrassing fall," I said.</p>
@@ -99,7 +99,7 @@ chapter = 323
 <p>She looked at her own hand in mine for a moment, then up at me.</p>
 <p>"You’re strong," she said. It came out less like a compliment and more like someone filing away a fact they hadn’t fully processed before.</p>
 <p>"After everything you’ve watched me do," I said, "you’re only noting that now?"</p>
-<p>"It’s just—" She pulled her hand back. "It’s different up close. You handled Rico like he was nothing, you just overpowered him completely, and it’s—" She paused, searching for the word. "It’s strange. You don’t look like someone who should be able to do that."</p>
+<p>"It’s just " She pulled her hand back. "It’s different up close. You handled Rico like he was nothing, you just overpowered him completely, and it’s " She paused, searching for the word. "It’s strange. You don’t look like someone who should be able to do that."</p>
 <p>"I’m stronger than I look," I said grumbling.</p>
 <p>"Clearly," she scoffed, turning away from me.</p>
 <p>Behind her, from the direction of the shelving unit, came two very, very pointed sounds, Deshawn and Petra, standing side by side, wearing matching expressions of quiet astonishment.</p>

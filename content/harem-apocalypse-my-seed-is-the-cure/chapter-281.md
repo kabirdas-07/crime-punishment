@@ -39,7 +39,7 @@ chapter = 281
 <p>"No one," she said, simply and without hesitation.</p>
 <p>Another pause. Longer this time. She could feel him working toward something, circling around whatever the actual point was, and she was trying to decide if she was curious enough to wait for it or just annoyed enough to cut it off.</p>
 <p>He shifted again. Closer this time, not intrusively, but measurably closer, enough that she was suddenly aware of the reduced space between them. She pulled her knees up without thinking about it, creating distance.</p>
-<p>"Imagine," Ryan started, his voice careful in a way it wasn’t usually, "that you were close to someone. Not together, not officially but something like that. Something in the territory of that." His gray eyes were on her, steady and serious in a way that landed differently than his usual scattered, halfpresent looks. "And imagine that person had to go. Not because they wanted to but because it was safer. For them and for everyone. They’d be fine, somewhere else, just not here." He paused. "Would you accept that? Because at least they were safe? Or would you—"</p>
+<p>"Imagine," Ryan started, his voice careful in a way it wasn’t usually, "that you were close to someone. Not together, not officially but something like that. Something in the territory of that." His gray eyes were on her, steady and serious in a way that landed differently than his usual scattered, halfpresent looks. "And imagine that person had to go. Not because they wanted to but because it was safer. For them and for everyone. They’d be fine, somewhere else, just not here." He paused. "Would you accept that? Because at least they were safe? Or would you "</p>
 <p>"What are you actually asking me?" Mei asked, watching him.</p>
 <p>She already had a sense of it. The question wasn’t abstract. Ryan didn’t really do abstract, when he got quiet and careful like this, it was because something real was sitting underneath the words and he was trying to approach it sideways.</p>
 <p>"Mei," he said, just her name, and the directness of it caught her off guard. His eyes hadn’t moved from hers. "Would you miss them? Imagine in my case, would you miss me? And if yes, would just leave it at that or try to stop me from leaving if my wish was to stay with you? As expected you would try to stop me leaving right?"</p>
@@ -95,7 +95,7 @@ chapter = 281
 <p>"Oh, I fully intend to," he said. "In fact, I’ve been looking forward to it. I’m going to find that Starakian girl you guys have been sheltering, and everyone I missed that day, I’m going to finish what got interrupted. Should be a good time."</p>
 <p>Mei’s eyes narrowed slightly. "Then why haven’t you already?"</p>
 <p>He didn’t answer immediately.</p>
-<p>"You’re scared," she said. "You don’t want to move until you know where the Starakians are and how many they are here. Because if one shows up while you’re in the middle of it—" she let a small, thin smile cross her face — "that’s a problem for you, isn’t it."</p>
+<p>"You’re scared," she said. "You don’t want to move until you know where the Starakians are and how many they are here. Because if one shows up while you’re in the middle of it " she let a small, thin smile cross her face "that’s a problem for you, isn’t it."</p>
 <p>The smile on Gaspar’s face didn’t disappear all at once. It faded in sections, like a light being slowly turned down, until what was left was just the bare frame of an expression with nothing genuine behind it.</p>
 <p>The silence stretched.</p>
 <p>Mei immediately recognized she’d pressed on something real and felt the familiar instinct kick in. She looked away and said nothing else.</p>
@@ -113,7 +113,7 @@ chapter = 281
 <p>Her gaze went to Mei, noticing the rigid posture, the controlled expression, the whiteknuckled grip on the blanket and she let out a quiet breath that held a lot of things in it.</p>
 <p>"Are you alright?" She asked.</p>
 <p>Mei didn’t answer.</p>
-<p>"My name is Pamela," the woman said, moving carefully. "I’m a doctor. I’m not going to pretend that means much to you right now given the context, but I want you to know—"</p>
+<p>"My name is Pamela," the woman said, moving carefully. "I’m a doctor. I’m not going to pretend that means much to you right now given the context, but I want you to know "</p>
 <p>"You’re with them," Mei said coldly.</p>
 <p>Pamela stopped. Then shook her head, not defensively, just honestly. "Not by choice. I was working at the prison infirmary when the infected got through the perimeter. The whole facility collapsed in about forty minutes, it was chaos, bodies everywhere, no coordination, no plan. I barely got out with my life." She sat down on the edge of the chair Gaspar had vacated, which seemed to cost her something, sitting in that specific spot. "Callighan found me in the aftermath. He needed a doctor. I didn’t exactly have a better offer on the table at the time."My husband told me to give up that prison posting years ago. I really should have listened."</p>
 <p>She said at last her smile going sad.</p>

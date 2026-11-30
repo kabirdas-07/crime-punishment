@@ -26,7 +26,7 @@ chapter = 363
 <p>Shannon materialized from somewhere to my left and wrapped both hands around my arm, grinning up at me with her usual cheerfulness.</p>
 <p>"Did Maribel upset you?" She asked, tilting her head.</p>
 <p>"No. She didn’t," I said, the words coming out slightly more awkward than I’d intended.</p>
-<p>"Sorry if she did anyway! She comes across harsh sometimes but she genuinely isn’t, she just runs hot and it takes her a while to warm up to people but I promise she is actually really good once you—"</p>
+<p>"Sorry if she did anyway! She comes across harsh sometimes but she genuinely isn’t, she just runs hot and it takes her a while to warm up to people but I promise she is actually really good once you "</p>
 <p>"He understands, Shannon." Summer reached over and pulled her back with a sigh. "And stop hanging off people."</p>
 <p>Shannon made a noise of protest but released my arm.</p>
 <p>Then something hit me hard from behind.</p>
@@ -72,7 +72,7 @@ chapter = 363
 <p>"Hold on, Tommy. Isn’t that the exboyfriend of your first lover?"</p>
 <p>"That is your first question right now?" Summer stared at her speechless.</p>
 <p>Sorry, Summer but you will have to get used to it if anyone could ever actually.</p>
-<p>"I’m just establishing context! Aren’t any of you curious about—"</p>
+<p>"I’m just establishing context! Aren’t any of you curious about "</p>
 <p>"Shut up, Sydney." Christopher cut her off.</p>
 <p>Sydney was about to continue but Rachel reached over without a word and covered Sydney’s mouth with her hand. Sydney’s eyes went wide, then accepting. She subsided.</p>
 <p>"Tommy is on our side," I said, steering past all of that. "I’m confident in that. He’ll get word to us when everything is in place and ready to move, all I have to do is be there to pick them up when the time comes."</p>

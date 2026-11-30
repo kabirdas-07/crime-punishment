@@ -9,10 +9,10 @@ chapter = 270
 <p>It was jarring in the best possible way.</p>
 <p>"It barely looks like there was ever an apocalypse here," Cindy said, turning slowly as she walked, taking it all in. The impression on her face was genuine, not polite but actually impressed. "Like, at all."</p>
 <p>Daisy was doing the same slow turn beside her, eyes moving from building to building, taking in the organized stalls and the cleared pathways and the general sense that these people had decided the world ending was not going to stop them from sweeping their street.</p>
-<p>Maribel caught Cindy’s comment and something in her expression warmed — the quiet pride of someone who had put real work into a thing and was watching someone else notice.</p>
+<p>Maribel caught Cindy’s comment and something in her expression warmed the quiet pride of someone who had put real work into a thing and was watching someone else notice.</p>
 <p>"Everyone contributes," she said. "That’s the rule here. No exceptions. Everyone has something they do and they do it every day. That’s how it stays like this."</p>
 <p>"What about you?" Cindy asked, falling into step alongside her with easy curiosity. "What’s your thing?"</p>
-<p>"Fishing when the weather’s good," Maribel said. "Scavenging runs outside the perimeter when we need supplies. Security patrols — checking the outer blocks, making sure Callighan’s people aren’t pushing closer. Infected that get too near the perimeter." She shrugged. "Whatever needs doing, mostly."</p>
+<p>"Fishing when the weather’s good," Maribel said. "Scavenging runs outside the perimeter when we need supplies. Security patrols checking the outer blocks, making sure Callighan’s people aren’t pushing closer. Infected that get too near the perimeter." She shrugged. "Whatever needs doing, mostly."</p>
 <p>"That’s..." Daisy searched for the word, her expression genuinely admiring. "That’s really impressive."</p>
 <p>"She does more actual useful work than Brad and his two idiots combined," Cindy said, sighing with great feeling. "I genuinely don’t know whether to laugh or feel embarrassed about that."</p>
 <p>"Brad?" Maribel glanced back.</p>
@@ -36,12 +36,12 @@ chapter = 270
 <p>Rachel wasn’t acting that close when we’re together in public. She was very professional, same way she was with Christopher. It’s not like she’s hanging off me in front of him.</p>
 <p>"Ryan," Cindy said patiently. "Look around you right now. Just look."</p>
 <p>I looked.</p>
-<p>Several people had slowed their pace as we walked through — some subtle about it, some not even trying to be. A mix of ages, mostly around mine or older, and the attention was definitely not distributed equally across the three of us. A fair number of gazes, girls, were tracking me, and I felt them the way you feel eyes when you’ve spent enough time in survival situations to develop sensitivity to being watched.</p>
+<p>Several people had slowed their pace as we walked through some subtle about it, some not even trying to be. A mix of ages, mostly around mine or older, and the attention was definitely not distributed equally across the three of us. A fair number of gazes, girls, were tracking me, and I felt them the way you feel eyes when you’ve spent enough time in survival situations to develop sensitivity to being watched.</p>
 <p>But the attention on Cindy and Daisy was a completely different animal.</p>
 <p>The men, a cluster of three near a low wall on the left side, a couple more leaning outside what looked like a repurposed supply store on the right were not being subtle in the slightest. Their eyes dropped, came back up, and they exchanged comments between themselves at a volume they clearly weren’t concerned about. The kind of behavior that existed in a grey zone between rude and something worse, comfortable in it because they thought nobody was paying attention.</p>
 <p>I was paying attention.</p>
 <p>My enhanced hearing pulled the words out of the background noise easily and I didn’t particularly like what it gave me.</p>
-<p>I didn’t say anything about it. There were men like that everywhere — before the outbreak and after it. As long as it stayed at looks and muttered comments, physically intervening wasn’t the right move. But I noticed, and the noticing left something uncomfortable sitting in my chest, especially when my eyes moved to Cindy.</p>
+<p>I didn’t say anything about it. There were men like that everywhere before the outbreak and after it. As long as it stayed at looks and muttered comments, physically intervening wasn’t the right move. But I noticed, and the noticing left something uncomfortable sitting in my chest, especially when my eyes moved to Cindy.</p>
 <p>Possessive was probably the accurate word for it, even if I didn’t love admitting that.</p>
 <p>I slowed my pace by half a step, let Daisy come level with me on my left, and shifted position so my body was between her and the group of three on that side. It wasn’t dramatic about it, just a quiet repositioning that put a wall between her and their sightline.</p>
 <p>She was clearly having a hardest time. Maybe she heard some very displeasing comments.</p>
@@ -52,7 +52,7 @@ chapter = 270
 <p>"I wasn’t forced!" She straightened up immediately, more flustered than defensive. "Cindy didn’t make me...I chose it." She paused, fidgeting with the hem of the skirt for a second. Her voice dropped a little. "I...want to get better at this. Being more confident. Around people I don’t know."</p>
 <p>That surprised me more than I expected.</p>
 <p>She was looking up at me when she said it, cheeks already going pink, but she held the eye contact just long enough to make sure I’d heard it properly. For Daisy, that alone probably took more effort than anything physical she could have been asked to do today.</p>
-<p>I knew that kind of effort. Not the same circumstances, but the same internal cost. I’d been significantly less outgoing than I let on these days — back before everything changed, social situations had been their own specific kind of exhausting that I’d never fully explained to anyone.</p>
+<p>I knew that kind of effort. Not the same circumstances, but the same internal cost. I’d been significantly less outgoing than I let on these days back before everything changed, social situations had been their own specific kind of exhausting that I’d never fully explained to anyone.</p>
 <p>"I get it," I said, smiling. "And if there’s anything I can do to help with that, just ask. Seriously."</p>
 <p>She blinked. Something settled in her expression, relieved, maybe just very happy.</p>
 <p>"I’ll be the one helping with that," Cindy’s voice cut in sharply from my right, and her hand closed around my arm, pulling me sideways by a firm halfstep.</p>
@@ -64,8 +64,8 @@ chapter = 270
 <p>"I...what? No," I said, genuinely thrown. "I was just talking to her."</p>
 <p>"That’s exactly what I mean," Cindy said, sighing. She glanced ahead at Daisy, who was walking slightly in front with her head down, cheeks still carrying color, lost somewhere in her own thoughts. "You do it without even noticing you’re doing it. That’s what makes it so effective and so completely unfair."</p>
 <p>"I genuinely don’t know what you’re talking about," I said.</p>
-<p>"Before all this you were so closed off that it didn’t really show," she said quietly, watching the path ahead rather than me. "You kept people at arm’s length and that put walls up naturally. But somewhere between New York and right now you got confidence, and when you add that to the face you already had—" she paused, "—you became something women have a very hard time being sensible around. You don’t need that curing ability to get into anyone’s head. You just have to be yourself and show up."</p>
-<p>"I’m not trying to get into anyone’s head," I said. "And I already have more than enough—"</p>
+<p>"Before all this you were so closed off that it didn’t really show," she said quietly, watching the path ahead rather than me. "You kept people at arm’s length and that put walls up naturally. But somewhere between New York and right now you got confidence, and when you add that to the face you already had " she paused, " you became something women have a very hard time being sensible around. You don’t need that curing ability to get into anyone’s head. You just have to be yourself and show up."</p>
+<p>"I’m not trying to get into anyone’s head," I said. "And I already have more than enough "</p>
 <p>"I know," she cut me off, dry but not unkind about it.</p>
 <p>A short silence.</p>
 <p>"Daisy’s fine," she said eventually, almost to herself, glancing ahead again. "Honestly. I don’t see her getting comfortable around any other man the way she does with you. Not anytime soon."</p>
@@ -83,12 +83,12 @@ chapter = 270
 <p>Daisy was still somewhere in her own world a few steps ahead, which was a mercy. Maribel was further forward, moving at a steady pace, apparently absorbed in whatever was directly in front of her.</p>
 <p>"Where are you taking us, actually?" Cindy called ahead to Maribel, her voice switching back to easy and light without any transition. "While we wait for Marlon."</p>
 <p>Maribel halfturned, gesturing ahead without slowing down. "The beach. You can wait there. It’s comfortable enough and Marlon will come find you when he’s ready."</p>
-<p>I looked past her toward the Boardwalk’s edge. Beyond the wooden walkway, the sand stretched out in a long clean strip, and I could already see a handful of people down there — some lying flat on towels, some sitting close to the waterline with their feet toward the waves. The Atlantic glittered hard under the August sun.</p>
+<p>I looked past her toward the Boardwalk’s edge. Beyond the wooden walkway, the sand stretched out in a long clean strip, and I could already see a handful of people down there some lying flat on towels, some sitting close to the waterline with their feet toward the waves. The Atlantic glittered hard under the August sun.</p>
 <p>With the heat doing what it was doing today, I couldn’t blame them in the slightest.</p>
 <p>"Perfect," Cindy said immediately, and without any warning grabbed Daisy’s wrist.</p>
-<p>"Ah! Cindy—"</p>
-<p>"Come on, beach, now—"</p>
-<p>"Wait, I’m not! Cindy, my skirt—!"</p>
+<p>"Ah! Cindy "</p>
+<p>"Come on, beach, now "</p>
+<p>"Wait, I’m not! Cindy, my skirt !"</p>
 <p>But she was already gone, pulling Daisy forward at a pace that left no room for objection, Daisy’s protests trailing behind them as they disappeared toward the sand.</p>
 <p>I watched them go and felt something loosen in my chest a little. If getting Daisy out into sun and salt air and forcing her to exist somewhere new helped her build even a fraction of the confidence she was working toward, I’d take her out more often. We’d all take turns. She shouldn’t have to figure that out by herself.</p>
 <p>"So."</p>
@@ -106,13 +106,13 @@ chapter = 270
 <p>Her head snapped toward me so fast I almost felt the air move.</p>
 <p>"W...what?!"</p>
 <p>"You were looking at Cindy a lot," I said.</p>
-<p>"She was saying weird things, of course I was looking at her!" Maribel said, her voice climbing. "What kind of question—"</p>
+<p>"She was saying weird things, of course I was looking at her!" Maribel said, her voice climbing. "What kind of question "</p>
 <p>"I have nothing against it either way," I added quickly. "Genuinely."</p>
 <p>She stared at me with an expression that cycled through several things rapidly.</p>
 <p>I watched her process it and caught the exact moment she started wondering what Cindy had been saying that I was now this anxious to redirect from. Which meant the technique was working but also backfiring, so I needed to commit.</p>
 <p>"I’m not lesbian," she said, with a hard gaze.</p>
 <p>"Alright," I said. "My mistake."</p>
-<p>"Not the first time someone’s assumed," she added, her voice dropping back to something flatter and more controlled but with an edge still in it. "Just because I wear what I want and don’t sit around being decorative, suddenly everyone thinks—" She stopped. Exhaled through her nose. "Forget it."</p>
+<p>"Not the first time someone’s assumed," she added, her voice dropping back to something flatter and more controlled but with an edge still in it. "Just because I wear what I want and don’t sit around being decorative, suddenly everyone thinks " She stopped. Exhaled through her nose. "Forget it."</p>
 <p>"I didn’t say any of that," I said. "I wasn’t thinking any of that either."</p>
 <p>"That’s what it amounts to," she said.</p>
 <p>"It really isn’t." I looked at her directly. "I find women like you genuinely appealing, for what it’s worth. Assertive, capable, someone who can clearly handle themselves, that’s not a criticism. That’s the opposite of a criticism."</p>

@@ -5,10 +5,10 @@ weight = 51
 chapter = 51
 +++
 
-<p>The warm water cascaded down my shoulders, washing away the sweat and tension from earlier. I stood under the showerhead in the ground floor bathroom, letting the heat penetrate my muscles as steam filled the small space. It was miraculous that the water still worked—one of the few luxuries left in this crumbling world.</p>
+<p>The warm water cascaded down my shoulders, washing away the sweat and tension from earlier. I stood under the showerhead in the ground floor bathroom, letting the heat penetrate my muscles as steam filled the small space. It was miraculous that the water still worked one of the few luxuries left in this crumbling world.</p>
 <p>Sydney and I had agreed, without needing to discuss it, that we’d shower separately. What had happened between us was still too raw, too new to navigate the intimacy of sharing that space. There was an unspoken understanding that we needed these few minutes apart to process what had just changed between us.</p>
 <p>When I finished, I wrapped a towel around my waist and walked to the living room. "All yours," I called softly.</p>
-<p>I heard her footsteps padding across the hallway, and the soft click of the bathroom door closing behind her. While she showered, I found myself standing by the living room window, watching the empty street outside. The silence was deafening—no cars, no voices, no signs of life. Just the occasional rustle of wind through abandoned debris.</p>
+<p>I heard her footsteps padding across the hallway, and the soft click of the bathroom door closing behind her. While she showered, I found myself standing by the living room window, watching the empty street outside. The silence was deafening no cars, no voices, no signs of life. Just the occasional rustle of wind through abandoned debris.</p>
 <p>Twenty minutes later, we were both back in the living room, freshly cleaned and wearing comfortable clothes.</p>
 <p>Sydney settled beside me on the couch, close enough that I could smell the faint scent of soap on her skin, and tucked her knees up to her chest before leaning against my shoulder.</p>
 <p>"What should we watch?" I asked, scrolling through the surprisingly extensive DVD collection we’d found in the house.</p>
@@ -19,10 +19,10 @@ chapter = 51
 <p>She considered this, then nodded. "Okay. But if I have nightmares, you’re staying up with me."</p>
 <p>"Deal."</p>
 <p>I slipped the disc into the player, and soon Will Smith’s voice filled the room as Dr. Robert Neville began his daily routine in an empty New York City.</p>
-<p>Sydney settled more comfortably against me, her body warm and solid against my side. I found myself hyperaware of every point of contact between us—her shoulder pressed to my ribs, the way her hair tickled my chin when she shifted, the steady rhythm of her breathing. The memory of her skin under my hands was still so vivid that I had to force myself to focus on the screen.</p>
+<p>Sydney settled more comfortably against me, her body warm and solid against my side. I found myself hyperaware of every point of contact between us her shoulder pressed to my ribs, the way her hair tickled my chin when she shifted, the steady rhythm of her breathing. The memory of her skin under my hands was still so vivid that I had to force myself to focus on the screen.</p>
 <p>"God, Manhattan looks so empty," Sydney said quietly as the camera panned over abandoned streets. "It’s weird seeing it like that in a movie when we just lived through something similar."</p>
 <p>"At least our city had other people," I replied. "Can you imagine being completely alone like him?"</p>
-<p>We watched in comfortable silence as Will Smith’s character went through his methodical daily routine—working out, hunting deer through the empty streets, talking to mannequins in a video store. There was something both admirable and heartbreaking about his determination to maintain normalcy in an insane world.</p>
+<p>We watched in comfortable silence as Will Smith’s character went through his methodical daily routine working out, hunting deer through the empty streets, talking to mannequins in a video store. There was something both admirable and heartbreaking about his determination to maintain normalcy in an insane world.</p>
 <p>Then came the scene where he spoke to the female mannequin, pleading with her to say hello, his voice cracking with loneliness.</p>
 <p>"It must have been so hard for him to find himself alone like that," Sydney said softly, her fingers absently playing with the hem of my shirt. "I mean, completely alone."</p>
 <p>"Yeah, at least he has his dog," I replied, watching as Sam the German Shepherd bounded across the screen.</p>
@@ -36,7 +36,7 @@ chapter = 51
 <p>We settled back into comfortable silence, her body molding against mine as we continued watching. The movie played on, and I found myself getting lost in both the story and the sensation of Sydney’s breathing synchronizing with mine. Her hand had found its way to rest on my chest, right over my heart, and I wondered if she could feel how it sped up every time she moved.</p>
 <p>Somehow we really were acting like a couple...</p>
 <p>But then with how intimate we had been before, such things was almost normal for her and me.</p>
-<p>Then came the scene I’d forgotten about—the one where Sam gets infected and Will Smith has to strangle his only companion with his bare hands. The raw anguish on the actor’s face as he held his dying dog was almost unbearable to watch.</p>
+<p>Then came the scene I’d forgotten about the one where Sam gets infected and Will Smith has to strangle his only companion with his bare hands. The raw anguish on the actor’s face as he held his dying dog was almost unbearable to watch.</p>
 <p>Truly Will Smith was a genius actor.</p>
 <p>I wonder what he is doing right now?</p>
 <p>Maybe he really turned into a Legend?</p>
@@ -47,7 +47,7 @@ chapter = 51
 <p>"No," she said finally, her voice flat. "They don’t care about me either way."</p>
 <p>I waited, sensing there was more.</p>
 <p>"They gave me a house, money, and basically threw me away, telling me to take care of myself," she continued, still staring at the TV screen. "I was fifteen when they handed me the keys and said they were moving to Europe for Dad’s work. No invitation, no discussion. Just... ’Here’s your independence, figure it out.’"</p>
-<p>I’d known Sydney came from wealth I mean her House was gigantic—but I’d never realized the cost of that privilege.</p>
+<p>I’d known Sydney came from wealth I mean her House was gigantic but I’d never realized the cost of that privilege.</p>
 <p>"You really didn’t want to stay in that house, did you?" I said, finally understanding why she’d been this eager to leave New York despite having a massive, wellprotected home.</p>
 <p>"That house was never home," she said quietly. "It was just... a place they parked me."</p>
 <p>"We all have complicated relationships with our parents," I said, thinking of my own mother’s struggles with depression, Rachel and Rebecca’s absent father. "At least you, me, Rachel, and Rebecca understand each other in that way."</p>
@@ -57,10 +57,10 @@ chapter = 51
 <p>We fell quiet again then peacefully watching the movie.</p>
 <p>"Do you think we’ll stay here until the end?" Sydney asked suddenly, her voice small.</p>
 <p>"That would be too good to be true," I replied automatically, then immediately regretted the honesty.</p>
-<p>The virus inside me, the way it seemed to draw danger like a magnet—it was only a matter of time before that caught up to us.</p>
+<p>The virus inside me, the way it seemed to draw danger like a magnet it was only a matter of time before that caught up to us.</p>
 <p>I thought about the White Lady’s warning, the dread that had settled in my stomach when she’d spoken about the dangers I was attracting. And I knew deep down the danger was real, I could feel it as if the Virus itself was warning me to brace myself and run.</p>
-<p>Rachel and Elena might draw infected because of the virus I’d given them, but I was the original host. What I attracted would be far worse—other survivors, dangerous ones, who knew what I carried and wanted it for themselves.</p>
-<p>When they found me—not if, but when—they wouldn’t just kill me. They’d kill everyone around me to get what they wanted.</p>
+<p>Rachel and Elena might draw infected because of the virus I’d given them, but I was the original host. What I attracted would be far worse other survivors, dangerous ones, who knew what I carried and wanted it for themselves.</p>
+<p>When they found me not if, but when they wouldn’t just kill me. They’d kill everyone around me to get what they wanted.</p>
 <p>Maybe I should leave. Maybe I should stabilize Rachel and Elena’s conditions and then disappear before I brought that danger down on everyone else.</p>
 <p>"Hey," Sydney said softly, and I realized my expression must have darkened. "Don’t get depressed because of my shitty parents."</p>
 <p>I forced a smile, not wanting to burden her with my fears. "Sorry. Just thinking."</p>
@@ -76,7 +76,7 @@ chapter = 51
 <p>She giggled in response.</p>
 <p>We settled back into comfortable silence, watching as the movie built toward its climactic finale. When Will Smith made his final sacrifice, sealing himself in the lab to ensure the cure survived, Sydney’s grip on my hand tightened.</p>
 <p>"Do you think we’ll ever find a cure for this mess?" She asked me.</p>
-<p>Actually I had what could be considered a cure, but it came with conditions that made me sick to think about. The virus inside me was stronger, more aggressive—it could cannibalize and destroy other strains, but only through the most intimate of contacts. Only through what we’d just shared.</p>
+<p>Actually I had what could be considered a cure, but it came with conditions that made me sick to think about. The virus inside me was stronger, more aggressive it could cannibalize and destroy other strains, but only through the most intimate of contacts. Only through what we’d just shared.</p>
 <p>And it only worked for women. Men were left with no options at all, which felt like a cosmic joke of the cruelest kind or maybe the highest blessing in my case...</p>
 <p>Regardless what I had couldn’t actually be called a Cure. It was just another Virus stronger so yes I hoped we found true cure to it.</p>
 <p>"I hope so," I said instead, my voice more strained than I’d intended.</p>

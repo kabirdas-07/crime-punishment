@@ -28,20 +28,20 @@ chapter = 325
 <p>Anyway, I really need a Sydney right now.</p>
 <p>The thought arrived with the clarity of desperation. Sydney would have walked into this room and had everyone talking and tired within four minutes flat, would have dissolved every ounce of social tension without even trying, would have made the whole thing feel effortless. She was a doubleedged weapon in almost every context, yes, she was equally capable of making things significantly worse but in a moment like this one, her particular brand of chaos would have been extremely welcome.</p>
 <p>She wasn’t here though. I was.</p>
-<p>"I just think—" I started, turning slightly toward the door. "I’m intruding. This is clearly already a gathering that was happening without me, and I don’t want to make it awkward for everyone. Please, enjoy yourselves, really—"</p>
+<p>"I just think " I started, turning slightly toward the door. "I’m intruding. This is clearly already a gathering that was happening without me, and I don’t want to make it awkward for everyone. Please, enjoy yourselves, really "</p>
 <p>Shannon’s hand closed around my arm again. For someone her size, she had a grip that communicated a clear and nonnegotiable intention.</p>
 <p>"You are not intruding," she said. "You saved my life. That means you belong here." She turned and shot a look toward Marlon that had considerably less warmth in it. "If anyone’s an intruder, it’s that suspicious old man lurking around my mother’s kitchen."</p>
 <p>"That suspicious old man," I said patiently, "is the leader of your entire community."</p>
 <p>"Which makes it more suspicious," Shannon said, without missing a beat.</p>
 <p>"Ryan," Carmen said from the kitchen doorway, giggling. "Come on. What are you being shy for?"</p>
-<p>"I’m not being—"</p>
+<p>"I’m not being "</p>
 <p>"Do you have a problem with me, boy?" Marlon asked with squinted gaze.</p>
 <p>I did have a problem, but it wasn’t one I could explain in a way that wouldn’t sound strange.</p>
 <p>"No," I said.</p>
 <p>"Good."</p>
 <p>"...Alright." I let out a slow breath and stepped away from the door.</p>
 <p>This was part of it, I reminded myself. Part of what Marlon had asked me to do while I was here, show people I wasn’t a threat, make myself a known quantity, give them a reason to trust rather than simply tolerate. You didn’t do that by turning around every time a room had too many people in it. That wasn’t how it worked.</p>
-<p>"Perfect!" Shannon released my arm only to grab it again in a completely different grip, already pivoting toward the hallway with the boundless momentum of someone who had been waiting for exactly this outcome. "I’ll show you around the house, you might be living here soon so you should know the layout—"</p>
+<p>"Perfect!" Shannon released my arm only to grab it again in a completely different grip, already pivoting toward the hallway with the boundless momentum of someone who had been waiting for exactly this outcome. "I’ll show you around the house, you might be living here soon so you should know the layout "</p>
 <p>"S...Shannon." Carmen called out bewildered.</p>
 <p>"I’m just showing him around, mom!" Shannon called back over her shoulder, already pulling me down the hallway. "He needs to know where everything is!"</p>
 <p>Wait a minute, who is living where?</p>
@@ -56,7 +56,7 @@ chapter = 325
 <p>"Summer, I think that boy can handle it alone, no need to accompany them, Maribel is there."</p>
 <p>From behind, Marlon called out with a frown.</p>
 <p>"Dad, it’s not your business," Summer said.</p>
-<p>"You are my business—"</p>
+<p>"You are my business "</p>
 <p>Before he could shout out, Summer walked off.</p>
 <p>"Do you like or not your father?" I asked Summer.</p>
 <p>Sometimes she seemed completely upset at how embarrassing Marlon was but other times she was protective as well defending him.</p>
@@ -75,7 +75,7 @@ chapter = 325
 <p>"He could always switch communities," Shannon offered brightly.</p>
 <p>"Why do you want him to switch so badly?" Maribel’s voice pitched upward slightly. "You’ve known him for barely a week. You’re being clingy."</p>
 <p>"Jealous, Maribel?" Summer said from the doorway, grinning.</p>
-<p>"Jealous of what?!" Maribel turned on her. "I’m being serious, Shannon, get off him. Don’t attach yourself to a man you barely know like that. It’s not safe and it’s not appropriate and—"</p>
+<p>"Jealous of what?!" Maribel turned on her. "I’m being serious, Shannon, get off him. Don’t attach yourself to a man you barely know like that. It’s not safe and it’s not appropriate and "</p>
 <p>She was right, technically. Completely right. Under normal circumstances, in a world with any kind of functioning social framework, latching onto a nearstranger with this level of enthusiasm would have raised flags. But Shannon was a type of person, I’d recognized it almost immediately. The same category as Sydney. The kind where once they’d made up their mind about you, once you’d passed whatever internal threshold they used to judge people, the decision was final and the attachment was total.</p>
 <p>The key difference was that Shannon didn’t weaponize it. Sydney had a gift for turning her energy outward in ways that put everyone in the room on the spot simultaneously. Shannon’s version was more selfcontained. Warmer. Less explosive, more pure as well, so why I couldn’t just push her away.</p>
 <p>Behind me, I heard Summer exhale quietly, not quite a sigh, not quite amusement. Somewhere in between. She didn’t say anything.</p>
@@ -85,7 +85,7 @@ chapter = 325
 <p>She held it out toward me.</p>
 <p>It was an older photo. A younger Shannon, maybe a few years back, grinning at the camera with the same unguarded energy she had now. Carmen beside her, youngerlooking, relaxed in a way that spoke of a normal afternoon rather than survival. And next to them, a man and a boy a few years older than Shannon, with a face that shared enough of hers that the relation was obvious at a glance.</p>
 <p>"My brother," Shannon said, her finger resting lightly near the boy’s image. "And my father."</p>
-<p>I looked at the photo. Both of them were gone. I’d heard it in passing — that they’d been lost during the early outbreak, that they’d tried to protect them and hadn’t made it out the other side of that attempt.</p>
+<p>I looked at the photo. Both of them were gone. I’d heard it in passing that they’d been lost during the early outbreak, that they’d tried to protect them and hadn’t made it out the other side of that attempt.</p>
 <p>"That’s a beautiful family," I said, and I meant it simply, without decoration.</p>
 <p>Something in the photo caught me, the way they all looked in it. At ease. Present. Whatever had brought Carmen and her husband to eventually go their separate ways, whatever the weight of that had been, it wasn’t visible here. In this frame, in this moment, they just looked like people who were glad to be in the same place at the same time.</p>
 <p>"Right?" Shannon’s smile came back. She looked at the photo for another second, then back up at me. "Sometimes I miss them so much it’s like, I don’t know where to put it."</p>

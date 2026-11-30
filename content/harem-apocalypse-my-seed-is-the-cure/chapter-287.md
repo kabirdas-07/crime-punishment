@@ -39,7 +39,7 @@ chapter = 287
 <p>I kept my expression entirely neutral. "What thing."</p>
 <p>"Don’t." She pulled back slightly, pointing at me with one finger. "Don’t do the innocent face. You know what thing. You...did at the end....you pushed..."</p>
 <p>"Pushed?" I prompted helpfully.</p>
-<p>"Your—" She stopped. Closed her mouth. Her entire face went a shade of red I hadn’t seen before on her. "Your thumb," she said, taking a breath. "You pushed your thumb...there."</p>
+<p>"Your " She stopped. Closed her mouth. Her entire face went a shade of red I hadn’t seen before on her. "Your thumb," she said, taking a breath. "You pushed your thumb...there."</p>
 <p>"This thumb?" I held it up for her consideration.</p>
 <p>Cindy looked at it.</p>
 <p>Then she shivered and hit me in the chest with her open palm.</p>
@@ -56,7 +56,7 @@ chapter = 287
 <p>A long pause.</p>
 <p>"There," she said. Even quieter. "Do you want to do it... there?"</p>
 <p>The word landed and I felt my own face going a bit red.</p>
-<p>"Cindy—"</p>
+<p>"Cindy "</p>
 <p>"I don’t mind," she said. Still not looking up.</p>
 <p>I stared at the top of her head for a moment silently and a bit shocked.</p>
 <p>"You don’t repeated?" I repeated.</p>
@@ -73,7 +73,7 @@ chapter = 287
 <p>"Should we maybe finally focus on the task at hand?" I asked her, forcing my voice back into something resembling seriousness.</p>
 <p>Cindy tilted her head, strands of her hair falling loosely over her shoulder as she looked at me. A smile tugged at her lips, lazy and satisfied.</p>
 <p>"Yep," she nodded. "We should."</p>
-<p>If time didn’t matter, I probably would have stayed there longer with her — leaning against that table, her arms around my neck, the quiet thrill of doing something reckless in someone else’s place. But time did matter. The others could come back any minute, and the last thing we needed was to be caught standing around looking guilty.</p>
+<p>If time didn’t matter, I probably would have stayed there longer with her leaning against that table, her arms around my neck, the quiet thrill of doing something reckless in someone else’s place. But time did matter. The others could come back any minute, and the last thing we needed was to be caught standing around looking guilty.</p>
 <p>Cindy suddenly stiffened.</p>
 <p>Her eyes darted around the room like a burglar who had just realized the house might not be empty after all.</p>
 <p>"They won’t find out we had sex if they check here, right?" she asked, a faint note of panic creeping into her voice as she scanned the table, the chairs, the floor.</p>
@@ -85,7 +85,7 @@ chapter = 287
 <p>Cindy’s fluids glistened faintly where the light from the window caught the polished surface.</p>
 <p>Her eyes followed mine.</p>
 <p>"Oh my God!"</p>
-<p>She spun around immediately, grabbing the first thing within reach — a dark coat hanging over the back of a chair. Without hesitation she started scrubbing the table with the sleeve like she was polishing silver.</p>
+<p>She spun around immediately, grabbing the first thing within reach a dark coat hanging over the back of a chair. Without hesitation she started scrubbing the table with the sleeve like she was polishing silver.</p>
 <p>I couldn’t help it. I laughed.</p>
 <p>"You know that coat probably costs at least a thousand bucks, Cindy."</p>
 <p>"He wouldn’t have left it here otherwise!" She shot back without stopping, wiping faster.</p>
@@ -97,7 +97,7 @@ chapter = 287
 <p>Her eyes snapped up.</p>
 <p>"You know who’s responsible for that mess?" she said, pointing a finger at my chest. "You. You should have cleaned it."</p>
 <p>"I already cleaned you down there with my tongue," I replied casually. "I think that’s enough work for one day."</p>
-<p>"You—!"</p>
+<p>"You !"</p>
 <p>She pinched my arm hard enough to make me flinch.</p>
 <p>Then suddenly her expression shifted again.</p>
 <p>Her gaze drifted downward toward herself.</p>

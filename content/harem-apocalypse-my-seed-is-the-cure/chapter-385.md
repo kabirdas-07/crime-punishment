@@ -65,7 +65,7 @@ chapter = 385
 <p>I hadn’t brought anything heavier. I didn’t want the weight or the bulk. I needed to be able to move in whatever way the situation demanded inside the hotel, and a sidearm handled that better than a rifle when corridors got narrow and corners got tight. Lucy and Christopher were both carrying assault rifles. Christopher had his AK47 up and sweeping as he came around beside me. Lucy was carrying something with a shorter barrel that I didn’t recognize, moving like she had done this a hundred times.</p>
 <p>We crossed the open ground fast and came around the back corner of the hotel at a run.</p>
 <p>The third guard had heard something. He was already halfturned toward us, one hand moving toward his radio.</p>
-<p>"Hey, what’s happening—"</p>
+<p>"Hey, what’s happening "</p>
 <p>The shot came from beside me.</p>
 <p>Banggg!</p>
 <p>One round, and the man dropped with the bullet centered clean in his forehead. He was down before the question even finished leaving his mouth, crumpling sideways into the wall and sliding down it without a sound.</p>

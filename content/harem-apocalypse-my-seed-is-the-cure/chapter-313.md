@@ -55,7 +55,7 @@ chapter = 313
 <p>I registered it a beat after it arrived, process, what I’d actually said, how plainly I’d said it, with zero calculation and zero leadup. Just the plain fact of it, out in the open air, in the middle of the street.</p>
 <p>I felt the warmth hit the back of my neck.</p>
 <p>When I did glance sideways, just briefly, the evidence was everywhere. Cindy’s jaw had gone slightly tight, a flush rising along her cheekbones that she was manifestly not going to acknowledge. Rachel was also blushing.</p>
-<p>As for Sydney—</p>
+<p>As for Sydney</p>
 <p>"Oh God, Ryan!" Sydney’s voice broke first, and then she was in motion, crossing the step between us in an instant, arms coming around my neck from behind, legs wrapping around me in a single committed leap that gave me no warning and no time to do anything except catch her by the backs of her thighs before we both went sideways.</p>
 <p>I adjusted her weight and kept walking, because apparently this was happening.</p>
 <p>"You can be so unbelievably hot when you actually try, you know that?" She said into my ear, the smirk audible.</p>
@@ -66,7 +66,7 @@ chapter = 313
 <p>Her head tilted then.</p>
 <p>"You seem different today, Cindy," she said, slowly. "Happy. Settled." A pause. The narrowed eyes sharpened. "Did you sleep with Ryan?"</p>
 <p>The color that hit Cindy’s face was instantaneous.</p>
-<p>"Knew it," Sydney said immediately, laughing, deeply delighted with herself. "I knew it. Your face is a completely open book, I hope you know that, it’s a great a liability—"</p>
+<p>"Knew it," Sydney said immediately, laughing, deeply delighted with herself. "I knew it. Your face is a completely open book, I hope you know that, it’s a great a liability "</p>
 <p>"Sydney," Rachel interrupted. "Could you, just once, manage something in the neighborhood of tact?"</p>
 <p>"You two have both had him in the past few days," Sydney said, pulling slightly on my neck and looking at me with complete seriousness. "I’m next, Ryan. That is not a request. Are we understood?"</p>
 <p>"Yeah, yeah," I said.</p>

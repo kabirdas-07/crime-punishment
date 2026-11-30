@@ -14,16 +14,16 @@ chapter = 206
 <p>"What if an Infected had arrived?" Maribel’s tone sharpened, taking on an almost scolding quality that reminded me oddly of a frustrated teacher. "Why are you being so careless? They could have torn you apart while you were sleeping!"</p>
 <p>Her eyes flashed with something that looked suspiciously like genuine anger, though whether it was directed at me or at the situation itself, I couldn’t quite tell.</p>
 <p>"I would have known if any Infected got close," I replied after a moment, my voice gaining some steadiness even if my body hadn’t caught up yet.</p>
-<p>It wasn’t bravado or empty confidence—it was simple fact. My Dullahan senses operated on a level that transcended normal human awareness, functioning even when my conscious mind had shut down for rest. They would have screamed warnings at me long before any shambling corpse could have gotten within striking distance. An instinctive alarm system that never truly slept, even when I did.</p>
-<p>Besides, I was immune to the infection itself. A bite couldn’t turn me, couldn’t spread the virus through my altered biology. At worst, an Infected might wake me up by trying to chew through my flesh—unpleasant certainly, but not fatal. Unless one managed to tear out my throat before I could react, causing me to bleed out to death. But I had confidence in my senses, in that supernatural awareness that had kept me alive this long.</p>
+<p>It wasn’t bravado or empty confidence it was simple fact. My Dullahan senses operated on a level that transcended normal human awareness, functioning even when my conscious mind had shut down for rest. They would have screamed warnings at me long before any shambling corpse could have gotten within striking distance. An instinctive alarm system that never truly slept, even when I did.</p>
+<p>Besides, I was immune to the infection itself. A bite couldn’t turn me, couldn’t spread the virus through my altered biology. At worst, an Infected might wake me up by trying to chew through my flesh unpleasant certainly, but not fatal. Unless one managed to tear out my throat before I could react, causing me to bleed out to death. But I had confidence in my senses, in that supernatural awareness that had kept me alive this long.</p>
 <p>Though admittedly, perhaps it had been somewhat reckless. A Hybrid Infected would have presented an entirely different challenge, one that might have required more than passive awareness to survive. But exhaustion had made the decision for me, pulling me under whether I’d intended it or not.</p>
-<p>Wait—I remembered something now. The fog of waking was clearing, and with it came the memory of what had occupied my unconscious mind.</p>
+<p>Wait I remembered something now. The fog of waking was clearing, and with it came the memory of what had occupied my unconscious mind.</p>
 <p>I’d been dreaming.</p>
 <p>Briefly, fragmentarily, but definitely dreaming. The images flickered through my memory like frames from an old film, disjointed but recognizable.</p>
 <p>High school. It had been about high school.</p>
 <p>A few months ago, back when that mundane world still existed. And of course, inevitably, the dream had featured Emily.</p>
-<p>The realization felt strange, almost surreal now that I was fully awake and contemplating it. Back then—was it really only three months ago?—my entire world had revolved around such a small orbit. My mother had been the center of everything, the one constant that gave my life meaning and structure. And high school... high school had been something I endured rather than enjoyed. An awkward, lonely existence for someone who couldn’t seem to make friends, who’d never quite figured out how to connect with his peers in any meaningful way.</p>
-<p>The only thing that had made those halls bearable, the only light that had broken through that social isolation, had been Emily. She’d been like some kind of ideal—the perfect girl who existed just beyond my reach, beautiful and kind and completely unattainable to someone like me.</p>
+<p>The realization felt strange, almost surreal now that I was fully awake and contemplating it. Back then was it really only three months ago? my entire world had revolved around such a small orbit. My mother had been the center of everything, the one constant that gave my life meaning and structure. And high school... high school had been something I endured rather than enjoyed. An awkward, lonely existence for someone who couldn’t seem to make friends, who’d never quite figured out how to connect with his peers in any meaningful way.</p>
+<p>The only thing that had made those halls bearable, the only light that had broken through that social isolation, had been Emily. She’d been like some kind of ideal the perfect girl who existed just beyond my reach, beautiful and kind and completely unattainable to someone like me.</p>
 <p>God, thinking about it now made me cringe internally. The embarrassment crept up my neck like heat, coloring my thoughts with uncomfortable selfawareness. Maybe it was the apocalypse that had forced me to mature, to gain perspective I’d lacked before. But looking back at that version of myself, I could see how much time I’d wasted. All those hours spent obsessing over a girl I’d never even had the courage to approach properly, held back by crushing selfdeprecation and fear of rejection.</p>
 <p>I could have done so many other things. Could have tried to build real connections, develop actual skills, pursue interests beyond my narrow fixation. Instead, I’d let myself stagnate in that comfortable misery, too afraid to reach for anything better.</p>
 <p>"Be assertive, Ryan. Otherwise you’ll never enjoy your life enough. You’ll look back and realize you wasted it being too afraid to live."</p>
@@ -56,29 +56,29 @@ chapter = 206
 <p>Her gaze intensified. It was clear she wasn’t going to let this go without more information.</p>
 <p>"She was my classmate," I finally continued. "At my high school. We escaped together when everything started falling apart. That was... that was three months ago now."</p>
 <p>Maribel’s hands, which had been methodically repacking the firstaid kit, suddenly went still. Her head snapped up. Her mouth opened slightly, then closed, then opened again as if she struggled to process what I said.</p>
-<p>"Y... You’re a high schooler?" she stammered, disbelief coating every words. "You’re—you’re what, seventeen? Eighteen?"</p>
+<p>"Y... You’re a high schooler?" she stammered, disbelief coating every words. "You’re you’re what, seventeen? Eighteen?"</p>
 <p>"Seventeen..." I trailed off, letting the number hang in the air between us.</p>
-<p>That made it what—three times now someone had reacted like this? Molly, Carmen and Shannon... and now Maribel. Each one had looked at me like I’d just claimed to be an alien masquerading as a teenage boy.</p>
-<p>Did I really look that old? Like Twenty‑five, maybe? I mean, sure, I’d grown taller over the last few months—probably another side effect of the awakening—but there were plenty of guys my age just as tall.</p>
+<p>That made it what three times now someone had reacted like this? Molly, Carmen and Shannon... and now Maribel. Each one had looked at me like I’d just claimed to be an alien masquerading as a teenage boy.</p>
+<p>Did I really look that old? Like Twenty‑five, maybe? I mean, sure, I’d grown taller over the last few months probably another side effect of the awakening but there were plenty of guys my age just as tall.</p>
 <p>Maribel blinked at me, still trying to wrap her head around it. "You’re not lying, are you?"</p>
 <p>I frowned. "Why would I lie about that?"</p>
-<p>She crossed her arms, her tone shifting from disbelief to something sharper. "Fine then, tell me the truth—are you even human?"</p>
+<p>She crossed her arms, her tone shifting from disbelief to something sharper. "Fine then, tell me the truth are you even human?"</p>
 <p>I met her eyes. "I am human."</p>
 <p>"Then explain how you ran like that," she shot back without missing a beat. "And how you barely flinched after getting shot. You’re still walking around with a bullet in your arm like it’s nothing!"</p>
-<p>I sighed heavily, dragging a hand down my face. I’d been hoping to avoid this conversation altogether. The less anyone from the Boardwalk community knew, the safer they’d all be. As Margaret had said, people already had enough to deal with—constant hunger, raiders, sickness, Callighan’s group breathing down their necks. They didn’t need the added complication of knowing two alien factions were fighting a hidden war right in the middle of their broken world.</p>
+<p>I sighed heavily, dragging a hand down my face. I’d been hoping to avoid this conversation altogether. The less anyone from the Boardwalk community knew, the safer they’d all be. As Margaret had said, people already had enough to deal with constant hunger, raiders, sickness, Callighan’s group breathing down their necks. They didn’t need the added complication of knowing two alien factions were fighting a hidden war right in the middle of their broken world.</p>
 <p>"Do you really want to know about it?" I asked.</p>
 <p>Maribel’s eyes didn’t change. "I want to know."</p>
 <p>Her seriousness made me hesitate, but I shook my head. "It’s better if you don’t. It won’t change anything except fill your head with more questions and darker thoughts."</p>
 <p>"What darker thoughts than the ones I already have?" She asked. "People die every week, and there is Callighan. You really think there’s worse news than that?"</p>
 <p>"I think you already have enough to handle with Callighan breathing down your neck," I said. "Add this on top of it, and you’ll wish you hadn’t asked. Some things..." I looked away, my voice dropping, "...are better left secret."</p>
-<p>Maribel squared her shoulders stubbornly. "Then maybe bury them later. If it’s that dangerous, people deserve to know—"</p>
+<p>Maribel squared her shoulders stubbornly. "Then maybe bury them later. If it’s that dangerous, people deserve to know "</p>
 <p>"It’s not a threat to any of you," I cut in before she could build momentum. My tone softened, but the words came sharper than I intended. "Not exactly. Not right now. And believe me, the last thing you want is to get tangled up in that mess."</p>
-<p>Her brows drew together. "I don’t want to get involved," she said slowly. "But you expect me to just ignore what I saw? The speed—you, that girl, the way you both moved? You think I can pretend none of it happened?"</p>
+<p>Her brows drew together. "I don’t want to get involved," she said slowly. "But you expect me to just ignore what I saw? The speed you, that girl, the way you both moved? You think I can pretend none of it happened?"</p>
 <p>"Yeah," I said quietly. "That’s exactly what I expect."</p>
 <p>Her mouth opened to protest, but I raised a hand before she could speak again. "Knowledge is a curse sometimes. You think you want answers, but once you have them, you can’t go back. Sometimes ignorance really is mercy."</p>
 <p>For a long moment she said nothing. Her gaze dropped to the floor, her lips pressed thin. The silence stretched between us until she finally nodded.</p>
 <p>"Fine," she said, her voice quieter but still clipped. "You don’t have to tell me."</p>
-<p>The sudden acceptance threw me off. I’d expected another argument, maybe a full‑blown interrogation. But she just seemed... resigned. I could see it in her eyes, that small flicker of frustration mixed with reluctant understanding. Maybe she realized how serious I was—how much danger there was behind what I wasn’t saying.</p>
+<p>The sudden acceptance threw me off. I’d expected another argument, maybe a full‑blown interrogation. But she just seemed... resigned. I could see it in her eyes, that small flicker of frustration mixed with reluctant understanding. Maybe she realized how serious I was how much danger there was behind what I wasn’t saying.</p>
 <p>Still, the disappointment in her face made something twist uncomfortably inside me.</p>
 <p>"I am human," I said after a while, breaking the silence. Her head lifted again, curiosity reigniting behind her guarded expression. "I was born human. But after the virus spread, something in me changed. I became... like this."</p>
 <p>Her eyes narrowed slightly. "Something to do with the Virus?"</p>
@@ -86,7 +86,7 @@ chapter = 206
 <p>"Supernatural abilities?" She repeated softly.</p>
 <p>"Yeah," I said, allowing a faint, humorless smile. "You could call it that."</p>
 <p>She blinked a few times, still trying to process. "Like what, exactly?"</p>
-<p>I held her gaze for a moment, then shrugged. "I think I told you enough already," I said trying to end the discussion. "If it helps, you can stick to your first theory—think of me as a superhero."</p>
+<p>I held her gaze for a moment, then shrugged. "I think I told you enough already," I said trying to end the discussion. "If it helps, you can stick to your first theory think of me as a superhero."</p>
 <p>Her face flushed instantly, the pink blooming across her cheeks. The memory of her earlier comment must’ve hit her at the same moment as mine did.</p>
 <p>"You’re anything but a superhero," she muttered, recovering enough to shoot me a glare. "Dream on."</p>
 <p>The corner of my mouth twitched upward as I leaned back. "Sydney calls me that all the time."</p>
@@ -94,5 +94,5 @@ chapter = 206
 <p>"I did save Shannon, though," I added with mock defensiveness, mostly to see how she’d respond.</p>
 <p>I didn’t even like being called a superhero. But a part of me couldn’t resist answer to her, watching how she’d argue back.</p>
 <p>Maribel’s lips parted, searching for an argument and finding none. She sputtered for a second before blurting out, "That... that was something any decent person would’ve done!"</p>
-<p>"I don’t think most ordinary people could’ve heard her screams from three streets away," I countered, smirking faintly. "Or sprinted straight into a swarm of Infected to pull her out alive. But hey, if that’s how little Shannon’s life is worth to you—"</p>
+<p>"I don’t think most ordinary people could’ve heard her screams from three streets away," I countered, smirking faintly. "Or sprinted straight into a swarm of Infected to pull her out alive. But hey, if that’s how little Shannon’s life is worth to you "</p>
 <p>"Hey!" I flinched as she suddenly jabbed a finger into my freshly bandaged arm.</p>

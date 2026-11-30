@@ -79,7 +79,7 @@ chapter = 372
 <p>I heard my own words too late and felt heat crawl right up my neck.</p>
 <p>Great.</p>
 <p>Asking where a girl lived at breakfast really did sound bad when you stopped to think about it.</p>
-<p>"N...No, I mean—"</p>
+<p>"N...No, I mean "</p>
 <p>Carmen was already smiling.</p>
 <p>"Of course I can tell you," she said, clearly enjoying this far more than she should have. "Though I’m not sure Marlon would appreciate you scouting out his daughter’s house."</p>
 <p>"It’s not for that," I said quickly.</p>

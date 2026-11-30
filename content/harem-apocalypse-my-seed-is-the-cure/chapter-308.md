@@ -40,7 +40,7 @@ chapter = 308
 <p>I knew what he was asking. Mei was a reason, one of the reasons I wanted Callighan gone and the Hotel taken apart piece by piece. But she wasn’t the only one, and she wasn’t the whole shape of it.</p>
 <p>"Callighan needs to be removed from Atlantic City," I said. "Same as Gaspar. That hasn’t changed." I held his gaze. "I’m still in."</p>
 <p>Marlon smiled at that quite satisfied by my answer. "Good," he said.</p>
-<p>"Then I’ll go round up my people and—"</p>
+<p>"Then I’ll go round up my people and "</p>
 <p>"Hey."</p>
 <p>The word came from just outside our little circle, cutting cleanly across whatever I was about to say next.</p>
 <p>Summer. She’d come back, or maybe she’d never gone very far to begin with, standing a few feet off with her arms loose at her sides, looking at me specifically.</p>
@@ -81,7 +81,7 @@ chapter = 308
 <p>Remembering how she was yesterday I just...</p>
 <p>"This is on me," I said quietly.</p>
 <p>"It isn’t," Rachel said from behind me.</p>
-<p>"I should have been more careful with her." I shook my head, still looking at Penny’s face. "I should have anticipated it. I knew she was unstable, I knew she was close to the edge, I should have—"</p>
+<p>"I should have been more careful with her." I shook my head, still looking at Penny’s face. "I should have anticipated it. I knew she was unstable, I knew she was close to the edge, I should have "</p>
 <p>"Ryan." Rachel cut me off gently. "You couldn’t have known it would happen like this. It came out of nowhere. You can’t hold yourself responsible for every variable you had no control over."</p>
 <p>I didn’t answer that. The logic of it was sound. It didn’t do much.</p>
 <p>I stood up slowly, covered her face again, and let out a long breath through my nose.</p>

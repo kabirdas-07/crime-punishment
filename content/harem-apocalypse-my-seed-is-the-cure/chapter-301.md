@@ -36,7 +36,7 @@ chapter = 301
 <p>"I know," I said. "I’m sorry. I had the woman and I didn’t want to, I needed to make sure she was stable before I moved her anywhere near people."</p>
 <p>"Are you alright?" Daisy’s voice came from behind Cindy. She’d stood from the bench too, her cover still wrapped around her shoulders, her eyes moving over me also concerned.</p>
 <p>"I’m fine," I said. "Everyone’s fine. I caught her, she’s at our place now with the others keeping watch. It’s handled."</p>
-<p>"You went all the way there and came back without even sending word that you were alive," Cindy said. She hadn’t fully let go of me yet. "You couldn’t find thirty seconds to—"</p>
+<p>"You went all the way there and came back without even sending word that you were alive," Cindy said. She hadn’t fully let go of me yet. "You couldn’t find thirty seconds to "</p>
 <p>"I am sorry Cindy," I cut her off apologizing again.</p>
 <p>"Maribel went looking for you," Daisy saidthen.</p>
 <p>I blinked. "What?"</p>
@@ -86,11 +86,11 @@ chapter = 301
 <p>Maribel glanced back at me briefly. "You caught her and then brought her back to your place."</p>
 <p>"She was being controlled by Gaspar," I said. "Manipulated. He sent her after me, she wasn’t doing it of her own free will. She needed somewhere safe and monitored, not a ditch."</p>
 <p>"So now you have two of Callighan’s people as hostages," Maribel said, a bit impressed.. "Two." She was quiet for a step or two. "I suppose you weren’t exaggerating when you said you’d be useful against Callighan."</p>
-<p>"You saw me fight Rico," I said. "And before that you saw what I could do. You even called me a superhero—"</p>
+<p>"You saw me fight Rico," I said. "And before that you saw what I could do. You even called me a superhero "</p>
 <p>"S...Stop bringing that up anymore! I swear to God!"</p>
 <p>I pressed my mouth together and looked ahead with an expression of complete innocence.</p>
 <p>She made a short, indistinct sound and kept walking with an embarrassed face.</p>
-<p>I’d expected a hotel room, or at least something that resembled one — but where she brought me was different. A small shop, the kind that used to sell things people didn’t worry about anymore. The glass front door was still intact, which was something. She pushed it open and stepped aside so I could see inside.</p>
+<p>I’d expected a hotel room, or at least something that resembled one but where she brought me was different. A small shop, the kind that used to sell things people didn’t worry about anymore. The glass front door was still intact, which was something. She pushed it open and stepped aside so I could see inside.</p>
 <p>Someone had moved a bed in. The space around it had been cleared and cleaned, not immaculate, but tidy, better than I’d expected. It was small. It was private. It was, I noticed, separate from the main building where everyone else was sleeping.</p>
 <p>"It’s a bit isolated," I said.</p>
 <p>"Until people here get to know you a bit better, this seemed like the sensible option," she said, leaning against the doorframe with her arms still crossed. "Some of them know about the Symbiote. Some of them aren’t entirely sure what that means at two in the morning with you sleeping two doors down."</p>

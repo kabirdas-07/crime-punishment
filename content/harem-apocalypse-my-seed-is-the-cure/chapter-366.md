@@ -37,7 +37,7 @@ chapter = 366
 <p>"Valuable prisoner?" he said. "Funny. Weren’t you the one fucking her before I came in?"</p>
 <p>Mei shot him a look full of disgust and moved behind Tommy, trying to get around both of them and make it to the door.</p>
 <p>Williams’s mouth twisted.</p>
-<p>"We don’t—"</p>
+<p>"We don’t "</p>
 <p>Tommy didn’t even finish.</p>
 <p>Williams’s fist came from the side like a hammer.</p>
 <p>It struck Tommy across the face so hard his whole body snapped with it. He went down instantly, crashing onto the floor as blood sprayed from his mouth.</p>
@@ -45,7 +45,7 @@ chapter = 366
 <p>Tommy groaned and tried to push himself up, dazed, blood running from his mouth and across his chin. He managed to lift his arm, trying to bring the weapon up toward Williams.</p>
 <p>Williams saw it and brought his boot down hard on Tommy’s arm.</p>
 <p>A groan tore out of Tommy.</p>
-<p>"C—Callighan will—"</p>
+<p>"C Callighan will "</p>
 <p>Williams didn’t even let him finish.</p>
 <p>His foot swung again, this time into Tommy’s head ruthlessly.</p>
 <p>The blow shut him down completely. Tommy’s eyes rolled back and he collapsed flat, unmoving.</p>
@@ -62,10 +62,10 @@ chapter = 366
 <p>He yanked her toward him and threw her down.</p>
 <p>Mei hit the ground hard with a grunt, pain shooting through her side. Her heart was beating so fast it felt violent. She scrambled backward on her hands and knees, trying to get distance, trying to get anything between them.</p>
 <p>Williams came after her.</p>
-<p>He bent toward her, reaching—</p>
+<p>He bent toward her, reaching</p>
 <p>And Mei’s hand found the empty bottle lying beside her.</p>
 <p>Without thinking, she grabbed it and smashed it straight against the side of his head.</p>
-<p>"Ugh—!"</p>
+<p>"Ugh !"</p>
 <p>Williams recoiled with a grunt, stunned more than seriously hurt, but it was enough.</p>
 <p>Mei shoved away from him and scrambled free, then forced herself up and ran.</p>
 <p>She burst out of the house, desperate now, not even thinking straight anymore beyond one thing: get away, find someone, anyone, before he got hold of her again.</p>
@@ -82,7 +82,7 @@ chapter = 366
 <p>"Don’t worry," he said, grinning in that revolting way of his. "You’ll change your mind soon enough."</p>
 <p>Then he reached for his belt.</p>
 <p>"Once I fucked your brains out."</p>
-<p>"N—No!!" Mei screamed, her voice cracking hard enough to hurt her throat.</p>
+<p>"N No!!" Mei screamed, her voice cracking hard enough to hurt her throat.</p>
 <p>She kicked and twisted under him, trying to throw him off with whatever strength she had left, but Williams had her pinned too solidly for it to matter. His weight crushed down on her hips and stomach, one forearm driving her into the floor while his body blocked out half the light above her. He felt heavy, all brute force and filthy breath and heat, and every time she tried to wrench free he only settled harder, like he enjoyed feeling her struggle weaken underneath him.</p>
 <p>Williams looked down at her with that ugly little smirk still on his face. Blood from the earlier fight had gotten into his hair, turning a few of the loose strands dark and sticky where they had fallen across his forehead. He licked his lips once, slow and disgusting, staring at her like he had all the time in the world.</p>
 <p>Mei’s chest heaved. Her hands pushed at him, scraped at him, struck wherever they could reach, but none of it did anything except make her own panic worse. Her wrists felt weak. Her legs kept jerking uselessly under him. She could hear herself breathing too fast, hear the fear in it, hear the way it had stopped sounding like anger and started sounding close to breaking.</p>
@@ -90,10 +90,10 @@ chapter = 366
 <p>The fabric tore apart with a sharp rip.</p>
 <p>Mei’s eyes went wide.</p>
 <p>Cold air hit her skin immediately. Her blouse hung open, ruined, and the white bra underneath was suddenly exposed in a way that made her whole body lock up for half a second. Horror flashed across her face so nakedly she couldn’t hide it even if she wanted to. She tried again to shove him away, harder this time, desperate enough to ignore the way her muscles had already started to burn, but he barely moved. One of his hands caught her arm and slammed it back down before she could get any leverage.</p>
-<p>"No! get off—!"</p>
+<p>"No! get off !"</p>
 <p>She squeezed her eyes shut when she felt him moving lower, and tears gathered before she could stop them. Her face tightened. Her whole body had gone rigid with dread.</p>
 <p>Then something cracked against the back of Williams’ head.</p>
-<p>"Nguuh—"</p>
+<p>"Nguuh "</p>
 <p>His weight shifted violently off balance.</p>
 <p>Mei’s eyes snapped open through tears and blur, and for a second the room swam before it steadied enough for her to make him out. Keith stood behind Williams with a chair in both hands, chest heaving, his face twisted furiously.</p>
 <p>"You piece of shit!!"</p>
@@ -112,12 +112,12 @@ chapter = 366
 <p>His whole body jerked. The impact dropped him instantly, like somebody had cut his legs out from under him. He crumpled to the floor hard, glass exploding around him in bright, sharp pieces that skittered across the ground.</p>
 <p>"Keith!"</p>
 <p>Mei dropped beside him at once, knees slamming into the floor. Her face went pale when she saw the blood already running down from the back of his head, darker by the second, threading through his hair and slipping onto the side of his neck. Her hand hovered over him for a moment, trembling too badly to know where to touch first. He looked dazed, barely able to push himself up, one arm shaking under him.</p>
-<p>"Keith!! Get up, please—"</p>
+<p>"Keith!! Get up, please "</p>
 <p>She barely got the words out before she heard footsteps behind her.</p>
 <p>She turned and saw Williams coming at them.</p>
 <p>His face had changed. Whatever joy had been there before was gone, beaten out of him by the chair. Now he just looked enraged.</p>
 <p>He was going to do worse to Keith.</p>
-<p>"L—Leave him!" Mei cried, scrambling halfway in front of Keith on instinct alone.</p>
+<p>"L Leave him!" Mei cried, scrambling halfway in front of Keith on instinct alone.</p>
 <p>Williams shoved her so hard she went skidding sideways across the floor.</p>
 <p>Pain shot through her shoulder when she hit, but she forced herself back up on one elbow just in time to see him grab a fistful of Keith’s shirt. The fabric twisted tight in his hand. Keith barely had a chance to lift his head before Williams drove his fist into his face.</p>
 <p>"Ughh!"</p>
@@ -128,7 +128,7 @@ chapter = 366
 <p>Mei snapped her head toward it and saw Callighan standing there.</p>
 <p>He had appeared almost quietly compared to the chaos around him, but the stillness in him made the whole room shift at once. Williams stopped with his fist halfway drawn back for another hit. Keith lay bloodied under him, barely moving, while Williams turned his head toward Callighan with a look caught between annoyance and caution.</p>
 <p>Then he straightened slowly and let his arm lower.</p>
-<p>"Callighan, came to see me beating the shit out of him—"</p>
+<p>"Callighan, came to see me beating the shit out of him "</p>
 <p>Bang!</p>
 <p>The gunshot rang out so hard it made Mei flinch.</p>
 <p>Williams let out a harsh groan as blood burst from his arm. The force of the shot spun him off balance and tore the rest of his words apart before they could leave his mouth. For a second he just stood there, stunned, staring at the wound like his body hadn’t caught up yet.</p>

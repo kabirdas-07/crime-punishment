@@ -6,9 +6,9 @@ chapter = 115
 +++
 
 <p>After leaving Sydney and the office room in urgency to calm down my raging emotions, I joined Rebecca outside in the corridor and followed her down the long, sterile hallway.</p>
-<p>I tried to recover as much as I could—steadying my ragged breathing and willing away the arousal that was still making my pants uncomfortably tight.</p>
+<p>I tried to recover as much as I could steadying my ragged breathing and willing away the arousal that was still making my pants uncomfortably tight.</p>
 <p>Thankfully, Rebecca seemed completely oblivious to what Sydney and I had been about to do. Then again, she clearly wouldn’t expect that I would dare to have sex with someone in one of the office rooms of the Municipal Office. Hell, I could barely believe I’d been ready to do it myself.</p>
-<p>"I already asked Clara—she said Rachel left the main office but didn’t come back," Rebecca said, her voice tight with worry as we walked past different rooms.</p>
+<p>"I already asked Clara she said Rachel left the main office but didn’t come back," Rebecca said, her voice tight with worry as we walked past different rooms.</p>
 <p>"She must be somewhere else around the building," I said. "You don’t have to watch out for Rachel every second of every day, you know."</p>
 <p>"You don’t know anything about my sister," Rebecca snapped, her pace quickening as we turned another corner. "She’s too careless and always acts submissive toward others, even when it’s clearly the other person’s fault. People are constantly taking advantage of her kindness."</p>
 <p>"Aren’t you doing the same thing with your sister?" I asked, glancing at her profile.</p>
@@ -44,7 +44,7 @@ chapter = 115
 <p>"R... Ryan..." Rachel breathed, clearly surprised by the steel in my tone.</p>
 <p>I was trying to refrain from acting like I was actually her boyfriend, but even I had limits. And watching this asshole harass and intimidate both sisters had definitely pushed me past mine.</p>
 <p>"What did you say, you punk?" Brad turned his glare toward me, his face darkening with anger.</p>
-<p>I was about to respond—probably with something that would have escalated the situation considerably—when another voice cut through the tension.</p>
+<p>I was about to respond probably with something that would have escalated the situation considerably when another voice cut through the tension.</p>
 <p>"Enough, Brad."</p>
 <p>The footsteps that followed were measured and confident, and when I turned to see who was speaking, my eyes widened.</p>
 <p>It was Christopher.</p>
@@ -67,7 +67,7 @@ chapter = 115
 <p>Usually I would just leave without saying anything but...</p>
 <p>Rachel, perceptive as always, seemed to sense what needed to be done. She glanced between Christopher and me, then gently grasped Rebecca’s arm.</p>
 <p>"Come on, Rebecca," she said quietly.</p>
-<p>"But I want to—" Rebecca started to protest.</p>
+<p>"But I want to " Rebecca started to protest.</p>
 <p>"Rebecca," Rachel said more firmly, giving her sister a meaningful look that clearly communicated they needed to give us privacy.</p>
 <p>Rebecca looked like she wanted to argue, but something in Rachel’s expression must have convinced her. She allowed herself to be led away, though she kept glancing back at us with obvious curiosity.</p>
 <p>"Take care of yourselves," Rachel called over her shoulder as they disappeared down the corridor, leaving Christopher and me alone in the hallway.</p>
@@ -79,7 +79,7 @@ chapter = 115
 <p>Finally, Christopher spoke up again.</p>
 <p>"Want to talk?" He asked.</p>
 <p>"Yeah..." I nodded, relief flooding through me. "I think we need to."</p>
-<p>With that decision made, we both headed for the exit. The walk through the municipal building felt calm—our footsteps echoing in the empty corridors.</p>
+<p>With that decision made, we both headed for the exit. The walk through the municipal building felt calm our footsteps echoing in the empty corridors.</p>
 <p>The main doors opened with a soft hiss, and we stepped out into the courtyard. The fresh air was a welcome relief after the stale, recycled atmosphere of the building. The courtyard wasn’t large, but it was wellmaintained, with several wooden benches arranged around for everyone to seat.</p>
 <p>Christopher stopped near a bench and turned to face me, taking a seat.</p>
 <p>"How is everyone doing?" He asked, trying for a casual tone. "I hope my absence didn’t completely shatter the balance of the house."</p>
@@ -93,7 +93,7 @@ chapter = 115
 <p>The question I’d been dreading, the one I knew was coming but still wasn’t prepared for.</p>
 <p>"Fine," I said, trying to keep my voice level. "She’s doing fine."</p>
 <p>"Knowing you, you’re taking good care of her, aren’t you?" Christopher said, then.</p>
-<p>"Christopher—"</p>
+<p>"Christopher "</p>
 <p>"I don’t mind it anymore, man," he cut me off. "Don’t worry about it."</p>
 <p>I lowered my gaze, guilt washing over me in waves. Even though he was saying he was okay with it, I didn’t feel the same.</p>
 <p>"You saved her life," he continued. "That’s all that counts. A month has passed, and I’ve turned the page already. Knowing Cindy, she has too, hasn’t she?"</p>
@@ -104,7 +104,7 @@ chapter = 115
 <p>I averted my gaze, feeling heat creep up my neck.</p>
 <p>"Stop feeling guilty already!" Christopher said suddenly, reaching out to slap my back hard enough to make me stumble forward.</p>
 <p>"Ugh!" I groaned, glaring at him. "What the hell was that for?"</p>
-<p>Christopher laughed—a real laugh this time, not the careful, measured sound he’d been making before.</p>
+<p>Christopher laughed a real laugh this time, not the careful, measured sound he’d been making before.</p>
 <p>"Look, it’s not like Cindy was my wife or girlfriend!" He said, his voice light. "We didn’t even kiss properly! If she had been my wife, I might have beaten your ass before and after, but that’s not the case. So chill out. You can feel guilty for like a week if you need to, but then turn the page, man."</p>
 <p>"Yeah... but you left because of that," I replied quietly.</p>
 <p>Christopher looked at me and sighed, running a hand through his hair.</p>
@@ -117,13 +117,13 @@ chapter = 115
 <p>"I’m working on it," I said.</p>
 <p>"Then if you need help, you know where I am, right?" Christopher said with a grin. "Don’t hesitate to call me. We’re still a team, even if I’m not living under the same roof anymore."</p>
 <p>"Yeah..." I replied with a smile.</p>
-<p>I was really damn lucky to have a guy like this as my friend. Even after everything that had happened—the awkwardness with Cindy, the complications with the other girls, the way I’d been keeping secrets about my abilities—he was still willing to have my back when things got serious.</p>
+<p>I was really damn lucky to have a guy like this as my friend. Even after everything that had happened the awkwardness with Cindy, the complications with the other girls, the way I’d been keeping secrets about my abilities he was still willing to have my back when things got serious.</p>
 <p>After that initial exchange about the Screamer, we ended up falling into a more natural conversation about what we’d both been up to over the past month. It felt good, talking to him like this again. Like sliding back into a comfortable old habit that I hadn’t realized how much I’d missed.</p>
 <p>"So, what have you been doing with yourself?" I asked, genuinely curious.</p>
-<p>Christopher laughed, running a hand through his hair. "I’ve been hanging around with Martin mostly, helping him coordinate the scavenging operations in the northern districts. You know how he is—brilliant tactician, but terrible at the actual interpersonal stuff. Someone needs to make sure his scavenging teams don’t kill each other before they can bring back supplies."</p>
+<p>Christopher laughed, running a hand through his hair. "I’ve been hanging around with Martin mostly, helping him coordinate the scavenging operations in the northern districts. You know how he is brilliant tactician, but terrible at the actual interpersonal stuff. Someone needs to make sure his scavenging teams don’t kill each other before they can bring back supplies."</p>
 <p>I nodded, knowing already how Martin was. He was sometimes overdoing it even.</p>
 <p>"What’s the situation like up north?" I asked. "Are you finding decent supplies, or has everything been picked clean by now?"</p>
-<p>"It’s mixed," Christopher said, leaning back against the bench. "The residential areas are mostly tapped out—anything useful was grabbed in the first few weeks after the outbreak. But we’ve been hitting some of the industrial areas, places that most people wouldn’t think to check. Found a whole warehouse full of medical supplies last week that had somehow been completely overlooked."</p>
+<p>"It’s mixed," Christopher said, leaning back against the bench. "The residential areas are mostly tapped out anything useful was grabbed in the first few weeks after the outbreak. But we’ve been hitting some of the industrial areas, places that most people wouldn’t think to check. Found a whole warehouse full of medical supplies last week that had somehow been completely overlooked."</p>
 <p>"That’s good," I said, genuinely impressed.</p>
 <p>"What about you?" Christopher asked. "I heard through the grapevine that you’ve been working the outskirts, trying to keep the Infected from getting too close to Jackson Township."</p>
 <p>Rachel must have told him.</p>

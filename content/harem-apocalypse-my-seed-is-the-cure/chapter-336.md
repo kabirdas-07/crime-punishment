@@ -19,7 +19,7 @@ chapter = 336
 <p>"I told them about you," I said evenly, already moving toward the stairs. "They needed to know to keep their distance if they wanted the visit to stay peaceful."</p>
 <p>"Hey, where do you think you’re going?!" Brad’s voice climbed. "What are you planning?!"</p>
 <p>I turned and looked at him. Just looked. "I’m not planning anything."</p>
-<p>"Stop playing dumb!" Billy stepped forward, voice rising. "We know you’re setting something up with Callighan! Some kind of move—"</p>
+<p>"Stop playing dumb!" Billy stepped forward, voice rising. "We know you’re setting something up with Callighan! Some kind of move "</p>
 <p>"Whatever I’m planning involves my group," I said. "You’re not part of it. You don’t need to be part of it. Same as always, you can stay back here, safe, behind the elderly and the children. That’s been working fine for you, hasn’t it?"</p>
 <p>Billy glared and clenched his fists taking a step forward. "You want to go, bastard?"</p>
 <p>I turned my gaze toward him, my gray eyes turning colder.</p>

@@ -49,7 +49,7 @@ chapter = 373
 <p>No answer.</p>
 <p>So I stepped inside.</p>
 <p>I shut the door behind me on instinct, already about to call for Summer again when I heard footsteps behind me and went still.</p>
-<p>"Summer—"</p>
+<p>"Summer "</p>
 <p>I turned.</p>
 <p>And froze.</p>
 <p>Marlon stood there staring at me with a face carved out of pure sternness.</p>
@@ -61,7 +61,7 @@ chapter = 373
 <p>"So," he said slowly, "you slipped into my house from the back, through my garden, quiet as a thief, to ’pick up’ my daughter."</p>
 <p>The way he said daughter made the whole thing sound ten times worse.</p>
 <p>And, to be fair, from where he was standing, it probably looked terrible.</p>
-<p>"No, I mean— I knocked first," I said quickly. "No one answered."</p>
+<p>"No, I mean I knocked first," I said quickly. "No one answered."</p>
 <p>He looked at me like that explained absolutely nothing.</p>
 <p>"So you came in from behind instead?" he asked. "The world may have gone to shit, but that doesn’t mean privacy stopped existing."</p>
 <p>Yeah.</p>
@@ -86,13 +86,13 @@ chapter = 373
 <p>For a second, even I felt the pause.</p>
 <p>Then she recovered fast. "I brought some books. In case he gets busy and I have to wait around."</p>
 <p>Marlon kept staring at her, clearly not convinced.</p>
-<p>"I still don’t like you and this brat running around together—"</p>
+<p>"I still don’t like you and this brat running around together "</p>
 <p>"Yes, yes," Summer said, rolling her eyes again before he could really get going. Then she looked at me. "Come on, Ryan."</p>
 <p>I was about to move after her when Marlon called out.</p>
 <p>"Ryan."</p>
 <p>I stopped and turned back.</p>
 <p>He was still watching me with that same heavy expression, and for half a second I thought he was going to come back to the whole daughter thing.</p>
-<p>"I’m not trying anything with your daughter—" I started.</p>
+<p>"I’m not trying anything with your daughter " I started.</p>
 <p>"Not that," he cut in. "The hotel."</p>
 <p>That got my full attention.</p>
 <p>I widened my eyes a little. So the wait was over.</p>

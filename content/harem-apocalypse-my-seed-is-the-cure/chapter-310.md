@@ -11,7 +11,7 @@ chapter = 310
 <p>The speed of it was almost impressive. I kept my expression neutral, but it took some effort.</p>
 <p>"You have got to be kidding me..." He groaned.</p>
 <p>"I’m not asking you to do the impossible," I said reasonably. "Come on."</p>
-<p>"That woman is cursed!" He shot back, and there was a conviction in it that went beyond simple annoyance. "I nearly died because of her. I literally took a hit from a Symbiotic trying to keep her in one piece—"</p>
+<p>"That woman is cursed!" He shot back, and there was a conviction in it that went beyond simple annoyance. "I nearly died because of her. I literally took a hit from a Symbiotic trying to keep her in one piece "</p>
 <p>"You were pretty quick to jump in and save her, though."</p>
 <p>The voice came from the doorway. We both looked over.</p>
 <p>Cindy was leaning against the frame, arms loosely crossed, watching us. She had a small smile on her face that suggested she’d been standing there long enough to follow the thread.</p>
@@ -36,11 +36,11 @@ chapter = 310
 <p>Cindy and I said it at the same time, both of us turning to look at him with a shared flatness that apparently communicated itself clearly, because he held our gaze for exactly two seconds, then lowered himself back against the headboard with a sigh that came from somewhere defeated.</p>
 <p>"So it’s you, me, Sydney, and Rachel?" Cindy asked, turning back to me.</p>
 <p>"That’s the four of us, yeah. And I spoke to Marlon this morning, he’s going to send some of his people along to back us up. We’ll have more than just ourselves watching the perimeter."</p>
-<p>Cindy nodded, but her expression shifted slightly concerned. "Going in emptyhanded though, not bringing Lucy, not doing the exchange — won’t that put Mei at risk? If Callighan realizes we never intended to follow through—"</p>
+<p>Cindy nodded, but her expression shifted slightly concerned. "Going in emptyhanded though, not bringing Lucy, not doing the exchange won’t that put Mei at risk? If Callighan realizes we never intended to follow through "</p>
 <p>"As long as he believes I still have Lucy, he has every reason to keep Mei safe," I said. "She’s his insurance. The moment he hurts her, he loses his leverage entirely and he knows it. I just need him to stay patient long enough."</p>
-<p>"But he’s going to ask why we haven’t brought her," Cindy pressed, working through it carefully. "We can’t just show up with nothing and no explanation. And we can’t tell him about the threat Gaspar made against her brother, Ryan, if that comes out—"</p>
+<p>"But he’s going to ask why we haven’t brought her," Cindy pressed, working through it carefully. "We can’t just show up with nothing and no explanation. And we can’t tell him about the threat Gaspar made against her brother, Ryan, if that comes out "</p>
 <p>"I know," I said. "We don’t touch that. Under any circumstances."</p>
-<p>"But why—"</p>
+<p>"But why "</p>
 <p>"Because if Callighan finds out that Gaspar is making that kind of move behind his back, it could rupture whatever control structure they have between them. And right now Mei is in that building under Gaspar’s reach." I kept my voice low and calm, but I felt the edge underneath it. "If Gaspar realizes Callighan knows, if he thinks his position is threatened, if it pushes him into a corner, I don’t know what he does. I don’t want to find out while Mei is still in there."</p>
 <p>The room was quiet for a moment.</p>
 <p>"Right," Cindy said softly. She nodded once, slowly, the concern still there but settled now into something more resolved. "Right, okay."</p>
@@ -61,7 +61,7 @@ chapter = 310
 <p>"I can hear you, idiot."</p>
 <p>"What are you all doing in here?"</p>
 <p>The voice came from directly behind us and both Cindy and I turned at the same time.</p>
-<p>"Hyaa—!" Cindy grabbed a fistful of my shirt with both hands, the sound coming out of her small and involuntary and genuinely startled before she could stop it.</p>
+<p>"Hyaa !" Cindy grabbed a fistful of my shirt with both hands, the sound coming out of her small and involuntary and genuinely startled before she could stop it.</p>
 <p>I wasn’t much better, if I was being honest. My heart had jumped clean into my throat for a full second before my brain caught up and identified the source.</p>
 <p>Ivy. Standing in the doorway as calm as always gave us her trademark impassive stare.</p>
 <p>"Miss Ivy!" Cindy pressed a hand to her chest, composing herself with some effort and shifting back into indignation. "You nearly gave me a heart attack."</p>

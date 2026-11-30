@@ -42,14 +42,14 @@ chapter = 355
 <p>For a half second nothing happened, just the Hybrid still moving forward on momentum it no longer had a head to direct.</p>
 <p>Then the head dropped. Hit the floor with a wet thud that echoed off every hard surface in the lobby. The body followed a breath later, crashing down, the impact reverberating through the soles of our feet.</p>
 <p>Silence settled over the ground floor.</p>
-<p>"What just—" Maribel started beside me.</p>
+<p>"What just " Maribel started beside me.</p>
 <p>"The Hybrid’s dead. Let’s move back up," I said, already turning toward the stairs.</p>
 <p>"W...Wait, what?" She followed and then stopped.</p>
 <p>I glanced back. She was standing at the edge of the alcove staring at the headless mass on the ground with her eyes wide and her mouth slightly open.</p>
-<p>"H...How—" She didn’t finish the sentence.</p>
+<p>"H...How " She didn’t finish the sentence.</p>
 <p>"Come on," I said.</p>
 <p>She pulled her gaze away and followed, though I noticed she gave the body a wide berth as she passed it.</p>
-<p>"I didn’t even see you kill it," Maribel said, still looking back over her shoulder as we moved away. "One second it was there and then—" She gestured vaguely at the space where the body had dropped.</p>
+<p>"I didn’t even see you kill it," Maribel said, still looking back over her shoulder as we moved away. "One second it was there and then " She gestured vaguely at the space where the body had dropped.</p>
 <p>Because time had stopped existing for a few seconds, but that wasn’t a conversation I needed to have right now.</p>
 <p>"Stay focused," I said. "We’re moving."</p>
 <p>She turned back around and fell into step beside me as we hit the stairs. "Straight to Hall Seven, right? That’s the plan?"</p>
@@ -58,12 +58,12 @@ chapter = 355
 <p>"I don’t know yet," I said.</p>
 <p>She stopped on the step and looked at me like I’d said something in a different language. "What do you mean you don’t know? Those men could already be pulling that battery out of the wall right now while we’re standing here!"</p>
 <p>"I know that."</p>
-<p>"Then what are we waiting for—"</p>
+<p>"Then what are we waiting for "</p>
 <p>"I need a few minutes before I go back in heavy," I cut her off. "After what I just used downstairs, I need the window to close before I push into whatever’s waiting up there. If we walk straight into Romero’s group right now I don’t have what I need to handle it properly."</p>
 <p>She opened her mouth and closed it. I could see her working through it, the urgency pulling against the logic.</p>
 <p>She didn’t finish the argument.</p>
 <p>She just turned and walked ahead up the stairs.</p>
-<p>"Maribel—"</p>
+<p>"Maribel "</p>
 <p>She was already gone.</p>
 <p>Moving at pace, rod in hand and rifle in the other, not looking back.</p>
 <p>"Damn it." I followed immediately, pushing my right arm to readiness out of reflex, letting whatever I had left coil and sit ready even if it wasn’t at full capacity. It would have to be enough.</p>

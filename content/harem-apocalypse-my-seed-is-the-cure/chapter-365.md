@@ -5,7 +5,7 @@ weight = 365
 chapter = 365
 +++
 
-<p>"Mei, I’m sorry—"</p>
+<p>"Mei, I’m sorry "</p>
 <p>She picked up her bowl and emptied what was left of it into his face.</p>
 <p>Keith sat there dripping, blinking slowly.</p>
 <p>He very clearly hadn’t expected that. Still, maybe he had it coming. He’d let his satisfaction show a little too much, and Mei wasn’t going to let that slide.</p>

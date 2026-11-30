@@ -46,7 +46,7 @@ chapter = 328
 <p>And on top of everything else, the enemy wasn’t some desperate survivor swinging a bat. Gaspar was an experienced Symbiote Host. Whatever I thought I was capable of, I had to factor that in every single time.</p>
 <p>"You’re worrying," Marlon said beside me, not looking over.</p>
 <p>"Yeah," I said. I didn’t bother denying it.</p>
-<p>He was quiet for a moment. Then, in that gruff, matteroffact way of his — "I don’t think Callighan is scum enough to let a girl her age die. So don’t lose sleep over that part."</p>
+<p>He was quiet for a moment. Then, in that gruff, matteroffact way of his "I don’t think Callighan is scum enough to let a girl her age die. So don’t lose sleep over that part."</p>
 <p>"It’s not just Mei," I said, and my expression shifted into something I couldn’t quite keep clean. "It’s getting Mei back. Getting Emily back. Making sure nobody else dies in the process. Making sure the peace we were barely starting to rebuild doesn’t get torn apart again before it even has a chance to hold."</p>
 <p>The thought of Jackson Township moved through me before I could stop it.</p>
 <p>I pressed my lips together.</p>
@@ -84,7 +84,7 @@ chapter = 328
 <p>He just chuckled looking at my perplexed expression. Like he’d expected exactly this reaction and found it mildly entertaining.</p>
 <p>"I’ve decided to train you, boy," he said.</p>
 <p>I repeated the words back carefully. "Train me."</p>
-<p>"You’re strong, I’ll give you that. But I watched your fight against Rico." His tone leveled out, stripped of any softness. "You’re inexperienced. You fight on instinct and muscle, no technique underneath it. Against ordinary people, maybe that’s enough. But against someone who isn’t ordinary—" He let the sentence hang there.</p>
+<p>"You’re strong, I’ll give you that. But I watched your fight against Rico." His tone leveled out, stripped of any softness. "You’re inexperienced. You fight on instinct and muscle, no technique underneath it. Against ordinary people, maybe that’s enough. But against someone who isn’t ordinary " He let the sentence hang there.</p>
 <p>"Gaspar," I said quietly.</p>
 <p>"You said yourself he’s stronger than you. And you’re going to face him, we both know that’s where this is heading." He looked at me steadily. "So shouldn’t you put every possible advantage on your side?"</p>
 <p>I didn’t answer right away.</p>

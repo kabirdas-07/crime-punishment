@@ -19,7 +19,7 @@ chapter = 292
 <p>"I’ve told you what I know," she said. "There’s nothing you’re getting out of keeping me like this. Cut the ropes and let me go."</p>
 <p>Christopher turned a page.</p>
 <p>"Whether you’re useful or not isn’t your call to make," he said, eyes still on the book.</p>
-<p>Lucy’s jaw tightened. "I won’t say a single thing that risks my brother. Not one word. So whatever you think you’re getting out of me—"</p>
+<p>Lucy’s jaw tightened. "I won’t say a single thing that risks my brother. Not one word. So whatever you think you’re getting out of me "</p>
 <p>"You’re a decent older sister," Christopher said, the same light tone, though he finally lowered the book slightly. "I’ll give you that. Reminds me of someone I know, actually." He looked at her now, the pleasantness still present but with something sharper running under it. "The difference being that Rachel doesn’t order civilians killed. And she doesn’t work for someone who massacres communities for territory."</p>
 <p>The comparison landed somewhere it wasn’t supposed to, which she didn’t intend to show him. "You want to talk about who’s working with what? That man with the gray eyes." She held his gaze, wanting him to hear this clearly. "He’s like Gaspar. I felt it. When he looked at me, something in that building shook, not from any weapon, not from anything human. I know what Gaspar feels like from fifteen feet away, and that man produced the same thing." She let the words sit for a second. "So don’t lecture me about Callighan when you’re running alongside someone carrying the same thing that monster carries."</p>
 <p>Christopher looked at her for a moment.</p>
@@ -38,7 +38,7 @@ chapter = 292
 <p>"How long are you planning on staying in here?"</p>
 <p>Christopher turned his head and saw Rebecca.</p>
 <p>"As long as it takes," Christopher said. "Someone needs to be here who can actually handle it if she tries something."</p>
-<p>"You could rotate with someone else." Rebecca stepped further into the room. "You don’t have to personally sit here for—"</p>
+<p>"You could rotate with someone else." Rebecca stepped further into the room. "You don’t have to personally sit here for "</p>
 <p>"I’d rather it be me," Christopher said, giving Lucy a cold gaze. "She’s smart and she’s trained. If we underestimate her and she slips out, we lose our only real angle for getting Mei back." He paused. "So I’d rather it be me."</p>
 <p>Mei.</p>
 <p>Hearing her name, Rebecca’s expression clouded a bit.</p>

@@ -18,10 +18,10 @@ chapter = 333
 <p>"And Tommy walks you."</p>
 <p>The stare turned flat. Cold, even.</p>
 <p>"No," she said.</p>
-<p>"Mei—"</p>
+<p>"Mei "</p>
 <p>"Absolutely not."</p>
-<p>"It makes sense, think about it—"</p>
-<p>"I said no, Keith, that’s your brilliant plan? You want me to ask a man I barely know to escort me while I— " She stopped herself, jaw tight. "No."</p>
+<p>"It makes sense, think about it "</p>
+<p>"I said no, Keith, that’s your brilliant plan? You want me to ask a man I barely know to escort me while I " She stopped herself, jaw tight. "No."</p>
 <p>Keith held up a hand like he was trying to calm something down. "Listen. Nobody’s going to question it. It’s normal, it’s simple, and it doesn’t look like anything because it isn’t anything weird. It’s just Tommy walking you a little bit away from everyone else so you can talk without half the yard hearing you."</p>
 <p>Mei said nothing. She looked away from him and stabbed at what was left in her plate.</p>
 <p>"It’s the cleanest way in," Keith pressed. "No madeup stories, no suspicious timing. You need a moment away from the group, Tommy goes with you, you get your conversation. That’s it."</p>
@@ -41,7 +41,7 @@ chapter = 333
 <p>Mei stood and brushed off her hands.</p>
 <p>"Thanks," she said quietly.</p>
 <p>"Don’t worry about it," he replied, gesturing for her to go ahead, falling into step just behind her.</p>
-<p>A couple of Callighan’s men glanced over as they moved away from the group. Tommy caught their eyes and gave a simple nod — I’ve got it — and that was enough. They didn’t push it. Tommy wasn’t the type anyone worried about, and the logic of the situation was plain enough on the surface. A woman needed a moment away from the group, couldn’t go alone, and had picked the most dependable face around. Simple. Nothing worth raising an eyebrow at.</p>
+<p>A couple of Callighan’s men glanced over as they moved away from the group. Tommy caught their eyes and gave a simple nod I’ve got it and that was enough. They didn’t push it. Tommy wasn’t the type anyone worried about, and the logic of the situation was plain enough on the surface. A woman needed a moment away from the group, couldn’t go alone, and had picked the most dependable face around. Simple. Nothing worth raising an eyebrow at.</p>
 <p>They let them go.</p>
 <p>"Sorry to bother you with this," Mei started carefully as they walked, keeping her voice easy, unhurried.</p>
 <p>"Don’t be." Tommy’s expression shifted slightly, something uncomfortable passing through it. "I mean... there are some real criminals around here. And worse. So." He didn’t finish the sentence but he didn’t need to. The complicated look on his face said the rest of it.</p>
@@ -66,7 +66,7 @@ chapter = 333
 <p>Tommy looked at her widened his eyes.</p>
 <p>"You know about that too? Gaspar showed you?" He asked carefully.</p>
 <p>"Ryan showed me," she said, crossing her arms.</p>
-<p>"Ryan?" He blinked. "What.... how would Ryan—"</p>
+<p>"Ryan?" He blinked. "What.... how would Ryan "</p>
 <p>"Ryan is a Symbiote host as well," she said simply. "How do you think Emily got hers?"</p>
 <p>It took a second to land. Then it landed.</p>
 <p>"Ryan did that?!" A flash of anger quickly appeared on his face.</p>
@@ -91,7 +91,7 @@ chapter = 333
 <p>Mei saw it reach him.</p>
 <p>And that was exactly why she stopped talking.</p>
 <p>"I’ll let you think about it," she said, already turning and starting back.</p>
-<p>"What?" Tommy turned after her, thrown off. "Wait—"</p>
+<p>"What?" Tommy turned after her, thrown off. "Wait "</p>
 <p>He wanted more. She could tell. He wanted the full picture, every detail, something solid to hold onto right now while the ground was still shifting under him.</p>
 <p>But that wasn’t how this worked.</p>
 <p>"We’re going to be late and it’ll look suspicious," she said without breaking stride. "Just think carefully about what I said. When you’ve made up your mind, when you’re actually ready to do what needs to be done and you’re willing to cooperate, let’s talk again."</p>

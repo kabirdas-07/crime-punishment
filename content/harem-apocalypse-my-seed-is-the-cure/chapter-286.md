@@ -27,19 +27,19 @@ chapter = 286
 <p>I pulled back slowly until just the head remained inside, then thrust back in with measured force.</p>
 <p>"Haaaan! R...Ryan... yes..."</p>
 <p>Her encouragement was all I needed. I smiled and immediately established a proper pace, resting my hands on the table on either side of her for leverage as I began thrusting rhythmically. My hips drove forward repeatedly, sending my cock slipping in and out of her soaking wet pussy in a steady rhythm.</p>
-<p>"Haaah~~haaaa... god... Ryan—haaan!"</p>
+<p>"Haaah~~haaaa... god... Ryan haaan!"</p>
 <p>Cindy was barely holding back her moans as my thick cock thrust inside her sensitive walls again and again. The wet sounds of our coupling filled the empty room, mixing with her increasingly desperate vocalizations.</p>
 <p>She even started moving her own hips to meet my thrusts, grinding against me, clearly seeking more friction, more depth.</p>
 <p>"Haaah... Hmmm! Ohhh... haahnn~"</p>
 <p>She squirmed on the table, which trembled and creaked under the combined weight and movement. The old furniture protested each thrust with small groaning sounds that should have been concerning but only added to the forbidden excitement.</p>
 <p>"Fuck... Cindy... you’re so tight..." I groaned, increasing the strength of my thrusts, driving deeper.</p>
 <p>The increased intensity immediately pushed her over the edge.</p>
-<p>"Haaahnn! Cumming... I’m cumming again—haaahnn!" She cried out, her pussy clamping down on me rhythmically as her orgasm crashed through her.</p>
+<p>"Haaahnn! Cumming... I’m cumming again haaahnn!" She cried out, her pussy clamping down on me rhythmically as her orgasm crashed through her.</p>
 <p>"Does that feel good?" I asked with a knowing smile, continuing to thrust through her climax. Her pussy had become even more slippery with her release, making each stroke smoother, easier, more intense.</p>
 <p>"Y...Yesss! S...So good... haaan! P...Please Ryan... faster... haaahn!!"</p>
 <p>"If that’s what you’re asking for!" I grunted, my hands finding her hips and gripping firmly. I took complete control now and started thrusting much faster, much harder, chasing both our pleasures with singleminded determination.</p>
 <p>Pah! Pah! PAH! PAH!</p>
-<p>"Haaahnnn—god!" She screamed out, her blue eyes widening as the strong, rapid slapping of our connection intensified.</p>
+<p>"Haaahnnn god!" She screamed out, her blue eyes widening as the strong, rapid slapping of our connection intensified.</p>
 <p>I didn’t slow down. Instead, I maintained that fast, driving pace, fucking her with abandon.</p>
 <p>"Haa! Haann! Haaaaaa~haaan~~Ryyyaaaan! Yes, like that! Haaaah!"</p>
 <p>Cindy’s moans became relentless, continuous. She shook her head from side to side in sheer pleasure, completely lost to the sensations. Her body gave up trying to support itself as she released her hold on her elbows and laid back fully flat on the table as I continued to pound into her.</p>

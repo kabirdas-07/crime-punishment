@@ -25,7 +25,7 @@ chapter = 338
 <p>"The Symbiote, probably. Or maybe he just took advantage of the fact that nobody out here knew who he used to be and decided to reinvent himself entirely. Who knows."</p>
 <p>"Rebecca!" Daisy’s voice cut in sharply, somewhere from deeper on the bed. "That’s mean!"</p>
 <p>"I’m not being mean, I’m being accurate. I’ve known him longer than you have, Daisy."</p>
-<p>"Everyone changes though. Because of everything that happened—"</p>
+<p>"Everyone changes though. Because of everything that happened "</p>
 <p>"He changed too much," she said. "I don’t even remember him being that tall before, for one thing."</p>
 <p>"Really?" Daisy’s voice immediately shifted into something more curious, lighter. "What else? What about his face, his eyes?"</p>
 <p>There was a brief silence following Daisy’s question.</p>

@@ -5,7 +5,7 @@ weight = 233
 chapter = 233
 +++
 
-<p>After discussing the situation with Kunta and deciding collectively to leave the fugitive Starakian alone for now, we returned to our original plan—ensuring that the first ten floors of the Whitesun Hotel were completely safe and clear of any remaining Infected threats.</p>
+<p>After discussing the situation with Kunta and deciding collectively to leave the fugitive Starakian alone for now, we returned to our original plan ensuring that the first ten floors of the Whitesun Hotel were completely safe and clear of any remaining Infected threats.</p>
 <p>We conducted a thorough final sweep, hunting down the last few stragglers we might have missed during our initial clearing passes. Every corpse we found was systematically carried to the nearest window and thrown out, adding to the growing collection of bodies accumulating on the pavement below. As we descended floor by floor, we also performed secondary verification checks, doublechecking rooms we’d already cleared, examining closets and maintenance spaces with fresh eyes, making absolutely certain nothing had been overlooked.</p>
 <p>The process was tedious and timeconsuming, but necessary. Margaret’s entire community of sixty people would be trusting that we’d done this job properly. Children would be sleeping in these rooms. Families would be living in these hallways. We couldn’t afford to miss even a single Infected that might wake up and attack someone vulnerable.</p>
 <p>It took nearly an additional hour of concentrated effort before we finally exited the Whitesun Hotel through the main front entrance, stepping back out into the afternoon sunlight.</p>
@@ -21,7 +21,7 @@ chapter = 233
 <p>Cindy couldn’t suppress a laugh at Christopher’s words,.</p>
 <p>Brad’s glare intensified, his face flushing with anger. His hands clenched into fists at his sides, clearly about to insult.</p>
 <p>Before the situation could deteriorate further, I decided to redirect the conversation.</p>
-<p>"Well, since you’re here and apparently eager to contribute," I said, walking past them without slowing my stride, "gather all the corpses scattered around the hotel’s perimeter. Form them into a concentrated pile somewhere away from the building, then burn them completely. Make sure the fire gets hot enough to reduce everything to ash—we don’t want partiallyburned bodies attracting scavengers or creating ongoing health problems."</p>
+<p>"Well, since you’re here and apparently eager to contribute," I said, walking past them without slowing my stride, "gather all the corpses scattered around the hotel’s perimeter. Form them into a concentrated pile somewhere away from the building, then burn them completely. Make sure the fire gets hot enough to reduce everything to ash we don’t want partiallyburned bodies attracting scavengers or creating ongoing health problems."</p>
 <p>"Don’t give me orders," Brad scoffed. "You’re not in charge of me or anyone else here."</p>
 <p>"Then do whatever you want," I replied with an annoyed snort, not even bothering to look back at him. "Stand around achieving nothing while the actual workers handle the necessary tasks. I’m sure that’ll earn you tremendous respect from the community."</p>
 <p>The others followed behind me as I walked away from Brad’s group, leaving them to decide whether their pride was worth sacrificing contribution.</p>
@@ -30,7 +30,7 @@ chapter = 233
 <p>It was necessary work that would create a proper buffer zone around our settlement, but it was also timeconsuming and dangerous. I just hoped they weren’t being overly ambitious and pushing themselves into situations they couldn’t handle safely.</p>
 <p>"We should split up from here," I said, turning to address them. "Fan out and help the various clearing teams working in different sections. We can cover more ground and provided support if we’re not all concentrated in one location."</p>
 <p>Everyone nodded in agreement at that.</p>
-<p>"And just in case—be extremely careful out there," I added quietly, my voice dropping to a more serious tone. "We know already there is a Starakian here , and apparently there’s one who’s been specifically tasked with hunting me down. That same individual could very well be the person responsible for everything that happened in Jackson Township."</p>
+<p>"And just in case be extremely careful out there," I added quietly, my voice dropping to a more serious tone. "We know already there is a Starakian here , and apparently there’s one who’s been specifically tasked with hunting me down. That same individual could very well be the person responsible for everything that happened in Jackson Township."</p>
 <p>The reminder visibly sobered everyone’s mood but I had to put them on guards.</p>
 <p>"You should honestly be the one being cautious, buddy," Christopher pointed out. "That Starakian probably knows by now that you’re the actual main host of Dullahan, right? Which makes you the highestpriority target. If they’ve been conducting surveillance and intelligence gathering for three months like Kunta suggested, they’ve almost certainly identified you specifically."</p>
 <p>"Yeah, I think that’s likely," I said with a troubled expression. "Though I genuinely don’t understand why nothing significantly dangerous has happened yet. If this Starakian has been actively hunting me for months and knows my identity, why haven’t they made a move? Why allow me to continue move freely?"</p>
@@ -59,7 +59,7 @@ chapter = 233
 <p>"Okay, okay," Sydney raised both hands not before grinning widely. "I won’t force you to participate in my speculation, CINDERELLA."</p>
 <p>Did she just imitate my voice at the end?</p>
 <p>Cindy’s entire body visibly shivered. Her face turned completely beet red with embarrassment, the blush spreading from her cheeks down her neck and presumably further beneath her clothing.</p>
-<p>"You—!" She sputtered, whirling around to confront Sydney.</p>
+<p>"You !" She sputtered, whirling around to confront Sydney.</p>
 <p>But Sydney had already vanished her enhanced speed creating a brief flash of blue sparks where she’d been standing a fraction of a second earlier.</p>
 <p>Cindy was left standing there alone, thoroughly embarrassed.</p>
 <p>"Well, shall we leave then?" Christopher spoke up right after that thankfully.</p>

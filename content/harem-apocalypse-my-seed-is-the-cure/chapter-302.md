@@ -75,9 +75,9 @@ chapter = 302
 <p>She knew. She’d known.</p>
 <p>"I understand," Kunta said.</p>
 <p>Neither of them said anything for a moment.</p>
-<p>Then—</p>
+<p>Then</p>
 <p>"Big sister!!"</p>
 <p>The door crashed open.</p>
 <p>Rebecca came through it at speed, breathing hard, her face a shade of pale that had nothing to do with the light in the room. Her expression was twisted up in panic.</p>
-<p>Rachel was already on her feet. "Rebecca—"</p>
+<p>Rachel was already on her feet. "Rebecca "</p>
 <p>"I..It’s Christopher!" The words came out broken and breathless, Rebecca’s chest still heaving from the run. "Something happened."</p>

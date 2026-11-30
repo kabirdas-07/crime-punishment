@@ -21,9 +21,9 @@ chapter = 299
 <p>Everyone processing it in their own way.</p>
 <p>"Okay," Sydney said after a moment. "I’m not saying this isn’t serious, but, that storyline? That could be a full season of television. Easy."</p>
 <p>"A helpful observation, Sydney, thank you," Christopher said.</p>
-<p>"I’m just saying someone should write it down—"</p>
+<p>"I’m just saying someone should write it down "</p>
 <p>"Moving on," I said. "Bottom line is Callighan is here because of Marlon. That’s the root of all of this. Personal."</p>
-<p>"All of this—" Rachel gestured vaguely at the walls around us, at everything the gesture implied, "—is because of a grudge?" She looked really dumbfounded. "People are dying because of a grudge?"</p>
+<p>"All of this " Rachel gestured vaguely at the walls around us, at everything the gesture implied, " is because of a grudge?" She looked really dumbfounded. "People are dying because of a grudge?"</p>
 <p>"He apparently offered to settle it cleanly at first, hand Marlon over and the rest of the Boardwalk walks away," I said. "Everyone refused. So it became a siege instead. And honestly, I don’t think anyone there fully trusts that Callighan would actually leave them alone even if they gave him what he wanted. Not with some of the people he’s running with."</p>
 <p>"You can say that again," Christopher muttered, and glanced pointedly at Lucy.</p>
 <p>Lucy returned the look with a glare that had enough edge in it to suggest the hours since I’d left hadn’t exactly been peaceful between those two.</p>
@@ -59,7 +59,7 @@ chapter = 299
 <p>He wasn’t wrong. I hadn’t even considered Rebecca for it but now that it was said out loud, the picture assembled itself quickly and it was not reassuring. Rebecca, alone, watching over a woman with Symbiotegiven abilities, with a chip on her shoulder and a point to prove.</p>
 <p>Yeah. No.</p>
 <p>"What about Kunta?" I said, the thought landing as I said her name.</p>
-<p>Rachel opened her mouth immediately. "Ryan, you can’t seriously expect her to—"</p>
+<p>Rachel opened her mouth immediately. "Ryan, you can’t seriously expect her to "</p>
 <p>"Hold on, have you already made her your second little sister?" Sydney cut in, looking at Rachel. "That was fast even for you."</p>
 <p>"She’s not ready for that kind of responsibility," Rachel said firmly, ignoring the comment.</p>
 <p>"She’s not wrong," Sydney admitted, switching tracks without missing a beat. "That girl and Rebecca left alone together? They’d probably either become best friends or burn the whole place down. Maybe both."</p>
@@ -75,18 +75,18 @@ chapter = 299
 <p>"One more thing," I said. "I’m going to be staying at the Boardwalk for the next week."</p>
 <p>Sydney’s reaction was the fastest. "What?"</p>
 <p>"Marlon’s condition for the alliance," I said, keeping my voice quiet. "He wants to know I’m trustworthy. Not just told, shown. So he wants me living and working inside their group for a week. Helping them, being around them, letting them get a read on me."</p>
-<p>"Why does it have to be you there for a whole week—"</p>
+<p>"Why does it have to be you there for a whole week "</p>
 <p>"Sydney." Christopher’s voice was dry. "He’s not moving to Japan. It’s a five minute walk."</p>
 <p>"I don’t trust those people," she said, scoffing. "We don’t know them well enough. We don’t know what they want from him specifically. And a week is a long time."</p>
 <p>"Listen," I said, and my voice went quieter and more serious. "Callighan and Gaspar, those two can’t keep living this close to us. Gaspar especially. He’s already taken Mei, he’s already put his Symbiote inside Penny, and Emily is still in their reach. I can’t let that keep being the situation we’re in." I looked between them. "An alliance with Marlon is the clearest path to ending it. And to make that alliance actually work, not just in words but in practice I have to do this."</p>
-<p>"I get it," Christopher said, his arms crossed but his expression settled and serious. "I don’t love it either but I follow the logic. And if it helps build something that lasts past just dealing with Callighan—" He shrugged. "Margaret’s group, Marlon’s group, actually trusting each other. That’s worth something."</p>
+<p>"I get it," Christopher said, his arms crossed but his expression settled and serious. "I don’t love it either but I follow the logic. And if it helps build something that lasts past just dealing with Callighan " He shrugged. "Margaret’s group, Marlon’s group, actually trusting each other. That’s worth something."</p>
 <p>"That’s exactly it," I said.</p>
-<p>"What if I come with you?" Sydney asked. "Both of us together, we prove it faster—"</p>
+<p>"What if I come with you?" Sydney asked. "Both of us together, we prove it faster "</p>
 <p>"No," I said. "I need you here. Penny needs watching, Kunta needs support, and if anything moves with Callighan while I’m gone I need people here who can actually do something about it." I met her eyes. "You’re not decoration, Sydney. I need you here because you’re important here."</p>
 <p>She groaned under her breath. Not convinced so much as running out of angles to argue from.</p>
 <p>I reached over and pinched her cheek between two fingers.</p>
 <p>"I’m not going to Japan," I said, and I couldn’t keep the smile entirely out of it. "Relax."</p>
-<p>She swatted my hand away. "It might as well be Japan. And what about our—" she lowered her voice slightly, though her expression made up for the volume, " sexual activities? You expect me to just go without for an entire week? That’s cruel! I wanted to try new things like—hmphff!!"</p>
+<p>She swatted my hand away. "It might as well be Japan. And what about our " she lowered her voice slightly, though her expression made up for the volume, " sexual activities? You expect me to just go without for an entire week? That’s cruel! I wanted to try new things like hmphff!!"</p>
 <p>Rachel’s hand closed over Sydney’s mouth thankfully.</p>
 <p>"Ignore this idiot," Christopher said to me, completely unbothered. "We’ve got it covered on this end. Just watch yourself over there."</p>
 <p>"I know," I smiled.</p>

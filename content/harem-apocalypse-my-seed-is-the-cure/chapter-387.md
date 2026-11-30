@@ -57,10 +57,10 @@ chapter = 387
 <p>Christopher had been more reactive lately whenever Sydney started teasing Lucy. Not indifferent. Not just mildly annoyed the way he usually got when Sydney was being Sydney. It felt sharper than that. Like the jokes were landing too close to somewhere he didn’t want touched, and instead of ignoring them like he usually did, he was getting fed up.</p>
 <p>That should have meant something.</p>
 <p>It felt stupid as hell to be thinking about any of this right now, in a dark hotel full of armed men while gunfire echoed from below and we climbed toward whatever danger might lay up there but the thought stayed there anyway.</p>
-<p>If Christopher really had started feeling something for Lucy—</p>
+<p>If Christopher really had started feeling something for Lucy</p>
 <p>Then this changed things.</p>
 <p>Until now I had treated her like a temporary ally. Useful, armed, competent, and on our side for now. If she died, I wouldn’t have liked it, obviously. I’m not that cold. But I also wouldn’t have broken over it. I would have filed it under bad outcome, kept moving, and maybe felt guilty later if there was room for that sort of thing.</p>
-<p>But if Christopher cared about her—</p>
+<p>But if Christopher cared about her</p>
 <p>Then it stopped being only about Lucy.</p>
 <p>Then her dying wouldn’t just be the loss of a useful ally. It would hit him too, and that mattered. Which meant whether I wanted to admit it or not, I had to revise the whole way I was treating this.</p>
 <p>I looked ahead at Lucy again as she slowed near the next landing and put one hand lightly against the stairwell door before listening.</p>

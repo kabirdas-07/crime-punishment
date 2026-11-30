@@ -17,7 +17,7 @@ chapter = 303
 <p>Sydney turned to look at Lucy with an expression of exaggerated horror.</p>
 <p>"As a woman," Sydney said, pressing one hand to her chest as if personally wounded, "I have to tell you, that is really one of the most shameless things I’ve ever heard. Using that as a cover. As a woman, Lucy, I am telling you, that is a low I did not think I would witness in my lifetime."</p>
 <p>"You’re thinking about it wrong," Christopher said, already sounding tired of wherever this was going. "She’s a marine. She’s with Callighan. You can’t keep looking at her through the lens of you know, normal person expectations. I made that mistake earlier and I’m not repeating it."</p>
-<p>Sydney turned to him slowly. "Not ever again?" She let the pause breathe. "Christopher, do you realize what you’re saying? You’re essentially saying you don’t care if Lucy ever has to—"</p>
+<p>Sydney turned to him slowly. "Not ever again?" She let the pause breathe. "Christopher, do you realize what you’re saying? You’re essentially saying you don’t care if Lucy ever has to "</p>
 <p>"I meant I’m not letting my guard down around her again," Christopher said flatly. "Not whatever you’re turning it into."</p>
 <p>"I’m just saying! Look at her!" Sydney spun back toward Lucy and pointed with two fingers, her face arranged into an expression of deep, soulful concern. "She looks like she’s on the verge of tears, Christopher. Do you see this?"</p>
 <p>Lucy was, in reality, not on the verge of tears. What Lucy was on the verge of was something considerably less gentle,secretely wondering if she should attempt anything just to shut them both up.</p>
@@ -39,9 +39,9 @@ chapter = 303
 <p>Christopher looked at her for exactly the length of time required to confirm that he had understood what she was implying and that he was going to give it exactly zero engagement.</p>
 <p>He stood up.</p>
 <p>"I’m taking a break," he said simply, pushing back from the table.</p>
-<p>"Oh come on!" Sydney’s voice climbed immediately, following him toward the door. "This is a classic arc, Christopher! Enemies to lovers! It’s been done a thousand times for a reason, because it works! The tension, the hostility, the underlying—"</p>
+<p>"Oh come on!" Sydney’s voice climbed immediately, following him toward the door. "This is a classic arc, Christopher! Enemies to lovers! It’s been done a thousand times for a reason, because it works! The tension, the hostility, the underlying "</p>
 <p>Christopher walked out of the room.</p>
-<p>"—respect!" Sydney called after him, her voice carrying down the hall.</p>
+<p>" respect!" Sydney called after him, her voice carrying down the hall.</p>
 <p>The door didn’t close behind him but his footsteps kept moving and faded down the corridor without pause.</p>
 <p>Sydney sat for a moment in the resulting quiet. Then she turned back to face the table, where Lucy and Penny were both looking at her, Lucy with an expression that had moved from burning silence into something more like exhausted disbelief, and Penny also tired merely by hearing them.</p>
 <p>Sydney propped her chin back on her hand.</p>
@@ -63,13 +63,13 @@ chapter = 303
 <p>And then Sydney’s body moved before she’d told it to, her Dullahan Senses reacting.</p>
 <p>The tentacle erupted from Penny’s torso like something that had been coiled there waiting as a violent, whipping strike the color of curdled yellow, fast enough that even Sydney’s accelerated reflexes only barely got her out of the direct path. She twisted back hard, arms coming up, but the edge of it caught her anyway and the force behind it was staggering, she went airborne, her back hitting the wall behind her with a crack that rattled the room and knocked the breath clean out of her lungs.</p>
 <p>She slid down it and hit the floor.</p>
-<p>"Hnngh—"</p>
+<p>"Hnngh "</p>
 <p>Penny was already moving. The chains binding her to the chair had gone taut as she threw herself against them, her body working with unthinking ferocity just in getting free and getting to the target.</p>
-<p>"What is happening—" Lucy’s voice pitched up sharply.</p>
+<p>"What is happening " Lucy’s voice pitched up sharply.</p>
 <p>And then Penny’s eyes found her. That terrible yellow gaze swung and landed on Lucy. There was nothing behind those eyes right now, no recognition, no decisionmaking, no person.</p>
 <p>The tentacle coiled and struck.</p>
 <p>Lucy’s body reacted before her mind caught up, she slammed her foot into the floor and threw her weight backward, tipping the chair out from under herself and crashing to the ground. The tentacle punched into the concrete where she’d been sitting a halfsecond before, leaving a crack in the floor that hadn’t been there.</p>
-<p>"Release me!" Lucy shouted, already wrenching her wrists against the rope binding them, fighting the knot. "Get me out of this—"</p>
+<p>"Release me!" Lucy shouted, already wrenching her wrists against the rope binding them, fighting the knot. "Get me out of this "</p>
 <p>"I’m a little occupied at the moment!" Sydney called back, blood trickling from the corner of her mouth as she pushed herself upright against the wall, one arm pressed against her ribs where the impact had done something unpleasant.</p>
 <p>She grabbed the wooden rod she’d set aside earlier and got back to her feet, forcing her breath to even out despite the sharp protest from her side.</p>
 <p>"Stop," she said, planting herself in front of Penny with the rod leveled. "I’m going to give you one chance to stop before I put this through your head."</p>
@@ -78,7 +78,7 @@ chapter = 303
 <p>Sydney was already moving as her body glowed blue.</p>
 <p>She used her speed and appeared behind Penny in under a second, rod raised. But the tentacle was waiting. It came around like it had eyes in the back of its host’s head, reacting faster than it should have been able to, and caught the rod dead on.</p>
 <p>The wood split in two.</p>
-<p>"I really should have grabbed something metal—"</p>
+<p>"I really should have grabbed something metal "</p>
 <p>The second tentacle came from the side before she finished the sentence, cracking across her forearm like a whip. She got her arm up but the force pushed through the block and drove into her side, sending a wave of real pain radiating up through her ribs. She skidded back a step and braced.</p>
 <p>Penny had already turned her attention back to Lucy.</p>
 <p>Lucy was on the ground, chair cracked beneath her, working the rope binding her wrists against a broken chair leg with everything she had. She was close, she could feel the fibers starting to give but the tentacle was already tracking toward her, gathering speed aimed at her with deadly intent.</p>

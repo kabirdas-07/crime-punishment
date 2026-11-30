@@ -25,7 +25,7 @@ chapter = 326
 <p>Anyway.</p>
 <p>I surfaced from that and looked up.</p>
 <p>Maribel and Summer were both staring at me with expressions I could only describe as deeply conflicted.</p>
-<p>"You—" Summer started, then stopped. Tried again. "I genuinely cannot tell if you’re stupid or just completely unaware."</p>
+<p>"You " Summer started, then stopped. Tried again. "I genuinely cannot tell if you’re stupid or just completely unaware."</p>
 <p>"What?" I asked, offended.</p>
 <p>She sighed. "Nothing. Never mind."</p>
 <p>"Leave it, Summer," Maribel said, shaking her head slowly. "This guy, I don’t know how to explain it. He is somehow surrounded by women, all the time, and still manages to act like he’s never been close to anyone in his life. Like he just walks through it all completely oblivious."</p>
@@ -34,7 +34,7 @@ chapter = 326
 <p>"She’s maybe three years younger than you," I pointed out.</p>
 <p>"Three years is significant," Summer said. "And I am more mature than her. That’s also just a fact."</p>
 <p>She wasn’t wrong about the maturity, honestly. Shannon was bright and brave and had more emotional resilience than most adults twice her age. But Summer worked differently.</p>
-<p>"That said," I started, "it’s a little interesting that someone who sneaks out alone to abandoned malls is giving maturity lectures—hmm?"</p>
+<p>"That said," I started, "it’s a little interesting that someone who sneaks out alone to abandoned malls is giving maturity lectures hmm?"</p>
 <p>Summer moved fast.</p>
 <p>One second she was standing an arm’s length away. The next, her hand was flat across my mouth, her aqua green eyes, quite striking up close, that shade of greenblue that didn’t quite look real, locked on mine with a glare.</p>
 <p>The message was clear enough without words.</p>

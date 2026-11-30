@@ -9,9 +9,9 @@ chapter = 367
 <p>The grin he’d been wearing vanished. What took its place looked worse.</p>
 <p>He fixed Callighan with a dark, ugly stare but he didn’t make another move. Not yet. Hard to indulge your temper when there was a gun aimed squarely at you.</p>
 <p>Mei rushed to Keith at once, dropping beside him so fast her knees hit the ground hard enough to sting. Her hands went to him without thinking, one hovering near his face, the other catching his shoulder as she looked him over in a panic. His face was a mess, blood smeared across his skin, his breathing rough, his whole body carrying the aftermath of what had just happened, and still she asked anyway.</p>
-<p>"Y—You okay?!"</p>
+<p>"Y You okay?!"</p>
 <p>It was a stupid question and she knew it the second it left her mouth, but she needed to hear him answer. Needed something from him that sounded alive.</p>
-<p>"Y—Yeah..."</p>
+<p>"Y Yeah..."</p>
 <p>The word barely came out. It scraped up from his throat hoarse and broken, thin enough that it could’ve disappeared in the air if she’d been any farther away.</p>
 <p>It still loosened something tight in her chest.</p>
 <p>Callighan caught that exchange in a brief glance from the side. His eyes moved over Keith’s battered face, then over Mei where she crouched beside him, her clothes torn, her breathing still uneven, her whole body wound tight with shock and anger and the effort of holding herself together. After that, his attention shifted back to Williams.</p>

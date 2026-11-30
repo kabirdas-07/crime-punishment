@@ -10,7 +10,7 @@ chapter = 237
 <p>"I’m from here originally, and I used to come to this mall all the time before everything happened," she explained without turning around. "Practically grew up spending weekends here. I know every floor, every major store, most of the shortcuts and service corridors."</p>
 <p>That made sense. If she’d been a local teenager before the outbreak, she definitely wouldn’t have missed frequenting what was clearly Atlantic City’s premier shopping destination.</p>
 <p>Though honestly, the current state of the place didn’t quite match the glamorous image I’d expected based on its size and prominent location.</p>
-<p>A significant number of the retail spaces had been closed even before the Infected outbreak, based on the faded "Space Available" signs and empty storefronts that showed no evidence of recent occupation. The mall had clearly been struggling financially in its final years—probably hurt by online shopping and changing consumer habits, just like commercial retail everywhere had been declining.</p>
+<p>A significant number of the retail spaces had been closed even before the Infected outbreak, based on the faded "Space Available" signs and empty storefronts that showed no evidence of recent occupation. The mall had clearly been struggling financially in its final years probably hurt by online shopping and changing consumer habits, just like commercial retail everywhere had been declining.</p>
 <p>"Here!" She suddenly exclaimed, her pace increasing as she rushed ahead and pointed toward a staircase leading up to the third floor.</p>
 <p>My expression immediately twisted into a grimace seeing the route she’d chosen.</p>
 <p>"Didn’t you say your safe place was ’not far from here’?" I asked pointedly, gesturing at the obvious problem.</p>
@@ -21,9 +21,9 @@ chapter = 237
 <p>"They can crawl and that’s not really the point I was making..."</p>
 <p>We could have simply ducked into one of the many empty stores we’d already passed, barricaded the entrance, and waited there in relative safety. That would have been easier and less dangerous than fighting through multiple Infected to reach a staircase.</p>
 <p>She just shrugged dismissively at my objection and continued running toward the stairs.</p>
-<p>But I reacted instantly as my enhanced perception caught movement at the periphery of my vision—an Infected emerging from around the corner ahead, directly in her path.</p>
+<p>But I reacted instantly as my enhanced perception caught movement at the periphery of my vision an Infected emerging from around the corner ahead, directly in her path.</p>
 <p>I lunged forward and grasped her arm, pulling her backward sharply just as the creature’s grasping hands swept through the space where her face had been a fraction of a second earlier.</p>
-<p>"Haa—what!" She gasped in shock, stumbling as I yanked her offbalance.</p>
+<p>"Haa what!" She gasped in shock, stumbling as I yanked her offbalance.</p>
 <p>"Are you stupid? I explicitly told you not to run ahead!" I snapped, genuinely frustrated by her reckless behavior. "You nearly got yourself bitten because you weren’t paying attention to your surroundings!"</p>
 <p>"I... I was just caught off guard for a second," she said defensively. "I didn’t expect one to come from that direction..."</p>
 <p>"You were definitely caught off guard," I said, giving her a stern look. "Which is exactly why you need to stay behind me from now on and let me handle any threats. Get back there."</p>
@@ -60,7 +60,7 @@ chapter = 237
 <p>"You already told me your name earlier," she pointed out flatly, her.</p>
 <p>"Did I? Right, yeah, I guess I did..."</p>
 <p>She just looked away and started walking again, clearly done with this conversation.</p>
-<p>I quickly moved ahead of her to resume my protective position at the front, and together we continued advancing toward the staircase—though much more carefully this time, with both of us actually paying attention to our surroundings.</p>
+<p>I quickly moved ahead of her to resume my protective position at the front, and together we continued advancing toward the staircase though much more carefully this time, with both of us actually paying attention to our surroundings.</p>
 <p>"I’m not stupid," I heard her voice from behind me. "This isn’t the first time I’ve done this kind of supply run. I’ve went through this mall dozens of times since the outbreak started. Usually I’m not being actively chased by someone wielding an axe, so I can move silently and carefully through the Infected without drawing attention. I get in, gather what I need, and get out completely unscathed."</p>
 <p>"I understand that you’re experienced," I acknowledged. "But can’t you move just as carefully while wearing a jacket or longsleeved shirt? Something that provides at least basic protection against bites?"</p>
 <p>"It’s genuinely hot outside," she said simply, as if this single fact invalidated all concerns about safety. "Have you tried wearing multiple layers in this heat without air conditioning? You’d be drenched in sweat within minutes, which makes you slower and more likely to make noise. Light clothing keeps me mobile and quiet."</p>
@@ -72,7 +72,7 @@ chapter = 237
 <p>That definitely sounded like a habit rather than a onetime emergency.</p>
 <p>"Clandestine departures, just like Shannon?" I said, unable to stop myself from drawing the comparison to that other girl who’d also seemed quite careless about leaving her community’s safety and throwing her mother into worried distress by sneaking past the barricades.</p>
 <p>"You met Shannon?" Summer asked, and I detected genuine surprise in her voice.</p>
-<p>"I did, along with her mother," I confirmed. "Her mother specifically told Shannon that she should try to be more like you—more responsible and careful. Which Shannon has clearly taken to heart, apparently, since she’s now also sneaking out on unauthorized solo missions."</p>
+<p>"I did, along with her mother," I confirmed. "Her mother specifically told Shannon that she should try to be more like you more responsible and careful. Which Shannon has clearly taken to heart, apparently, since she’s now also sneaking out on unauthorized solo missions."</p>
 <p>There was a brief pause before Summer responded.</p>
 <p>"Are you actually having fun poking at me and criticizing everything I do?" She asked. "Because it’s getting old really fast."</p>
 <p>Yeah, maybe I was being excessively critical and judgmental.</p>
@@ -90,5 +90,5 @@ chapter = 237
 <p>"I’ll clear a path and handle all the Infected," I said, already moving forward. "You just focus on getting inside the store safely. Once you’re in, close and barricade the entrance behind you."</p>
 <p>"A...All of them?" I heard her dumbfounded voice from behind me, clearly shocked that I was planning to engage a dozen Infected simultaneously rather than trying to sneak past. "By yourself?"</p>
 <p>"Just get inside and secure the door," I called back without slowing my advance. "I’ll be fine."</p>
-<p>I couldn’t see her reaction to my words, but I heard her footsteps moving in a different direction—heading directly for the shoe store while I drew the Infected’s attention.</p>
+<p>I couldn’t see her reaction to my words, but I heard her footsteps moving in a different direction heading directly for the shoe store while I drew the Infected’s attention.</p>
 <p>I engaged with the nearest cluster of creatures, my hand axe already swinging.</p>

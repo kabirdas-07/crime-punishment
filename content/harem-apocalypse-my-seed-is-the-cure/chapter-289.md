@@ -42,8 +42,8 @@ chapter = 289
 <p>"I’ve got the other one!" Daisy said, moving up alongside Shawn and pulling the second bag from his hand with both arms, the weight of it immediately visible in her posture but her face carrying nothing except focus.</p>
 <p>Maribel threw her a single, appreciative look and accelerated into the lead position, out in front of Shawn and Daisy now, clearing the path.</p>
 <p>"What exactly did you see?" She called back.</p>
-<p>"I didn’t see it," Cindy said, running beside me, her breathing elevated. "I felt it. It’s fast. Really fast. And whatever it is—" she shook her head slightly — "it isn’t a Hybrid."</p>
-<p>"What else moves fast enough to—" Maribel started.</p>
+<p>"I didn’t see it," Cindy said, running beside me, her breathing elevated. "I felt it. It’s fast. Really fast. And whatever it is " she shook her head slightly "it isn’t a Hybrid."</p>
+<p>"What else moves fast enough to " Maribel started.</p>
 <p>"I don’t know yet," Cindy said.</p>
 <p>"Cindy," I said, "range check. Where is it now?"</p>
 <p>She closed her eyes again, and used again her radar.</p>
@@ -53,11 +53,11 @@ chapter = 289
 <p>Her eyes opened immediately. She brought her hand up to her nose and felt the blood.</p>
 <p>"I pushed too far," she said, preempting me.</p>
 <p>"You just woke it up this afternoon," I said, and I didn’t manage to keep all the worry out of my voice. "Pull back. You’ll rupture something."</p>
-<p>"But if I can find where it—"</p>
+<p>"But if I can find where it "</p>
 <p>"Cindy." I looked at her directly, still running. "Please."</p>
 <p>She pressed her fingers to her nose and nodded.</p>
 <p>"Okay," she said. "Okay, I’m pulling back."</p>
-<p>I returned my attention to the street ahead and the world around us and turned inward instead, reaching for what I did have, which wasn’t a radar but wasn’t nothing either. The Symbiote’s senses, less structured than Cindy’s ability but deeper in some ways, more instinctive. I let the ambient noise of the street wash through without reacting to it — distant infected movement, wind through broken windows, the percussion of our own footsteps, and filtered down past all of it, looking for the specific pattern that didn’t belong.</p>
+<p>I returned my attention to the street ahead and the world around us and turned inward instead, reaching for what I did have, which wasn’t a radar but wasn’t nothing either. The Symbiote’s senses, less structured than Cindy’s ability but deeper in some ways, more instinctive. I let the ambient noise of the street wash through without reacting to it distant infected movement, wind through broken windows, the percussion of our own footsteps, and filtered down past all of it, looking for the specific pattern that didn’t belong.</p>
 <p>And there.</p>
 <p>Footsteps.</p>
 <p>Not running, exactly. More like, bounding. The irregular, weighted rhythm of something moving in great leaping strides rather than the continuous contact of a sprint. Each impact was light but the intervals between them were long, the kind of distance you cover in the air rather than on the ground. Fast. Very fast. Moving in parallel to us from the left side and slightly behind.</p>
@@ -65,7 +65,7 @@ chapter = 289
 <p>I counted the intervals between impacts, tracking the approach.</p>
 <p>Then the footsteps stopped.</p>
 <p>The absence of them was louder than the sound had been.</p>
-<p>I pulled my gaze left and up simultaneously, reading the sudden silence as the pause before a committed movement, the heldbreath moment before a thing committed to its—</p>
+<p>I pulled my gaze left and up simultaneously, reading the sudden silence as the pause before a committed movement, the heldbreath moment before a thing committed to its</p>
 <p>Third floor window. Left building. Something in the frame, crouched in the space where the glass had been, and then not crouched but launching.</p>
 <p>Pure instinct took over.</p>
 <p>I drove both palms into Shawn’s back and Daisy’s shoulder simultaneously, sending them stumbling forward with more force than was polite, and in the same motion grabbed Cindy’s arm and threw myself backward, pulling her with me, the two of us clearing the space in a single arcing jump.</p>
@@ -75,7 +75,7 @@ chapter = 289
 <p>Shawn hit the pavement several feet ahead with an undignified yelp, bags skidding from his hands. Daisy went down beside him, glasses miraculously staying on her face, managing to turn around.</p>
 <p>Maribel had pulled out of her run and turned around before the dust had fully settled.</p>
 <p>Then she saw what was standing in the crater and she stopped moving entirely.</p>
-<p>"What in the—" Shawn had rolled onto his back and was pushing himself upright, already building toward an indignant comment about being shoved, when his eyes found the same thing Maribel’s had.</p>
+<p>"What in the " Shawn had rolled onto his back and was pushing himself upright, already building toward an indignant comment about being shoved, when his eyes found the same thing Maribel’s had.</p>
 <p>She was standing between us and them.</p>
 <p>Dark hair, hanging loose and tangled. Skin that was the wrong shade, not pale the way people go pale from cold or shock, but the deep, unhealthy pallor of something that had moved past illness into a different category entirely. Her complexion had an almost grey undertone to it, like the colour had been drawn out from beneath the surface over a long period. Her posture was wrong too, weird.</p>
 <p>I knew what she was before I’d consciously formed the thought.</p>
@@ -118,7 +118,7 @@ chapter = 289
 <p>This is bad.</p>
 <p>"Cindy," I said, keeping my eyes on the woman. "Move back."</p>
 <p>I heard Cindy shift behind me quickly in hurry.</p>
-<p>"Ryan—"</p>
+<p>"Ryan "</p>
 <p>"She’s a Host. She can fight and she will. I need you away from here." I cut her off before she could speak.. "All of you. Go now."</p>
 <p>Cindy looked at me worried and uneasy.</p>
 <p>"I’ll be back," I said, and I turned my head just enough to catch her eyes for one second. "I promise. I’m not trying to get rid of you, I just need to move freely and I can’t do that if I’m watching your position at the same time. Go."</p>

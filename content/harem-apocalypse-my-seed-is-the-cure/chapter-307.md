@@ -16,7 +16,7 @@ chapter = 307
 <p>In the shuffle, her walking stick hit the ground with a hollow clatter.</p>
 <p>I picked it up before anyone else could, turning it over once and holding it back out to her.</p>
 <p>"You need to be more careful," I said. "You can’t be making sudden moves like that with your foot still healing. You’ll set it back."</p>
-<p>"I know, I know." She took the stick, waving the concern off with her free hand like it was mildly inconvenient information she’d already filed away and chosen to ignore. Then her eyes lit up again. "Actually, since you’re staying here now, why don’t you sleep at our place? We’ve got the room and—"</p>
+<p>"I know, I know." She took the stick, waving the concern off with her free hand like it was mildly inconvenient information she’d already filed away and chosen to ignore. Then her eyes lit up again. "Actually, since you’re staying here now, why don’t you sleep at our place? We’ve got the room and "</p>
 <p>"Shannon. Enough." Carmen’s voice had a different edge to it this time.</p>
 <p>"I already have somewhere to stay," I said. "Don’t worry about it."</p>
 <p>Shannon’s face shifted, something clicking behind her eyes. "What, where? I heard Maribel’s been looking after you, don’t tell me you’re sleeping at hers?"</p>
@@ -72,7 +72,7 @@ chapter = 307
 <p>"Four years that’s what I said, Shannon’s thirteen." She paused. "Actually, wait. Are you seriously seventeen?" She squinted at me, head tilting like she was reassessing something she’d already calculated wrong once.</p>
 <p>"Do I look that old?" I asked, and I was not sure I wanted the answer.</p>
 <p>It wasn’t the first time I’d gotten that look. Wasn’t going to be the last, apparently.</p>
-<p>"You’re tall," Summer said, like she was working through it out loud. "And you’ve got this face like—" she pressed two fingers beneath her eyes, pointing vaguely at her own expression — "like, ’don’t waste my time,’ or maybe ’I have seen too many things and none of them were good.’ That kind of look."</p>
+<p>"You’re tall," Summer said, like she was working through it out loud. "And you’ve got this face like " she pressed two fingers beneath her eyes, pointing vaguely at her own expression "like, ’don’t waste my time,’ or maybe ’I have seen too many things and none of them were good.’ That kind of look."</p>
 <p>I had no idea what I was supposed to do with that.</p>
 <p>I was still trying to figure it out when I became aware of the shift in atmosphere around us, people had stopped their own conversations to pay attention to yours. I glanced around. Maribel. Molly. Marlon. All of them watching the exchange between Summer and me with varying intensities of suspicion creasing their faces.</p>
 <p>Marlon’s was the sharpest.</p>

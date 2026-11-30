@@ -19,13 +19,13 @@ chapter = 389
 <p>Zakthar looked between the three of us and took one careful step back.</p>
 <p>"I am sorry," he said, though he didn’t sound sorry at all. "But I have no intention of being captured again and used. Especially not by other Symbiote Hosts."</p>
 <p>"We’re here to get you out of here," Lucy said coldly, never lowering the rifle.</p>
-<p>"I don’t wish to be used anymore," he replied. "I can see you attacked this place, so in that case, I am leaving—"</p>
+<p>"I don’t wish to be used anymore," he replied. "I can see you attacked this place, so in that case, I am leaving "</p>
 <p>"We have Kunta, fucker," Sydney cut in, glaring at him.</p>
 <p>That stopped him.</p>
 <p>Zakthar’s eyes widened for real this time, his body pausing in the middle of the step. He turned fully toward us.</p>
 <p>Then his expression hardened.</p>
 <p>The two Hybrids moved at once.</p>
-<p>"At least listen—" I started.</p>
+<p>"At least listen " I started.</p>
 <p>"Are you saying the truth?" Zakthar demanded.</p>
 <p>But he asked it at the worst possible time, because the room had already exploded into motion.</p>
 <p>Lucy fired first.</p>
@@ -65,7 +65,7 @@ chapter = 389
 <p>He let out a sharp gasp.</p>
 <p>I was already on him.</p>
 <p>Zakthar spun to flee again, but I reached him before he got two steps. I grabbed the front of his shirt, lifted him bodily, and drove him back into the wall hard enough to make the frame rattle.</p>
-<p>"Hagh—!"</p>
+<p>"Hagh !"</p>
 <p>The air burst out of him.</p>
 <p>I shoved him higher, my hand tightening at his throat while his feet kicked against the floor searching for something to push off.</p>
 <p>"Now you obey," I said through clenched teeth, staring straight into his eyes. "And you follow."</p>
@@ -87,7 +87,7 @@ chapter = 389
 <p>He flew sideways, crashed across the room fast, and hit the corner of the bar with his head in a sick, sharp crack before dropping bonelessly to the floor.</p>
 <p>Everything in me lurched.</p>
 <p>I stared at him.</p>
-<p>"No—I..."</p>
+<p>"No I..."</p>
 <p>My hand reached out without thinking, panic shooting through me at once.</p>
 <p>I didn’t kill did I?</p>
 <p>I hadn’t meant to throw him that hard.</p>
@@ -104,10 +104,10 @@ chapter = 389
 <p>"Sydney, take him out," I shouted at once. "Lucy, go with her. Help her!"</p>
 <p>Sydney stared at me like I had lost my mind.</p>
 <p>"You can’t hold off both of them alone, Ryan!"</p>
-<p>"That’s why I brought you with me, Sydney!" I snapped back. "It’s dangerous. Just go. Please. I can handle them—"</p>
+<p>"That’s why I brought you with me, Sydney!" I snapped back. "It’s dangerous. Just go. Please. I can handle them "</p>
 <p>The lean one hit me before I finished.</p>
 <p>BOOOM!</p>
-<p>"Ugh—"</p>
+<p>"Ugh "</p>
 <p>Its strike slammed into the center of my chest and sent me skidding backward across the polished floor hard enough to rattle my teeth. I barely kept my footing for two dragging steps before my heel caught broken wood and I crashed into the side of a table, knocking it sideways.</p>
 <p>I raised my head fast, shocked.</p>
 <p>The smarter one, the lean Hybrid, the one leading the other, had hidden behind the larger one at the exact right moment. My blast had torn mostly into the big bastard while the other used him as cover and slipped through what should have been a killing strike.</p>

@@ -47,17 +47,17 @@ chapter = 358
 <p>"You watched me throw compressed wind blades that tore through a corridor full of Infected. You watched me kill a Hybrid without touching it. You accepted all of that without much difficulty," I said. "But the biological transfer mechanism of an alien Symbiote organism with a superior regenerative physiology is where credibility breaks down for you?"</p>
 <p>She opened her mouth and closed it. Her brain was clearly doing something processing my words which sounded pretty right and convincing now that I thought about it.</p>
 <p>"I am not lying to you," I said. "I have done this before. It works. But there is no other method, I’ve looked, and there isn’t one, and you are running out of time right now."</p>
-<p>"T...There has to be another way—"</p>
+<p>"T...There has to be another way "</p>
 <p>"There isn’t. And every minute we stand here debating it is a minute the infection moves further." I kept my voice calm and serious because one of us had to be, and because underneath the awkwardness of the conversation I was scared, scared of the Infected sounds getting closer, scared of a Hybrid appearing in the doorway.</p>
 <p>Maribel’s expression cycled through approximately six different things in the span of a few seconds, shock, disbelief, embarrassment, anger, something that looked like it might have been reluctant reasoning, and back to embarrassment again.</p>
-<p>"Maribel—"</p>
+<p>"Maribel "</p>
 <p>"JUST GIVE ME A MINUTE!!" She snapped, turning half away from me, one hand pressed against the side of her face.</p>
 <p>"Take your minute," I said.</p>
 <p>I turned away from her and moved toward the nearest Infected that had been groaning and stumbling against a row of blocked seats since we’d entered. I dealt with it quietly, then the next one. The groaning was setting my teeth on edge, and beyond the practical irritation of it, doing what needed to be done next with that particular background noise and audience, however mindless, was not something I was willing to contemplate.</p>
 <p>I worked through them methodically and let Maribel have her minute.</p>
 <p>When I turned back around, she was standing near the elevated dais at the front of the hall, just below the dead screen. The torchlight caught her face clearly enough.</p>
 <p>She raised her eyes to mine. Or rather, raised her glare.</p>
-<p>"If you’re lying to me—" She said it slowly. "I am killing you."</p>
+<p>"If you’re lying to me " She said it slowly. "I am killing you."</p>
 <p>Why on earth would I lie about something like this? What kind of person did she think I was?</p>
 <p>I kept that thought to myself.</p>
 <p>I mean, I couldn’t even blame to her for not believing me with how absurd it sounded.</p>
@@ -84,11 +84,11 @@ chapter = 358
 <p>I turned away. Faced the wall, giving her the privacy of it.</p>
 <p>Was it technically necessary given where this was going? No. Obviously not. I did not say that.</p>
 <p>The sounds of fabric moving filled the quiet, the soft slide of the cargo pants, the small sounds of her getting them off her feet. Then silence. She didn’t say anything for a stretch that felt longer than it probably was.</p>
-<p>"Just—" Her voice came out lower than before. "Just do it quickly."</p>
+<p>"Just " Her voice came out lower than before. "Just do it quickly."</p>
 <p>I turned around.</p>
 <p>She was sitting on the dais, knees drawn up and crossed in front of her, arms wrapped around her shins, bare legs pale in the dim light. Her cargo pants lay discarded a few feet away, and resting on top of them, a blue hipsterstyle underwear she’d folded off alongside them.</p>
 <p>Something I hadn’t been expecting hit me squarely in the chest.</p>
-<p>I’d managed to stay calm about the whole conversation, pragmatic, straightforward, focused on the urgency. That had served me well right up until this exact moment. Standing here, looking at her sitting there trying to make herself small, flushed from her collarbones to her hairline, arms tight around her knees—</p>
+<p>I’d managed to stay calm about the whole conversation, pragmatic, straightforward, focused on the urgency. That had served me well right up until this exact moment. Standing here, looking at her sitting there trying to make herself small, flushed from her collarbones to her hairline, arms tight around her knees</p>
 <p>My heart had started going considerably faster than I’d have liked.</p>
 <p>I was going to have sex with Maribel.</p>
 <p>Another woman again.</p>

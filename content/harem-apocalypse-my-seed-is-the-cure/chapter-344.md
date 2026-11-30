@@ -25,7 +25,7 @@ chapter = 344
 <p>"Assist us," Maribel repeated, and the skepticism in her voice was thick enough to cut. "A Starakian coming to Earth specifically to help humanity. You actually believe that?"</p>
 <p>"I know how it sounds," I said. "I was exactly where you are with Kunta not that long ago."</p>
 <p>That seemed to land, even if she didn’t say anything to it.</p>
-<p>"What I do know," I continued, "is that before Gaspar got hold of him, Zakthar handed Marlon weapons. Real ones, not humanmade. That’s not nothing. Now, whether that was genuine goodwill or a calculated move to get Marlon strong enough to take Gaspar out and free him from the situation he was stuck in—"</p>
+<p>"What I do know," I continued, "is that before Gaspar got hold of him, Zakthar handed Marlon weapons. Real ones, not humanmade. That’s not nothing. Now, whether that was genuine goodwill or a calculated move to get Marlon strong enough to take Gaspar out and free him from the situation he was stuck in "</p>
 <p>"It was definitely the second one," Maribel said.</p>
 <p>"I can’t argue with that," I nodded. "And it worked, partly, Marlon did manage to hurt Gaspar, right?"</p>
 <p>"I wasn’t there for it," she said. "But yes."</p>

@@ -79,6 +79,6 @@ chapter = 226
 <p>Rebecca’s green eyes widened as she watched Mei’s back, watched the tendrils tighten their grip.</p>
 <p>"W...WAIT!!" Rebecca screamed, lurching forward with one hand outstretched.</p>
 <p>But they had already vanished.</p>
-<p>Gaspar, the Alien Box, and Mei—all three disappeared in a blur of yellow motion so fast it was barely visible. One moment they were there, the next they were simply gone, leaving only a faint trail of yellowish energy dissipating in the air.</p>
+<p>Gaspar, the Alien Box, and Mei all three disappeared in a blur of yellow motion so fast it was barely visible. One moment they were there, the next they were simply gone, leaving only a faint trail of yellowish energy dissipating in the air.</p>
 <p>Rebecca’s hand grasped at empty space where Mei had been standing seconds before.</p>
 <p>Then her legs gave out, and she collapsed to her knees, blood still streaming down her face.</p>

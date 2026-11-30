@@ -49,7 +49,7 @@ chapter = 329
 <p>Something in his expression shifted, barely, but it was there.</p>
 <p>"Get your feet under you properly first," he said. "You stand like someone expecting to absorb hits rather than avoid them. Wider than you need, weight too far back, you’re always preparing to brace rather than to move." He stepped forward and without asking nudged my right foot with his own, adjusted my stance by maybe four inches. "There. You feel the difference?"</p>
 <p>I did, actually. The balance was different, more forward, more alive, like the stance was already pointed at something rather than braced against it.</p>
-<p>"Good. Hold that. Now your hands—" He reached up and adjusted my guard, pushing my lead hand out further, tucking my rear elbow tighter to my ribs. "You drop your right every time you jab. Every time. I could have put you down in the first minute just from that alone if I wanted to."</p>
+<p>"Good. Hold that. Now your hands " He reached up and adjusted my guard, pushing my lead hand out further, tucking my rear elbow tighter to my ribs. "You drop your right every time you jab. Every time. I could have put you down in the first minute just from that alone if I wanted to."</p>
 <p>"Why didn’t you?" I asked.</p>
 <p>"Because putting you down wasn’t the point," he said, stepping back and looking at my adjusted position. "Better. Now move around me. Don’t attack yet. Just move and keep that stance intact while you do."</p>
 <p>°°°</p>
@@ -57,7 +57,7 @@ chapter = 329
 <p>Not my focus, that I kept nailed down out of pure stubbornness, but the physical edges. The point where my legs reported their condition had gone from loud protest to a kind of low, constant static, the way pain sometimes shifts when your body accepts it’s not going anywhere. My hands felt thick. My shoulders ached in a way that went down into the joints.</p>
 <p>But I was still standing.</p>
 <p>That felt like the only thing that mattered right now.</p>
-<p>Marlon came at me properly for the first time in the session, or the first time with some real intentionality behind it, a straight combination, readable on purpose I guessed, giving me something I was supposed to actually work with. I slipped the first, which surprised me, caught the second on my forearm where it was supposed to land, tried the pivot he’d shown me twenty minutes ago to redirect and counter—</p>
+<p>Marlon came at me properly for the first time in the session, or the first time with some real intentionality behind it, a straight combination, readable on purpose I guessed, giving me something I was supposed to actually work with. I slipped the first, which surprised me, caught the second on my forearm where it was supposed to land, tried the pivot he’d shown me twenty minutes ago to redirect and counter</p>
 <p>And almost got it.</p>
 <p>Almost. My timing was off by just enough that the counter missed, but the movement was right, the logic of it was right, and I felt it in my body as something different from everything that had come before. Not a flail. Not instinct covering for lack of skill. Something that was starting, just barely, to resemble actual technique.</p>
 <p>Marlon stopped.</p>

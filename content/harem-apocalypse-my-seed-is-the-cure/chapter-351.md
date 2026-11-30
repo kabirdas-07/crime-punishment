@@ -58,7 +58,7 @@ chapter = 351
 <p>But I’d clearly chosen the worst possible word to say that with, and the look she gave me confirmed it.</p>
 <p>A very withering glare in fact.</p>
 <p>"You really can be a piece of trash when you want to be," she said quietly, standing up.</p>
-<p>"Maribel—"</p>
+<p>"Maribel "</p>
 <p>"Fuck off." She cut me off cleanly and walked away, taking herself several rows back into the dark of the hall, dropping into a seat with her arms folded, her back not quite turned to me but close enough.</p>
 <p>I didn’t go after her. I leaned forward, put my head in my hands, and focused on the low throb building behind my eyes. The adrenaline was fading and the headache was moving in to fill the space it left. I let myself sit in it, breathe through it, rest what little I could while the Infected outside continued their dull rhythmic assault on the doors.</p>
 <p>Gradually, over the course of maybe half an hour, the banging thinned out. The pressure against the door eased. The Infected were losing interest, drifting elsewhere, drawn by something else or simply wandering the way they did when there was nothing immediate to fix on.</p>
@@ -77,7 +77,7 @@ chapter = 351
 <p>That path had already been through something. Something was still in it.</p>
 <p>"This way," I said, turning left.</p>
 <p>We came around the corner and I pulled up short.</p>
-<p>The corridor to Halls 3 and 4 was packed. Infected filling the width of it, too many to punch through cleanly without noise and time we didn’t have. I was already calculating, already letting the wind build in my arm—</p>
+<p>The corridor to Halls 3 and 4 was packed. Infected filling the width of it, too many to punch through cleanly without noise and time we didn’t have. I was already calculating, already letting the wind build in my arm</p>
 <p>Then my eyes caught something at the far end.</p>
 <p>There was no way I could miss it and wouldn’t feel it either.</p>
 <p>Standing with its back to us, but enormous. Head nearly brushing the ceiling. Shoulders wider than the frame of a door. Not moving the way the others moved, slower and heavier.</p>

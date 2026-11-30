@@ -20,14 +20,14 @@ chapter = 282
 <p>It didn’t help. The blond man’s grip only tightened.</p>
 <p>So he’d been locked in the room next door. Mei filed that away quickly, assembling the picture, another prisoner, kept separate, someone they were holding with a reason.</p>
 <p>He must have seen her in the doorway because he turned his head, and the desperation in his eyes immediately redirected itself onto her with a new, desperate intensity.</p>
-<p>"You!" He let Tommy go and came toward her. "Tell me, where is Lucy? Where are they keeping her? You must have seen something, heard something—"</p>
+<p>"You!" He let Tommy go and came toward her. "Tell me, where is Lucy? Where are they keeping her? You must have seen something, heard something "</p>
 <p>"I don’t know anyone named Lucy," Mei said.</p>
-<p>"Like hell I’m going to believe—" He reached out toward her arm.</p>
+<p>"Like hell I’m going to believe " He reached out toward her arm.</p>
 <p>He didn’t get there.</p>
 <p>Two forearms came from behind him and locked around his upper body, hauling him backward. The man who had him didn’t look like someone performing a security function and completely different than Tommy. He looked like someone who enjoyed having a reason to use his hands, and had found one.</p>
 <p>Tall. Heavyset in a way that read as dense rather than soft. Tattoos covering both arms from wrist to collarbone, the old kind done in institution ink, uneven and faded in places. He had the eyes of someone who was clearly not entirely sane and had gone through prison definitely much like Williams.</p>
 <p>"Alright, Keith." His voice was low and unbothered more like amused. "Shut up. Now."</p>
-<p>"Romero!" Another man came from further down the corridor. "You’re going to kill him, that’s enough—"</p>
+<p>"Romero!" Another man came from further down the corridor. "You’re going to kill him, that’s enough "</p>
 <p>The man didn’t even finished as Romero gave him a back kick right on his solar plexus sending the man on his knees and choking.</p>
 <p>Mei was speechless seeing that, why did he just knocked up his comrade?</p>
 <p>Romero instead smirked widely and shifted his grip, bringing one forearm up hard against Keith’s throat in a smooth movement, and pressing. Keith’s hands came up immediately, clawing at the arm, his face going red and then a deeper red, mouth working without producing sound.</p>
@@ -47,11 +47,11 @@ chapter = 282
 <p>"You know your situation, little Keith," he said. "You eat when we let you eat, you sleep when we let you sleep, and everything your sister is working her ass off out there to maintain, the arrangements, the civility, the reason you’re breathing right now, that all goes away the moment we decide you’re not worth the trouble." He straightened up, tucking the cigarette between his lips. "So sit down. Eat. Shit. Repeat. It’s a simple schedule."</p>
 <p>He paused, eyes narrowing to slits.</p>
 <p>"As for your sexy sister," Romero said, blowing another cloud of smoke into Keith’s coughing face, "let me handle that sweet ass, little brother."</p>
-<p>"If you touch her—" Keith snarled, shoving himself upright.</p>
+<p>"If you touch her " Keith snarled, shoving himself upright.</p>
 <p>Tommy stepped in fast, locking his arms around Keith from behind. This time Keith had nothing left to fight with.</p>
 <p>Romero laughed, low and ugly.</p>
-<p>"Touch her? Nah." He rolled his hips in a crude thrust, hands gripping empty air like he was already holding her. "I’m gonna grab these hips and fuck her raw—day and night. You’ll watch every second. She kicked my balls once. Next time she’s licking them clean while you sit there crying."</p>
-<p>"I’m gonna kill you," Keith hissed, straining uselessly against Tommy’s iron grip. Tommy’s face twisted—disgust, maybe shame—but he didn’t let go.</p>
+<p>"Touch her? Nah." He rolled his hips in a crude thrust, hands gripping empty air like he was already holding her. "I’m gonna grab these hips and fuck her raw day and night. You’ll watch every second. She kicked my balls once. Next time she’s licking them clean while you sit there crying."</p>
+<p>"I’m gonna kill you," Keith hissed, straining uselessly against Tommy’s iron grip. Tommy’s face twisted disgust, maybe shame but he didn’t let go.</p>
 <p>Romero flicked his cigarette away. "See ya, Keith." He waved lazily and strolled off into the dark.</p>
 <p>Tommy finally released him.</p>
 <p>"Fuck off!" Keith roared, shoving Tommy back and nearly collapsing. He caught the rail, gasping, rubbing his bruised throat.</p>
@@ -62,7 +62,7 @@ chapter = 282
 <p>"Go to hell," Keith said.</p>
 <p>Liam’s smile didn’t move. He looked at Tommy, who had paused at the next door.</p>
 <p>"What are you waiting for? Get her out."</p>
-<p>Tommy looked through the doorway with visible reluctance. "She’s not...she doesn’t look great. And last time—"</p>
+<p>Tommy looked through the doorway with visible reluctance. "She’s not...she doesn’t look great. And last time "</p>
 <p>"Last time she jumped you, yeah, you’ve mentioned it," Liam said. "You’ve been jumped by Emily how many times now and you’re still standing. Stop being a coward and get her moving. Gaspar will have both our heads if his pet doesn’t eat."</p>
 <p>Tommy said something quiet and sharp under his breath that didn’t quite make it to full volume. Then he stepped inside.</p>
 <p>A moment passed. Then another.</p>
@@ -74,18 +74,18 @@ chapter = 282
 <p>Keith saw her.</p>
 <p>The sound that came out of him wasn’t quite a word.</p>
 <p>"W...What are you doing to her?" He asked shocked at first before he rose his tone. "What the hell are you doing to her?!"</p>
-<p>"Shut your mouth—" Liam started.</p>
+<p>"Shut your mouth " Liam started.</p>
 <p>"What are you doing to her I asked?!" Keith’s voice cracked back open, the control lasting about three seconds before it shattered.</p>
 <p>Liam moved fast and without warning, the hand holding the knife swinging in a sharp arc, hitting with the pommel.</p>
 <p>Keith went down, momentum carrying him backward, landing hard at Mei’s feet with his hand already coming up to cover his nose, blood appearing immediately between his fingers. He sat there for a moment, stunned, blinking through it.</p>
 <p>Mei looked down at him wondering how many time he was going to get beaten up today.</p>
 <p>Tommy meanwhile had frozen in place, still holding the darkhaired woman’s arm, watching the spot where Keith had been standing with an expression that had stopped being neutral and was currently doing several complicated things at once. When he looked at Liam, something in his face had made a decision.</p>
-<p>"I’m done with this," he said, low and tight. "I’m done with it, Liam. I didn’t sign up for—"</p>
+<p>"I’m done with this," he said, low and tight. "I’m done with it, Liam. I didn’t sign up for "</p>
 <p>"You didn’t sign up for anything, that’s the point," Liam said, already straightening up like nothing had happened. "You’re here. This is what here looks like."</p>
 <p>"Emily." Tommy’s jaw tightened. "I’m getting her out. Once this whole thing with the Boardwalk group wraps up, I’m taking her and we’re leaving."</p>
 <p>Liam looked at him. Then he laughed out loud.</p>
 <p>"Emily," he repeated. "You want to walk out of here with Emily." He shook his head slowly. "Have you looked at her lately? Actually looked? Gaspar’s the only reason she hasn’t torn this whole building apart. You take her out of here, she’ll have your throat before you hit the next block."</p>
-<p>"We are locking her up like she’s an animal—"</p>
+<p>"We are locking her up like she’s an animal "</p>
 <p>"She is currently behaving worse than animal?" Liam said with a glare. "Get your shit together."</p>
 <p>Tommy just glared at him. "When this is done," he said, "I’m done."</p>
 <p>He didn’t wait for an answer. He nudged the woman gently forward.</p>

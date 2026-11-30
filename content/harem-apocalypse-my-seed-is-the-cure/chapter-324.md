@@ -15,7 +15,7 @@ chapter = 324
 <p>"I mean... I’ve heard people talking," I said, shrugging it off as casually as I could manage. "Around the Boardwalk. Some of the others. She’s..." I searched for the least loaded way to finish the sentence. "She’s clearly someone people notice."</p>
 <p>That was putting it mildly. The few comments I’d caught in passing from the men around the Boardwalk, mostly the older ones, who had apparently decided that subtlety was optional in the apocalypse had made Carmen’s standing in the community’s general appreciation fairly clear.</p>
 <p>Maribel studied me for a moment with narrowed eyes. "You’re not getting any ideas, are you? Because I will make your life difficult. I’m warning you right now."</p>
-<p>"What? No," I said, wincing. "That’s not what I—"</p>
+<p>"What? No," I said, wincing. "That’s not what I "</p>
 <p>"You better not," she said, turning back around. "She doesn’t need that."</p>
 <p>She doesn’t need what?!</p>
 <p>I followed her in silence for a few steps, choosing not to argue. I had four girlfriends. Four. The last thing any reasonable version of me was doing was entertaining ideas about anyone else. If I’d said that out loud, though, Maribel would probably have stopped walking entirely and stared at me with a contemptuous look.</p>
@@ -30,15 +30,15 @@ chapter = 324
 <p>Then why Shannon didn’t like it?</p>
 <p>Maybe she still felt attached to her deceased father and didn’t like the fact that her mother liked someone else.</p>
 <p>But from what I had heard...</p>
-<p>"Carmen was already divorced before everything fell apart, right?" I said. "So it’s not like—"</p>
+<p>"Carmen was already divorced before everything fell apart, right?" I said. "So it’s not like "</p>
 <p>"Yeah," Maribel confirmed. "Long before."</p>
 <p>So it wasn’t really surprising. A woman who had already rebuilt her life once, already redefined what family looked like for herself and her daughter, of course she could do it again. Of course she could find something worth caring about in someone. Nobody had any business telling a mother she’d used up her chances at that.</p>
 <p>I found myself thinking, briefly and without fully meaning to, about my own mother.</p>
-<p>She’d never done that. Never even come close, as far as I could tell. There had been men over the years who had clearly been interested, moments where something could have started, and she had always — quietly, without making a production of it, stepped back from it. Closed the door before it opened.</p>
+<p>She’d never done that. Never even come close, as far as I could tell. There had been men over the years who had clearly been interested, moments where something could have started, and she had always quietly, without making a production of it, stepped back from it. Closed the door before it opened.</p>
 <p>I’d understood it even as a kid, in the vague and incomplete way kids understand things that are really about the adults around them. After my father, after everything he’d done, all the ways he’d used me as the easiest outlet for whatever was eating him on a given day, she hadn’t wanted to bring another man into our space. Hadn’t wanted to risk it. Hadn’t wanted me to feel uncertain or unsafe or like I’d lost the one corner of the world that was just ours.</p>
 <p>She’d done that for me.</p>
 <p>All of it, for me.</p>
-<p>And I had given her back, what, exactly? Years of her worrying. Years of watching me carry things she couldn’t reach. And then the world had ended, and I hadn’t—</p>
+<p>And I had given her back, what, exactly? Years of her worrying. Years of watching me carry things she couldn’t reach. And then the world had ended, and I hadn’t</p>
 <p>I shook my head. Not hard, just enough to interrupt the current before it pulled me under. I’d been doing that more lately, catching the thought before it became a spiral, redirecting before the weight of it got too settled. It didn’t always work. But it was better than just letting it go where it wanted to go.</p>
 <p>"I see..." I nodded briefly.</p>
 <p>Maribel shot me a sharp look then. "Anyway, behave yourself in there. I mean it."</p>
@@ -51,7 +51,7 @@ chapter = 324
 <p>She kept moving.</p>
 <p>"How exactly do I come across?" I asked, catching up to her. "Like, from the outside. To people here. What does it look like?"</p>
 <p>Maribel glanced at me without breaking stride, something unreadable moving briefly across her face. "What do you mean?"</p>
-<p>"I mean—" I tried to figure out how to ask what I was actually asking. Sydney, Rachel, Cindy and I had never exactly made formal announcements about anything. We existed in our own orbit most of the time, close enough that we probably didn’t notice how it looked from the outside, far enough from the Boardwalk’s daytoday that I hadn’t really stopped to think about what picture we painted for people who didn’t know us.</p>
+<p>"I mean " I tried to figure out how to ask what I was actually asking. Sydney, Rachel, Cindy and I had never exactly made formal announcements about anything. We existed in our own orbit most of the time, close enough that we probably didn’t notice how it looked from the outside, far enough from the Boardwalk’s daytoday that I hadn’t really stopped to think about what picture we painted for people who didn’t know us.</p>
 <p>But we weren’t always careful. Sydney especially was not a person who prioritized careful.</p>
 <p>"What are you even asking?" Maribel’s eyes narrowed, suspicion sharpening her expression like she was trying to read between lines she couldn’t quite find.</p>
 <p>"Nothing," I said quickly, and started walking.</p>
@@ -78,18 +78,18 @@ chapter = 324
 <p>"I came to accompany him," Maribel said, tilting her head toward me. "I’m responsible for him while he’s here."</p>
 <p>Summer’s gaze shifted to me and stayed there for a moment, a brief, quiet beat of something I couldn’t fully read behind her eyes before it passed. "Oh. You must be Ryan."</p>
 <p>What a great actress.</p>
-<p>"I’ll just eat somewhere else," I said, already halfturning. "I don’t want to crowd the place—"</p>
+<p>"I’ll just eat somewhere else," I said, already halfturning. "I don’t want to crowd the place "</p>
 <p>A hand closed around my arm.</p>
 <p>Shannon had appeared from somewhere inside, materialized without warning, and was now pulling me through the doorway with a cheerful smile.</p>
 <p>"Stop standing there and come in," she said.</p>
 <p>"I’m here too, you know!" Maribel said from behind complaining.</p>
 <p>Shannon turned just long enough to stick her tongue out at her, then continued pulling me inside.</p>
-<p>"This girl—" Maribel stepped through the door behind us, muttering. "Why is she attached to him like that?"</p>
+<p>"This girl " Maribel stepped through the door behind us, muttering. "Why is she attached to him like that?"</p>
 <p>Honestly, I was asking myself the same thing. I hadn’t done anything to encourage it.</p>
 <p>The inside of the house was warm just like before.</p>
 <p>"Ryan, welcome."</p>
 <p>Carmen appeared from the kitchen doorway, a dish towel folded over one arm, her expression open and pleased.</p>
-<p>"Thank you for having me," I started, "I didn’t mean to just show up—"</p>
+<p>"Thank you for having me," I started, "I didn’t mean to just show up "</p>
 <p>"Don’t be silly," she said, waving it off before I finished.</p>
 <p>Then movement behind her.</p>
 <p>A familiar figure stepped out from the interior, filling the kitchen doorway.</p>

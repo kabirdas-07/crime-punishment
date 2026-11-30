@@ -6,7 +6,7 @@ chapter = 272
 +++
 
 <p>Molly led us back through the Boardwalk’s interior at an unhurried pace, moving through the main stretch.</p>
-<p>I fell into step beside her with Maribel on my other side, the two of them bookending me naturally without any particular discussion about it. Behind us, Cindy and Daisy had drifted into their own orbit — I could hear them talking, Cindy pointing things out, Daisy responding with quiet interest, occasionally surprised by something. First time through here for both of them, and the Boardwalk had a way of making an impression even now.</p>
+<p>I fell into step beside her with Maribel on my other side, the two of them bookending me naturally without any particular discussion about it. Behind us, Cindy and Daisy had drifted into their own orbit I could hear them talking, Cindy pointing things out, Daisy responding with quiet interest, occasionally surprised by something. First time through here for both of them, and the Boardwalk had a way of making an impression even now.</p>
 <p>"You know," Molly said, her eyes forward, "when you walked out of here the first time, I already had a feeling we’d be seeing you again."</p>
 <p>"That obvious?" I asked.</p>
 <p>"You said what you said about leaving the city." She glanced at me sideways. "But the way you said it, there was no weight behind it. Like you were repeating a plan that had already quietly stopped being the plan."</p>
@@ -70,7 +70,7 @@ chapter = 272
 <p>Rico made a sound low in his throat and walked forward until he was close enough that keeping my eyes front meant looking directly at him.</p>
 <p>"That’s enough," he said, shaking his head and his expression twisted into annoyance. "We’ve heard enough. Take your group and leave the city before you get everyone around you killed. That’s the smart play. That’s the only play."</p>
 <p>"We cleared the area we’re in," I said, shifting my gaze to him without giving any ground. "With our own hands and our own blood. You don’t own this city. You don’t get to tell us to leave it."</p>
-<p>"What did you just say you—!""</p>
+<p>"What did you just say you !""</p>
 <p>Marlon’s hand came up, sharp and clean, and Rico stopped immediately, mouth still open, jaw tight, but stopped.</p>
 <p>Marlon looked at me.</p>
 <p>"You’re not wrong that we want Callighan gone," he said quietly. "Everyone here wants that. But wanting it and doing it are two very different things. I won’t send my people into a fight we can’t win just because someone I barely know showed up and told me he’s ready to help." He paused. "I won’t spend my people’s lives on a losing war."</p>

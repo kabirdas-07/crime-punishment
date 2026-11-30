@@ -17,7 +17,7 @@ chapter = 342
 <p>"Really." She tilted her head. "Where is your girlfriend right now?"</p>
 <p>"Excuse me?"</p>
 <p>"Cindy," she said flatly. "She’s your girlfriend. Correct?"</p>
-<p>"She’s not—" The words came out and then stopped dead in my throat.</p>
+<p>"She’s not " The words came out and then stopped dead in my throat.</p>
 <p>I couldn’t finish that sentence.</p>
 <p>I stood there for a half second in internal conflict, because denying it, even just for the sake of keeping things quiet, keeping the whole arrangement ambiguous for now, sat completely wrong with me. Cindy was my girlfriend. She definitely was. She meant a lot to me. Saying otherwise, even as a technicality, even in a conversation I could explain away later, made me feel like something I didn’t want to be.</p>
 <p>I shut my mouth.</p>
@@ -28,7 +28,7 @@ chapter = 342
 <p>"I didn’t do anything that warrants that word," I said awkwardly. "If you’re confused about what you walked in on, Wanda was having a hard time. I was comforting her. That’s all it was."</p>
 <p>"I’ve never seen anyone comfort a stranger like that," Maribel said, unmoved.</p>
 <p>"She’s not a stranger. She’s a friend."</p>
-<p>"Does that make it better?" Maribel raised an eyebrow. "Honestly, it’s already a little strange that you have this many close girl friends. Actually—" She paused, visibly counting something in her head. "You have more women friends than male friends, don’t you?"</p>
+<p>"Does that make it better?" Maribel raised an eyebrow. "Honestly, it’s already a little strange that you have this many close girl friends. Actually " She paused, visibly counting something in her head. "You have more women friends than male friends, don’t you?"</p>
 <p>I made a sound somewhere between a groan and a sigh.</p>
 <p>That one landed somewhere tender and I wasn’t entirely sure why. It really hurt to hear that actually. Unfortunately I was never able to make friends before and first real male friend I made was Christopher and the world had to turn into apocalypse for that.</p>
 <p>"You’re one of my friends," I said, pivoting. "So yes. Is that a problem?"</p>
@@ -66,7 +66,7 @@ chapter = 342
 <p>"Well, now you have your straight answer. Keep it to yourself."</p>
 <p>"Why?" She looked at me, puzzled. "Does nobody in your group even know?"</p>
 <p>"Something like that," I said, with the kind of carefully neutral tone that communicates everything while technically saying nothing.</p>
-<p>"But why would you—"</p>
+<p>"But why would you "</p>
 <p>"Maribel." I looked at her calmly. "My love life is, with respect, none of your business."</p>
 <p>She opened her mouth, closed it, then opened it again. Then apparently decided there was no angle worth pursuing and lifted both shoulders in a shrug that managed to say ’fine, but I think this is strange’ without using a single word.</p>
 <p>"Whatever," she said finally, and kept walking.</p>
@@ -77,7 +77,7 @@ chapter = 342
 <p>So not toward the Boardwalk, which sat to the east and was at least familiar ground with Marlon’s comment keeping an eye on things over there. West was the other side, barely scouted.</p>
 <p>"I told them not to push too far out there," Martin said, his fists closing at his sides, with a guilty expression.</p>
 <p>"I’ll go check," I said.</p>
-<p>He turned to me quickly. "Ryan, you literally just came back—"</p>
+<p>He turned to me quickly. "Ryan, you literally just came back "</p>
 <p>"Don’t worry about it," I said, cutting off the protest before it could build into something. "I’ll bring them back."</p>
 <p>He held my gaze for a second, then nodded, something in his shoulders dropping. "Thank you."</p>
 <p>I turned to go.</p>

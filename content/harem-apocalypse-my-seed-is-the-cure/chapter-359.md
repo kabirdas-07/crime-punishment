@@ -60,9 +60,9 @@ chapter = 359
 <p>Her body reacted entirely on its own, moved by pleasure she’d never felt before and didn’t yet have the vocabulary to recognize. Her hips shifted toward my hand again with a small, unconscious, completely beyond her control and she didn’t even notice, keeping her eyes closed, hands clenched tight against the carpet of the elevated dais.</p>
 <p>Feeling her resistance dissolving, replaced by something her body was beginning to want despite her mind’s complicated relationship with the situation, I chose to accelerate carefully.</p>
 <p>I plunged my index finger deeper in one smooth motion and simultaneously pressed my middle finger against her entrance alongside it.</p>
-<p>"Haa—ahnn!"</p>
+<p>"Haa ahnn!"</p>
 <p>Her inner walls immediately tightened around my index finger like a reflex. I worked my middle finger inside her alongside the first, stretching her gently, and began stroking her inner walls with both.</p>
-<p>"N—No—wait—haaah!"</p>
+<p>"N No wait haaah!"</p>
 <p>She cummed instantly.</p>
 <p>It hit her so fast she clearly didn’t understand what was happening. Her thighs tried to close against my arms, her legs crossed against my waist, and she raised her head sharply off the carpet, eyes snapping open, blurry and completely unfocused, her expression twisted into something between shock and overwhelming pleasure.</p>
 <p>I stayed completely still, watching her come undone around my fingers with my mouth slightly open.</p>

@@ -24,13 +24,13 @@ chapter = 347
 <p>"And if they start shooting? I can take care of myself, what about you?" The patience in my voice was wearing thin now, fraying at the edges.</p>
 <p>"Worry about yourself," she said, already walking past me. "I’ll worry about myself."</p>
 <p>I stopped. Reached out and caught her arm, pulling her back.</p>
-<p>"Leave me—"</p>
+<p>"Leave me "</p>
 <p>"I won’t let you die on me." The words came out harder than I meant them to. I was looking straight at her when I said it and I didn’t look away.</p>
 <p>Because this was exactly what happened with Jasmine.</p>
 <p>I let her come with me that time too. She insisted, I gave in, and I told myself it would be fine, that I’d keep her safe, that it would be different. It wasn’t different. I lost her. And that sat on me in a way that never really lifted. The circumstances here weren’t the same, the danger wasn’t identical, but the shape of it, the shape was the same.</p>
 <p>Maribel went quiet for a moment. Something shifted in her expression when she looked at me, like she caught a glimpse of something she hadn’t expected.</p>
 <p>"You’re the kind of guy who wants to do everything alone, aren’t you," she said.</p>
-<p>"I’m more likely to walk out of this than you are," I said, because it was true and there was no gentle way to say it. "Just go back and warn the others—"</p>
+<p>"I’m more likely to walk out of this than you are," I said, because it was true and there was no gentle way to say it. "Just go back and warn the others "</p>
 <p>She pulled her arm free before I could finish.</p>
 <p>"I’m not one of these women around you who just falls in line and does what she’s told," she said.</p>
 <p>They don’t listen to me either, for the record.</p>
@@ -53,7 +53,7 @@ chapter = 347
 <p>"You’re right," I said. "Without my Symbiote, I’d have been dead three months ago. Probably in my own high school hallway."</p>
 <p>Maribel slowed, then stopped. She turned to look at me.</p>
 <p>"I’ve always been weak. That’s not selfpity, it’s just fact. Strip away the Symbiote and what’s left is a guy with no power, no edge, no confidence, nothing that makes him useful in a fight. Just the same person I was before all of this started."</p>
-<p>"W...wait, I never said—"</p>
+<p>"W...wait, I never said "</p>
 <p>She tried to cut in but I kept going.</p>
 <p>"Without Dullahan, I’m not sure I would’ve built what I have now either. The people around me, the connections." I paused, not saying the full thing out loud but thinking it clearly enough. Sydney, Rachel, Elena, Cindy, I couldn’t picture any of them ending up beside someone like the person I used to be. Quiet, hesitant, always half a second behind everyone else. And Christopher, there’s no version of events where someone like him becomes friends with someone like I was.</p>
 <p>"The Symbiote covers the cracks," I said, meeting her eyes. "The weakness, the cowardice. I know that. But that’s exactly why I also know, it’s never just about skill or courage." My voice dropped a little, steadier than I expected. "Sometimes it comes down to luck. To tiny details that could’ve gone either way."</p>

@@ -32,7 +32,7 @@ chapter = 331
 <p>"You’re covered in grass and dried sweat and I think that might be blood on your collar," she said. "You should wash up."</p>
 <p>"Yeah." I rolled my shoulder carefully, wincing slightly. "I’ll head to the sea."</p>
 <p>"Open air bath?" She asked, something light in her voice.</p>
-<p>"The air’s clean out there," I said. "Actual clean, salt and sea wind, none of the smell that comes with everything else now. And the light at this hour—" I paused, glancing toward the direction of the waterfront. "It’s a good time of day for it."</p>
+<p>"The air’s clean out there," I said. "Actual clean, salt and sea wind, none of the smell that comes with everything else now. And the light at this hour " I paused, glancing toward the direction of the waterfront. "It’s a good time of day for it."</p>
 <p>She smiled hearing that in agreement.</p>
 <p>"It really is," she said. "That’s my favorite time out there. I stay until the sun gets low sometimes. Just sit with it."</p>
 <p>We started walking without any formal decision to do so, falling into step together in the direction of the Boardwalk and past it, toward the shore. Summer walked with her bag over one shoulder and her hands loose at her sides, the evening breeze already picking up slightly as we got closer to the water.</p>

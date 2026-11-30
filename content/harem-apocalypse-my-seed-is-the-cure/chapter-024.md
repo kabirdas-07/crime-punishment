@@ -13,27 +13,27 @@ chapter = 24
 <p>"Some managed to escape early on," Alisha continued. "When things first went wrong. But most..." She didn’t finish the sentence. She didn’t need to.</p>
 <p>Most had been infected. Turned into the very monsters we were all running from.</p>
 <p>"You must have been pretty smart and lucky," I said, genuine admiration creeping into my voice. "My high school got almost no survivors."</p>
-<p>Only Liam’s group had made it out alive besides me and Emily who gott lucky thanks to my awakening—maybe a few others who’d managed to run in those first chaotic moments, but I doubted they’d survived the massive hordes that had swept through the city like a living tsunami.</p>
+<p>Only Liam’s group had made it out alive besides me and Emily who gott lucky thanks to my awakening maybe a few others who’d managed to run in those first chaotic moments, but I doubted they’d survived the massive hordes that had swept through the city like a living tsunami.</p>
 <p>Liam’s dozen survivors wasn’t much when you considered the thousandplus students that had filled the highschool just the morning before it happened. Laughing, complaining about tests, worried about prom dates and college applications. All of that seemed like a different universe now.</p>
-<p>But Lexington Charter was different. Elite schools like this rarely housed more than three hundred students total. Smaller class sizes, more exclusive admission—which, ironically, might have saved lives.</p>
+<p>But Lexington Charter was different. Elite schools like this rarely housed more than three hundred students total. Smaller class sizes, more exclusive admission which, ironically, might have saved lives.</p>
 <p>"We had casualties too, but not as many as we could have," Alisha said. "Thankfully, there were a lot of absences the day the virus started spreading."</p>
 <p>I frowned, something not sitting right about that. "Absences? Maybe they just got infected somewhere else?"</p>
 <p>"I don’t know," Alisha shook her head slowly. "Everything was normal before that day, so I don’t think so..."</p>
 <p>Elena uncrossed her arms and stepped closer, her earlier hostility replaced by a familiar frustration I’d been feeling myself. "It’s not normal at all, this virus. It just appeared out of nowhere. In the news, they kept saying it was some minor outbreak, nothing to worry about."</p>
 <p>"Yeah," I agreed, feeling that same bitter confusion rise in my chest. "I remember that too."</p>
 <p>The media coverage had been so casual, so dismissive. Health officials reassuring everyone that this was just another flu variant, maybe slightly more contagious but nothing that couldn’t be managed with standard protocols. Keep washing your hands, maybe wear a mask if you felt sick. Business as usual.</p>
-<p>Then, within hours—not days, not weeks, but hours—the entire world had collapsed into chaos.</p>
+<p>Then, within hours not days, not weeks, but hours the entire world had collapsed into chaos.</p>
 <p>"In movies, maybe something like this happens overnight," I continued, voicing thoughts that had been gnawing at me since this nightmare began. "But in real life, shouldn’t we have seen it coming? Shouldn’t there have been warning signs, containment measures, something?"</p>
 <p>The whole situation felt wrong on a fundamental level. Add in my own strange awakening, the powers I’d somehow developed, and the picture became even more disturbing.</p>
 <p>"Did any of your parents come to get you?" I asked, suddenly remembering why we’d come to Lexington in the first place. "I mean, you’re all from wealthy families, right? Rich people usually have contingency plans for disasters."</p>
 <p>The effect of my question was immediate and stark. Both sisters fell silent, their expressions shifting to something darker, more guarded.</p>
 <p>Alisha’s gaze dropped to the floor, while Elena bit her lower lip hard enough that I worried she might draw blood.</p>
 <p>"No one came?" I asked, unable to hide my shock.</p>
-<p>These were the children of the elite—senators, CEOs, celebrities, people with private jets and personal security teams. If anyone should have been rescued in the first wave of evacuations, it should have been them.</p>
+<p>These were the children of the elite senators, CEOs, celebrities, people with private jets and personal security teams. If anyone should have been rescued in the first wave of evacuations, it should have been them.</p>
 <p>"They... they might have been caught in the initial wave of infected," Alisha said finally. "We can’t blame them for that."</p>
 <p>"Yeah, but you’re still their kids," I pressed.</p>
-<p>"We know that!" Elena’s voice cracked slightly, her hands clenching into fists. "But what if—"</p>
-<p>"That’s why we’re still waiting," Alisha interrupted smoothly, shooting her sister a warning look. "At least our father was traveling when this started two days ago. We’re hoping..." She didn’t finish the sentence, but I could hear the desperate hope in her voice—hope that his absence meant safety, not infection.</p>
+<p>"We know that!" Elena’s voice cracked slightly, her hands clenching into fists. "But what if "</p>
+<p>"That’s why we’re still waiting," Alisha interrupted smoothly, shooting her sister a warning look. "At least our father was traveling when this started two days ago. We’re hoping..." She didn’t finish the sentence, but I could hear the desperate hope in her voice hope that his absence meant safety, not infection.</p>
 <p>Something about their accent had been nagging at me since I’d first heard them speak. Their English was perfect, but there was a subtle lilt to certain words, a particular way of shaping vowels that spoke of another language lurking beneath.</p>
 <p>"Where are you from originally?" I asked, unable to contain my curiosity any longer.</p>
 <p>"Russia," Alisha answered simply.</p>
@@ -56,13 +56,13 @@ chapter = 24
 <p>Alisha cleared her throat delicately, shooting an apologetic glance in my direction.</p>
 <p>"Please forgive my sister," she said with a weary sigh. "She’s just... on edge with everything that’s happening."</p>
 <p>Elena straightened her shoulders, trying to salvage what remained of her dignity. "I am perfectly fine!"</p>
-<p>"Hmm..." Alisha however turned her gaze on my injured head. Without warning, she stepped closer, close enough that I could catch the faint scent of her shampoo—something floral that seemed impossibly delicate given our circumstances.</p>
+<p>"Hmm..." Alisha however turned her gaze on my injured head. Without warning, she stepped closer, close enough that I could catch the faint scent of her shampoo something floral that seemed impossibly delicate given our circumstances.</p>
 <p>I blinked in surprise as she raised her hand tentatively toward my head, her fingers hovering just inches from the wound Elena had inflicted. "Should I bandage it?" She asked.</p>
 <p>"I... I would appreciate that," I managed to say, suddenly very aware of how close she was standing.</p>
-<p>This close, I could truly appreciate just how striking she was. It wasn’t just her beauty—though that was undeniable—but something about the gentle determination in her eyes, the way she moved with quiet grace even in this nightmare scenario.</p>
+<p>This close, I could truly appreciate just how striking she was. It wasn’t just her beauty though that was undeniable but something about the gentle determination in her eyes, the way she moved with quiet grace even in this nightmare scenario.</p>
 <p>Truly an Elite Lady of an Elite Academy.</p>
 <p>Before I could process what was happening, Elena began tearing at the fabric of her own shirt, ripping strips. The sound of tearing cloth filled the small space.</p>
-<p>"Hey, you don’t have to—" I started awkwardly, but she cut me off with a sharp look.</p>
+<p>"Hey, you don’t have to " I started awkwardly, but she cut me off with a sharp look.</p>
 <p>As she worked, I caught glimpses of pale skin at her waist where the fabric had been torn away. Thankfully, her blazer provided enough coverage to maintain some modesty, but the gesture spoke volumes about the severity of our situation.</p>
 <p>"Don’t move," Alisha instructed softly, her fingers now working to wrap the makeshift bandage around my head. I obediently lowered my head to make her task easier as she worked.</p>
 <p>Her touch was surprisingly gentle, careful not to aggravate the injury as she secured the fabric. I found myself holding my breath, hyperaware of every brush of her fingers against my scalp.</p>
@@ -70,13 +70,13 @@ chapter = 24
 <p>"Thank you," I said, reaching up to scratch my cheek selfconsciously. The bandage felt secure, and already the throbbing in my head seemed more manageable.</p>
 <p>Of the two sisters, Alisha was clearly the more levelheaded one. Where Elena was all fire and unpredictable emotion.</p>
 <p>When I glanced over at Elena, I noticed she had turned away, her gaze fixed intently on something outside the window. Her shoulders were tense, and she was clenching and unclenching her free hand in a nervous rhythm. The guilt was written across her posture as clearly as if she’d spoken it aloud.</p>
-<p>Despite everything—the attack, the harsh words, the suspicion—I found myself feeling a stab of sympathy for her. She wasn’t truly malicious, just scared and overwhelmed like the rest of us and clearly she wasn’t good with words.</p>
+<p>Despite everything the attack, the harsh words, the suspicion I found myself feeling a stab of sympathy for her. She wasn’t truly malicious, just scared and overwhelmed like the rest of us and clearly she wasn’t good with words.</p>
 <p>"Wwhat are you staring at?" Elena’s voice interrupted my thoughts as she caught me watching her. She gave me what she probably intended as a fierce glare, but the effect was somewhat diminished by the uncertainty flickering in her eyes.</p>
 <p>I couldn’t help but smirk slightly. For all her bluster, she was still just a frightened student trying to make sense of an impossible situation.</p>
 <p>"Nothing," I replied, then forced myself to focus on the task at hand. "Anyway, we need to find a way to get out of here and locate our respective groups on the third floor, right?"</p>
 <p>Alisha nodded eagerly, seeming relieved to move the conversation toward practical matters. "Yes, that would be ideal. We’ll be stronger together, at least until we can reunite with the others."</p>
 <p>"Alright," I agreed, shouldering my bag and reaching inside for my knife.</p>
-<p>"AAlya!" Elena’s voice cracked with panic as the blade came into view. She immediately grabbed Alisha’s arm, pulling her sister protectively behind her. "What are you—"</p>
+<p>"AAlya!" Elena’s voice cracked with panic as the blade came into view. She immediately grabbed Alisha’s arm, pulling her sister protectively behind her. "What are you "</p>
 <p>The fear in her voice was so genuine, so raw, that I almost felt guilty for carrying the weapon. Almost. But in a world where the dead walked and hunted the living, sentiment was a luxury we couldn’t afford.</p>
 <p>I couldn’t suppress a quiet chuckle at her reaction, which only seemed to inflame her temper further.</p>
 <p>"W...what are you smirking about?" Elena asked, brandishing the bloody chair leg like a club. "I can beat you up again if you even think about attacking us!"</p>
@@ -92,5 +92,5 @@ chapter = 24
 <p>Seeing them side by side like that, I was struck once again by how remarkably similar they were. The genetic lottery had been generous to both sisters, but more than that, they moved with an almost unconscious synchronization that spoke of years spent in each other’s company. True twins in every sense of the word.</p>
 <p>"Alright," I breathed deeply, trying to center myself for whatever lay beyond the classroom door. "Let me check the hallway first."</p>
 <p>I approached the door with careful, measured steps, my knife held ready but not raised threateningly. The metal handle was cool under my palm as I turned it slowly, creating just enough of a gap to peer out into the corridor beyond.</p>
-<p>The hallway stretched in both directions with Infected wandering on both sides. I waited, counting my heartbeats as I watched for movement. After what felt like an eternity, a figure shambled past our door—one of the infected, moving with that characteristic jerky, unnatural gait. I held my breath until it disappeared around the corner, then waited another full minute to be certain it was alone.</p>
+<p>The hallway stretched in both directions with Infected wandering on both sides. I waited, counting my heartbeats as I watched for movement. After what felt like an eternity, a figure shambled past our door one of the infected, moving with that characteristic jerky, unnatural gait. I held my breath until it disappeared around the corner, then waited another full minute to be certain it was alone.</p>
 <p>"Now," I whispered, easing the door open just wide enough for us to slip through.</p>

@@ -36,7 +36,7 @@ chapter = 274
 <p>I looked at Marlon. Then back at Summer. Then at Marlon again. I was genuinely trying to find a single shared feature and coming up completely empty. Marlon was a wall of muscle and hard edges, built like someone who’d spent decades doing things the hard way. Summer looked like she’d been assembled entirely from softer materials, delicate where he was rough, light where he was shadow.</p>
 <p>"What?" Summer tilted her head at me.</p>
 <p>"You just...don’t look anything like each other," I said carefully. "I was surprised, that’s all."</p>
-<p>My eyes had drifted slightly, doing that automatic toptobottom sweep you do when you’re trying to figure something out, and I was still processing the complete visual mismatch between father and daughter when—</p>
+<p>My eyes had drifted slightly, doing that automatic toptobottom sweep you do when you’re trying to figure something out, and I was still processing the complete visual mismatch between father and daughter when</p>
 <p>A pain hit my ear.</p>
 <p>"Will you stop giving girls those long, slow stares?" Cindy had reached up and grabbed my ear, twisting it just enough to make a point.</p>
 <p>"M...My bad," I said quickly, looking away. "Sorry."</p>
@@ -62,7 +62,7 @@ chapter = 274
 <p>"I think she understood it about three conversations ago," Rico said from somewhere behind him.</p>
 <p>Marlon turned around.</p>
 <p>Rico flinched like he’d been caught stealing food rations.</p>
-<p>"N — Nothing! I said nothing!"</p>
+<p>"N Nothing! I said nothing!"</p>
 <p>This guy quickly deflated under his boss.</p>
 <p>"I feel bad for her," Cindy said quietly beside me. Her voice had lost that edge. She was watching the direction Summer had disappeared, something soft and a little sad moving across her face. "But also...kind of jealous that she still has a father."</p>
 <p>"Yeah," Daisy agreed from my other side. "Yeah."</p>
@@ -70,7 +70,7 @@ chapter = 274
 <p>Yeah. They weren’t wrong.</p>
 <p>The apocalypse had a way of collecting things from you. People, places, the version of yourself that existed before. I’d stopped counting what I’d lost a long time ago because the list had gotten too long to carry. But if I could have one thing back, just one...</p>
 <p>It would’ve been my mother.</p>
-<p>I was still somewhere in that thought when—</p>
+<p>I was still somewhere in that thought when</p>
 <p>"Then, gray boy."</p>
 <p>SLAP!</p>
 <p>"Ughnn!"</p>
@@ -89,7 +89,7 @@ chapter = 274
 <p>Though with Carmen and Shannon, I doubted it was really about privacy. That house was theirs. It had been theirs before any of this happened, back when the world still made sense and people still had things like routines and grocery lists and weekend plans. Whatever memories lived inside those walls, they weren’t ready to walk away from them. I understood that more than I wanted to admit.</p>
 <p>"But you cleared a whole hotel in a single day?" Marlon asked suddenly, turning to look at me with a slight frown.</p>
 <p>"We started in the morning and finished by afternoon," Cindy said brightly, stepping up beside me with no small amount of pride in her voice.</p>
-<p>Well. She wasn’t wrong. She was just leaving out the part where our group included a Dullahan, which tended to significantly speed up the process of removing things that wanted to eat you. And Christopher — even without the Dullahan’s edge, the guy had spent enough time around people like us that whatever he used to be, he wasn’t exactly normal anymore either. People change when survival is the daily assignment.</p>
+<p>Well. She wasn’t wrong. She was just leaving out the part where our group included a Dullahan, which tended to significantly speed up the process of removing things that wanted to eat you. And Christopher even without the Dullahan’s edge, the guy had spent enough time around people like us that whatever he used to be, he wasn’t exactly normal anymore either. People change when survival is the daily assignment.</p>
 <p>Marlon made a considering sound and nodded slowly. Then his eyes dropped, not rudely, just observationally, and landed on Cindy’s oversized red shirt, then on my tank top.</p>
 <p>You didn’t need to be a genius to connect the dots on that one.</p>
 <p>"Quite the thoughtful boyfriend you are," he said, glancing at me. "Though I will say, it is pretty warm out here."</p>
@@ -101,7 +101,7 @@ chapter = 274
 <p>"Appointment backlog," I said. "Too many people, not enough optometrists still operating. They told her to wait along thousands of Infected."</p>
 <p>Marlon shot me a look that clearly communicated what he thought about that answer.</p>
 <p>From beside me I heard Cindy stifle a laugh. Daisy made a small, mortified sound.</p>
-<p>"Pffhh—"</p>
+<p>"Pffhh "</p>
 <p>I turned slightly my head. Maribel had her hand pressed over her mouth, shoulders shaking with something she was actively fighting not to let out. The moment she realized I was looking at her, she straightened up and stared very hard at a spot on the ground.</p>
 <p>"And you, glass girl," Marlon said, turning his attention fully to Daisy now. "How do you intend to manage going forward? You’re essentially working with one eye."</p>
 <p>"Y...Yes, I know," Daisy said, adjusting her glasses selfconsciously. "But we think there might be optical centers in the area...some of them had preordered stock sitting uncollected. There’s a chance some of the prescriptions could be close enough to work for me."</p>

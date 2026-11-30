@@ -23,16 +23,16 @@ chapter = 294
 <p>He didn’t return it. He stopped in the middle of the lobby and let his gaze move across their faces slowly.</p>
 <p>"What happened?" His voice was flat and cold as a slab of concrete.</p>
 <p>Silence fell until one man stepped forward, visibly steeling himself, shoulders drawn in like he was bracing for impact.</p>
-<p>"It... it was a kid, I think. He knocked me out. I saw him before he did it, he must be the one who took the battery and Lucy. He, uh..." The man swallowed. "He couldn’t have been more than eighteen. Maybe a little older, but not by much—"</p>
+<p>"It... it was a kid, I think. He knocked me out. I saw him before he did it, he must be the one who took the battery and Lucy. He, uh..." The man swallowed. "He couldn’t have been more than eighteen. Maybe a little older, but not by much "</p>
 <p>"And he knocked you out." Callighan repeated.</p>
 <p>The man’s fists clenched at his sides. His face went red. Around him, a few of the others exchanged looks, the kind that weren’t quite smirks but were close enough to sting.</p>
 <p>"Lucy is trained," Callighan continued. "A kid you could barely describe managed to take her*as well?"</p>
 <p>"From what I saw... from a distance... yeah, it looked that way," another man offered, nodding carefully.</p>
 <p>Callighan looked at him for a moment. Then back to the first.</p>
 <p>"What did he look like?"</p>
-<p>The man opened his mouth. Closed it. "He came fast, Callighan, I... I didn’t get a long look at him—"</p>
+<p>The man opened his mouth. Closed it. "He came fast, Callighan, I... I didn’t get a long look at him "</p>
 <p>Callighan said nothing. That was somehow worse than anything he could have said.</p>
-<p>"He wasn’t alone either," someone else spoke up quickly, like filling the silence might help. "There was another one outside drawing our attention, that’s why we didn’t catch on to what was happening until it was—"</p>
+<p>"He wasn’t alone either," someone else spoke up quickly, like filling the silence might help. "There was another one outside drawing our attention, that’s why we didn’t catch on to what was happening until it was "</p>
 <p>"I don’t care about your excuses." Callighan cut him off coldly.</p>
 <p>He was still for a moment. His hands, clasped behind his back, tightened slightly. His eyes moved across the room one more time, not reading faces so much as filing them away.</p>
 <p>"Where is the Starakian," he asked.</p>

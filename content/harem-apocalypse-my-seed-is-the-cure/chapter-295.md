@@ -22,7 +22,7 @@ chapter = 295
 <p>"Then I need copper wiring. Metal conductor strips. Radio transmitter units, at least two, preferably three. Something capable of broadcasting at range and at volume. Specific tools to put it together properly." He kept listing, ticking things off in his head. "Other materials depending on what’s available, but those are the core of it."</p>
 <p>Callighan’s gaze drifted briefly to the TriCore Matrix Box sitting against the wall. "I thought that thing was the delivery system for the stones. Why are you building something separate?"</p>
 <p>Zakthar followed his look. A slight frown pulled at his features as his eyes moved across the box, studying it from across the room with the particular expression of someone finding something wrong with something they built.</p>
-<p>"The Fire Spitter stone is at about half capacity. The Frost Walker is nearly dead, close to empty. I could use the Nexon Battery to try and restore both, but that’s days of charging just on its own. And beyond that..." He trailed off, still looking at the Matrix, the frown deepening. "The Matrix Core itself has been compromised. The internal structure — something’s off with it." He paused. "It’s almost like someone got into it with some kind of purpose. Knew what they were doing when they tampered with maybe..."</p>
+<p>"The Fire Spitter stone is at about half capacity. The Frost Walker is nearly dead, close to empty. I could use the Nexon Battery to try and restore both, but that’s days of charging just on its own. And beyond that..." He trailed off, still looking at the Matrix, the frown deepening. "The Matrix Core itself has been compromised. The internal structure something’s off with it." He paused. "It’s almost like someone got into it with some kind of purpose. Knew what they were doing when they tampered with maybe..."</p>
 <p>"Tampered with?" Callighan repeated, a slight edge coming into his voice.</p>
 <p>"That’s what it looks like." Zakthar glanced up at him. "But it’s not something just anyone could do. You’d have to know these systems well, know what you were looking for and what to touch." He tilted his head. "Where did you get it?"</p>
 <p>Callighan gave him a long, flat look that answered nothing and communicated clearly that the question wasn’t going to be answered.</p>
@@ -99,10 +99,10 @@ chapter = 295
 <p>Penny too.</p>
 <p>One second they were there, the next, the space they’d been occupying was just empty air and silence.</p>
 <p>The reaction moved through the group like a current.</p>
-<p>"What—"</p>
+<p>"What "</p>
 <p>"The hell?!"</p>
-<p>"Where did he—"</p>
-<p>"Find him! He was just—"</p>
+<p>"Where did he "</p>
+<p>"Find him! He was just "</p>
 <p>Men scattered in every direction at once, some running toward the spot, others fanning out down the street, heads swiveling and voices overlapping in the sudden chaos of thirty people trying to process something that shouldn’t have been possible. They checked doorways and alleys and side streets and found nothing, because there was nothing to find.</p>
 <p>Callighan didn’t move.</p>
 <p>He stood where he was, looking at the place Ryan had been standing a moment ago, his eyes settled and thoughtful. The noise around him didn’t seem to reach him. He was somewhere else in his head already.</p>

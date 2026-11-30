@@ -20,7 +20,7 @@ chapter = 318
 <p>She pressed her fingers over it and felt her hand trembling slightly. She stilled it with effort, pressing harder until the trembling stopped.</p>
 <p>She’d wanted to tell him the truth. The real truth, that she was frightened, that this place felt like it was slowly swallowing her whole, that she had spent the morning hoping against her own better judgment that today would be the day she went home. That she’d woken up thinking maybe, just maybe, she’d be sleeping somewhere safer tonight. Around people she trusted. Around him.</p>
 <p>But it hadn’t happened. And something about that, about watching the hope quietly run out had made her cruel in its wake. The bitterness had gotten into her words before she could catch it, and so she’d pushed him away instead, shoved it all back at him where it couldn’t be used against her.</p>
-<p>And that question she’d asked him—important to you, how? Like Sydney? Like Rachel?—where had that even come from? She turned it over now, prodding at it the way you prod at a bruise to confirm it’s still there. If it had been Sydney in this room, or Rachel, would he have already thrown caution out entirely and come running regardless of the consequences? She thought probably yes. She thought he probably wouldn’t have hesitated for a second.</p>
+<p>And that question she’d asked him important to you, how? Like Sydney? Like Rachel? where had that even come from? She turned it over now, prodding at it the way you prod at a bruise to confirm it’s still there. If it had been Sydney in this room, or Rachel, would he have already thrown caution out entirely and come running regardless of the consequences? She thought probably yes. She thought he probably wouldn’t have hesitated for a second.</p>
 <p>A bitter smile pulled at the corner of her mouth at that thought.</p>
 <p>"Since when am I this pathetic..."</p>
 <p>She knew the answer, even if she didn’t much like it. Somewhere between Lexington Charter and Jackson Township, somewhere in the middle of all the chaos and surviving and everything that came with Ryan’s strange orbit, she’d let her guard down. She’d spent years building walls she was proud of, a careful distance between herself and the world that kept things clean and manageable. And somewhere along the way she’d simply... stopped maintaining them. Started letting people in without meaning to. Started caring about things she hadn’t budgeted for.</p>
@@ -49,7 +49,7 @@ chapter = 318
 <p>Rico held my gaze for a moment, then looked away. He didn’t push it further, which was the right call.</p>
 <p>"Ryan." Cindy fell into step beside me as the group started moving. "What actually happened in there? Did you speak with her properly?"</p>
 <p>"Yeah," I said. "I did."</p>
-<p>"And what did tell you?" Sydney cut in with a grin. "She dropped the ice queen act and declared her love, right? ’Oh, Ryan, you came for me, take me away from all this nightmare and save me! I always loved you—’"</p>
+<p>"And what did tell you?" Sydney cut in with a grin. "She dropped the ice queen act and declared her love, right? ’Oh, Ryan, you came for me, take me away from all this nightmare and save me! I always loved you ’"</p>
 <p>"Incredibly thoughtful, Sydney," Rachel cut her off, fixing her with a look.</p>
 <p>"I’m just going off the evidence I’ve been collecting," Sydney said, completely unbothered. "My observations of Mei’s interactions with Ryan have been very illuminating."</p>
 <p>"You are observing useless things," Cindy said.</p>
@@ -59,10 +59,10 @@ chapter = 318
 <p>"The what?"</p>
 <p>"Warrior queen," Sydney repeated. "It’s a compliment."</p>
 <p>"I don’t want your compliments," Maribel said, stepping closer. "I want to know if you’re actually concerned about your friend or if this is all just entertainment for you."</p>
-<p>"I’m concerned," Sydney replied crossing her arms. "If I wasn’t concerned I wouldn’t have shown up here. I don’t waste time on things I don’t care about. But while we’re on the subject of motivations—" she tilted her head at Maribel, "—you came here hoping to catch a glimpse of Callighan and settle some old scores, didn’t you? Don’t talk to me about concern."</p>
+<p>"I’m concerned," Sydney replied crossing her arms. "If I wasn’t concerned I wouldn’t have shown up here. I don’t waste time on things I don’t care about. But while we’re on the subject of motivations " she tilted her head at Maribel, " you came here hoping to catch a glimpse of Callighan and settle some old scores, didn’t you? Don’t talk to me about concern."</p>
 <p>The air between them went very stern.</p>
 <p>"You know nothing about me," Maribel said quietly.</p>
-<p>"Alright—enough, both of you." Rachel stepped between them, one hand against each of their shoulders, pushing firmly.</p>
+<p>"Alright enough, both of you." Rachel stepped between them, one hand against each of their shoulders, pushing firmly.</p>
 <p>Molly put a hand on Maribel’s back as well. "Hey," she said quietly. Just that.</p>
 <p>Maribel held the tension for another beat, then exhaled through her nose and turned away.</p>
 <p>Sydney’s smirk returned, briefly. Then Rachel’s hand found her ear.</p>

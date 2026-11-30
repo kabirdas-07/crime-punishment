@@ -106,9 +106,9 @@ chapter = 370
 <p>"You have," she said.</p>
 <p>She didn’t say anything else at first, and the way she went quiet made me turn to look at her properly.</p>
 <p>Then she rolled her eyes. "They all want me to be their girlfriend."</p>
-<p>That caught me off guard so badly I actually sat up more. "W—What?"</p>
+<p>That caught me off guard so badly I actually sat up more. "W What?"</p>
 <p>She looked almost insulted by my surprise. "What? You think I don’t notice?"</p>
-<p>"No, I just—"</p>
+<p>"No, I just "</p>
 <p>"They try to hide it," she said, cutting over me. "Or they think they do. But I know what they want. I’m not stupid, and I’m not naive."</p>
 <p>There wasn’t even any vanity in the way she said it. Just blunt certainty.</p>
 <p>She pulled one knee up and loosely rested an arm on it while she looked at me with a halfamused expression.</p>

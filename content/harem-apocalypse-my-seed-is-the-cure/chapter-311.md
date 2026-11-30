@@ -31,7 +31,7 @@ chapter = 311
 <p>"Starakian Technologies," I said, nodding toward it. "Can it do anything useful against Gaspar? He’s a Symbiote Host. Is there anything in there that changes that equation for us?"</p>
 <p>Kunta followed my gaze to the Box, then looked back at me. "That Matrix is not built for offensive purposes," she said.</p>
 <p>"Then what’s it for?"</p>
-<p>She shifted slightly on the bed. "Support. It projects a dome over a defined area, range is adjustable. Inside that dome, it functions as a universal translator, registers every living thing that crosses the boundary and sends a signal, and—" she paused for just a moment — "it also emits a dissuasion frequency. Specifically calibrated to repel Symbiotes and Biotbased organisms. What you call Infected."</p>
+<p>She shifted slightly on the bed. "Support. It projects a dome over a defined area, range is adjustable. Inside that dome, it functions as a universal translator, registers every living thing that crosses the boundary and sends a signal, and " she paused for just a moment "it also emits a dissuasion frequency. Specifically calibrated to repel Symbiotes and Biotbased organisms. What you call Infected."</p>
 <p>I stared at her.</p>
 <p>She watched me process it with an expression that was almost patient.</p>
 <p>The translator function alone would have been remarkable. The sensor capability, the perimeter awareness, all of it would have been genuinely useful by any standard we were currently operating at. But that last part. A field that actively pushed back against Symbiotes and Infected both, covering an entire zone, running continuously from a box the size of luggage.</p>
@@ -42,7 +42,7 @@ chapter = 311
 <p>"Useless technology," I said.</p>
 <p>The smile vanished. "What did you just say?!"</p>
 <p>"Useless," I said again, flatly. "Right now, in practical terms, for what we need, useless. The dome coverage is interesting. The translation is interesting. The sensor function is genuinely useful. But the dissuasion frequency is a problem that cancels out everything else, so." I shrugged. "Useless."</p>
-<p>"That is an incredibly advanced piece of—"</p>
+<p>"That is an incredibly advanced piece of "</p>
 <p>"Can you disable just that part?" I asked.</p>
 <p>She stopped.</p>
 <p>"The frequency specifically," I said. "Turn off the dissuasion signal, keep the rest of the functions running. Is that possible?"</p>

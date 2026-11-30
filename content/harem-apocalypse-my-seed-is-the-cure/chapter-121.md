@@ -6,7 +6,7 @@ chapter = 121
 +++
 
 <p>When time resumed, the giant infected collapsed immediately, its massive body hitting the ground with a final thud that shook the earth beneath our feet. Dark fluid pooled around its ruined head, and the energy patterns that had been pulsing through its skin finally went dark.</p>
-<p>Rachel stared at the fallen creature with wide eyes, her expression shifting from relief to something much more complex as she processed what had just occurred. When she saw me standing there with the defeated infected lying at my feet, she didn’t need to be a genius to understand what had happened. The telltale signs were all there—my sudden movement from a position of mortal danger to one of complete tactical advantage, the precision of the killing blow, the way I’d somehow outmaneuvered a creature that should have been faster than humanly possible to avoid.</p>
+<p>Rachel stared at the fallen creature with wide eyes, her expression shifting from relief to something much more complex as she processed what had just occurred. When she saw me standing there with the defeated infected lying at my feet, she didn’t need to be a genius to understand what had happened. The telltale signs were all there my sudden movement from a position of mortal danger to one of complete tactical advantage, the precision of the killing blow, the way I’d somehow outmaneuvered a creature that should have been faster than humanly possible to avoid.</p>
 <p>"It’s over," I gasped, breathing heavily from the exertion and adrenaline of the fight. I turned toward her and reached out my hand.</p>
 <p>"R...Ryan..." Rachel accepted my hand, allowing me to help her to her feet while her concerned gaze studied my battered appearance. "Are you okay?"</p>
 <p>"Yeah, I’m alright," I replied with a tired smile, though I could feel the accumulated damage from this morning settling into my bones. "Just need some rest and maybe a hot meal. But we managed to do it, right?"</p>
@@ -20,7 +20,7 @@ chapter = 121
 <p>"Yeah, it’s going to use it soon enough on a much larger scale," I confirmed. "Probably when it’s ready to make its final move against us..."</p>
 <p>The true targets however were me and another person in the Municipal Office.</p>
 <p>"Will Jackson Township even survive something like that?" Rachel asked, voicing the question that had been haunting me since I first learnt the Screamer’s capabilities.</p>
-<p>An army of infected flooding the entire community from every direction, coordinated by alien intelligence and enhanced beyond normal parameters—the prospect was genuinely terrifying. I had serious doubts about our chances, but we had to try everything possible to prepare effective defenses.</p>
+<p>An army of infected flooding the entire community from every direction, coordinated by alien intelligence and enhanced beyond normal parameters the prospect was genuinely terrifying. I had serious doubts about our chances, but we had to try everything possible to prepare effective defenses.</p>
 <p>"We’ll have to make sure it does," I said, though I could hear the uncertainty in my own voice.</p>
 <p>"Right," Rachel agreed, but her expression remained troubled.</p>
 <p>Wanting to shift the conversation toward something more positive, I said, "You were quite amazing back there, by the way. Your barrier work was flawless."</p>
@@ -29,7 +29,7 @@ chapter = 121
 <p>"Aren’t you just comforting me with sweet words like you always do with everyone?" Rachel asked, leaning against my back as we rode. "You have a tendency to be overly kind in situations like this."</p>
 <p>"What do you mean by that?"</p>
 <p>"I mean the way you speak to everyone," she explained. "Always comforting, always supportive. You’re incredibly kind, but sometimes it might be better to tell people the honest truth instead of what they want to hear."</p>
-<p>"I haven’t lied to you though," I protested. "I meant every word I said—from the beginning, when I said I was glad you came with me, that you helped me against that infected, and even when I mentioned you were a bit heavy..."</p>
+<p>"I haven’t lied to you though," I protested. "I meant every word I said from the beginning, when I said I was glad you came with me, that you helped me against that infected, and even when I mentioned you were a bit heavy..."</p>
 <p>"Hey!" Rachel pinched my waist playfully in retaliation for the weight comment.</p>
 <p>The sudden contact startled me, and I momentarily lost control of the motorcycle. We swayed off the road, heading straight toward a residential area with an array of houses scattered across several acres.</p>
 <p>"Hold on tight, Rachel!" I shouted as I fought to regain control.</p>
@@ -57,17 +57,17 @@ chapter = 121
 <p>She turned and froze too, towel halflowered, eyes widening as she glanced from my bare chest to my face. The water in her hair sent a thin stream down the hollow of her throat and pooled just inside the curve of her bra, a gleam that made my breath stall.</p>
 <p>"Eum... you need a towel?" She asked, her voice small, like she was surprised to be the one asking.</p>
 <p>"Y...yeah." My answer came out raw. I stepped forward before I could overthink it.</p>
-<p>She opened the shelf and pulled out a thick, folded towel. Her foot slid on a patch of wet tile; she tipped sideways and I snatched her arm without thinking, fingers closing around her wrist. She steadied herself with a startled laugh. "Oh—thanks," she said.</p>
+<p>She opened the shelf and pulled out a thick, folded towel. Her foot slid on a patch of wet tile; she tipped sideways and I snatched her arm without thinking, fingers closing around her wrist. She steadied herself with a startled laugh. "Oh thanks," she said.</p>
 <p>I let my hand fall. She came closer until the towel brushed my hair, then draped it across my shoulders and began to rub, small circles across the back of my neck. Her palm was warm; the motion was nothing, ordinary, but the contact made my skin glow.</p>
 <p>"I hope you don’t catch cold," she muttered.</p>
 <p>"Hosts of Dullahan don’t catch colds," I said, trying for lightness. The words sounded clumsy even as I said them. "At least I hope so..."</p>
 <p>She chuckled, rubbing my hair with the tips of her fingers. One hand hovered for a moment at her chest, fingers clenching the towel to her sternum, as if to steady herself. Then she looked up and met my eyes.</p>
 <p>"Thank you," she said quietly. "For... for putting up with my demands. For keeping me alive."</p>
 <p>"It’s normal," I said, the answer slipping out like habit. But the look in her green eyes made the habitual feel inadequate.</p>
-<p>"It’s not." Her voice trembled just a little. "When we went through that wall—when we fell from the third floor—you took the fall. I thought... I thought you could’ve died. It wasn’t just that moment, either. You keep doing things for me, for us. It matters."</p>
+<p>"It’s not." Her voice trembled just a little. "When we went through that wall when we fell from the third floor you took the fall. I thought... I thought you could’ve died. It wasn’t just that moment, either. You keep doing things for me, for us. It matters."</p>
 <p>I couldn’t spend another second threading around the honesty that had been scratching at me like a splinter. "I think I love you, Rachel," I said, the confession tumbling out before I could swallow it back.</p>
 <p>Her pupils widened, the green of them deepening. For a heartbeat the towel was forgotten in her hands.</p>
-<p>I rushed on, because silence felt too loud. "I—" I swallowed. "I’m also feeling things for others. For Sydney, for Elena, for Cindy. I didn’t mean to— I didn’t want to say it because it sounds wrong, trashy maybe, but I can’t deny it. I don’t know how any of that would work. I don’t even know if it’s possible. I’m sorry if that makes me a—" Words failed me, and the rest of the insult evaporated.</p>
+<p>I rushed on, because silence felt too loud. "I " I swallowed. "I’m also feeling things for others. For Sydney, for Elena, for Cindy. I didn’t mean to I didn’t want to say it because it sounds wrong, trashy maybe, but I can’t deny it. I don’t know how any of that would work. I don’t even know if it’s possible. I’m sorry if that makes me a " Words failed me, and the rest of the insult evaporated.</p>
 <p>She set the two towels aside like she was moving pieces on a table, then leaned her back against the counter and folded her arms around herself. Her breathing was steadying, but her cheeks were flushed. "I think... we shouldn’t change clothes right now," she said after a moment.</p>
 <p>"Why?" I asked, because I didn’t understand.</p>
 <p>She hooked an arm across her middle and looked up at me, eyes on mine with a vulnerability that was almost fierce. "I need to be stabilized," she said simply. "Can you... help me? Here? Now?"</p>

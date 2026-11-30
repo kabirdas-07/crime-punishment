@@ -34,13 +34,13 @@ chapter = 330
 <p>"If you think this boy is a regular teenager, even in his current state, you’re mistaken." Marlon’s eyes moved to Ryan again, and something shifted in them. "Even with everything suppressed, even worn down to this, he’s still not ordinary. That much is plain."</p>
 <p>Summer opened her mouth, found she didn’t have an immediate counter to that point, and pivoted.</p>
 <p>"Check your priorities," she said seriously. "He is bleeding, Father. He needs rest, not more of whatever this is."</p>
-<p>"He’s fine. And we haven’t quite finished—"</p>
+<p>"He’s fine. And we haven’t quite finished "</p>
 <p>"Father."</p>
 <p>She said it once. And she smiled, with a smile that didn’t quite reach her eyes.</p>
 <p>Marlon stopped immediately.</p>
 <p>He cleared his throat quickly.</p>
 <p>"Very well," he said. "You may take him to rest."</p>
-<p>Then he looked down at Ryan one final time, and the brief softness — if it had ever been there, was gone, replaced by that stern assessing stare.</p>
+<p>Then he looked down at Ryan one final time, and the brief softness if it had ever been there, was gone, replaced by that stern assessing stare.</p>
 <p>"And you, boy. Tomorrow we resume. Early." He let the words settle before adding. "I hope you won’t fold as quickly as you did today. This was a rather pathetic showing from someone who goes around playing the hero."</p>
 <p>Ryan just glared stronger at him.</p>
 <p>"F...fuck off, old man..." Ryan’s voice came out wrecked, barely held together, but the feeling behind it was perfectly intact.</p>
@@ -50,9 +50,9 @@ chapter = 330
 <p>"Y...yeah, I’m fine," Ryan managed, nodding with what appeared to be significant effort.</p>
 <p>He shifted his weight, pressed both palms against the ground, and tried to push himself upright.</p>
 <p>He made it maybe halfway before something in the attempt gave out and he came back down with a short grunt, one knee hitting the grass, head dropping briefly before he caught himself.</p>
-<p>"Careful—" Summer’s hand shot out instinctively as Ryan shifted. "The collar.... I’ll get it off. Just don’t move."</p>
+<p>"Careful " Summer’s hand shot out instinctively as Ryan shifted. "The collar.... I’ll get it off. Just don’t move."</p>
 <p>She reached toward his neck with steady fingers, and then immediately pulled her hand back with a sharp yelp, recoiling like she’d touched something alive.</p>
-<p>"I — I can’t!" She shook her hand out, staring at her fingers. "It shocked me. It actually shocked me."</p>
+<p>"I I can’t!" She shook her hand out, staring at her fingers. "It shocked me. It actually shocked me."</p>
 <p>"Your father got it," Ryan said. "So go ask your father."</p>
 <p>"Right... just stay here," she said, already straightening up, already moving.</p>
 <p>She was gone at a jog before he could respond.</p>

@@ -10,11 +10,11 @@ chapter = 304
 <p>A sound from across the room cut through everything else.</p>
 <p>Christopher’s head came up fast. Sydney had her arm pulled in against her chest, teeth clenched, the kind of expression that meant something hurt more than she was letting show. A tentacle had caught her across the forearm and she was absorbing it, badly.</p>
 <p>"Stop trying to block them!" Christopher called out. "Just move! Get out of the way!"</p>
-<p>"If I move she goes for the woman behind me!" Sydney shouted back, already shifting her weight to intercept the next strike. "And these things are...they keep pulling at my focus, it’s like you know that hentai animeI watched that one time? The one where the tentacles—"</p>
+<p>"If I move she goes for the woman behind me!" Sydney shouted back, already shifting her weight to intercept the next strike. "And these things are...they keep pulling at my focus, it’s like you know that hentai animeI watched that one time? The one where the tentacles "</p>
 <p>"What is she saying?" Lucy stared at Christopher with speechlessness.</p>
 <p>"I don’t know, and I don’t wanna know..." Christopher said, keeping his eyes on the knot. "Don’t engage with it. Just let it pass."</p>
 <p>He felt the last fiber of the rope give way, grabbed the broken chair leg, and wrenched Lucy upward out of the wreckage in one motion.</p>
-<p>"My wrists are still—"</p>
+<p>"My wrists are still "</p>
 <p>"No time," he said, putting a hand between her shoulder blades and pushing. "Move. Go."</p>
 <p>Lucy didn’t argue. She broke into a run, arms still halfbound, heading for the door.</p>
 <p>"Sydney!" Christopher’s voice cracked across the room.</p>
@@ -41,7 +41,7 @@ chapter = 304
 <p>"Christopher!!"</p>
 <p>Sydney’s warning voice came from behind right after. Christopher didn’t hesitate and pulled Lucy down and dropped his own body over hers, covering her.</p>
 <p>The impact hit him across the back and side like a whip cracked at full extension. He let out a short, involuntary sound, pain hitting fast and sharp and held himself over her.</p>
-<p>"W—What—" Lucy was staring up at him, shock written across her face for the first time since this whole thing had started.</p>
+<p>"W What " Lucy was staring up at him, shock written across her face for the first time since this whole thing had started.</p>
 <p>Penny then appeared standing above them both. A tentacle coiled back, poised, aimed downward ready to kill struck down both of them.</p>
 <p>Lucy read it before Christopher did. She shoved sideways one hard push, rolling him clear. If someone was dying here, she wasn’t letting it be him.</p>
 <p>It was she who was targeted to begin with.</p>
@@ -66,9 +66,9 @@ chapter = 304
 <p>She dropped to her knees beside him in one movement and turned his body over, and the blood on the floor registered first, the dark, spreading stain soaking into the concrete beneath him, wider than it had any right to be. Then she saw the wound. Deep in his stomach. One of the tentacles had found him when he’d thrown himself over Lucy, when his back had been turned and his focus had been entirely on keeping her covered.</p>
 <p>He’d taken it without making a sound.</p>
 <p>Sydney’s hands were already pressing against the wound before she’d fully processed it, her face draining.</p>
-<p>"He needs treatment! Now!" Lucy was on her feet despite her bound wrists, whatever animosity she’d been carrying in this room completely gone from her voice. "That wound is deep—"</p>
+<p>"He needs treatment! Now!" Lucy was on her feet despite her bound wrists, whatever animosity she’d been carrying in this room completely gone from her voice. "That wound is deep "</p>
 <p>"I can see that!" Sydney snapped, not at Lucy exactly, just at the situation, at herself, at the two seconds she’d wasted not looking where she should have been looking.</p>
-<p>"What happened—"</p>
+<p>"What happened "</p>
 <p>Rebecca appeared in the doorway.</p>
 <p>She’d come to check. She’d heard the sounds from down the hall, the crashes, the gunshot, the silence that followed that was somehow worse than the noise and she’d run. Now she stood in the frame looking at the room with the wide, rapid eyemovement of someone trying to take in too many bad things at once. Penny on the floor. The cracked wall. The blood.</p>
 <p>Christopher on the ground.</p>
@@ -104,6 +104,6 @@ chapter = 304
 <p>He had used Penny until the very end to first kill her and then when he couldn’t he just threatened her...</p>
 <p>She hadn’t said that part out loud.</p>
 <p>Rebecca had drifted past both of them without either noticing, moving slowly, like something was pulling her toward the floor. She went down onto her knees in front of Penny, her hands resting loosely in her lap, her eyes on the woman’s still face.</p>
-<p>"Rebecca—" Rachel started, instinct moving faster than reason.</p>
+<p>"Rebecca " Rachel started, instinct moving faster than reason.</p>
 <p>"Sister." Rebecca’s voice came out small and strange, and also trembling. She looked up at Rachel with an expression that was trying very hard to hold itself together and not quite succeeding, eyes too wide, lip caught between her teeth. "She’s dead."</p>
 <p>Rachel didn’t have anything to say to that. She opened her mouth and closed it again.</p>

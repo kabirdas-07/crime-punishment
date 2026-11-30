@@ -16,7 +16,7 @@ chapter = 356
 <p>I looked at her. "For what exactly?"</p>
 <p>"For pushing ahead when you said to wait. I made it worse." She said it simply, without making a performance of it.</p>
 <p>"It’s done," I said. "And I would have gone regardless, I need Theo and the others out and I need Callighan’s people to leave this building emptyhanded. Neither of those things changes."</p>
-<p>She nodded slowly. Then, barely a beat later — "So when are we going?"</p>
+<p>She nodded slowly. Then, barely a beat later "So when are we going?"</p>
 <p>I stared at her.</p>
 <p>"You came back around fast."</p>
 <p>"We’re running out of time," she said, unapologetic.</p>
@@ -57,7 +57,7 @@ chapter = 356
 <p>We were losing this standoff just by standing in it.</p>
 <p>"Should I start counting, Ryan?" Romero’s voice drifted out from the stage, warm with amusement. "I find it helps people make decisions faster."</p>
 <p>I said nothing and kept thinking.</p>
-<p>"Actually—" His tone shifted, suddenly reasonable. "I’ll make this easy for you. You and your friend walk in, you don’t try anything clever, and we walk out. You get your two people back in one piece and everyone goes home. Not a bad deal honestly."</p>
+<p>"Actually " His tone shifted, suddenly reasonable. "I’ll make this easy for you. You and your friend walk in, you don’t try anything clever, and we walk out. You get your two people back in one piece and everyone goes home. Not a bad deal honestly."</p>
 <p>"I don’t trust you," I said.</p>
 <p>"Yeah, I figured you’d say that." He sighed like I was being tiresome. "Here’s the thing though, you don’t have to trust me, you just have to do the math. Because the alternative is listening to Paul here scream while I introduce him to whatever’s wandering around in those rows. And I don’t think you want that on your conscience."</p>
 <p>I turned to Maribel. She met my eyes, already reading the situation, jaw set.</p>

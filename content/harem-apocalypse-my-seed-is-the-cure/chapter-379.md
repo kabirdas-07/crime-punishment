@@ -105,7 +105,7 @@ chapter = 379
 <p>She mattered.</p>
 <p>And she was the oldest one in our whole group too, the only person who actually felt like a real adult sometimes. Rachel was one too, sure, but even Rachel was only twenty. Ivy carried herself differently.</p>
 <p>"I’ll be fine," Ivy said shortly.</p>
-<p>"Ivy—" I started.</p>
+<p>"Ivy " I started.</p>
 <p>"It doesn’t matter what any of you say," she cut in calmly. "I’m coming either way. With you or without you."</p>
 <p>That shut me up.</p>
 <p>Because that changed the whole argument.</p>

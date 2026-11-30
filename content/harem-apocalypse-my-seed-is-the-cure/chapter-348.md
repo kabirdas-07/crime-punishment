@@ -16,11 +16,11 @@ chapter = 348
 <p>Theo and his people weren’t fighting it. Hard to argue with a barrel aimed at your chest. They moved reluctantly, feet dragging just slightly, but they moved.</p>
 <p>That was the part that bothered me most. He wasn’t executing them on the spot, he was taking them somewhere. Which meant this wasn’t random. There was a destination, a purpose.</p>
 <p>Maribel had been right about it, as expected it was too suspicious.</p>
-<p>"Finally—"</p>
+<p>"Finally "</p>
 <p>Out of breath she appeared besides me.</p>
 <p>I grabbed her before she could finish the word, pulling her against me and pressing my hand over her mouth in one quick motion.</p>
 <p>We weren’t that close but we weren’t far enough that a raised voice wouldn’t carry. Silence was the only real advantage we had right now.</p>
-<p>"Hmmffhh—!" She shoved against my grip immediately, muffled indignation coming through loud and clear even without actual words.</p>
+<p>"Hmmffhh !" She shoved against my grip immediately, muffled indignation coming through loud and clear even without actual words.</p>
 <p>I held up one finger to my lips.</p>
 <p>She stilled. Looked at me and gave a short, tight nod.</p>
 <p>I let her go.</p>
@@ -32,7 +32,7 @@ chapter = 348
 <p>"I knew it." Her voice hardened. "They’re up to something. We have to follow them." She was already shifting her weight forward when I caught her arm again.</p>
 <p>"What... again?!"</p>
 <p>"From that distance, with that many of them, you will get yourself killed. Do you understand that?" I kept my voice low but didn’t soften it.</p>
-<p>"I’m aware of the risk—"</p>
+<p>"I’m aware of the risk "</p>
 <p>"No. You’re not." I said. "I’m going to try to get Theo and the others out of this. That’s already complicated. You add yourself into that equation as someone I also have to pull out of the fire and it becomes something else entirely."</p>
 <p>"I don’t need you to pull me out of anything," she said, arm tensing under my grip, ready to shrug me off again.</p>
 <p>I didn’t let go. I looked at her straight.</p>

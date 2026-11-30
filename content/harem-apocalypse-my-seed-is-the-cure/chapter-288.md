@@ -56,7 +56,7 @@ chapter = 288
 <p>"That should cover everything," he said.</p>
 <p>Shawn looked at the two, now three enormous bags sitting on the floor.</p>
 <p>"You’ll help," he said.</p>
-<p>"He can—" Shawn started, glancing at me.</p>
+<p>"He can " Shawn started, glancing at me.</p>
 <p>Shawn grumbled. He bent down, gathered the bags, redistributed the weight between both hands, and straightened up.</p>
 <p>Cindy came back through the interior door at almost exactly that moment. She fell in beside me and I glanced down at her bag.</p>
 <p>"Absolutely," she said, smiling wide and bright.</p>

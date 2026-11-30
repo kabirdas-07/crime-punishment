@@ -49,7 +49,7 @@ chapter = 377
 <p>Starakian.</p>
 <p>Even halfrotted, there was no mistaking that whitegrayish skintone. Male too, from the build of him. He’d been dead for a while, days at least, maybe longer. Blood had dried blackbrown across the concrete around his chest, where something had torn or punched through him. The side of his body had already started sinking into rot.</p>
 <p>Then the real source of the pain hit me.</p>
-<p>"Ugh—"</p>
+<p>"Ugh "</p>
 <p>The sound tore out of me before I could swallow it. My whole head seized so violently I stumbled back a step and clamped a hand to my temple.</p>
 <p>I looked up.</p>
 <p>There, bolted to the side of the ramp, was the thing doing it.</p>
@@ -57,7 +57,7 @@ chapter = 377
 <p>And the second I focused on it, it got worse.</p>
 <p>Like it had felt me noticing it.</p>
 <p>Like it had recognized what I was.</p>
-<p>"Ughhnn—"</p>
+<p>"Ughhnn "</p>
 <p>Pain ripped through my head so hard my knees hit the ground. Blood ran warm from my nose at once. Then hotter drops slid from one ear too. My vision shook.</p>
 <p>Shit.</p>
 <p>I triggered Time Freeze immediately.</p>

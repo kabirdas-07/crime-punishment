@@ -33,7 +33,7 @@ chapter = 388
 <p>Then she closed it again.</p>
 <p>"One of them just went through the door leading to the hall near the terrace level," she said. "That door is shut now. There are still two in the corridor standing guard."</p>
 <p>Sydney shifted her weight.</p>
-<p>"Then assuming Zakthar is inside that hall beside the terrace floor—"</p>
+<p>"Then assuming Zakthar is inside that hall beside the terrace floor "</p>
 <p>"He’s there," Lucy cut in, low and certain. "They are positioned exactly the way I used to place them when I was running this part."</p>
 <p>That made me exhale slowly through my nose.</p>
 <p>So this was it.</p>
@@ -68,7 +68,7 @@ chapter = 388
 <p>"Did the third guy inside hear that?" Sydney whispered as we moved up behind Lucy.</p>
 <p>"I don’t think so," Lucy replied.</p>
 <p>She didn’t walk up to the door directly. Instead, she slid to the side of it and pressed herself against the short stretch of wall beside the frame, listening first, one hand steady on the pistol, the other hovering near the door. Then, without wasting another second, she kicked it open and swung around fast into the room, her eyes already moving before the door had even finished crashing inward.</p>
-<p>"Hey, what the— Lucy?!"</p>
+<p>"Hey, what the Lucy?!"</p>
 <p>The man inside barely got her name out.</p>
 <p>Lucy shot him immediately.</p>
 <p>The suppressed crack sounded ugly and tight in the enclosed space, and the guard dropped where he stood without getting another word out. She stayed aimed on him for a second longer, confirming he was done, then gave the smallest tilt of her head for us to come in.</p>
@@ -138,7 +138,7 @@ chapter = 388
 <p>"Lucy!" I shook her arm hard.</p>
 <p>She blinked, still dazed. She had hit her forehead when we went through the wall and there was dust in her hair, blood just starting near her temple.</p>
 <p>"Lucy! Please!"</p>
-<p>"W—what?" She asked, disoriented, her eyes darting around at the frozen world.</p>
+<p>"W what?" She asked, disoriented, her eyes darting around at the frozen world.</p>
 <p>"Shoot his hand," I shouted, pointing straight at Sydney. "The one holding her throat!"</p>
 <p>Lucy looked where I pointed and her eyes widened, but thankfully she didn’t waste even one second asking about the frozen time around us. She understood the only part that mattered.</p>
 <p>She reached back, dragged the rifle off its sling, planted her feet, and aimed.</p>

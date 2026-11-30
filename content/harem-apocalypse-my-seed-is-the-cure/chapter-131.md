@@ -7,7 +7,7 @@ chapter = 131
 
 <p>After watching Cindy and Christopher’s reconciliation and Cindy’s unexpected kiss, I made my way through the Municipal Office compound.</p>
 <p>As I rounded the corner near the main courtyard area, I spotted Elena working alongside Margaret, both women focused on organizing and packing supplies that had apparently been brought in by one of Martin’s recent scavenging expeditions. Several wooden crates and cardboard boxes were arranged around them, filled with various items that would be valuable for community operations.</p>
-<p>Elena was sorting through medical supplies. Margaret was handling the more general supplies—tools, hardware, clothing, and other miscellaneous items that scavenging teams typically brought back from abandoned buildings and businesses.</p>
+<p>Elena was sorting through medical supplies. Margaret was handling the more general supplies tools, hardware, clothing, and other miscellaneous items that scavenging teams typically brought back from abandoned buildings and businesses.</p>
 <p>"How’s the inventory process going?" I asked as I approached them.</p>
 <p>"Quite well, actually," Margaret replied with a smile. "Martin’s team has been particularly successful lately. They’ve developed an efficient system for identifying and accessing previously overlooked locations."</p>
 <p>Elena looked up from her work. "They are quite lucky aren’t they?" She said smiling.</p>
@@ -62,13 +62,13 @@ chapter = 131
 <p>"Elena," I said gently, reaching up to touch her cheek with trembling fingers, "regardless of who your father may be, at the very least he clearly loves you and wants to keep you safe. Alisha loves you deeply and is willing to sacrifice her own happiness to ensure your wellbeing. They’re not wrong to be concerned about the dangers we’re facing."</p>
 <p>I stood up slowly as I spoke. No matter how desperately I wanted to keep Elena by my side, when I thought about the Electrical Infected that had nearly killed me, or that massive enhanced creature I’d encountered at the radio station, fear gripped my chest like an icy hand.</p>
 <p>If Elena or any of the others ended up confronting such monsters... they wouldn’t survive it. I was certain of that fact, and the knowledge tormented me.</p>
-<p>Elena rose to her feet as well, her blue eyes never leaving my face. I glanced around at the chaos we’d created in the storage room—scattered supplies, overturned boxes, debris covering the floor—but before I could begin addressing the mess, Elena grasped my arm firmly, forcing me to turn back toward her.</p>
+<p>Elena rose to her feet as well, her blue eyes never leaving my face. I glanced around at the chaos we’d created in the storage room scattered supplies, overturned boxes, debris covering the floor but before I could begin addressing the mess, Elena grasped my arm firmly, forcing me to turn back toward her.</p>
 <p>"What do you want?" she asked quietly as she lowered her gaze. "Tell me honestly what you truly want, Ryan."</p>
-<p>"I already told you—" I began, but she cut me off with renewed intensity.</p>
+<p>"I already told you " I began, but she cut me off with renewed intensity.</p>
 <p>"I’m asking you again," she insisted, her grip on my arm tightening. "Not what you think is best for me, not what’s practical or safe. What do you want?"</p>
 <p>I felt my throat constrict with emotion as I struggled to find the right words. "Elena... I have to tell you something important first. Rachel and Sydney have become my girlfriends," I managed to say, despite how awkward and embarrassing the admission felt.</p>
 <p>Elena’s eyes widened slightly, surprise flickering across her features, but she remained silent, waiting for me to continue.</p>
-<p>"They’ve both accepted the unconventional nature of our relationship," I continued, my words tumbling out in a rush, "but I don’t know how you feel about that kind of arrangement. I don’t want to pursue anything serious with you while hiding the truth from everyone involved, so—"</p>
+<p>"They’ve both accepted the unconventional nature of our relationship," I continued, my words tumbling out in a rush, "but I don’t know how you feel about that kind of arrangement. I don’t want to pursue anything serious with you while hiding the truth from everyone involved, so "</p>
 <p>"I want that too," Elena cut me off.</p>
 <p>"W..what?" I stared at her, certain I’d misheard.</p>
 <p>She looked at me directly, her cheeks flushed but her expression completely serious. "I don’t care about conventional relationship structures. I just want to be with you, whatever form that takes."</p>
@@ -76,7 +76,7 @@ chapter = 131
 <p>"What about you?" she asked, stepping closer to me.</p>
 <p>As she moved forward, I found myself stepping backward instinctively, but the scattered supplies on the floor made me stumble slightly. My back pressed against one of the metal shelving units, the cool surface contrasting sharply with the heat building between us.</p>
 <p>"What are you asking me?" I said, though my voice came out rougher than I’d intended.</p>
-<p>Elena looked up at me, her face burning with embarrassment but her eyes blazing with visible desire. "I want you completely," she whispered. "What about me? Don’t you want me always by your side, or did I misunderstand what this all meant—"</p>
+<p>Elena looked up at me, her face burning with embarrassment but her eyes blazing with visible desire. "I want you completely," she whispered. "What about me? Don’t you want me always by your side, or did I misunderstand what this all meant "</p>
 <p>Before she could finish expressing her doubts, I leaned down and kissed her lips with all the passion and longing I’d been suppressing for weeks.</p>
 <p>Elena’s blue eyes widened in surprise for just a moment before she melted into the kiss, responding with equal fervor. Her hand reached up to rest against my chest, and I could feel my heartbeat hammering against her palm.</p>
 <p>"I want you," I said when we finally parted, our lips glistening and our breathing heavy. "I want you more than I can properly express."</p>

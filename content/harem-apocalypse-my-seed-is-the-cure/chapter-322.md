@@ -72,7 +72,7 @@ chapter = 322
 <p>We looked ridiculous in comparison with how we scavenged around carrying bags, at beast we he had cars but we refrained.</p>
 <p>I looked back at her.</p>
 <p>"On my own?" I asked.</p>
-<p>"Molly’s sending two others to help in about twenty minutes. Until then—" she gestured at me with two fingers, "—yes. On your own. Consider it a warmup."</p>
+<p>"Molly’s sending two others to help in about twenty minutes. Until then " she gestured at me with two fingers, " yes. On your own. Consider it a warmup."</p>
 <p>"Right," I said, and moved toward the first truck.</p>
 <p>The crates were heavy, a bit I mean. The kind of heavy that told you the people who’d packed them had been efficient and completely unbothered by whoever was going to have to unload them. I got my arms underneath the first one, felt the weight shift and settle, and carried it inside at a pace that I decided was respectable given the circumstances.</p>
 <p>The inside of the storage depot was organized. Chalk markings on the floor indicated zones. Someone had even labeled the shelving with handwritten signs, the letters straight and careful. There was a logic to the place that felt reassuring, like evidence that people here were thinking past just surviving the next twentyfour hours.</p>
@@ -118,7 +118,7 @@ chapter = 322
 <p>"Alright, that’s enough," Maribel said, her voice cutting cleanly through the conversation. "We’re not doing a community bonding session right now. Stay focused."</p>
 <p>"There’s literally nothing to focus on at this exact moment," I pointed out. "You just told us to wait."</p>
 <p>Petra and Deshawn grinned hearing that.</p>
-<p>"Then here—"</p>
+<p>"Then here "</p>
 <p>Something came flying at my face. I caught it on instinct, a broom handle, slightly worn at the grip end, the bristles on the lower half flattened from use.</p>
 <p>"Now you have something to focus on!" Maribel said, pointing at the floor of the depot with a look of complete satisfaction. "The whole floor. Every corner. Don’t miss the back room."</p>
 <p>I stood there holding the broom. Deshawn made a very point of looking somewhere else. Petra turned away, but her shoulders were shaking.</p>

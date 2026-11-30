@@ -39,7 +39,7 @@ chapter = 284
 <p>"Elena," Daisy continued, adjusting her cracked glasses with one finger. "And Alisha. We got separated from them. We’re going to find them."</p>
 <p>"Separated how?" Shawn asked, now also finding himself curious.</p>
 <p>"It’s a longer story," I said.</p>
-<p>"Are you sure they’re even—" Maribel started, then stopped herself, choosing the words more carefully. "Do you know they’re alright?"</p>
+<p>"Are you sure they’re even " Maribel started, then stopped herself, choosing the words more carefully. "Do you know they’re alright?"</p>
 <p>"They’re alive," Cindy said, chuckling a bit. "Definitely."</p>
 <p>I let that sit without elaborating.</p>
 <p>The full version of it was complicated in ways that required more time and trust than this conversation had so far earned. Elena and Alisha were with their father. Their father had resources, people, the kind of operational capability that kept his daughters safe regardless of what the world was doing outside his perimeter. They were physically fine. I was confident of that.</p>
@@ -84,31 +84,31 @@ chapter = 284
 <p>"That’s the idea," Shawn called back. "Whether any of them match close enough for her prescription is the question, but there’ll be a significant volume of stock in there. More than enough to give you real options. The certificates are filed with the glasses, name of the patient, examining doctor’s credentials, full prescription details. Read the details carefully, compare them, don’t just grab the closest and assume."</p>
 <p>"Are there any risks going in there?" Maribel asked, having emerged from between two shelves with a clipboard she was apparently using to crossreference something on the wall.</p>
 <p>"Cleared it about six weeks ago with the group I came with back then," Shawn said. "Nothing living inside as of then. But six weeks is six weeks, check before you commit."</p>
-<p>"Alright, I’ll take a quick look first and make sure everything’s safe," I said, turning to Cindy and Daisy with a reassuring glance. "If you two need anything, just check here—"</p>
+<p>"Alright, I’ll take a quick look first and make sure everything’s safe," I said, turning to Cindy and Daisy with a reassuring glance. "If you two need anything, just check here "</p>
 <p>But before I could finish, Cindy suddenly let out a sharp, pained gasp, her hands flying to her temples as if something had struck her from within.</p>
-<p>"Hey—are you okay?!" I lunged forward, steadying her by the shoulders, my voice worried but she frowned further..</p>
-<p>"Y—yeah, I’m fine..." she managed, though her face twisted in discomfort, her breath coming in shallow bursts.</p>
+<p>"Hey are you okay?!" I lunged forward, steadying her by the shoulders, my voice worried but she frowned further..</p>
+<p>"Y yeah, I’m fine..." she managed, though her face twisted in discomfort, her breath coming in shallow bursts.</p>
 <p>I frowned. Right, her Symbiote ability. It had only just awakened, and if the grimace on her face was any indication, the process wasn’t exactly painless. I wondered if Rachel, Elena, and Sydney had gone through the same agony when their abilities first surfaced. Had they suffered in silence? I didn’t know, they just showed me out of nowhere their abilities after all.</p>
 <p>"Cindy, are you sure you’re alright?" Daisy pressed, her brow furrowed with concern as she stepped closer.</p>
-<p>I gave Daisy a small, reassuring nod. "I’ve got this. You go ahead inside—I’ll figure out what’s happening with her."</p>
+<p>I gave Daisy a small, reassuring nod. "I’ve got this. You go ahead inside I’ll figure out what’s happening with her."</p>
 <p>The truth was, I needed a moment alone with Cindy, away from prying eyes. Whatever was happening to her, it was tied to Dullahan, and I wanted to understand it first.</p>
 <p>Maybe if she understood it, she may have a better control with it.</p>
 <p>Daisy hesitated for a second, her gaze flickering between us, but eventually, she relented. With a final worried glance, she turned and disappeared inside, joining Maribel and Shawn.</p>
 <p>"Maribel!" I called after her. "Keep an eye on Daisy too, alright?"</p>
 <p>From inside, Maribel gave a curt nod, her expression serious.</p>
 <p>Satisfied, I guided Cindy toward the path Shawn had mentioned earlier.</p>
-<p>"I—I’m fine, Ryan," Cindy insisted, rubbing her temple with a wince. "Really."</p>
+<p>"I I’m fine, Ryan," Cindy insisted, rubbing her temple with a wince. "Really."</p>
 <p>I wasn’t convinced. "You don’t look fine."</p>
-<p>"Ugh—" She grunted again, her shoulders hunching as if bracing against an invisible force.</p>
+<p>"Ugh " She grunted again, her shoulders hunching as if bracing against an invisible force.</p>
 <p>"What is it? What’s happening?" I asked.</p>
 <p>"C...can you..." She swallowed hard, her eyes squeezing shut. "Can you not talk so loudly?"</p>
-<p>I blinked. "What? I’m not even—"</p>
+<p>I blinked. "What? I’m not even "</p>
 <p>"Uhn!" She flinched, her fingers pressing harder against her temples.</p>
 <p>"Alright, alright," I whispered.</p>
 <p>What in the world was going on?</p>
 <p>For the rest of the walk, I kept my silence, my mind racing with questions. Whatever this was, it wasn’t just pain, it was something deeper, something tied to the Symbiotic ability.</p>
 <p>The path Shawn had described wasn’t hard to find.</p>
-<p>The blue signage Shawn had mentioned was still there, most of it, the letters faded and one corner of the board hanging loose where the mounting had given way. Atlantic Vision Care. Underneath, smaller: Certified Optical Practice — Prescription Eyewear — Contact Lenses — Eye Health.</p>
+<p>The blue signage Shawn had mentioned was still there, most of it, the letters faded and one corner of the board hanging loose where the mounting had given way. Atlantic Vision Care. Underneath, smaller: Certified Optical Practice Prescription Eyewear Contact Lenses Eye Health.</p>
 <p>The front window was intact, which was a good sign. The interior was dark but not in the way that suggested occupation, more the settled, undisturbed dark of a room that had simply been closed for a long time.</p>
 <p>I checked the door. Unlocked or had been at some point, the mechanism worn past the point of catching. I pushed it open slowly, and we listened for a moment.</p>
 <p>"There’s nothing in there..." Cindy said besides me.</p>

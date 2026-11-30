@@ -80,7 +80,7 @@ chapter = 362
 <p>If she knew she had to have several times sex with me, maybe she would have refused? But then once again, I wondered if her shame mattered more than her life. If she managed to accept to do it once to save her life, I wanted to believe that she would have accepted as well eventually perhaps more reluctantly, to do it a couple more times to save her life.</p>
 <p>Maribel didn’t say anything.</p>
 <p>Then she turned around.</p>
-<p>"Maribel—"</p>
+<p>"Maribel "</p>
 <p>"I’m going back alone." She cut me off.</p>
 <p>"Alright," I said. I didn’t reach for her arm. Didn’t try to extend the conversation or justify anything further. She’d heard everything she needed to hear and the rest of it needed to happen inside her own head without me standing in the way of it.</p>
 <p>She walked. I watched her go for a moment.</p>

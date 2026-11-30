@@ -18,7 +18,7 @@ chapter = 278
 <p>"My people will fight," he said, settling his forearms on the table and shifting into explanation mode. "A good number of them, more than you’d think are already at the point where they want Callighan’s group gone more than they’re afraid of what it’ll take to do it. Every attack, every threat, every morning they wake up not knowing if today is the day something hits them again, that fear has been building for three months. They want an outlet for it." He paused. "But an alliance with an outside group is a different matter entirely. That asks them to trust strangers. People they’ve never seen before, don’t know the first thing about, who are suddenly going to be fighting beside them and sharing intelligence and being counted on when things go wrong." He looked at me evenly. "That kind of trust doesn’t come from a handshake and a good speech. It has to be earned on the ground."</p>
 <p>I stared at him. "So you want me to stay here and get friendly with everyone."</p>
 <p>The idea settled over me like a cold, uncomfortable blanket.</p>
-<p>I wasn’t built for that. In situations like the one we’d just had, high stakes, clear objective, serious conversation — I could maybe talk for hours and not feel the drain just like now. But casual? Bonding? Making rounds through a community, making small talk, trying to get people to like me through proximity and personality alone? That was a different skill set entirely, and it was not mine.</p>
+<p>I wasn’t built for that. In situations like the one we’d just had, high stakes, clear objective, serious conversation I could maybe talk for hours and not feel the drain just like now. But casual? Bonding? Making rounds through a community, making small talk, trying to get people to like me through proximity and personality alone? That was a different skill set entirely, and it was not mine.</p>
 <p>Marlon must have read something in my face because he chuckled.</p>
 <p>"I’m not asking you to charm anyone," he said. "You don’t have to win a popularity contest. Just be present. Work alongside them. Take part in what the community does day to day, the maintenance, the watches, whatever needs doing. Let them see what you’re made of in ordinary circumstances, not just in a knife fight." He tilted his head. "You’re the leader of your group, even if you don’t introduce yourself that way. The people who follow you will take their cues from how others here respond to you. So do this, not for the next week, just for the time we need and it builds the foundation for everything that comes after. Not just the attack. After. When both our communities have to figure out how to actually coexist."</p>
 <p>He wasn’t wrong. I hated that he wasn’t wrong, but he wasn’t.</p>
@@ -33,7 +33,7 @@ chapter = 278
 <p>"Ryan?!" Cindy turned sharply.</p>
 <p>Daisy made a small, startled sound beside her.</p>
 <p>"I won’t be far," I said, offering them both what I hoped was a reassuring expression and not just a tired one. "It’s not like I’m leaving the city."</p>
-<p>"It’s not about the distance!" Cindy said, her voice pitching with a frustration that had more underneath it than just logistics. "We need you there. There’s Lucy, and Kunta, and what if Gaspar—"</p>
+<p>"It’s not about the distance!" Cindy said, her voice pitching with a frustration that had more underneath it than just logistics. "We need you there. There’s Lucy, and Kunta, and what if Gaspar "</p>
 <p>"Rachel and Christopher will handle it," I said. "Both of them are more than capable of keeping things steady for a week. You know that. And if I Gaspar comes, I will jump and come."</p>
 <p>She did know that. I could tell she knew that. It didn’t seem to be helping.</p>
 <p>"Then I’ll stay here too," she said, turning to Marlon with a decisive expression. "The more of us here, the faster your people get comfortable with us, right? That’s the logic?"</p>
@@ -65,7 +65,7 @@ chapter = 278
 <p>"Noted," I said.</p>
 <p>Beside me, Cindy leaned slightly closer and dropped her voice. "I have a bad feeling about this."</p>
 <p>"She’s fine," I said quietly back. "She acts like that but she’s a good person, I’ve seen it."</p>
-<p>"That’s not—" Cindy stopped. She glanced past me toward Maribel, who had looked away. She was pulling a strand of dark curls between her fingers, twisting it idly, not really aware she was doing it. Cindy watched her for exactly two seconds, then turned back to me with an expression that was equal parts knowing and resigned.</p>
+<p>"That’s not " Cindy stopped. She glanced past me toward Maribel, who had looked away. She was pulling a strand of dark curls between her fingers, twisting it idly, not really aware she was doing it. Cindy watched her for exactly two seconds, then turned back to me with an expression that was equal parts knowing and resigned.</p>
 <p>"I’m not worried about her being a good person," she said, her voice dropping lower. "I’m worried she’s going to fall."</p>
 <p>I frowned. "Fall where?"</p>
 <p>Cindy looked at me.</p>

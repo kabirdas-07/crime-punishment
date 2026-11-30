@@ -46,7 +46,7 @@ chapter = 353
 <p>I stared at him.</p>
 <p>"You’re serious."</p>
 <p>"Yeah." He said it without hesitation. "I’m done. Done with Callighan, done with fighting over things that have nothing to do with me, done watching Emily deteriorate in a basement while Gaspar calls it progress. This is the only way I can actually do something."</p>
-<p>"I respect that. But getting out of Brigantine with Emily and Mei, that’s not a small thing," I said carefully. "If Gaspar catches you, or anyone else does, you’re finished. You know that. The numbers alone—"</p>
+<p>"I respect that. But getting out of Brigantine with Emily and Mei, that’s not a small thing," I said carefully. "If Gaspar catches you, or anyone else does, you’re finished. You know that. The numbers alone "</p>
 <p>"I know," he cut in, not defensive, just acknowledging it. "I know exactly what I’m walking into. But I’m already there. That’s my advantage, I know the layout, I know the routines, I know where they’re being kept. I have room to prepare." He met my eyes. "Do you have a better plan? Because I’d like to hear it."</p>
 <p>I was quiet for a moment.</p>
 <p>"I was going to go in alone. Through the water," I said.</p>

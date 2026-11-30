@@ -34,9 +34,9 @@ chapter = 345
 <p>"W..WHAT?!"</p>
 <p>The word came out at a volume that was impressive, and she stopped walking entirely. A few streets over, something shuffled at the noise.</p>
 <p>I think she misread what I meant completely.</p>
-<p>"No, I mean, even though you’re clearly popular, and beautiful, some guys are probably reluctant to approach you because of your strict and stern and too serious attitude—" I started carefully.</p>
+<p>"No, I mean, even though you’re clearly popular, and beautiful, some guys are probably reluctant to approach you because of your strict and stern and too serious attitude " I started carefully.</p>
 <p>She went very still. "What did you just say?"</p>
-<p>"That some guys are probably reluctant to approach you because—"</p>
+<p>"That some guys are probably reluctant to approach you because "</p>
 <p>"Before that."</p>
 <p>"That you’re popular?"</p>
 <p>"After that."</p>
@@ -45,7 +45,7 @@ chapter = 345
 <p>"Aren’t you?" I asked, not understanding why she was looking at me like that. From where I was standing it wasn’t a complicated observation, it was just accurate.</p>
 <p>Beauty was definitely subjective but I was sure that she was beautiful and definitely not the only one.</p>
 <p>"W...why are you asking now!" She turned away slightly, hands balling at her sides.</p>
-<p>"I mean—" I stopped myself.</p>
+<p>"I mean " I stopped myself.</p>
 <p>The wiser move was clearly to leave it there. From my perspective it was simply a fact, she was striking in a way that was obvious enough that I’d have thought she already knew it and had long since grown tired of hearing it. But from the way she was standing right now, shoulders tight, refusing to look at me directly, cheeks burning I think I just embarrassed her.</p>
 <p>Most men around her probably clocked it immediately and then immediately decided the likely cost of saying anything outweighed the benefit. She had the kind of presence that made people assume she’d reject them and punch them as well in case they confessed.</p>
 <p>Of course I had no intents of saying that out loud.</p>
@@ -77,23 +77,23 @@ chapter = 345
 <p>"What?" Maribel let out dumbfounded.</p>
 <p>I reached out and gently closed his eyes. Then I stood up, turning my gaze slowly across the surrounding street, reading it.</p>
 <p>"Stay sharp," I said. "Whoever did this, it’s Callighan’s people. Has to be. We’re not alone out here."</p>
-<p>Maribel’s head snapped around, suddenly very aware of every shadow and doorway in a way she hadn’t been thirty seconds ago. "What are they doing this far out? This makes no sense—"</p>
+<p>Maribel’s head snapped around, suddenly very aware of every shadow and doorway in a way she hadn’t been thirty seconds ago. "What are they doing this far out? This makes no sense "</p>
 <p>"I’m going to find out," I said.</p>
-<p>"You’re serious?!" Her voice jumped. "Someone from your group just got shot, a single bullet, clean, which means these aren’t panicking amateurs, Ryan—"</p>
+<p>"You’re serious?!" Her voice jumped. "Someone from your group just got shot, a single bullet, clean, which means these aren’t panicking amateurs, Ryan "</p>
 <p>"I know," I said. "That’s exactly why I need to move." I scanned ahead. "The other three aren’t here. No bodies, no gear left behind. Which means they were taken." I looked at her. "Callighan’s men take prisoners, I know that much. They’re not automatically executing everyone, right?"</p>
 <p>I heard from Molly at least, that some of them had been taken as prisoners to work in Brigantine.</p>
 <p>"Yeah, usually," Maribel nodded slightly.</p>
 <p>"So the others might still be alive and moving with them," I said. "I have to close that gap before it gets any wider."</p>
-<p>"Wait—" Her hand shot out and caught my arm before I could take another step. "Just, wait a moment. Think about this for a second." She wasn’t panicking, just focused and serious. "If they already have hostages and they’re Callighan’s people, wouldn’t they be heading back to wherever they came from? Why would they still be moving around out here instead of pulling out?"</p>
+<p>"Wait " Her hand shot out and caught my arm before I could take another step. "Just, wait a moment. Think about this for a second." She wasn’t panicking, just focused and serious. "If they already have hostages and they’re Callighan’s people, wouldn’t they be heading back to wherever they came from? Why would they still be moving around out here instead of pulling out?"</p>
 <p>She had a point. It didn’t add up, take your prisoners and retreat, that was the logical move. Lingering made no sense unless something had disrupted the plan.</p>
 <p>"Look," I said, nodding ahead.</p>
 <p>A trail of blood ran along the pavement, dark against the pale concrete, clearly recent, still wet enough to catch the light. Not a clean trail either. Something, or someone had been dragged.</p>
 <p>"Someone’s injured," I said. "Maybe that’s slowing them down. Maybe they’re waiting for something. I don’t know yet. But they haven’t gotten far."</p>
 <p>"This keeps getting stranger," Maribel said, staring at the trail. "Moving with injured hostages in open streets instead of clearing out, that’s sloppy, or something went wrong for them too."</p>
-<p>"Either way, I’m going," I said, already moving, my grip tightening on the handle of my axe. "You should head back, Maribel. Get Martin, get anyone—"</p>
+<p>"Either way, I’m going," I said, already moving, my grip tightening on the handle of my axe. "You should head back, Maribel. Get Martin, get anyone "</p>
 <p>I heard footsteps behind me almost immediately.</p>
 <p>"I’m coming," she said.</p>
-<p>"I really don’t think—"</p>
+<p>"I really don’t think "</p>
 <p>"I don’t care what you think," she said simply, stepping up alongside me and moving ahead with a stubborn expression on her face.</p>
 <p>I watched her walk ahead of me for a moment, spine straight, spike in hand, not looking back.</p>
 <p>She was definitely not going to listen to me or anything I had to say.</p>

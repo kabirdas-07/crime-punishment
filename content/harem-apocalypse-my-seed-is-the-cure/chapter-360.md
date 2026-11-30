@@ -41,7 +41,7 @@ chapter = 360
 <p>"I know," I said. "Let it happen."</p>
 <p>And this time when her orgasm hit her, she was almost ready for it.</p>
 <p>Almost.</p>
-<p>"HAAAH—mmnnff!!" She caught the sound quickly, pressing her fist against her mouth, muffling what would have been considerably louder. Her whole body arched, back lifting from the carpet, her thighs trembling visibly. Fresh heat flooded around my fingers in a rush.</p>
+<p>"HAAAH mmnnff!!" She caught the sound quickly, pressing her fist against her mouth, muffling what would have been considerably louder. Her whole body arched, back lifting from the carpet, her thighs trembling visibly. Fresh heat flooded around my fingers in a rush.</p>
 <p>I worked her through it completely this time, keeping my fingers moving, my thumb maintaining contact, giving her everything the first time she hadn’t gotten.</p>
 <p>When her body finally stilled, when the last tremor moved through her thighs and faded, I withdrew my fingers slowly and let her breathe.</p>
 <p>She lay there in the soft diffused light with her chest heaving and her fist still loosely pressed against her lips, staring up at the dark ceiling above us.</p>
@@ -75,13 +75,13 @@ chapter = 360
 <p>Her labia parted around me.</p>
 <p>Her flesh opened slowly as I forced her entrance wider, the resistance real but yielding, her body slick enough, prepared enough, that it gave under the sustained pressure rather than fighting it.</p>
 <p>The head of my cock began to enter her.</p>
-<p>"Haa—hmmnn!" Maribel groaned immediately as her insides stretched around the intrusion, her fists clenching hard against the carpet, knuckles whitening.</p>
+<p>"Haa hmmnn!" Maribel groaned immediately as her insides stretched around the intrusion, her fists clenching hard against the carpet, knuckles whitening.</p>
 <p>I stopped and waited.</p>
 <p>Her walls were impossibly tight around just the head of me, pulsing, adjusting, her virgin body trying to understand what was happening to it. I could feel the resistance still there, real and significant, but different from before. Yielding rather than locked.</p>
 <p>I gave her thirty seconds.</p>
 <p>Then I pushed slightly deeper.</p>
 <p>Maribel’s eyes snapped open.</p>
-<p>"Haah—God—hhaaa—" Her voice broke across the syllables, her head pressing back against the carpet, throat exposed.</p>
+<p>"Haah God hhaaa " Her voice broke across the syllables, her head pressing back against the carpet, throat exposed.</p>
 <p>"Still with me?" I asked, my voice more strained than I’d intended.</p>
 <p>Her eyes found the ceiling above us rather than my face. Her chest was heaving. Her hands had released the carpet and were now pressed flat against the ground on either side of her, like she needed to feel something solid and real.</p>
 <p>"Yes," she managed to say. "Yes. Keep going."</p>

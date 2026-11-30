@@ -25,7 +25,7 @@ chapter = 334
 <p>She turned it over as she said it and found that it was true, no qualifications needed. She’d seen Ryan do things that had no business being done by anything human. She’d watched him from close enough that there was no softening it, no telling herself she hadn’t seen what she’d seen. And yet the fear had never really taken hold. Maybe because she’d also seen everything else, his human side which was stronger than his Symbiote Host side.</p>
 <p>He was nothing like Gaspar. They were both Symbiote hosts and that was roughly where the comparison ended.</p>
 <p>"I guess after being with his group that long you just accepted it," Keith said. "Like Gaspar. That he’s a monster."</p>
-<p>Mei opened her mouth and then didn’t say what she was going to say. The irritation was there but it had nowhere clean to land, because stripped of the harshness of the word, he wasn’t wrong. Ryan was, by any reasonable definition, a monster. And maybe that was exactly it — maybe she’d just lived alongside that reality long enough that it had stopped feeling like a revelation and started feeling like weather. Just something that was true about the world she was living in now.</p>
+<p>Mei opened her mouth and then didn’t say what she was going to say. The irritation was there but it had nowhere clean to land, because stripped of the harshness of the word, he wasn’t wrong. Ryan was, by any reasonable definition, a monster. And maybe that was exactly it maybe she’d just lived alongside that reality long enough that it had stopped feeling like a revelation and started feeling like weather. Just something that was true about the world she was living in now.</p>
 <p>She said nothing.</p>
 <p>"Anyway," Keith muttered, dragging his gaze away from Tommy, "let’s hope he doesn’t sit on this too long."</p>
 <p>He was clearly impatient to get back to his older sister.</p>
@@ -43,15 +43,15 @@ chapter = 334
 <p>She didn’t have an answer.</p>
 <p>"Who knows," she said, and let her eyes drop pointedly to where his hands were still locked around her shoulders.</p>
 <p>Keith followed her gaze.</p>
-<p>"O... oh!" He let go like he’d touched something hot, taking a half step back, color rising in his face. "Sorry! Sorry, I didn’t—"</p>
+<p>"O... oh!" He let go like he’d touched something hot, taking a half step back, color rising in his face. "Sorry! Sorry, I didn’t "</p>
 <p>He looked away, rubbing the back of his neck, the embarrassment written all over him in a way that was almost endearing if Mei was in the mood to find anything endearing right now.</p>
 <p>She wasn’t, particularly. But she let it go.</p>
 <p>They kept talking, nothing important, just filling the silence the way you do when there’s nothing left to do but wait until they were called out to return.</p>
 <p>Then a woman’s voice cut across it.</p>
 <p>"Hey, Tommy. Bring your ass."</p>
-<p>Tommy blinked out of whatever fog he’d been sitting in and pushed himself up. "Oh — yeah." He nodded once and headed off without another word, leaving whatever remained of his thoughts behind him on the concrete.</p>
+<p>Tommy blinked out of whatever fog he’d been sitting in and pushed himself up. "Oh yeah." He nodded once and headed off without another word, leaving whatever remained of his thoughts behind him on the concrete.</p>
 <p>Mei watched him go, face unreadable.</p>
-<p>"He’s not going to say anything, right?" Keith asked beside her, his voice dropping low. The nervous edge in it was hard to miss. "Like — he won’t just go and—"</p>
+<p>"He’s not going to say anything, right?" Keith asked beside her, his voice dropping low. The nervous edge in it was hard to miss. "Like he won’t just go and "</p>
 <p>"Keep your negative thoughts to yourself," Mei said.</p>
 <p>Keith shut up also agreeing.</p>
 <p>°°°</p>
@@ -77,7 +77,7 @@ chapter = 334
 <p>"Yeah," he said. "I’m coming."</p>
 <p>"Good. Romero’s leading."</p>
 <p>Tommy’s expression curdled. "You’re joking."</p>
-<p>"He’s capable—"</p>
+<p>"He’s capable "</p>
 <p>"He’s a psycho," Tommy said whispering. Romero was everything wrong with what had crawled out of the prisons when the world fell apart. The man practically vibrated with the need to hurt something. He wasn’t as theatrical as Williams had been but that almost made it worse, at least Williams was predictable in his chaos. Romero was quieter about it, which meant you never quite knew when it was coming.</p>
 <p>"He’s on our side and someone needs to lead," Liam said.</p>
 <p>Tommy wanted to say that being on their side didn’t make a rabid dog less of a rabid dog. He kept it behind his teeth, let out a long slow breath, and let it go.</p>

@@ -27,7 +27,7 @@ chapter = 343
 <p>I needed to talk to her. If something was eating at her, if it was about Mei, about my decision not to hand over Lucy, then I owed her a conversation, not silence. Especially if she was sitting alone somewhere quietly furious at me and I was just letting it fester.</p>
 <p>I added it to the growing list of things I was carrying around in my head and kept walking.</p>
 <p>"How did your group all end up together?" Maribel asked beside me then. "Same school or something?"</p>
-<p>"Not exactly. I’m from a different school entirely. Christopher, Cindy, Mei, Rebecca and Daisy all went to Lexington Charter. And Rachel—" I smiled slightly. "You probably already know, but she’s Rebecca’s older sister."</p>
+<p>"Not exactly. I’m from a different school entirely. Christopher, Cindy, Mei, Rebecca and Daisy all went to Lexington Charter. And Rachel " I smiled slightly. "You probably already know, but she’s Rebecca’s older sister."</p>
 <p>Maribel’s brow shifted. "Lexington Charter... that sounds familiar actually."</p>
 <p>"Private school. One of those serious, oldmoney institutions," I said. "They might not lead with it, but Christopher and the others come from significant families. The kind with weight behind their names."</p>
 <p>"I had a feeling," she said, nodding slowly. "What about the other one, the darkhaired one?"</p>
@@ -54,7 +54,7 @@ chapter = 343
 <p>"I wouldn’t even be slightly surprised if the right people are sitting somewhere comfortable right now having a perfectly normal morning," I said. "Sipping coffee. Waiting for it all to blow over."</p>
 <p>"I think most of America fell," Maribel said slowly, thinking it through. "But yeah, bunkers, maybe. Or a fortified city somewhere off the map. Somewhere the rest of us would never think to look."</p>
 <p>"Possibly," I agreed.</p>
-<p>"That’s—" She stopped. Started again. "That’s so much worse, actually. That they thought that far ahead for themselves and said nothing. Did nothing. Just pulled the door shut behind them and left everyone else to figure it out."</p>
+<p>"That’s " She stopped. Started again. "That’s so much worse, actually. That they thought that far ahead for themselves and said nothing. Did nothing. Just pulled the door shut behind them and left everyone else to figure it out."</p>
 <p>"I feel it too," I said. "But sometimes I find myself wondering, and I know how this sounds, whether they had any real choice in it."</p>
 <p>She turned to look at me sharply. "You cannot be serious."</p>
 <p>"I mean it as a real question, not a defense," I said, holding up a hand. "If someone put it to you directly, your life, your family’s lives, or tell the world and die for it, I’m not sure the answer is as clean as we want it to be."</p>

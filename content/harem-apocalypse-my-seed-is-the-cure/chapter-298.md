@@ -24,7 +24,7 @@ chapter = 298
 <p>"Thank you, Christopher," I said though the moron had exactly told the same remark earlier.</p>
 <p>I moved Penny forward slightly so she was visible to everyone, standing beside Lucy’s chair who was giving a very wary gaze toward Penny.</p>
 <p>"Her name is Penny," I said. "She came after me when I was out with Cindy and Daisy, we’d gone to find glasses for Daisy. She attacked us."</p>
-<p>Rachel’s head came up immediately. "Are you okay? Is everyone—"</p>
+<p>Rachel’s head came up immediately. "Are you okay? Is everyone "</p>
 <p>"We’re fine," I said quickly. "All three of us. I sent Cindy and Daisy back to the Boardwalk before things got physical and dealt with Penny on my own." I paused. "She has Symbiote power in her. I think it’s from Gaspar. Like he forced a part of his Symbiote into her somehow."</p>
 <p>Rachel’s expression shifted. She glanced at Penny, then back at me, and when she asked the next question her voice was careful.</p>
 <p>"Like... us?"</p>
@@ -46,7 +46,7 @@ chapter = 298
 <p>Sydney put both hands up. "I’m just saying what the room is thinking." She glanced at Rebecca. "Be straight about it. You’re old enough to just ask for what you want, aren’t you?"</p>
 <p>Rebecca uncrossed and recrossed her arms, looking at me with a unbothered yet upset look. "He goes on about protecting me. About keeping me safe. And then doesn’t give me the one thing that would actually make me capable of protecting myself." She let a beat pass. "Bit of a contradiction, honestly."</p>
 <p>"Heard that," Sydney said, pointing at me with the grin returning in full force.</p>
-<p>"Rebecca, you don’t know what you’re actually asking—" Rachel started, the words coming out quickly and with a flustered edge to them that she was clearly trying to keep under control.</p>
+<p>"Rebecca, you don’t know what you’re actually asking " Rachel started, the words coming out quickly and with a flustered edge to them that she was clearly trying to keep under control.</p>
 <p>"I know exactly what I’m asking!" Rebecca was on her feet before Rachel had finished the sentence. "And if the answer is no, fine! Say no! Say it to my face! But stop walking around acting like you’re protecting me when really you just don’t think I’m worth it!"</p>
 <p>"You really don’t know what you’re talking about, Rebecca," I said, and then stopped myself before I could finish the thought out loud.</p>
 <p>Because she really didn’t. And the worst part, the part that was making this whole thing so uncomfortable to stand inside was that if she ever actually found out the truth of it, she would take back every single word she’d just said and probably feel terrible about all of them. The anger would evaporate and something much worse would replace it.</p>

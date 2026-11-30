@@ -17,7 +17,7 @@ chapter = 317
 <p>"Everything," I said.</p>
 <p>"Everything from his perspective, I’d assume," Callighan replied, unbothered.</p>
 <p>"Does that change what you did? You took advantage of someone who trusted you," I said.</p>
-<p>He let out a short, quiet scoff, not quite a laugh, more like the sound a person makes when they find something less funny than irritating. "Took advantage," he repeated slowly. "That depends entirely on where you’re standing. Someone who could let go of someone precious as easily as you apparently did—" he paused, "—wouldn’t understand that, I suppose."</p>
+<p>He let out a short, quiet scoff, not quite a laugh, more like the sound a person makes when they find something less funny than irritating. "Took advantage," he repeated slowly. "That depends entirely on where you’re standing. Someone who could let go of someone precious as easily as you apparently did " he paused, " wouldn’t understand that, I suppose."</p>
 <p>I frowned. "What are you talking about?"</p>
 <p>He glanced sideways at me, the look narrow. "Lucy. If you truly wanted Mei back, you wouldn’t have let your leverage simply walk away. Not if she had truly run away." The last part he added lightly, like a footnote he didn’t much need to make.</p>
 <p>I didn’t answer.</p>
@@ -39,7 +39,7 @@ chapter = 317
 <p>Standing here in front of her, seeing her sitting in that room that wasn’t hers, in a building full of people she hadn’t chosen, I think in that moment I came the closest I’d come to deciding I’d just hand Lucy over and deal with whatever came after. Forget the plan. Forget the careful approach. Just fix this.</p>
 <p>"I’m sorry," I said.</p>
 <p>"I knew it." She didn’t say it with bitterness, or with the kind of sadness that twists a face. She said it the way someone speaks about a thing they’d already made their peace with. "It seemed too good to be true. I didn’t let myself believe it from the start."</p>
-<p>"Mei—"</p>
+<p>"Mei "</p>
 <p>"I don’t really care that much," she said, cutting me off before I could find the rest of the sentence. She looked at me steadily, hands resting in her lap. "I was never really part of your group anyway."</p>
 <p>I stared at her. "What?"</p>
 <p>"Rebecca said it herself." Her voice was calm, almost detached. "I had no real connections there. No friends. I just ended up pulled along into the group somehow, I was never actually in it. I don’t think my not being there changes anything for anyone."</p>
@@ -59,17 +59,17 @@ chapter = 317
 <p>I didn’t like a bit how she was trying to pull away from the group. She was already an important member of it. Everyone wanted her back, especially Rebecca.</p>
 <p>Something shifted behind her eyes, brief and unguarded before she shut it down.</p>
 <p>"Important to you," she said. Her gaze came back to mine slowly. "In the same way Sydney is? Rachel? Elena? Cindy?"</p>
-<p>I blinked. The question caught me completely flatfooted. "What—"</p>
+<p>I blinked. The question caught me completely flatfooted. "What "</p>
 <p>She turned her face away from my hand, pulling back just enough that the contact broke.</p>
 <p>"Leave," she said.</p>
-<p>"Mei—"</p>
+<p>"Mei "</p>
 <p>I tried to step closer and she pressed her palm flat against my chest, stopping me where I stood. Her hand stayed there for just a second before she let it drop.</p>
 <p>"Leave," she said again, and this time she looked straight at me when she said it. "And don’t come back."</p>
-<p>"What are you—"</p>
+<p>"What are you "</p>
 <p>A knock cut through the room.</p>
 <p>"Time’s up."</p>
 <p>Callighan, on the other side of the door.</p>
-<p>"Listen to me—" I started, turning back toward her.</p>
+<p>"Listen to me " I started, turning back toward her.</p>
 <p>"I don’t want to be saved!" Her voice cracked open then. She was glaring at me now, real emotion finally breaking through the surface she’d been keeping so smooth. "Don’t decide things for me. Don’t stand there and make me a project. I am fine here. I can manage on my own."</p>
 <p>I looked at her. Opened my mouth. Nothing came.</p>
 <p>The door swung open behind me. Callighan stood in the frame, one hand resting against the wood, watching with that same composed, unreadable expression he’d worn since the moment I’d first seen him outside the hotel.</p>

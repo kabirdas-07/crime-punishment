@@ -48,10 +48,10 @@ chapter = 283
 <p>"Right. I mean specifically, I’ve been thinking about a route." He lowered his voice. "The house they’re keeping us in sits close to the water on the south side. If you get out of the building, ten minutes of running south puts you at the water. You swim out far enough to clear the perimeter and come around to the road that runs behind, it leads straight up to the Golden Nugget and the State Marina from the outside."</p>
 <p>Mei ate in silence for a moment.</p>
 <p>Then: "Do you know the actual distance of that swim?"</p>
-<p>"I know it’s doable—"</p>
+<p>"I know it’s doable "</p>
 <p>"Do you know the specific distance," she repeated. "In the water. At pace. With armed people potentially watching from elevated positions on the south side of the property."</p>
 <p>Keith said nothing.</p>
-<p>"And at the end of it," she continued, "you want to arrive at the State Marina, which is by your own description, another location controlled by Callighan’s people. Where the only person sympathetic to you is your sister, who is currently being used as leverage against you—"</p>
+<p>"And at the end of it," she continued, "you want to arrive at the State Marina, which is by your own description, another location controlled by Callighan’s people. Where the only person sympathetic to you is your sister, who is currently being used as leverage against you "</p>
 <p>"My sister will get me out," Keith cut her off seriously.</p>
 <p>Mei gave him a wary gaze. "Why are you telling me your great plan to get out of here?"</p>
 <p>"You helped me earlier," he said slowly. "And you are right next to my room."</p>
@@ -80,7 +80,7 @@ chapter = 283
 <p>His gaze had shifted.</p>
 <p>Mei followed the line of it across the yard.</p>
 <p>Tommy.</p>
-<p>He was standing apart from the others, holding his bowl without eating from it, his eyes on the darkhaired woman from the corridor — the one he’d guided out earlier, the one with the raw hands and the absent expression. He was watching her making sure she wasn’t going to run and was eating.</p>
+<p>He was standing apart from the others, holding his bowl without eating from it, his eyes on the darkhaired woman from the corridor the one he’d guided out earlier, the one with the raw hands and the absent expression. He was watching her making sure she wasn’t going to run and was eating.</p>
 <p>"Him," Mei said.</p>
 <p>"You heard him in the corridor," Keith said. "He’s done. Whatever arrangement he thought he was part of, he’s checked out of it. He wants out and he wants to take her with him."</p>
 <p>Mei watched Tommy for a moment.</p>
@@ -96,7 +96,7 @@ chapter = 283
 <p>"Except the part where Emily, by your description, is unpredictable and prone to reacting badly to people," Mei said. "And the part where Tommy walking out of here with her is something Gaspar won’t allow right?"</p>
 <p>"Right, maybe it’s better to let her but that Tommy is just an idiot. Gaspar’s the only one who can handle her," Keith said grumbling.</p>
 <p>"Because he’s like her," Mei said, turning to look at him directly. "That’s your reasoning."</p>
-<p>"I guess, yeah, they’re both whatever they are—"</p>
+<p>"I guess, yeah, they’re both whatever they are "</p>
 <p>"I know someone else who may be able to help her," Mei said suddenly.</p>
 <p>Keith looked at her surprised.</p>
 <p>He opened his mouth to ask.</p>
@@ -105,15 +105,15 @@ chapter = 283
 <p>His eyes went straight to the woman with Tommy.</p>
 <p>She saw him before he reached her.</p>
 <p>The trembling started immediately. She took a step back. Then another.</p>
-<p>"No," she said. "No, no—"</p>
-<p>Gaspar crossed the remaining distance smoothly and caught her before she could get further, one hand coming up to her face — not violently, which was almost worse. His palm against her cheek, turning her toward him.</p>
+<p>"No," she said. "No, no "</p>
+<p>Gaspar crossed the remaining distance smoothly and caught her before she could get further, one hand coming up to her face not violently, which was almost worse. His palm against her cheek, turning her toward him.</p>
 <p>She shook under his hand like something being held in a current.</p>
 <p>"It’s alright, Penny," he said softly. "It’s fine. I’m not here to hurt you."</p>
 <p>Tommy, standing a few feet away, decided to walk off.</p>
 <p>"Please," Penny said pleading. "Please don’t."</p>
 <p>"I’m actually here to give you something," Gaspar said, his thumb moving slowly across her cheekbone. "I’m going to let you go, Penny. Soon. Almost time."</p>
 <p>Her eyes opened slightly, letting tears roll down her cheeks."But first," Gaspar said, and his smile returned, slow and widening, "I need you to do one small thing for me."</p>
-<p>"What—"</p>
+<p>"What "</p>
 <p>"Just find someone," he said. "Someone in Atlantic City. Not far. You know the feeling, you’d recognize them if you got close enough, wouldn’t you? The signal." His hand at her neck now, not squeezing, just present. The skin of his hand where it touched her had begun to shift, the faintest yellowing at the edges, something pulsing just beneath the surface. "It won’t take long."</p>
 <p>Penny shook her head, terrified.</p>
 <p>Gaspar’s grip tightened.</p>

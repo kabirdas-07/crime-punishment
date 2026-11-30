@@ -14,9 +14,9 @@ chapter = 339
 <p>"Something like that," I admitted. "Mostly I’m just glad for Daisy’s sake. Elena and Alisha were really the only close friends she had, her whole world in terms of people who actually knew her. Without them around she’s been a little lost, even if she doesn’t say it. Seeing her like that with Rebecca and Kunta.... it’s good."</p>
 <p>"It really is," Rachel agreed softly. "She needed that."</p>
 <p>"Still." I kept my voice serious. "We can’t drop our guard completely, Rachel. Both of them came here with a specific purpose, tracking down Symbiote Hosts and extracting them. Whether the word they’d use is ’kill’ or not doesn’t really change the outcome."</p>
-<p>"They don’t exactly want to kill us, Ryan—"</p>
+<p>"They don’t exactly want to kill us, Ryan "</p>
 <p>"Pulling a Symbiote out of its host by force will kill the host. That’s just the reality of it." I glanced at her. "I’m not entirely sure how it works for you and the others since you’re carrying fragments rather than a full bond, maybe the risk is different, maybe it isn’t. But they know what the outcome is for a full host and they came here anyway. That matters." I paused. "And Dullahan is on their list. Kunta cannot find out about our Symbiote. Not for as long as we can help it."</p>
-<p>Rachel was quiet for a moment, her expression settling into something more complicated. "I won’t say anything," she said. Then, softer — "That poor girl is just trying to get back to her friend, Ryan."</p>
+<p>Rachel was quiet for a moment, her expression settling into something more complicated. "I won’t say anything," she said. Then, softer "That poor girl is just trying to get back to her friend, Ryan."</p>
 <p>"I know," I said. "And honestly, the best thing that could happen after that reunion is the two of them leaving and not coming back."</p>
 <p>Rachel gave me a look. "That’s a little cold."</p>
 <p>"It’s practical. I’m not trying to collect risks." I let a beat pass. "You might be right that Kunta wouldn’t hurt us. Probably. But Zakthar is a completely different question and right now we know almost nothing about him, except that he’s somehow ended up in Callighan’s custody, which makes absolutely no sense to me and gives me a bad feeling I can’t shake."</p>

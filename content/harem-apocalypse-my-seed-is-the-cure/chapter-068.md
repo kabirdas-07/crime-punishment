@@ -29,7 +29,7 @@ chapter = 68
 <p>But the question seemed to catch Jasmine off guard.</p>
 <p>"Oh... good, I guess," she said, but her tone suggested there was more complexity to the situation than that simple answer conveyed. "But Ryan..."</p>
 <p>"Yeah?"</p>
-<p>"Do you have time—"</p>
+<p>"Do you have time "</p>
 <p>"Jasmine!"</p>
 <p>Jason’s voice cut through our conversation as he appeared from behind, slightly out of breath as though he’d been hurrying.</p>
 <p>"What’s up, Jason?" I asked, noting the slightly frantic edge to his appearance.</p>
@@ -64,7 +64,7 @@ chapter = 68
 <p>"Stop playing so hard to get, Ryan!" She yelled, launching herself at me and somehow managing to climb onto my back before I could effectively dodge.</p>
 <p>"Wait, what are you doing?!" I protested, staggering under her unexpected weight and trying to maintain my balance.</p>
 <p>"Wow, such strong shoulders," she announced loudly, settling herself more comfortably and resting her chin on top of my head. "They could probably carry mountains. Very impressive muscular development."</p>
-<p>I could feel my face heating up with embarrassment as the other people in the room – and several others who’d been drawn by the commotion – turned to stare at us. Sydney seemed completely oblivious to the attention, or perhaps she was enjoying it.</p>
+<p>I could feel my face heating up with embarrassment as the other people in the room and several others who’d been drawn by the commotion turned to stare at us. Sydney seemed completely oblivious to the attention, or perhaps she was enjoying it.</p>
 <p>"Alright, please get down," I said, trying to sound firm rather than flustered. "Everyone’s looking at us."</p>
 <p>"Let them look," Sydney replied cheerfully. "Without internet or television, these people need some entertainment. We’re providing a valuable fap service."</p>
 <p>"What are you even talking about?!"</p>
@@ -75,22 +75,22 @@ chapter = 68
 <p>"I’m just trying to work for the people around," I replied.</p>
 <p>Sydney, still perched on my shoulders like she owned the place, let out a snort so loud it made a few heads turn. "Yeah, I saw how you’ve been ’working,’" she drawled, her fingers tapping rhythmically against my collarbone. "Half the girls and women here can’t take their eyes off you. You might as well be flexing those biceps on purpose with how they’re all drooling."</p>
 <p>"W...what?"</p>
-<p>Was she serious? Or was this just another one of her games—teasing me until I tripped over my own words like some awkward teenager again?</p>
+<p>Was she serious? Or was this just another one of her games teasing me until I tripped over my own words like some awkward teenager again?</p>
 <p>Sydney sighed, her breath warm against my ear. "Oh, dear dense Ryan," she muttered, shaking her head like I was a hopeless case. Before I could protest, she wrapped her arms tighter around my neck. "Alright, that’s it. I’m taking you out of here before you drown in your own cluelessness."</p>
 <p>And just like that, she kicked her legs playfully against my ribs, signaling me to move. With her still clinging to me like a mischievous koala, I walked off. A few people glanced our way, their expressions a mix of amusement and confusion as Sydney waved at them with an exaggerated grin, her free hand fluttering in the air like she was royalty on parade.</p>
 <p>"Look around," she whispered, her voice dropping to a conspiratorial tone as we stepped outside. "Every girl in there is jealous."</p>
 <p>I scoffed, adjusting my hold on her legs. "You’re way overestimating me."</p>
 <p>She leaned back just enough to meet my eyes, her smirk sharp. "Am I? Or are you just that blind?" She tilted her head, studying me like I was a puzzle she’d already solved. "I mean, come on. You’re not the same scrawny, irredeemable virgin from high school anymore, Ryan. Hell, you’ve even had sex with me."</p>
-<p>My face burned. "Sydney—"</p>
-<p>"Oh, relax," She laughed, but her voice carried—way too loud. A few passing interns did a doubletake.</p>
+<p>My face burned. "Sydney "</p>
+<p>"Oh, relax," She laughed, but her voice carried way too loud. A few passing interns did a doubletake.</p>
 <p>I hissed, glancing around. "Can you not shout that everywhere?"</p>
 <p>She gasped, mockoffended, but her eyes sparkled with amusement. "What? You don’t want Rachel to know?"</p>
 <p>My steps faltered. "Wh...what?"</p>
 <p>Sydney sighed dramatically, her chin digging into my shoulder as she sulked. "Ugh, why are we even hiding it? It’s not like it’s some big scandal."</p>
 <p>I opened my mouth. Closed it. My brain shortcircuited.</p>
-<p>We had never talked about it—not really. After that night, it was like we’d silently agreed to pretend it never happened, to let it fade into the background noise of our friendship. But now, here she was, dragging it into the light like it was nothing.</p>
-<p>Before I could stammer out a response, she wriggled free from my grip and dropped to the ground in front of me, her boots hitting the pavement with a thud. She turned, her fingers curling into the fabric of my shirt just long enough to yank me to a stop. Her grin was all teeth, playful but edged with something else—something that made my pulse stutter.</p>
+<p>We had never talked about it not really. After that night, it was like we’d silently agreed to pretend it never happened, to let it fade into the background noise of our friendship. But now, here she was, dragging it into the light like it was nothing.</p>
+<p>Before I could stammer out a response, she wriggled free from my grip and dropped to the ground in front of me, her boots hitting the pavement with a thud. She turned, her fingers curling into the fabric of my shirt just long enough to yank me to a stop. Her grin was all teeth, playful but edged with something else something that made my pulse stutter.</p>
 <p>"Wanna have sex again, Ryan?"</p>
 <p>I froze midstep, my brain screeching to a halt. "S..Sydney?"</p>
-<p>She didn’t wait for an answer. Instead, she reached up and—slap—her palm connected with my ass with enough force to make me jump. "What a firm pair you’ve got," she purred, her laugh echoing around as she sauntered away, leaving me standing there like an idiot.</p>
+<p>She didn’t wait for an answer. Instead, she reached up and slap her palm connected with my ass with enough force to make me jump. "What a firm pair you’ve got," she purred, her laugh echoing around as she sauntered away, leaving me standing there like an idiot.</p>
 <p>This girl was something I am yet to have understand but I am stem somewhat in love with her.</p>

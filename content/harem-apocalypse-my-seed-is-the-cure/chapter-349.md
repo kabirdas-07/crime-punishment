@@ -10,7 +10,7 @@ chapter = 349
 <p>The one saving grace was that Romero’s group was nowhere in sight. A handful of bodies lay scattered across the lobby floor, already shot down, his men had punched through here fast and hard. If I had to guess, they’d pushed straight through to the corridor door at the far end, the one currently being pressed against by a slow, stupid tide of Infected trying to follow them through.</p>
 <p>I caught a glimpse past the doors into the corridor beyond. More Infected inside. Moving.</p>
 <p>How Romero’s group had gotten through without casualties that was beyond me. But that was a problem for later. Right now we had our own.</p>
-<p>"They’re everywhere—" Maribel turned slowly, taking in the full scope of it, Infected already clocking our presence and beginning to drift our direction.</p>
+<p>"They’re everywhere " Maribel turned slowly, taking in the full scope of it, Infected already clocking our presence and beginning to drift our direction.</p>
 <p>"Stay close. We’re moving," I said.</p>
 <p>"Moving where?!" She pulled out a steel rod, gripping it with both hands.</p>
 <p>I looked at it. Looked at her. Said nothing.</p>
@@ -23,7 +23,7 @@ chapter = 349
 <p>She opened her mouth and closed it.</p>
 <p>"Fine," she said.</p>
 <p>"Good." I shifted my grip on the hand axe and let Dullahan rise through my right armn, not held back, not measured. I let it come properly. The chain tattoos surfaced along my skin, winding up from the wrist, and wind began to curl and sizzle around my forearm, pulling tight, bladeedged and humming.</p>
-<p>"What—" Maribel stared, eyes wide.</p>
+<p>"What " Maribel stared, eyes wide.</p>
 <p>"Stay to my left. Don’t get close to the right arm," I told her.</p>
 <p>She repositioned immediately without arguing, which I appreciated.</p>
 <p>Then I moved.</p>
@@ -36,7 +36,7 @@ chapter = 349
 <p>The corridor stretched ahead of us, wide and lowceilinged, dim emergency lighting painting everything a sickly amber. Infected dotted the length of it, some turning at the sound of the doors. And at the far end, maybe thirty meters away, stood Romero.</p>
 <p>He wasn’t running. He wasn’t dealing with Infected. He was standing square, rifle already raised, already aimed. Like he’d heard us coming and decided to wait.</p>
 <p>Our eyes met for half a second.</p>
-<p>"Got you, fucker—" He fired.</p>
+<p>"Got you, fucker " He fired.</p>
 <p>My senses snapped before the word was even finished. I twisted hard, grabbed Maribel’s arm and wrenched her sideways, throwing us both behind the heavy door frame as the shot tore through. Rounds punched into the door, through it, the impacts thundering through the metal and echoing off every hard surface in the lobby behind us. One round clipped through the gap close enough that I felt the displaced air.</p>
 <p>"Ryan!" Maribel’s voice was loud against my ear, her back pressed to the same wall as mine.</p>
 <p>I looked back into the lobby. The gunfire had done what gunfire always does in a closed space full of Infected, every head had turned. They were converging on the doors now, pushing toward the noise, toward us.</p>
@@ -73,7 +73,7 @@ chapter = 349
 <p>Even from that distance I could see the smirk.</p>
 <p>I swung the hand axe forward without breaking stride, the wind burst scattering the Infected in the corridor ahead, clearing space, buying fractions of a second.</p>
 <p>Then Romero fired.</p>
-<p>Everything sharpened. My Dullahan senses were already running at their absolute ceiling, the world not quite slowing but becoming readable — trajectories, angles, the shape of incoming danger laid out in the space of a heartbeat.</p>
+<p>Everything sharpened. My Dullahan senses were already running at their absolute ceiling, the world not quite slowing but becoming readable trajectories, angles, the shape of incoming danger laid out in the space of a heartbeat.</p>
 <p>He wasn’t aiming at me.</p>
 <p>The angle was wrong for me. He’d shifted it, he was aiming at Maribel.</p>
 <p>My hand was already halfway to her wrist. I closed my fingers around it and yanked her hard into the wall just as the shot cracked past. The bullet crossed the space between us at a distance that I felt more than saw,, and then it found me instead. A whitehot line opened across my cheek, a chunk of flesh gone, blood welling up instantly along the graze.</p>

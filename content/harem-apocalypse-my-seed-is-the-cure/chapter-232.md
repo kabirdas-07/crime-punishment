@@ -6,13 +6,13 @@ chapter = 232
 +++
 
 <p>As I walked out of the hotel room and moved through the corridor back toward the stairwell, I maintained complete silence while Rachel walked quietly beside me, clearly sensing that I needed a moment to process what had just happened.</p>
-<p>"Ryan—" She began gently.</p>
+<p>"Ryan " She began gently.</p>
 <p>"I’m sorry," I said, cutting her off before she could continue.</p>
 <p>"Hm?" Rachel looked at me with confusion, clearly not understanding what I was apologizing for.</p>
 <p>"I feel like I completely lost my composure back there and just lashed out stupidly," I explained. "That wasn’t how I should have handled the situation. I let my emotions control me instead of thinking."</p>
-<p>It felt unlike me to lose my calm like that, to let anger and rage override rational decisionmaking. But I simply hadn’t been able to hold back the anger that had risen up when confronted with an actual Starakian—a real member of the species responsible for destroying everything I’d known.</p>
+<p>It felt unlike me to lose my calm like that, to let anger and rage override rational decisionmaking. But I simply hadn’t been able to hold back the anger that had risen up when confronted with an actual Starakian a real member of the species responsible for destroying everything I’d known.</p>
 <p>The emotions had felt amplified somehow, burning hotter and more intensely than they should have.</p>
-<p>Since I’d first awakened Dullahan and fully bonded with the Symbiote, every aspect of my sensory perception and emotional experience had been noticeably heightened. Colors appeared more vivid, sounds carried greater depth and nuance, physical sensations registered with enhanced clarity. But emotions had been affected too—joy felt more euphoric, fear cut deeper, anger burned with almost uncontrollable intensity.</p>
+<p>Since I’d first awakened Dullahan and fully bonded with the Symbiote, every aspect of my sensory perception and emotional experience had been noticeably heightened. Colors appeared more vivid, sounds carried greater depth and nuance, physical sensations registered with enhanced clarity. But emotions had been affected too joy felt more euphoric, fear cut deeper, anger burned with almost uncontrollable intensity.</p>
 <p>And as I developed a better understanding and grasp of Dullahan’s capabilities, as the symbiotic bond strengthened and evolved, those effects were becoming progressively more pronounced. The enhancement was growing stronger with each passing week.</p>
 <p>I was actually becoming somewhat scared of what the Symbiote was doing to me fundamentally, what permanent changes might be occurring to my psychology and neural structure. What other alterations might manifest as the bonding process continued deepening?</p>
 <p>But I couldn’t afford to dwell on those fears too much. We had too many immediate problems that required my full attention and functional decisionmaking capacity.</p>
@@ -20,8 +20,8 @@ chapter = 232
 <p>She continued, smiling a bit. "Other people in your position might have done far worse to her, might have killed her immediately without even attempting conversation, might have tortured her for information, might have used her as a hostage. But you didn’t do any of that. You controlled yourself enough to extract useful intelligence, and then you simply asked her to leave. That shows remarkable restraint under the circumstances."</p>
 <p>"I don’t know if it was really restraint," I said quietly. "I genuinely had an impulse to kill her right there in that room. A strong one. I’d sworn to myself months ago that I would kill every Starakian I encountered, that I’d make them pay for what they’d done..."</p>
 <p>I trailed off, uncomfortable with how close I’d come to actually following through on that violent promise.</p>
-<p>"Not every Starakian seems evil, though," Rachel said thoughtfully. "Just like not every human is good, right? People—and presumably aliens—exist across a moral spectrum rather than fitting into simple categories."</p>
-<p>Yeah, when I really thought about it rationally, compared to the absolute worst examples that human history had offered—the genocidal dictators, the serial killers, the people who’d committed atrocities for profit or ideology, someone like Kunta seemed almost harmless. Almost innocent, even, despite being part of an invading force.</p>
+<p>"Not every Starakian seems evil, though," Rachel said thoughtfully. "Just like not every human is good, right? People and presumably aliens exist across a moral spectrum rather than fitting into simple categories."</p>
+<p>Yeah, when I really thought about it rationally, compared to the absolute worst examples that human history had offered the genocidal dictators, the serial killers, the people who’d committed atrocities for profit or ideology, someone like Kunta seemed almost harmless. Almost innocent, even, despite being part of an invading force.</p>
 <p>She was young, conflicted, clearly uncomfortable with aspects of her mission, genuinely concerned about her missing companion. Those weren’t the characteristics of a irredeemable monster.</p>
 <p>But...</p>
 <p>"She still wouldn’t hesitate to kill us if her mission required it," I pointed out. "Her personal discomfort wouldn’t stop her from following orders to capture or eliminate hosts. Good intentions don’t actually mean much when the outcome is still our deaths."</p>
@@ -46,11 +46,11 @@ chapter = 232
 <p>Rachel actually laughed in response. "You definitely could have found better approaches to convincing me, yes."</p>
 <p>"Yeah, maybe I should have just directly shown you my powers and explained the situation rationally," I said with a selfdeprecating smile. "But I don’t know... I was deeply uneasy about revealing my abilities to anyone at that point. The instinct to hide what I could do felt overwhelming."</p>
 <p>The White Lady had warned me extensively about the dangers of revealing my powers, about keeping my connection to Dullahan as secret as possible. At the time, I hadn’t fully understood why she’d been so insistent.</p>
-<p>Now, knowing that Dullahan was classified as ClassS and actively hunted by Starakians, I understood her warnings much better. She’d been trying to protect me from exactly this kind of situation—from becoming a highpriority target for Starakian kill teams.</p>
+<p>Now, knowing that Dullahan was classified as ClassS and actively hunted by Starakians, I understood her warnings much better. She’d been trying to protect me from exactly this kind of situation from becoming a highpriority target for Starakian kill teams.</p>
 <p>The Symbiote inside me wasn’t just any ordinary parasite. It was apparently something special, something dangerous enough that its mere presence attracted lethal attention.</p>
 <p>"Maybe a direct explanation would have been better initially," Rachel acknowledged. "But honestly? I liked the approach you took nonetheless."</p>
 <p>I looked at her with surprise. "You’re serious? You actually liked being threatened into having sex?"</p>
-<p>"I... I mean, the execution could have been smoother," Rachel said, and I noticed a faint blush coloring her cheeks even in the dim stairwell lighting. "But when I understood why you’d done it, when I realized you were desperately trying to save my life and didn’t know how else to convince me to accept help—I felt relieved and happy. It showed me what kind of person you really were underneath the awkward presentation."</p>
+<p>"I... I mean, the execution could have been smoother," Rachel said, and I noticed a faint blush coloring her cheeks even in the dim stairwell lighting. "But when I understood why you’d done it, when I realized you were desperately trying to save my life and didn’t know how else to convince me to accept help I felt relieved and happy. It showed me what kind of person you really were underneath the awkward presentation."</p>
 <p>She grasped my hand even tighter. "And I wasn’t wrong about that initial assessment. Everything since then has just confirmed that you’re someone who prioritizes protecting people over your own comfort or safety."</p>
 <p>I became suddenly aware that we were still holding hands as we descended the stairs together, our fingers intertwined in a way that felt natural and comfortable despite the strange circumstances of our relationship.</p>
 <p>We’d been through so much together, survived horrors that would have broken most people, fought side by side against impossible odds, trusted each other with our lives repeatedly. The physical intimacy we’d shared had created a bond that went beyond simple friendship or even normal romantic relationships actually.</p>
@@ -64,7 +64,7 @@ chapter = 232
 <p>"Hmm~" Rachel let out a soft, involuntary sound of pleasure as my hands began roaming across her back, stroking and exploring through the layers of clothing.</p>
 <p>The small noise sent a jolt of desire through me, breaking down whatever restraint I’d been maintaining.</p>
 <p>I slowly moved forward, guiding Rachel backward with gentle pressure until I’d maneuvered her along the staircase landing and pressed her back against the concrete wall. My body pinned hers there, eliminating the space between us.</p>
-<p>"R...Ryan—haaa..." She breathed out shakily as I moved from her lips to kiss along her neck, finding the sensitive spots that made her gasp.</p>
+<p>"R...Ryan haaa..." She breathed out shakily as I moved from her lips to kiss along her neck, finding the sensitive spots that made her gasp.</p>
 <p>I felt increasingly pulled in by her reactions, each soft moan, each quickening breath, each unconscious arch of her body toward mine. My hand slid down to grip one of her thighs, lifting her leg slightly to change the angle between our bodies as I returned to claiming her mouth in another deep kiss.</p>
 <p>At that exact moment, we heard a very clear coughing sound echo up from the stairwell below.</p>
 <p>We both flinched violently and I immediately pulled away from Rachel, my enhanced reflexes making the separation almost comically abrupt.</p>

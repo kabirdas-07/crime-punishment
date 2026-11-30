@@ -47,7 +47,7 @@ chapter = 383
 <p>Sydney smiled.</p>
 <p>"I can do more than that."</p>
 <p>She raised her hand, and blue sparks crackled into life across her fingers.</p>
-<p>"What the hell—"</p>
+<p>"What the hell "</p>
 <p>"Did you see that?"</p>
 <p>"Is she like that freak Gaspar?!"</p>
 <p>A wave of tension ran through the gathered people at once. Some flinched back. Others raised their weapons halfway before stopping. A few, though, looked more startled than truly panicked, probably because they had already heard enough from me over the last week not to react blindly.</p>

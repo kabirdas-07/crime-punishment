@@ -79,7 +79,7 @@ chapter = 380
 <p>"R...Really?!" she asked. "So you’re saving Zakthar?!"</p>
 <p>"Yeah, yeah," Sydney said immediately, dragging the whole thing in the worst direction possible as usual. "Soon enough you’ll be back in the warm embrace of your beloved boyfriend, Zakky."</p>
 <p>Kunta’s whole face turned bright red.</p>
-<p>"You—!" She pointed at Sydney like she wanted to throw something heavy at her. "He is not my boyfriend! HHe’s just a friend!"</p>
+<p>"You !" She pointed at Sydney like she wanted to throw something heavy at her. "He is not my boyfriend! HHe’s just a friend!"</p>
 <p>"Yes, yes," Sydney said with a lazy smirk. "Your friend. We all understand."</p>
 <p>That only made Kunta look angrier and more embarrassed at the same time, which for some reason only encouraged Sydney more.</p>
 <p>I stepped in before she could keep at it for five more minutes.</p>
@@ -113,7 +113,7 @@ chapter = 380
 <p>That made everything worse instantly.</p>
 <p>For a second, Rebecca just stood there staring at her.</p>
 <p>Her face went red enough that even her freckles nearly disappeared under it.</p>
-<p>"Y—You are seriously the worst woman alive!" She snapped.</p>
+<p>"Y You are seriously the worst woman alive!" She snapped.</p>
 <p>Then she stormed right out of the room.</p>
 <p>The door banged behind her.</p>
 <p>Daisy stayed where she was, awkward and quiet, clearly caught between wanting to follow Rebecca and not wanting to stand up in the middle of that mess. She looked at me for one second, then quickly looked away like eye contact itself had become dangerous.</p>

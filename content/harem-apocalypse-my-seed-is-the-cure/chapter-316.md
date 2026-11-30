@@ -9,7 +9,7 @@ chapter = 316
 <p>I walked alongside Sydney, Rachel, and Cindy, our steps slow and deliberate as we made our way toward the State Marina. The Golden Nugget rose up ahead of us, tall, gaudy, the kind of building that had no business still looking impressive in a world like this. Glass and steel catching the pale morning light, its casino signage dark and dead but the structure itself still standing like it hadn’t gotten the memo that everything had fallen apart. It sat right across from the marina, massive and unmissable.</p>
 <p>We made sure we were visible. That was the point, walk in plain sight, no sudden movements. Let them see us coming and make their own calculations.</p>
 <p>Behind us, positioned further back and spread wide enough to cover angles, were the three people Marlon had sent. And yeah, even I had to do a double take when I saw who he’d chosen. Maribel, Rico, and Molly. His closest, most trusted people, the ones he kept near him like an inner ring. It took me a second to understand why he’d send them here of all places, but then it clicked.</p>
-<p>The Golden Nugget. We’d had our eye on that building—it was a target, a future conquest, something we’d need to move on eventually. Marlon hadn’t just sent backup. He’d sent people he trusted to gather intelligence, to study the hotel’s layout from the front, count the guards, clock their positions, and bring that information back. Smart. Cold, maybe, but smart.</p>
+<p>The Golden Nugget. We’d had our eye on that building it was a target, a future conquest, something we’d need to move on eventually. Marlon hadn’t just sent backup. He’d sent people he trusted to gather intelligence, to study the hotel’s layout from the front, count the guards, clock their positions, and bring that information back. Smart. Cold, maybe, but smart.</p>
 <p>Rico had a sniper rifle. So did Molly. Maribel was carrying an AK47, which I’ll admit looked slightly out of place on her, but the sight of all three of them back there settled something in my chest that had been wound tight all morning.</p>
 <p>We weren’t going in unprotected.</p>
 <p>The four of us were armed too, Rachel, Sydney, and I each carried fully loaded handguns, and Cindy brought up our rear with an M16 resting across her arms like it belonged there. If things went south and shots started flying, Rachel would throw up a barrier immediately, we’d already talked through it. Quick evacuation if needed: Sydney takes one, I take the other, and my Time Freeze buys us the gap we need to get clear.</p>
@@ -27,7 +27,7 @@ chapter = 316
 <p>My expression went flat instantly. "Are we seriously doing this right now?" I asked, voice strained somewhere between annoyed and embarrassed.</p>
 <p>"No," Rachel agreed sharply, a flush climbing her neck as she kept her eyes fixed ahead. "There’s really no need."</p>
 <p>She’d clearly told Sydney at some point and was already regretting it with every cell in her body.</p>
-<p>Sydney sighed dramatically. "It’s just, what a missed opportunity for me personally. Ryan hitting you with that look and saying ’I want your body as compensation’—" she pressed a hand to her chest like she was containing something. "God. Hot and funny at the same time. That’s a combination you don’t find every day."</p>
+<p>Sydney sighed dramatically. "It’s just, what a missed opportunity for me personally. Ryan hitting you with that look and saying ’I want your body as compensation’ " she pressed a hand to her chest like she was containing something. "God. Hot and funny at the same time. That’s a combination you don’t find every day."</p>
 <p>I was doing a terrible job of keeping my composure.</p>
 <p>God.</p>
 <p>Even now, just hearing it said out loud like that, I felt heat crawling up the back of my neck. I hated that it was still a story, something Sydney could pull out and use whenever she wanted a reaction. I regretted putting Rachel through that more than I’d ever said out loud. I should’ve just shown her what I could do from the start. Demonstrated the power, skipped the whole mess. But I’d been terrified back then, terrified of what it meant to let someone see exactly what I was. Some kind of superhuman. Something that didn’t fit neatly into any category anymore. And so instead of being honest, I’d been a coward dressed up in confidence, which might be the worst combination possible.</p>
@@ -60,11 +60,11 @@ chapter = 316
 <p>"Yes," I said.</p>
 <p>Another silence. Then he turned around without a word and started walking back toward the hotel entrance.</p>
 <p>"Only you," he said over his shoulder.</p>
-<p>"What?" Cindy’s voice came out sharp and loud. "We all came to see her—"</p>
+<p>"What?" Cindy’s voice came out sharp and loud. "We all came to see her "</p>
 <p>"One," he repeated, not breaking stride, not looking back.</p>
 <p>I glanced at the others before Sydney or Rachel could start in on it.</p>
 <p>"It’ll be fine," I said.</p>
-<p>"Ryan—" Rachel began.</p>
+<p>"Ryan " Rachel began.</p>
 <p>"I have the Time Freeze," I said quietly, letting the words do the work they needed to do. "If anything goes sideways, I walk out. Simple." I held Rachel’s gaze just long enough for her to believe me. "Stay here. I’ll check on Mei, I’ll talk, and I’ll come back."</p>
 <p>Rachel pressed her lips together but gave a tight nod.</p>
 <p>"And Sydney." I turned to her. "Don’t do anything stupid while I’m gone."</p>

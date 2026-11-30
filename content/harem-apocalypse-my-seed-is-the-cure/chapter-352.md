@@ -25,14 +25,14 @@ chapter = 352
 <p>His finger moved against the trigger immediately.</p>
 <p>"One more step and I put one in you. Or maybe I put it in her instead." His gaze cut sideways to Maribel, then back to me, smile widening. "Your call, Ryan."</p>
 <p>"Just do it, Liam!" The third one, young, twitchy, rifle already up, stepped forward half a pace. "We kill him, we get the reward, we get out of here. What are you waiting for?!"</p>
-<p>"Liam, wait — this is Ryan. You remember him," Tommy spoke up then.</p>
+<p>"Liam, wait this is Ryan. You remember him," Tommy spoke up then.</p>
 <p>"Remember who?"</p>
 <p>"Ryan Gray. He was at our school. He came with Emily the day everything fell apart, then left." Tommy said.</p>
 <p>There was silence. Then Liam’s smirk flickered into something else, genuine surprise, eyes narrowing as they moved over my face properly for the first time.</p>
 <p>"Wait." He blinked. "You’re that guy? The quiet one?" He let out a short disbelieving breath. "Damn. You got taller. Filled out too." He studied me for another second, working through it. "So the Ryan we’ve been sent to deal with and the Ryan from our school are the same person. That’s..." He trailed off, something shifting behind his eyes. "I really didn’t want to have to shoot a junior."</p>
 <p>"Who cares?!" The twitchy one jabbed his rifle in my direction. "He’s dangerous, Liam! Just pull the trigger!"</p>
 <p>"Shut up, Crab."</p>
-<p>"Liam, seriously—"</p>
+<p>"Liam, seriously "</p>
 <p>"I said shut up." Liam’s voice dropped a register and Crab went quiet. Then Liam’s eyes moved to Tommy. "And you, whose side are you actually on right now?"</p>
 <p>Tommy said nothing. Just tightened his jaw and looked at the floor.</p>
 <p>I kept myself still. Arms loose, weight balanced, not giving Liam anything to read. Beside me I felt Maribel holding herself carefully, she’d picked up on the silent instruction without me having to say it. Don’t move. Don’t give them a reason.</p>
@@ -49,15 +49,15 @@ chapter = 352
 <p>Then I stepped back and let time go.</p>
 <p>The world exhaled back into motion.</p>
 <p>Liam’s hand closed around empty air. He looked down at it. Blinked. His brain tried to catch up with something that had no logical framework to land in.</p>
-<p>"W... what—" He started to turn. "Ngh—!"</p>
+<p>"W... what " He started to turn. "Ngh !"</p>
 <p>I swept his leg from behind and he hit the floor hard.</p>
 <p>Crab was already down, flat on his back, staring at the ceiling in shock.</p>
 <p>"Stay down," I said to him, stepping over so I was standing between both of them. "Don’t move."</p>
-<p>"What the fuck??!!" Liam twisted on the floor, trying to get his bearings, anger and confusion fighting each other across his face. "How did you—"</p>
+<p>"What the fuck??!!" Liam twisted on the floor, trying to get his bearings, anger and confusion fighting each other across his face. "How did you "</p>
 <p>I put my foot against his leg, just enough pressure to make the point.</p>
 <p>"You stay on the ground," I said. "Or I shoot you with your own gun, Liam. I’d rather not. But I will."</p>
 <p>"Damn it!" Liam slammed his fist against the floor but stayed down.</p>
-<p>"Ryan—"</p>
+<p>"Ryan "</p>
 <p>Tommy started to speak and found a gun pointed at him before he could finish the first word. He stopped. Raised both hands slowly, rifle still hanging from his other hand, eyes moving between me and the weapon trained at his chest.</p>
 <p>I held it steady.</p>
 <p>"Maribel." I didn’t look away from Tommy when I said it.</p>
@@ -71,9 +71,9 @@ chapter = 352
 <p>She gathered everything and stepped back, tucking the ammo away.</p>
 <p>I turned back to Liam. He was looking up at me from the floor with a smile that was doing its best to seem relaxed and falling noticeably short of it. His eyes kept moving, to my face, to the gun, back to my face.</p>
 <p>"You really did grow up, didn’t you," he said. Almost conversational. Like he was buying time with small talk, which he was.</p>
-<p>"Ryan, listen to me for a second—" Tommy tried again.</p>
+<p>"Ryan, listen to me for a second " Tommy tried again.</p>
 <p>I flipped the gun around in my hand and brought the butt down against the side of Liam’s head. His eyes went glassy and he dropped.</p>
-<p>"Hey — wait, what—!"</p>
+<p>"Hey wait, what !"</p>
 <p>I was already turning. Crab had gotten himself up onto one elbow, mouth open, half a protest forming. I stepped over and put him down the same way, the back of his skull meeting the floor with a dull thud that ended whatever he was about to say.</p>
 <p>I straightened up, checked both of them, breathing, unconscious, then picked up one of the recovered guns and tossed it across to Maribel. She caught it cleanly.</p>
 <p>I kept the other and brought it back around to Tommy.</p>
@@ -83,7 +83,7 @@ chapter = 352
 <p>He didn’t argue. He leaned down, placed the weapon carefully on the floor, and moved back between the rows until he found a seat. He dropped into it like the weight had finally caught up with him, elbows on his knees, hands open.</p>
 <p>"You’ve changed," he said after a moment. A slightly crooked, uncomfortable smile. "I mean... three months, I guess. A lot happens in three months."</p>
 <p>"Three months yeah," I agreed.</p>
-<p>He was quiet for a second. Then — "That was you, wasn’t it. When we were out looking for Emily. Someone was watching us."</p>
+<p>He was quiet for a second. Then "That was you, wasn’t it. When we were out looking for Emily. Someone was watching us."</p>
 <p>The memory surfaced easily. The first time I saw Emily after three months, in Atlanticy City, I’d spotted them, Liam and Tommy both, moving through the area. And I’d watched them trying to find her as well and watched them take her.</p>
 <p>"Looking for her," I said. "That’s generous. It looked more like hunting."</p>
 <p>Tommy’s jaw clenched. His hands closed slightly. "You saw what state she was in." He said. Then he lifted his eyes to mine. "And you’re the reason she was in that state, aren’t you."</p>

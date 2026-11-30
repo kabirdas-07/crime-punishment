@@ -37,9 +37,9 @@ chapter = 364
 <p>Mei felt her expression cool immediately. "I chose my words considerably better than you would have."</p>
 <p>"You say that," Keith replied, "but everything about the way you carry yourself says private school, rich family, used to people falling in line." He tilted his head slightly. "Am I wrong?"</p>
 <p>Mei didn’t answer. The small, precise scoff that escaped her probably said enough on its own.</p>
-<p>"Right. So if you brought that same energy into the conversation with him, that brand of you’re obviously going to do what I’m suggesting — then I’m not surprised he’s been quiet." He shrugged. "People don’t like being managed."</p>
+<p>"Right. So if you brought that same energy into the conversation with him, that brand of you’re obviously going to do what I’m suggesting then I’m not surprised he’s been quiet." He shrugged. "People don’t like being managed."</p>
 <p>"I’m not stupid enough to approach him like that," Mei said. "I told him plainly, if he wants any real chance of getting Emily out, he needs to work with us. That’s not management, that’s just the truth."</p>
-<p>"His girlfriend," Keith muttered, dragging his spoon around the bottom of his bowl with thinly veiled irritation. "He wants to save his girlfriend. Meanwhile Emily’s been in a basement for weeks and if she were mine I’d have found a way to—"</p>
+<p>"His girlfriend," Keith muttered, dragging his spoon around the bottom of his bowl with thinly veiled irritation. "He wants to save his girlfriend. Meanwhile Emily’s been in a basement for weeks and if she were mine I’d have found a way to "</p>
 <p>"Weren’t you the one calling her a monster?" Mei turned to look at him, eyes narrowed. "Specifically and repeatedly, if I remember correctly. That it was dangerous to let her out."</p>
 <p>"That’s completely different," Keith said, without a trace of selfawareness.</p>
 <p>"Is it."</p>
@@ -55,12 +55,12 @@ chapter = 364
 <p>Keith blinked. He’d clearly expected pushback, not that.</p>
 <p>The obvious answer was Ryan’s group, it should have been simple, should have been the only answer. But her feelings about Ryan right now were a tangled, unresolved thing she hadn’t worked through, and the thought of walking back into that before she’d sorted herself out made something in her chest resist. Margaret’s community was separate from Ryan’s people in a way that might offer something cleaner. She could contribute there, build something that was hers, and not having to be with Ryan’s group anymore.</p>
 <p>It was probably the most isolated she’d felt since the outbreak started. Even Ivy, who had arrived alongside her, maintained a distance that was almost architectural, Mei really still could not understand how a school nurse could be that unreachable and perfectly calm about their whole ordeal. She wished she was calm as her in every circumstances.</p>
-<p>"You don’t know." Keith stared at her. "I was joking around, you know that right? I didn’t actually think you’d—" He straightened slightly, something uncertain crossing his face. "I was counting on you to eventually drag me and Lucy into whatever you had going. That was the plan in my head."</p>
+<p>"You don’t know." Keith stared at her. "I was joking around, you know that right? I didn’t actually think you’d " He straightened slightly, something uncertain crossing his face. "I was counting on you to eventually drag me and Lucy into whatever you had going. That was the plan in my head."</p>
 <p>"And what exactly made you think that was my responsibility?" Mei said.</p>
-<p>"Well you got abandoned by your own people, so clearly your judgment in—"</p>
+<p>"Well you got abandoned by your own people, so clearly your judgment in "</p>
 <p>He didn’t finish the sentence.</p>
 <p>Mei’s fork connected with the back of his hand.</p>
-<p>"Ow! What the—that actually hurt!"</p>
+<p>"Ow! What the that actually hurt!"</p>
 <p>"Good," she said.</p>
 <p>a</p>
 <p>"I was going to apologize!" He pulled his hand back.</p>
@@ -73,9 +73,9 @@ chapter = 364
 <p>It was clearly not a nod of acknowledgment.</p>
 <p>Both Mei and Keith understood that nod of confirmation that he was in.</p>
 <p>And both of them could hardly hid their relief upon seeing that though one was showing it more than the other.</p>
-<p>"Finally—!" Keith’s fist came down against the bench hard in joy.</p>
+<p>"Finally !" Keith’s fist came down against the bench hard in joy.</p>
 <p>The bench jumped. Mei’s bowl tilted off her lap and spilled its remaining contents directly down the front of her skirt.</p>
 <p>Mei looked down at herself. Looked up at Keith. Keith looked back at her, his mouth opened as he sweated bullets.</p>
-<p>"Mei, I’m sorry—"</p>
+<p>"Mei, I’m sorry "</p>
 <p>She picked up her bowl and emptied what was left of it into his face.</p>
 <p>Keith sat there dripping, blinking slowly.</p>

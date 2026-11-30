@@ -46,7 +46,7 @@ chapter = 357
 <p>"Let’s move," I said.</p>
 <p>The others fell in behind me without a word. Theo pushed forward after a moment, taking the lead. We followed his read and moved at pace, keeping the noise down.</p>
 <p>Romero had at least done us one favor. The path down was littered with his group’s work, Infected already dealt with, corridors partially cleared. We moved through it faster than we had any right to expect.</p>
-<p>"Maribel—"</p>
+<p>"Maribel "</p>
 <p>I turned to check on Maribel.</p>
 <p>She wasn’t there.</p>
 <p>I stopped. Looked back down the corridor. Theo and Paul pulled up behind me, turning to look as well, equally puzzled.</p>

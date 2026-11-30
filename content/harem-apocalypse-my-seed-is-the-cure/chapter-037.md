@@ -8,7 +8,7 @@ chapter = 37
 <p>"That was... absolutely incredible, man," Christopher said as we descended the stairs to the fourth floor of the main building, his voice filled with genuine awe and excitement. "I mean, seriously incredible."</p>
 <p>"You think so?" I asked, attempting to sound casual while internally cringing at how unconvincing I probably sounded.</p>
 <p>"Are you kidding me? I swear I’ve only seen moves like that in action movies!" Christopher’s enthusiasm was infectious, and I could see the others nodding in agreement. "Do you have some kind of martial arts background? Maybe gymnastics? That flying kick was something else entirely."</p>
-<p>I scrambled for a plausible explanation, my mind racing through possible responses that wouldn’t reveal the truth. "Not really, but I’ve watched a ton of action films over the years. You know how it is—you start to pick up on the movements, the timing. I guess I just got lucky with the execution."</p>
+<p>I scrambled for a plausible explanation, my mind racing through possible responses that wouldn’t reveal the truth. "Not really, but I’ve watched a ton of action films over the years. You know how it is you start to pick up on the movements, the timing. I guess I just got lucky with the execution."</p>
 <p>The excuse felt flimsy even as I said it, but it seemed to partially satisfy Christopher’s curiosity. However, I could tell that except for Elena, the others were clearly beginning to suspect I had some kind of athletic training they didn’t know about. Their impressed glances made me uncomfortable in ways I wasn’t prepared to deal with.</p>
 <p>My gaze drifted to Sydney, who had remained unusually quiet throughout our descent. Normally, she’d be the first to offer a sarcastic or teasing comment but she’d barely said a word since the rooftop incident.</p>
 <p>"Are you okay?" I asked her directly.</p>
@@ -23,8 +23,8 @@ chapter = 37
 <p>"Wait," he said. "First, we need to verify that none of you have been infected."</p>
 <p>"What?" Christopher’s voice carried obvious irritation. "Tobias, we’ve been together for the past several hours. If any of us were infected, don’t you think we’d have noticed by now?"</p>
 <p>"The fact that you separated from the main group is precisely what concerns me," Tobias replied, his tone growing more officious. "Anything could have happened during that time. Someone might have been bitten, scratched, or exposed in ways the others don’t know about."</p>
-<p>"Are you seriously this paranoid?" Cindy interjected. "We’ve been together constantly for the last hour and a half, Tobias. The infection timeline is wellestablished—people transform within sixty minutes of exposure. We’re obviously clean."</p>
-<p>"That assumes we can trust all of you to tell the truth," Tobias said coldly, his gaze sweeping over our group with obvious suspicion. "Unfortunately, if even one of you is lying—whether deliberately or because you’re in denial about your own exposure—everyone in this library could be put at risk. I’m sure you understand why we need to be absolutely certain."</p>
+<p>"Are you seriously this paranoid?" Cindy interjected. "We’ve been together constantly for the last hour and a half, Tobias. The infection timeline is wellestablished people transform within sixty minutes of exposure. We’re obviously clean."</p>
+<p>"That assumes we can trust all of you to tell the truth," Tobias said coldly, his gaze sweeping over our group with obvious suspicion. "Unfortunately, if even one of you is lying whether deliberately or because you’re in denial about your own exposure everyone in this library could be put at risk. I’m sure you understand why we need to be absolutely certain."</p>
 <p>His words triggered nods of agreement from several people gathered behind him. Their faces showed the kind of fear that made people do unreasonable things, and I couldn’t entirely blame them for their caution, even if Tobias’s execution was unnecessarily harsh.</p>
 <p>"Fine, whatever," Cindy said with obvious frustration, but she moved toward the designated inspection area where some of the other girls were waiting to examine the female members of our group.</p>
 <p>Sydney followed without comment.</p>
@@ -35,10 +35,10 @@ chapter = 37
 <p>"What’s that?" He asked, his voice taking on an edge that made everyone in the vicinity tense up.</p>
 <p>"It’s nothing," Elena replied.</p>
 <p>"There’s clearly blood on that bandage, so it’s definitely not nothing," Tobias pressed. "Remove the cloth so we can see what’s underneath."</p>
-<p>Elena’s jaw tightened, and I could see the defiance flashing in her eyes. But as she looked around at the fearful faces surrounding us—people ready to react violently at the first sign of danger—her resolve began to waver.</p>
+<p>Elena’s jaw tightened, and I could see the defiance flashing in her eyes. But as she looked around at the fearful faces surrounding us people ready to react violently at the first sign of danger her resolve began to waver.</p>
 <p>With obvious reluctance, she began unwrapping the makeshift bandage. I held my breath, knowing what the reveal would show and hoping against hope that my intervention had been sufficient.</p>
 <p>When the cloth finally fell away, Elena’s palm was exposed for everyone to see.</p>
-<p>The sight was both better and worse than I’d expected. What had originally been a clearly identifiable infected bite—complete with the telltale corruption spreading beneath the skin—now appeared as a series of shallow puncture wounds. They looked like they might have been made by human teeth rather than the diseased maws of the infected, but they were still obviously bite marks of some kind.</p>
+<p>The sight was both better and worse than I’d expected. What had originally been a clearly identifiable infected bite complete with the telltale corruption spreading beneath the skin now appeared as a series of shallow puncture wounds. They looked like they might have been made by human teeth rather than the diseased maws of the infected, but they were still obviously bite marks of some kind.</p>
 <p>Elena stared at her own hand in surprise, clearly not expecting the dramatic improvement in the wound’s appearance. Her eyes immediately sought mine and I could see the questions there, along with a growing understanding that I was somehow responsible for the change.</p>
 <p>"What exactly are those marks?" Tobias asked, his voice sharp with suspicion as he leaned closer to examine Elena’s palm.</p>
 <p>Even though the wound no longer bore the obvious signs of infected corruption, the toothlike impressions were still clearly visible. To someone as paranoid as Tobias, they would definitely raise red flags.</p>
@@ -48,8 +48,8 @@ chapter = 37
 <p>"Just to be safe, you and your five companions will be sleeping somewhere else tonight," he said.</p>
 <p>"What?" Cindy’s voice cracked with indignation as she stopped her steps "Who gave you the authority to make that decision?"</p>
 <p>"Someone who’s actually concerned about keeping the rest of these people alive," Tobias replied coolly, gesturing toward the nervous students gathered behind him.</p>
-<p>Cindy glared at the faces behind Tobias—people whose fear had made them willing to cast out their former classmates based on nothing more than suspicion. She clicked her tongue in disgust and stalked away from the group, her body language radiating anger and disappointment.</p>
-<p>Christopher sighed heavily, running a hand through his hair before following Cindy. I could see the conflict in his expression—understanding both sides of the argument but ultimately choosing loyalty to our group over the perceived safety of staying with the majority.</p>
+<p>Cindy glared at the faces behind Tobias people whose fear had made them willing to cast out their former classmates based on nothing more than suspicion. She clicked her tongue in disgust and stalked away from the group, her body language radiating anger and disappointment.</p>
+<p>Christopher sighed heavily, running a hand through his hair before following Cindy. I could see the conflict in his expression understanding both sides of the argument but ultimately choosing loyalty to our group over the perceived safety of staying with the majority.</p>
 <p>"Let me see," Alisha said softly, approaching Elena with obvious concern. She’d been hanging back during the confrontation, but now her sisterly instincts overrode any fears she might have harbored.</p>
 <p>"It’s really nothing, Alisha," Elena said, offering her sister a reassuring smile despite the circumstances. "You don’t need to worry about me."</p>
 <p>Alisha took Elena’s hand gently, examining the marks with careful attention. Her expression remained thoughtful rather than fearful, and I could see her medical knowledge helping her assess the situation more rationally than the others.</p>
@@ -60,16 +60,16 @@ chapter = 37
 <p>"Are you okay, Ryan?" Rachel asked as she walked over with Rebecca close at her side.</p>
 <p>I gave them a tired smile, trying to mask the exhaustion that clung to my bones. "Yeah... kind of. We managed to get the radio working and sent out a signal across all of New York I think. It’s something, at least."</p>
 <p>Rebecca’s eyes lit up, her voice trembling. "R...Really? You think someone will come? Help us?"</p>
-<p>"We hope so," I said softly. "But... we’ll need to keep sending the signal, keep the broadcasts going. And honestly—" I lowered my voice, leaning in, "—I don’t think it’s safe to stay here much longer."</p>
+<p>"We hope so," I said softly. "But... we’ll need to keep sending the signal, keep the broadcasts going. And honestly " I lowered my voice, leaning in, " I don’t think it’s safe to stay here much longer."</p>
 <p>Rachel’s brows furrowed. "Is that because of their decision?" She meant the group’s earlier argument, the way tempers had flared and sides were being quietly chosen.</p>
 <p>I shook my head. "No, not that. It’s the food. I don’t know how much they managed to gather, but it’s not going to last. We can’t afford to wait here until we’re too weak to move. We have to act while we still have the strength."</p>
-<p>Rebecca bit her lip nervously. "But... how? How do we even get out of here? We’re stuck on the upper floors. The ground floor’s crawling with Infected. The doors are busted—the building’s practically an open buffet for those things."</p>
-<p>I nodded grimly. "I know. But there’s a way. The rooftop—there’s an emergency stairwell behind the building. It leads down to the back of the building. From there, we can get to the parking and get the hell out."</p>
+<p>Rebecca bit her lip nervously. "But... how? How do we even get out of here? We’re stuck on the upper floors. The ground floor’s crawling with Infected. The doors are busted the building’s practically an open buffet for those things."</p>
+<p>I nodded grimly. "I know. But there’s a way. The rooftop there’s an emergency stairwell behind the building. It leads down to the back of the building. From there, we can get to the parking and get the hell out."</p>
 <p>"That could work," Rachel said. "But it’s risky."</p>
 <p>Before I could respond, Sydney appeared from around the corner, her arms crossed. "It might work," she said, joining our huddle. "But my car can only take one extra person." She paused, eyeing me closely. "Unless you’re thinking of leaving the others behind?"</p>
-<p>Her meaning was clear—Christopher, Cindy, Jason, Elena, Alisha. I sighed. "No, I’m not leaving anyone. But we need to convince them. Only Cindy knows how to work that radio properly, and if we abandon it, we will be on our own for sure."</p>
+<p>Her meaning was clear Christopher, Cindy, Jason, Elena, Alisha. I sighed. "No, I’m not leaving anyone. But we need to convince them. Only Cindy knows how to work that radio properly, and if we abandon it, we will be on our own for sure."</p>
 <p>"Right," Sydney said, "but we’re still one car short."</p>
-<p>I nodded. "We could get—"</p>
+<p>I nodded. "We could get "</p>
 <p>"Already got it covered," she interrupted, a grin on her lips as she dangled a keyring in front of me. The keys weren’t hers.</p>
 <p>My brow rose. "Where did you...?"</p>
 <p>"Director’s office," she said with a shrug. "He’s not going to need his car anymore, is he?"</p>
@@ -85,5 +85,5 @@ chapter = 37
 <p>I tried to smile, but guilt gnawed at me. "It’s alright. I... I promised I’d look out for her."</p>
 <p>Alisha tilted her head, her smile faint but genuine. "You’re a good person, Ryan."</p>
 <p>I felt a bit guilty of hiding what happened between me and Elena.</p>
-<p>But better to say nothing—for now. I just had to hope it wouldn’t come back later to bit me back.</p>
+<p>But better to say nothing for now. I just had to hope it wouldn’t come back later to bit me back.</p>
 <p>"Come on," I said, brushing the thought aside. "Let’s go. We have something to speak about."</p>

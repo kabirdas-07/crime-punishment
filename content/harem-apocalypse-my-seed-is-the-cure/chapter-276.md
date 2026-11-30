@@ -31,7 +31,7 @@ chapter = 276
 <p>None of them looked surprised. Not even slightly. Which told me plenty.</p>
 <p>My gaze landed on Maribel and stayed there. She’d acted uncertain and cautious around me from the start, like she was still deciding what I was. But she’d known about this. She’d known there were things out there that weren’t human and she’d been sitting on it.</p>
 <p>She felt my eyes on her. Her expression went awkward fast.</p>
-<p>"I wasn’t sure whether Marlon hadn’t just, I mean, the whole thing sounded like he’d hit his head," she said, the words coming out slightly rushed. "But then I saw you and it confirmed everything so—"</p>
+<p>"I wasn’t sure whether Marlon hadn’t just, I mean, the whole thing sounded like he’d hit his head," she said, the words coming out slightly rushed. "But then I saw you and it confirmed everything so "</p>
 <p>"You didn’t believe me," Marlon said, turning to look at her with a distinctly unimpressed expression.</p>
 <p>"How was I supposed to believe you’d met an alien monster and a completely separate alien race on the same day?!" Maribel shot back, color rising in her face. "That’s not a normal Tuesday, Marlon!"</p>
 <p>"In her defense," Molly raised her hand with the calm energy of someone who had stayed out of this particular argument before, "I was also struggling with it."</p>
@@ -53,13 +53,13 @@ chapter = 276
 <p>Marlon leaned forward slightly, elbows on the table.</p>
 <p>"I heard a commotion a few streets over from the park. Shouting, movement. So I went to check." He paused. "I found him shackled to a street light. Both wrists bound, already bleeding badly, barely conscious. I didn’t know what he was, I just saw someone who’d been restrained and left to suffer, and that was enough to act on. I started trying to work the shackles loose despite he looked not human."</p>
 <p>"And then Gaspar showed up," I said.</p>
-<p>"Gaspar showed up." Marlon’s expression hardened. "With a group of others. I recognized him straight away as one of Callighan’s, he knew my face too, which told me he’d been briefed on who I was. For a moment I thought Callighan had sent him specifically for me. But he wasn’t there for me. He was there for the shackled man." He stopped. "He had kids with him. No older than you lot. And then I saw what came out of him—" He didn’t finish the sentence immediately, like the image was still strange enough to resist being put into words. "Those yellow growths. Fleshlike but wrong. Moving. I’ve been in combat. I’ve seen people die in ways that stay with you. But whatever came out of Gaspar’s body in that moment, I felt something I hadn’t felt in a very long time."</p>
+<p>"Gaspar showed up." Marlon’s expression hardened. "With a group of others. I recognized him straight away as one of Callighan’s, he knew my face too, which told me he’d been briefed on who I was. For a moment I thought Callighan had sent him specifically for me. But he wasn’t there for me. He was there for the shackled man." He stopped. "He had kids with him. No older than you lot. And then I saw what came out of him " He didn’t finish the sentence immediately, like the image was still strange enough to resist being put into words. "Those yellow growths. Fleshlike but wrong. Moving. I’ve been in combat. I’ve seen people die in ways that stay with you. But whatever came out of Gaspar’s body in that moment, I felt something I hadn’t felt in a very long time."</p>
 <p>There was a slight pause.</p>
 <p>"I fought my way out. Managed to injure him enough to create a gap and I took it." His jaw tightened. "But I had to leave the shackled man behind. I didn’t have a choice, not a real one but that doesn’t make it sit easier."</p>
 <p>"You actually injured Gaspar?" I asked, leaning forward. That part had caught me. "He’s a Symbiote Host. That’s not supposed to be easy."</p>
 <p>"A Symbiote Host," Molly repeated slowly, her eyes shifting to me. "Is that what we’re calling it?"</p>
 <p>"It means he has something living inside his body," I said. "Something alien. It enhances everything, strength, durability, healing. Makes him significantly harder to put down than a normal person."</p>
-<p>"Then how—" Cindy started.</p>
+<p>"Then how " Cindy started.</p>
 <p>"The shackled man," Marlon said. "He had a weapon laying on the ground, not anything I’d seen before, unusual material, unusual weight. When Gaspar moved toward me I got hold of it and used it. Whatever it was made of, it worked." He set his hands flat on the table. "After that I ran, because I’m experienced enough to know when the smart move is to not be somewhere anymore. But the whole encounter has been sitting wrong with me for three months because I couldn’t explain any of it."</p>
 <p>"Alright," I said, settling back. "Then let me explain it. All of it. But I’ll warn you now, it’s a lot, and some of it is going to be difficult to hear."</p>
 <p>Everyone at the table looked at me. Even Rico, who had been hovering quietly at the back table, had gone still.</p>
@@ -81,7 +81,7 @@ chapter = 276
 <p>"Yes," I said. No hesitation.</p>
 <p>"What?" Molly’s composure slipped, just for a second. She straightened up from the counter, genuine shock moving across her face.</p>
 <p>"That explains a considerable amount," Rico said slowly from behind, narrowing his eyes at me.</p>
-<p>"So the attack on your previous location—" Marlon started, his eyes sharpening as he connected the thread.</p>
+<p>"So the attack on your previous location " Marlon started, his eyes sharpening as he connected the thread.</p>
 <p>"The Starakians," I said. "They tracked the Symbiote signal. That’s what they do."</p>
 <p>"Which means your presence is what brought the attack down on your people," Rico said. His voice wasn’t cruel about it, more like he was working through a logical sequence out loud and had arrived at an uncomfortable answer. "Doesn’t it?"</p>
 <p>"Rico." Maribel shot him a glare.</p>

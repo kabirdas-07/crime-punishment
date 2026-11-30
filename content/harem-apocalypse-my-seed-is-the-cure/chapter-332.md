@@ -6,7 +6,7 @@ chapter = 332
 +++
 
 <p>Two days had passed since the hostage exchange went sideways at the Golden Nugget Hotel, and Mei was still struggling with it way more than she expected to.</p>
-<p>She’d prepared herself for the worst. Told herself she was ready for it, that she had made her peace with the idea of not coming back. But when it actually happened, when it actually fell apart — it hit her harder than she ever thought it would. Turns out telling yourself you’re ready for something and actually being ready for it are two very different things.</p>
+<p>She’d prepared herself for the worst. Told herself she was ready for it, that she had made her peace with the idea of not coming back. But when it actually happened, when it actually fell apart it hit her harder than she ever thought it would. Turns out telling yourself you’re ready for something and actually being ready for it are two very different things.</p>
 <p>That was probably part of why she’d snapped at Ryan the way she did. Stupid. Unfair. He was doing his best for her and she’d just unloaded all that bottledup fear and tension straight onto him like he deserved it. Thinking about it now only made her feel worse, smaller, somehow. More pathetic than she already felt lying in that bed staring at the ceiling.</p>
 <p>And then there were the things she said. The things she asked. Like whether he would’ve been this patient if it had been Rachel or Sydney in her place instead.</p>
 <p>That one came out almost before she knew it was coming. Not like her at all. She wasn’t the type to ask questions like that, fishing, insecure, transparent. Yet there it was, hanging in the air between them the moment she said it.</p>

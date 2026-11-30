@@ -7,14 +7,14 @@ chapter = 29
 
 <p>"I’ll go."</p>
 <p>I spun around in shock to see Sydney raising her hand lazily behind me.</p>
-<p>"S—Sydney?" I stammered, completely caught off guard. The last thing I’d expected was for her to volunteer for what was essentially a suicide mission. "You can’t be serious."</p>
+<p>"S Sydney?" I stammered, completely caught off guard. The last thing I’d expected was for her to volunteer for what was essentially a suicide mission. "You can’t be serious."</p>
 <p>But looking at her face, I could see that she was absolutely serious.</p>
 <p>The thing was, while I appreciated her willingness to help, I wasn’t sure she was the right person for this job. What I really needed were people who knew the layout of Lexington Charter inside and out, people who could navigate the building’s corridors and hidden passages without getting us all killed.</p>
 <p>"And who are you supposed to be?" Scott asked, his tone dismissive as he looked Sydney up and down.</p>
 <p>"I don’t give my name to random assholes with the emotional maturity of dogs in heat," she retorted, barely bothering to glance in his direction as she delivered the insult.</p>
 <p>The effect was immediate.</p>
 <p>Several people actually gasped audibly, their eyes widening in shock at the crude directness of her response. Even Mei looked up from her book with raised eyebrows, clearly impressed by Sydney’s complete lack of social filter.</p>
-<p>She wasn’t just ignoring social niceties—she was obliterating them with the precision of a surgical strike.</p>
+<p>She wasn’t just ignoring social niceties she was obliterating them with the precision of a surgical strike.</p>
 <p>As expected of Sydney...</p>
 <p>"What did you just say?!" Scott’s face flushed bright red as the full impact of her words hit him. He took a step toward her, his hands clenching into fists, clearly preparing to do something stupid.</p>
 <p>But I was already moving, stepping between them before he could get any closer to Sydney. "Move the fuck out of my way," he snarled.</p>
@@ -26,10 +26,10 @@ chapter = 29
 <p>I paused, letting my gaze sweep across their faces, seeing the mix of anger, fear, and dawning realization in their expressions.</p>
 <p>"And even if they do come," I continued, my voice gaining strength, "do you honestly think they’re going to arrive with ten helicopters and a full military escort to evacuate every single person in this room?"</p>
 <p>Gasps echoed audibly after my words.</p>
-<p>I could see the moment when reality began to penetrate their privileged assumptions, when they started to realize that rescue—if it came at all—might be far more selective than they’d imagined.</p>
+<p>I could see the moment when reality began to penetrate their privileged assumptions, when they started to realize that rescue if it came at all might be far more selective than they’d imagined.</p>
 <p>I pressed on, knowing I had to drive the point home while I had their attention. "At best, if any of your parents do manage to show up, they’ll arrive in a single helicopter with room for maybe five people. The rest of you will be left here to rot."</p>
 <p>The words were harsh, deliberately so, but they had the desired effect. I watched the color drain from several faces as the brutal mathematics of survival began to sink in. Even Scott had stopped smirking, his expression growing more serious as he processed what I was saying.</p>
-<p>"Because unless one of your parents happens to have an entire military battalion at their disposal—complete with the firepower necessary to clear this entire campus of infected—you’re not all getting out of here alive. Not if you’re just sitting around waiting for someone else to save you."</p>
+<p>"Because unless one of your parents happens to have an entire military battalion at their disposal complete with the firepower necessary to clear this entire campus of infected you’re not all getting out of here alive. Not if you’re just sitting around waiting for someone else to save you."</p>
 <p>Truth be told, I wasn’t entirely certain of my own assessment. Maybe one of their parents really could pull off some kind of miraculous largescale rescue operation. Stranger things had happened, especially when you were dealing with people who had the kind of wealth and connections these families possessed.</p>
 <p>But I wasn’t willing to gamble my life on that possibility. And more than that, I had a pretty good idea of how someone like Tobias would handle a situation where choices had to be made. Even if his father did show up with enough resources to save everyone, I could easily imagine Tobias whispering in daddy’s ear about how the "public school kid" wasn’t really worth the effort or the risk.</p>
 <p>No, I preferred to rely on myself. At least that way, if I died, it would be because of my own decisions rather than someone else’s prejudices.</p>
@@ -40,12 +40,12 @@ chapter = 29
 <p>"I... I will go with you."</p>
 <p>The voice was soft but clear, and when I turned toward it, I felt my heart skip a beat. Elena had raised her hand, though she was biting her lower lip nervously.</p>
 <p>"E... Elena?" Alisha shot to her feet, her voice filled with shock and what sounded suspiciously like panic. "You can’t be serious."</p>
-<p>"He’s right, Alya," Elena replied, her voice gaining strength as she spoke. "You said it yourself—we have to try something. We can’t just sit here waiting to die."</p>
-<p>"No, absolutely not. You’re not going anywhere—"</p>
+<p>"He’s right, Alya," Elena replied, her voice gaining strength as she spoke. "You said it yourself we have to try something. We can’t just sit here waiting to die."</p>
+<p>"No, absolutely not. You’re not going anywhere "</p>
 <p>"I’m flexible enough to make that jump between buildings," Elena interrupted, cutting off her sister’s protests with practiced ease. "You know I am. I’ve been doing gymnastics since I was six years old. Don’t worry about me."</p>
-<p>"Then I’ll come as well—" Alisha started to say, but Elena was already shaking her head.</p>
+<p>"Then I’ll come as well " Alisha started to say, but Elena was already shaking her head.</p>
 <p>"You can’t." Elena’s voice was gentle but firm as she gestured toward Alisha’s ankle. "You’d just be slowing us down, and you know it. That injury is worse than you’re letting on."</p>
-<p>"But..." Alisha’s voice cracked slightly, and I could see the internal war playing out across her face—the desire to protect her sister warring with the knowledge that Elena was right.</p>
+<p>"But..." Alisha’s voice cracked slightly, and I could see the internal war playing out across her face the desire to protect her sister warring with the knowledge that Elena was right.</p>
 <p>She was scared for Elena, which was completely understandable. And if I was being honest with myself, I’d rather have Elena stay safely in the library too. It was hypocritical of me to favor the safety of people I knew, but what was I supposed to do? Pretend I didn’t have feelings?</p>
 <p>"Don’t worry, I’ll be fine, sister," Elena said again, crossing the space between them to place a reassuring hand on Alisha’s arm.</p>
 <p>Alisha just lowered her gaze, clearly torn between wanting to support her sister’s decision and or convince her in some way.</p>
@@ -79,13 +79,13 @@ chapter = 29
 <p>"Can you move away, boy?" Miss Ivy’s voice cut through our conversation, sharp with professional impatience. She had knelt down in front of Alisha and was looking up at me with weary eyes that suggested she’d dealt with more than her share of hovering relatives and concerned friends over the years. "I need space to examine her properly."</p>
 <p>"Y...Yeah, of course," I stammered, stepping back to give the nurse room to work.</p>
 <p>Lexington Charter was certainly full of weirdos...</p>
-<p>As I moved away, I noticed a guy with glasses making his way toward Alisha, as if he’d been waiting for me to leave before approaching. He settled down beside her with a friendly smile and began speaking in low, concerned tones. I’d seen him talking with both Alisha and Elena earlier—probably one of their classmates who’d been hanging back during the more heated discussions.</p>
+<p>As I moved away, I noticed a guy with glasses making his way toward Alisha, as if he’d been waiting for me to leave before approaching. He settled down beside her with a friendly smile and began speaking in low, concerned tones. I’d seen him talking with both Alisha and Elena earlier probably one of their classmates who’d been hanging back during the more heated discussions.</p>
 <p>I dismissed him from my thoughts and made my way over to where Sydney and Elena were standing.</p>
 <p>"Do you really want to die that badly, Sydney?" I asked, still unable to fully comprehend why she was so eager to volunteer for what was essentially a suicide mission.</p>
 <p>Sydney turned to me with that mischievous grin I was beginning to recognize as trouble. "As long as I’m beside you, the Hero, I’m not worried about dying. Just make sure to share some of that plot armor with me, okay?"</p>
 <p>I felt my cheeks twitch involuntarily at her words.</p>
 <p>"Hero?" Elena raised an eyebrow, glancing between Sydney and me with obvious confusion.</p>
-<p>"Don’t you know?" Sydney leaned in conspiratorially, dropping her voice to what she probably thought was a whisper but was still perfectly audible to anyone within ten feet. "Ryan here has this amazing ability to fight his way through dangerous situations and always come out alive. Plus, he has this weird habit of constantly saving people—mostly women, which is kind of suspicious if you ask me, but it still makes him like the protagonist of some action novel or video game, don’t you think?"</p>
+<p>"Don’t you know?" Sydney leaned in conspiratorially, dropping her voice to what she probably thought was a whisper but was still perfectly audible to anyone within ten feet. "Ryan here has this amazing ability to fight his way through dangerous situations and always come out alive. Plus, he has this weird habit of constantly saving people mostly women, which is kind of suspicious if you ask me, but it still makes him like the protagonist of some action novel or video game, don’t you think?"</p>
 <p>"I mean..." Elena trailed off, clearly at a loss for how to respond to Sydney’s bizarre analysis of my survival skills.</p>
 <p>"She’s from Lexington Charter," I said to Sydney. "Do you really expect her to understand references to video games and adventure novels?"</p>
 <p>The words were meant as a gentle tease, but Elena’s face immediately flushed with hurt, her eyes flashing with something that looked suspiciously like wounded pride.</p>
@@ -94,27 +94,27 @@ chapter = 29
 <p>"Ryan..." Rachel began, her voice soft with apology. "I’m so sorry I can’t come with you. I know you could use the help, but..."</p>
 <p>"Don’t," I cut her off with a shake of my head. "I understand completely. Just focus on taking care of your sister. That’s where you’re needed most right now."</p>
 <p>"Yes..." She nodded, but I could see the conflict in her eyes, the part of her that wanted to help warring with her protective instincts toward Rebecca.</p>
-<p>"Well, be careful out there," Rebecca said curtly, her arms crossed defensively across her chest. Her tone was as sharp as ever, but I caught a subtle note of concern underneath the attitude—probably the closest thing to emotional vulnerability I was likely to get from her.</p>
+<p>"Well, be careful out there," Rebecca said curtly, her arms crossed defensively across her chest. Her tone was as sharp as ever, but I caught a subtle note of concern underneath the attitude probably the closest thing to emotional vulnerability I was likely to get from her.</p>
 <p>As always, the younger sister seemed to have some kind of issue with me, though I’d never been able to figure out exactly what I’d done to earn her disapproval. At least she was showing some hint that she didn’t want me to die horribly, which I supposed counted as progress.</p>
 <p>"So it’s just the three of us then?" Sydney asked, glancing between Elena and me with obvious satisfaction.</p>
-<p>"I guess so—"</p>
+<p>"I guess so "</p>
 <p>"We’re coming as well."</p>
 <p>I stopped midsentence and turned around, surprised to see a couple I hadn’t noticed approaching before. The girl had mediumlength blonde hair that fell just to her shoulders, cut in a practical style that framed her face nicely. The guy beside her had short dark brown hair.</p>
-<p>Elena didn’t seem to recognize them, so they were probably from another class or year—which wasn’t really surprising.</p>
+<p>Elena didn’t seem to recognize them, so they were probably from another class or year which wasn’t really surprising.</p>
 <p>"I’m Cindy," the girl spoke first, extending her hand with a confident smile that didn’t quite hide the nervousness in her eyes. I shook her hand lightly.</p>
 <p>"Christopher," the guy added, nodding in acknowledgment.</p>
 <p>"You want to come with us?" I asked, wanting to make sure I’d understood correctly. The more volunteers we had, the better our chances, but I also didn’t want people joining on impulse without understanding what they were getting into.</p>
 <p>"Yeah," Christopher nodded.</p>
-<p>"Are you sure you can handle it?" I asked. "This isn’t just about jumping between buildings—though that’s dangerous enough. We might have to fight infected, navigate unfamiliar parts of the school, and deal with situations where splitsecond decisions mean the difference between life and death."</p>
+<p>"Are you sure you can handle it?" I asked. "This isn’t just about jumping between buildings though that’s dangerous enough. We might have to fight infected, navigate unfamiliar parts of the school, and deal with situations where splitsecond decisions mean the difference between life and death."</p>
 <p>"We’re not cowards, you know?" Cindy replied with a laugh. "We didn’t survive these two days long by being helpless."</p>
 <p>"Yeah, and you’re right about one thing," Christopher nodded. "I can’t just sit here doing nothing while you guys are actually trying to find a way out of this nightmare. If there’s a chance to get out of here quicker, then we need to take it."</p>
-<p>I smiled. "Good, then—"</p>
+<p>I smiled. "Good, then "</p>
 <p>"I... I will come as well."</p>
 <p>Once again, I was interrupted, but this time the shock of seeing who had spoken left me momentarily speechless.</p>
 <p>"Jason?"</p>
-<p>The fraillooking guy was standing a few feet away, his usually pale complexion even more waxen than usual, but there was something different in his posture—a kind of quiet determination I’d never seen from him before.</p>
+<p>The fraillooking guy was standing a few feet away, his usually pale complexion even more waxen than usual, but there was something different in his posture a kind of quiet determination I’d never seen from him before.</p>
 <p>Rebecca, standing nearby, looked absolutely stunned, her mouth hanging slightly open as she stared at her classmate. She clearly didn’t expect this guy to offer to accompany in this suicide mission</p>
 <p>"If... if you’ll have me," Jason added quietly.</p>
 <p>"Are you sure you can handle this?" I asked, not unkindly but with obvious skepticism. Jason looked like a strong breeze might knock him over, and what we were planning would require physical stamina and mental toughness that I wasn’t sure he possessed.</p>
-<p>I didn’t want to bring people along just for the sake of having more bodies if it meant leading them to their deaths. That would be worse than useless—it would be cruel.</p>
-<p>"Yeah," Jason nodded, and to my surprise, he clenched his fists and looked up at me with more direct eye contact than I’d ever seen from him. "I’m actually very good at climbing—rock climbing, specifically. I’ve been doing it since middle school. I know I don’t look like much, but I could be useful. Please... please take me with you."</p>
+<p>I didn’t want to bring people along just for the sake of having more bodies if it meant leading them to their deaths. That would be worse than useless it would be cruel.</p>
+<p>"Yeah," Jason nodded, and to my surprise, he clenched his fists and looked up at me with more direct eye contact than I’d ever seen from him. "I’m actually very good at climbing rock climbing, specifically. I’ve been doing it since middle school. I know I don’t look like much, but I could be useful. Please... please take me with you."</p>

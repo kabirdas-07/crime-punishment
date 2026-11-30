@@ -29,7 +29,7 @@ chapter = 346
 <p>That last part was the part Shannon needed to hear.</p>
 <p>"He is surrounded by quite eyecatching and capable women who are already in his life," Summer said carefully. "You understand that, right? You’ve seen it."</p>
 <p>"I know," Shannon muttered, her expression going somewhere between sulky and deflated. "Beautiful women everywhere around him."</p>
-<p>"Which means he is very likely already—"</p>
+<p>"Which means he is very likely already "</p>
 <p>"I don’t care," Shannon cut in, lifting her chin. "As long as I win eventually, the rest of it doesn’t matter."</p>
 <p>Summer opened her mouth and then closed it again.</p>
 <p>"In three years," Shannon added, with a certainty that was almost alarming. "In three years I’ll be old enough and then we’ll see."</p>
@@ -52,22 +52,22 @@ chapter = 346
 <p>"If I had any intentions against this group, I would have acted on them already," Lucy said, her voice dry enough to sand wood, not even looking back.</p>
 <p>"Sure, but you’ve already switched sides twice, so forgive me if I’m not handing out trust medals just yet," Sydney replied pleasantly, earning a sharp look from Lucy over her shoulder.</p>
 <p>"How thoughtful of you, Sydney," Cindy said.</p>
-<p>"Right? I try," Sydney grinned, completely unbothered, turning back to Christopher. "Come on, Chris. I’m doing you a favor here—"</p>
+<p>"Right? I try," Sydney grinned, completely unbothered, turning back to Christopher. "Come on, Chris. I’m doing you a favor here "</p>
 <p>"I’m leaving," Lucy said, and she was already moving, bags in hand, done with the conversation.</p>
-<p>"That’s practically a yes, Christopher, she’s leading the way, you’ve got this buddy—"</p>
+<p>"That’s practically a yes, Christopher, she’s leading the way, you’ve got this buddy "</p>
 <p>"Will you ever shut up?" Christopher asked her.</p>
-<p>"Only when Ryan shuts me up, and preferably with his li—mmh!"</p>
+<p>"Only when Ryan shuts me up, and preferably with his li mmh!"</p>
 <p>Cindy’s hand came up and covered Sydney’s mouth before she could finish the sentence, then turned to Christopher with an apologetic look.</p>
 <p>"Sorry. Go ahead, it really is better if she’s not left alone right now with people looking at her the way they are," Cindy said.</p>
-<p>Sydney immediately tried to resume from behind Cindy’s hand. "—but what about my prediction regarding the Christopher and Lucy romantic arc—"</p>
+<p>Sydney immediately tried to resume from behind Cindy’s hand. " but what about my prediction regarding the Christopher and Lucy romantic arc "</p>
 <p>"Shut up, Sydney."</p>
 <p>"Shut up already."</p>
 <p>Christopher and Cindy spoke over each other with identical energy, and Sydney’s eyes lit up like that was the best possible response she could have received.</p>
 <p>Christopher grabbed the remaining bags without another word and disappeared after Lucy with a sigh.</p>
 <p>"So cold," Sydney sighed, pressing a hand to her chest. "No appreciation for the art of matchmaking."</p>
 <p>"Whose fault is that, do you think?" Cindy said, fixing her with a look.</p>
-<p>"Truly a mystery." Sydney was already scanning the room, interest shifting like water finding a new direction. "Some new faces in here, Ryan must’ve made it back already, right? Where is he? I need my Ryanamine. It’s been days, I’m running low—"</p>
-<p>"Could you rein it in for maybe five minutes—" Cindy caught her arm before she could drift off on her own.</p>
+<p>"Truly a mystery." Sydney was already scanning the room, interest shifting like water finding a new direction. "Some new faces in here, Ryan must’ve made it back already, right? Where is he? I need my Ryanamine. It’s been days, I’m running low "</p>
+<p>"Could you rein it in for maybe five minutes " Cindy caught her arm before she could drift off on her own.</p>
 <p>Shannon had already moved, slipping forward toward Sydney before Summer even registered she’d gone. Summer blinked and found Shannon standing right in front of the group, looking up at Sydney with open curiosity.</p>
 <p>Sydney tilted her head. "I feel like I’ve seen your face before."</p>
 <p>"She’s the girl Ryan saved," Cindy offered.</p>
@@ -79,11 +79,11 @@ chapter = 346
 <p>"Who’s Maribel again?" Sydney asked, her brow creasing slightly. Then, before anyone could answer, the conclusion she’d already jumped to landed on her face in full. "Another woman? Again? I leave Ryan alone for three days, three days and he’s already off somewhere with another woman. Unbelievable. Truly."</p>
 <p>"What exactly is your relationship with Ryan?" Shannon asked, tilting her head.</p>
 <p>Sydney looked down at her, and a slow, satisfied smirk spread across her face like she’d been waiting for someone to ask.</p>
-<p>"My relationship with Ryan is—"</p>
+<p>"My relationship with Ryan is "</p>
 <p>"Friendship," Cindy said immediately. "We are his friends. Very close, important friends. That’s all."</p>
 <p>Summer frowned a bit hearing that from Cindy especially but didn’t say anything.</p>
 <p>"Ryan went out with Maribel to check on one of the scavenging groups that hasn’t come back on schedule," she explained instead, smoothly redirecting. "They’re probably fine, just making sure, seeing if anyone needs a hand getting back."</p>
-<p>"Oh, wait Maribel!" Sydney’s expression shifted immediately into recognition, lighting up in the way it did when something clicked into place for her. "Wait, you mean the woman with the short temper, the nice cleavage, the amazing caramel skin that even Ryan would desire to eat her up—"</p>
+<p>"Oh, wait Maribel!" Sydney’s expression shifted immediately into recognition, lighting up in the way it did when something clicked into place for her. "Wait, you mean the woman with the short temper, the nice cleavage, the amazing caramel skin that even Ryan would desire to eat her up "</p>
 <p>"Could you describe her normally!" Cindy interrupted her.</p>
 <p>"I’m being complimentary." Sydney said, spreading her hands.</p>
 <p>Shannon had her hand pressed over her mouth, shoulders shaking with laughter she was only barely keeping contained. The whole backandforth was clearly the most entertaining thing she’d witnessed all day, and she wasn’t trying very hard to hide it.</p>

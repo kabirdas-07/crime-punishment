@@ -25,7 +25,7 @@ chapter = 297
 <p>"So you picked up another hostage." He laughed, moving toward the metal barrier that blocked the entrance, a heavy thing that scraped and rattled against the ground as he started sliding it aside. "Man, you work fast."</p>
 <p>"Something like that," I said. "But heads up, this one’s different. She’s got abilities. You know what I mean when I say that."</p>
 <p>The laugh cut off. Malcolm’s whole posture shifted in about half a second, shoulders coming up, the easy expression on his face replaced by something considerably more alert.</p>
-<p>"She’s...wait, you brought someone like that here?" He looked at Penny, then back at me, the early stages of panic doing something interesting to his face. "Ryan, is that, is that actually a good idea, or—"</p>
+<p>"She’s...wait, you brought someone like that here?" He looked at Penny, then back at me, the early stages of panic doing something interesting to his face. "Ryan, is that, is that actually a good idea, or "</p>
 <p>"We’ll be the ones watching her," I said, keeping my voice steady. "And you’ve spent three days watching us run escort during the move. You know we’re not exactly ordinary ourselves at this point, right?"</p>
 <p>That landed. Some of the tension went out of him and he let out a breath, running a hand over the back of his neck.</p>
 <p>"Yeah, I mean, yeah, fair point." He laughed again, quieter this time. "I clocked that pretty early on those drives, honestly. You guys are just built different."</p>

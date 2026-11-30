@@ -28,9 +28,9 @@ chapter = 52
 <p>I didn’t even know why I was panicking about it actually.</p>
 <p>"Yeah, don’t worry about it. We slept well in the end," Christopher said with a dismissive wave. "I mean, the last time we slept was in that library, and that was pretty awful."</p>
 <p>"You bet," I agreed, remembering the uncomfortable night.</p>
-<p>As the conversation continued around me, I found myself reflecting on the quality of sleep I’d just experienced. It had been... different. Better. It had been a while since I’d slept that well—actually, even before the virus had spread and turned our world upside down, I hadn’t slept that soundly for months.</p>
+<p>As the conversation continued around me, I found myself reflecting on the quality of sleep I’d just experienced. It had been... different. Better. It had been a while since I’d slept that well actually, even before the virus had spread and turned our world upside down, I hadn’t slept that soundly for months.</p>
 <p>I guess it was thanks to her...</p>
-<p>I glanced down at Sydney, who was still using my shoulder as her pillow, her breathing deep and even. There was something about her presence that put me at ease in a way I couldn’t quite explain. It was strange—I felt nearly as comfortable with her as I had with my mom, back when the world still made sense. Maybe it was because Sydney was so honest, so straightforward. There were no hidden agendas with her, no judgments, no expectations beyond basic human decency.</p>
+<p>I glanced down at Sydney, who was still using my shoulder as her pillow, her breathing deep and even. There was something about her presence that put me at ease in a way I couldn’t quite explain. It was strange I felt nearly as comfortable with her as I had with my mom, back when the world still made sense. Maybe it was because Sydney was so honest, so straightforward. There were no hidden agendas with her, no judgments, no expectations beyond basic human decency.</p>
 <p>As if sensing my gaze, Sydney slowly began to stir. Her eyelashes fluttered against her cheeks before her blue eyes opened fully, immediately focusing on me with that sharp intelligence that never seemed to dim, even fresh from sleep.</p>
 <p>"Hey, handsome," she said with a sleepy smile.</p>
 <p>"Yeah, stop that. It’s weird coming from you," I replied automatically.</p>
@@ -51,16 +51,16 @@ chapter = 52
 <p>"B...But do we really have to go look? It could be dangerous..." Jason’ stuttered.</p>
 <p>Rebecca’s jaw tightened. "If we keep acting like cowards, we’ll never find a solution to our problem. Do you want to live your entire life in this house with all of us?"</p>
 <p>"B...But it’s the safest choice..." Jason protested weakly.</p>
-<p>I could see Rebecca’s hands clenching into fists. "You don’t understand—"</p>
+<p>I could see Rebecca’s hands clenching into fists. "You don’t understand "</p>
 <p>"Alright, enough," I interrupted, pushing myself to my feet and inadvertently dislodging Sydney from her comfortable position against my shoulder.</p>
 <p>Rebecca had been on edge lately, more so than usual.</p>
 <p>"Jason’s saying the truth," I continued. "We can’t trust everyone just because they’re fellow survivors. There might be some people with ill intentions who are just showing their true faces now that there are no more law enforcement officers to keep them in check." I paused, looking around at the faces gathered in our makeshift meeting. "But they could also be people like us, so we need to check it out. However, I don’t think it would be wise for all of us to go together. Some should stay in the house safely."</p>
 <p>There was a moment of silence as everyone processed this, then a series of nods indicated general agreement with the plan.</p>
-<p>"I’ll stay, for my part. I have no interest in seeing other people," Liu Mei spoke up from across the room. She was perched on one of the armchairs, legs crossed elegantly, a book balanced on her lap. Her tone was as disinterested as always, but I noticed she was wearing a different outfit than usual—a flowing skirt dress that definitely hadn’t been in her original supplies. She must have found it among the belongings the previous residents had left behind in their hasty evacuation.</p>
+<p>"I’ll stay, for my part. I have no interest in seeing other people," Liu Mei spoke up from across the room. She was perched on one of the armchairs, legs crossed elegantly, a book balanced on her lap. Her tone was as disinterested as always, but I noticed she was wearing a different outfit than usual a flowing skirt dress that definitely hadn’t been in her original supplies. She must have found it among the belongings the previous residents had left behind in their hasty evacuation.</p>
 <p>The sight of her in normal clothes, reading a book like this was just another quiet morning was quite strange and once again, I was reminded she was truly a beautiful woman.</p>
 <p>Rather I was only surrounded by very beautiful women.</p>
 <p>What kind of luck was that?</p>
-<p>Mei’s callous words hung in the air, but none of us were surprised anymore. We’d all grown accustomed to her narcissistic tendencies, the way she could dismiss human suffering with the casual indifference of someone choosing what to have for breakfast. Her decision to stay behind was as predictable as the sunrise—selfpreservation wrapped in the thin veneer of practicality.</p>
+<p>Mei’s callous words hung in the air, but none of us were surprised anymore. We’d all grown accustomed to her narcissistic tendencies, the way she could dismiss human suffering with the casual indifference of someone choosing what to have for breakfast. Her decision to stay behind was as predictable as the sunrise selfpreservation wrapped in the thin veneer of practicality.</p>
 <p>I turned toward Christopher.</p>
 <p>"Christopher and I should definitely go," I said. "We need to scout ahead first, right?"</p>
 <p>Christopher ran a hand through his disheveled hair.</p>
@@ -70,16 +70,16 @@ chapter = 52
 <p>Christopher’s expression immediately shifted. "No, Cindy. You should stay here."</p>
 <p>"What?!" The word exploded from Cindy’s lips. "I can handle myself!"</p>
 <p>"It could be dangerous," Christopher said.</p>
-<p>"Don’t give me that bullshit!" Cindy’s voice rose, her cheeks flushing red. "I’ve survived everything that’s happened so far. I can easily—"</p>
+<p>"Don’t give me that bullshit!" Cindy’s voice rose, her cheeks flushing red. "I’ve survived everything that’s happened so far. I can easily "</p>
 <p>"Cindy, it’s not about your capabilities," Christopher interrupted gently, raising his hands in a placating gesture. "Listen, can we talk about this privately for a minute?"</p>
 <p>He glanced around the room, taking in our audience of curious faces, then gently took Cindy’s arm and guided her toward the far corner of the room.</p>
 <p>I watched them for a moment, noting the way Cindy’s shoulders gradually relaxed under Christopher’s patient explanation, before Rachel stepped forward and claimed my attention.</p>
 <p>"I’ll come," she said.</p>
 <p>Almost immediately, Rebecca chimed in, "I’m coming too."</p>
 <p>Rachel’s response was swift and nonnegotiable. "No, Rebecca. You’re staying here."</p>
-<p>Rebecca’s face crumpled with disappointment and frustration. "W...Why?! I want to come with you! Maybe we’ll find people who can help us. Maybe there are other survivors who—"</p>
+<p>Rebecca’s face crumpled with disappointment and frustration. "W...Why?! I want to come with you! Maybe we’ll find people who can help us. Maybe there are other survivors who "</p>
 <p>"If there are people who can help us, we’ll talk to them and bring back information," Rachel said. "You don’t need to put yourself in danger for that, Rebecca."</p>
-<p>"Sister, I want to come—"</p>
+<p>"Sister, I want to come "</p>
 <p>"Don’t argue with me on this." Rachel cut her off sternly. "I won’t change my mind."</p>
 <p>Rebecca’s hands clenched into tight fists at her sides, then she let out a sound of pure frustration and stormed toward the staircase.</p>
 <p>"I hate this!" She shouted over her shoulder. "I hate being treated like a child!"</p>
@@ -92,7 +92,7 @@ chapter = 52
 <p>Alisha was still recovering from her injury from her ankle.</p>
 <p>She caught me looking and gave a rueful shake of her head.</p>
 <p>But then Elena stepped forward. "I’ll come."</p>
-<p>I saw Alisha’s expression change—a flash of worry, and something like upset before she looked down at her lap.</p>
+<p>I saw Alisha’s expression change a flash of worry, and something like upset before she looked down at her lap.</p>
 <p>"I’m sorry, sister," Elena said softly. "But I can’t leave them to go alone."</p>
 <p>Alisha’s response was barely audible. "It’s okay."</p>
 <p>I found myself caught between relief and concern. On one hand, Elena would be incredibly useful to have along. The Dullahan Virus running through her system made her as physically capable as Rachel, maybe more so. Her reflexes were sharper, her strength greater, and in a world where the difference between life and death could be measured in milliseconds, that kind of edge was invaluable.</p>
@@ -106,7 +106,7 @@ chapter = 52
 <p>Christopher nodded, accepting her answer without question, but I caught the slight surprise in his expression. Usually Sydney would have been the first to volunteer for something like this but she couldn’t this time for obvious reasons.</p>
 <p>"Alright then," Christopher said, clapping his hands together. "Let’s get ready to move out."</p>
 <p>The others began to disperse, heading off to gather their gear and prepare for the journey ahead. I waited until the room had mostly cleared before moving to sit beside Sydney.</p>
-<p>Making sure no one could see or overhear us, I discreetly pulled a small package from my pocket—white and pink plastic that seemed almost obscenely bright.</p>
+<p>Making sure no one could see or overhear us, I discreetly pulled a small package from my pocket white and pink plastic that seemed almost obscenely bright.</p>
 <p>Sydney’s eyes widened as she recognized what it was. "Where did you get that?" She whispered surprised.</p>
 <p>"I... just took one. You know, just in case," I replied, feeling heat creep up my neck. The words sounded lame even to my own ears.</p>
 <p>"From the store?" Her question was sharp, too sharp, and I realized she’d already figured out that I hadn’t just randomly grabbed before.</p>

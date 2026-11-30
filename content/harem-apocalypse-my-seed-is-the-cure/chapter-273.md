@@ -17,7 +17,7 @@ chapter = 273
 <p>Some things couldn’t be argued. They had to be shown.</p>
 <p>"What?" Rico finally unstuck himself, staring at me with his head tilted like he hadn’t heard right. "What did you just say?"</p>
 <p>"You heard me," I said. "Fight me. Right here, right now." I looked him up and down as if assessing him. The extra height, the build, and presence. "You’ve got size, reach, muscle, experience. Take a weapon if it makes you feel better about the odds. A rod, a knife, whatever you need."</p>
-<p>"You little—" Rico stepped forward and the sound that came out of him was somewhere between a growl and a laugh.</p>
+<p>"You little " Rico stepped forward and the sound that came out of him was somewhere between a growl and a laugh.</p>
 <p>"Rico." Marlon’s hand came up.</p>
 <p>Rico stopped, barely, but stopped.</p>
 <p>Marlon turned his gaze to me, and his expression had shifted slightly. Not warmer. Just more attentive, like something had caught his interest that he hadn’t expected to find.</p>
@@ -31,9 +31,9 @@ chapter = 273
 <p>"F...Father?!"</p>
 <p>Summer’s voice cut through the park with a sharpness that surprised everyone, including apparently herself. She’d come away from the table without anyone noticing, the apron still on, and she was looking at Marlon with an expression that was equal parts concern and disbelief.</p>
 <p>Marlon turned to her with a slight frown. "What?"</p>
-<p>"You can’t just let Rico fight him," she said, dropping her voice slightly without it losing any of its force. "Look at him. He’s around my age. The difference between them is completely obvious. Rico has thirty pounds on him and a decade of training. This isn’t a fair—"</p>
+<p>"You can’t just let Rico fight him," she said, dropping her voice slightly without it losing any of its force. "Look at him. He’s around my age. The difference between them is completely obvious. Rico has thirty pounds on him and a decade of training. This isn’t a fair "</p>
 <p>I honestly appreciated the concern. She was trying to help, working from what any reasonable person would see looking at the two of us standing next to each other. The problem was that what she’d seen me do yesterday apparently hadn’t fully recalibrated her reference point for what I was.</p>
-<p>"The boy is exceptional for his age," Molly added, coming to stand beside Summer with her arms folded and a skeptical set to her expression. "Genuinely exceptional, I’ll give him that. But Rico is trained. Properly trained. This isn’t—"</p>
+<p>"The boy is exceptional for his age," Molly added, coming to stand beside Summer with her arms folded and a skeptical set to her expression. "Genuinely exceptional, I’ll give him that. But Rico is trained. Properly trained. This isn’t "</p>
 <p>"I won’t break anything important," Rico said with a smile. He reached down and unclipped his gun and knife from his sides, setting them both on the ground. Then he straightened up and cracked his knuckles with slow satisfaction. "Just going to give the kid an education. He asked for it with his eyes open, underage or not, that’s his call. Quite ungrateful from him."</p>
 <p>"Ungrateful," I said, looking at him with a cold steadiness I didn’t have to manufacture. "That was the word you used. Ungrateful for what, exactly? Because the first time your group laid eyes on us you nearly put bullets in us first and asked questions later. I don’t remember being handed anything that required gratitude."</p>
 <p>Rico’s eyes narrowed.</p>
@@ -45,7 +45,7 @@ chapter = 273
 <p>"You are so much hotter when you act like this. Sydney would absolutely lose her mind watching this right now you know?" She said jokingly.</p>
 <p>"Please do not ever tell her about this," I said.</p>
 <p>"No promises."</p>
-<p>Daisy was standing beside her with a completely different expression — worry, plain and undecorated, her hands pressed together in front of her, glasses slightly crooked from the beach.</p>
+<p>Daisy was standing beside her with a completely different expression worry, plain and undecorated, her hands pressed together in front of her, glasses slightly crooked from the beach.</p>
 <p>"Be careful," she said quietly.</p>
 <p>"Stay back, both of you," I said. "You’ll be fine."</p>
 <p>I looked at Maribel last.</p>
@@ -56,7 +56,7 @@ chapter = 273
 <p>"What? I’ve been listening to him interrupt and dismiss people for the last ten minutes. I’m just being honest. He is too noisy for nothing," she shrugged.</p>
 <p>"You little girl," Rico glared at her as well to which she just shrugged.</p>
 <p>"You’re on our side then?" Cindy said, delighted. "Did Ryan’s charm get to you too?"</p>
-<p>"Who is being charmed by what—" Maribel started, her voice going up.</p>
+<p>"Who is being charmed by what " Maribel started, her voice going up.</p>
 <p>Rico stepped into the space between us and the noise, rolling his neck once with a slow pop, his eyes settling on me grinning.</p>
 <p>The park went quiet.</p>
 <p>I turned to face him fully and let everything else go.</p>
@@ -101,7 +101,7 @@ chapter = 273
 <p>The confusion that crossed his face was almost more satisfying than the fight itself. His body was telling him the math didn’t add up and he couldn’t find the error in it.</p>
 <p>I looked down at him and let myself smile, just slightly. Not cruel. Just honest about what this was.</p>
 <p>I pulled my right fist back slowly, loading it.</p>
-<p>Rico’s jaw locked. He crossed his arms over his face immediately, bracing, every muscle in his body going rigid—</p>
+<p>Rico’s jaw locked. He crossed his arms over his face immediately, bracing, every muscle in his body going rigid</p>
 <p>Nothing came.</p>
 <p>The impact he’d tensed his whole body for didn’t arrive.</p>
 <p>After a stretchedout second he cracked his arms open and looked up.</p>
@@ -110,7 +110,7 @@ chapter = 273
 <p>"I hope you aren’t hurt, Rico," I said pleasantly.</p>
 <p>His face did several things in rapid succession. The braced terror shifted, then the relief of the unpunched, and what settled underneath both of those things was something uglier and harder to sit with, humiliation, hot and immediate, flushing up from his collar to his hairline. His teeth ground together audibly.</p>
 <p>But there was something else in his eyes too. Deeper than the humiliation and more unsettling to him than losing the fight. Something that looked like the beginning of genuine confusion about what exactly he was looking at. A man who had fought enough people to know what was normal and what wasn’t, and what he’d just experienced wasn’t fitting into any category he had available.</p>
-<p>"You—" he started, teeth still clenched.</p>
+<p>"You " he started, teeth still clenched.</p>
 <p>"Ryan!"</p>
 <p>Cindy called out at that time.</p>
 <p>I tilted my head to the right on pure instinct and reached my hand out to the side without looking.</p>

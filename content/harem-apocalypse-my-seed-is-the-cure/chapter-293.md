@@ -76,9 +76,9 @@ chapter = 293
 <p>Christopher’s jaw clenched so hard he could feel it in his teeth. His gun came up.</p>
 <p>"How in the hell did this even happen?!" He leveled his glare at Rebecca over Lucy’s shoulder.</p>
 <p>In flat he was more glaring at Rebecca than Lucy...</p>
-<p>"She... she asked me to help her—" Rebecca managed, voice strained and thin.</p>
+<p>"She... she asked me to help her " Rebecca managed, voice strained and thin.</p>
 <p>"Help her?" Christopher’s voice climbed despite himself. "Help her crouch down? Seriously, Rebecca?!"</p>
-<p>"I...I’m sorry—"</p>
+<p>"I...I’m sorry "</p>
 <p>He let out a short, furious sound and forced himself to breathe. His eyes moved back to Lucy, steady now, whatever heat had flared in him tucked back behind something colder.</p>
 <p>"Let her go," he said.</p>
 <p>"You doesn’t seem to joke around with a gun, I’ll give you that," Lucy said, adjusting her grip so Rebecca sat squarely between them. "But from here? This distance? You might hit her just as easily as me. You want to risk that?"</p>
@@ -89,7 +89,7 @@ chapter = 293
 <p>Lucy’s arm tightened. Rebecca made a small, choked sound.</p>
 <p>Christopher stopped.</p>
 <p>The silence between them stretched like a wire pulled too tight.</p>
-<p>"If anything happens to her—" He started, voice dropping low and even, his eyes going cold in a way that was quieter and more dangerous than shouting.</p>
+<p>"If anything happens to her " He started, voice dropping low and even, his eyes going cold in a way that was quieter and more dangerous than shouting.</p>
 <p>"What?" Lucy’s lip curled. "You’ll shoot me? Already established that’s complicated."</p>
 <p>"No." He shook his head, slow and deliberate. "We’ll go after your brother."</p>
 <p>The shift in Lucy’s face was fast. Her eyes narrowed immediately coldly.</p>

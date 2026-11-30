@@ -31,7 +31,7 @@ chapter = 280
 <p>"What," Maribel said, not turning around.</p>
 <p>"Flinn has a massive crush on you."</p>
 <p>Maribel stopped walking for just a halfstep, then continued, her head turning slightly. "What?"</p>
-<p>"I’m quite confident about this," Cindy said pleasantly. "He was looking at you the way people look at things they’re worried about losing. And the moment you mentioned going outside with—" she gestured at me, "—another man, his entire face changed."</p>
+<p>"I’m quite confident about this," Cindy said pleasantly. "He was looking at you the way people look at things they’re worried about losing. And the moment you mentioned going outside with " she gestured at me, " another man, his entire face changed."</p>
 <p>"That’s... no," Maribel said. "He’s just protective. He’s like that with the whole group."</p>
 <p>"He is not like that with the whole group," Cindy said. "He is like that with you, he didn’t care much about Shawn. There’s a difference and it’s quite visible once you’re looking for it."</p>
 <p>Maribel went quiet. I could see it from behind, the slight shift in her posture, the way her head tilted just barely, like a thought had arrived that she was turning over carefully and for the first time. Like the idea had never occurred to her before and now that it had, she wasn’t entirely sure what to do with it.</p>
@@ -54,7 +54,7 @@ chapter = 280
 <p>"Your true love is probably currently wandering down a side street somewhere with half her stomach missing," I said. "At some point you have to move on from that."</p>
 <p>Shawn turned and gave me a look that could have curdled something.</p>
 <p>"Ryan," Daisy said quietly, grabbing my sleeve.</p>
-<p>"I’m just saying—"</p>
+<p>"I’m just saying "</p>
 <p>"I know what you’re saying," Shawn said, turning back to face forward. "There is someone, as it happens. Recently. Someone who has caught my attention."</p>
 <p>That stopped the conversation cleanly.</p>
 <p>"Really," Maribel said, and now she was the one who turned, looking at him with genuine curiosity. "Who? Carmen?"</p>
@@ -68,7 +68,7 @@ chapter = 280
 <p>Shawn smiled to himself.</p>
 <p>"Clara."</p>
 <p>The water went the wrong direction entirely.</p>
-<p>"Pfff—"</p>
+<p>"Pfff "</p>
 <p>It came out in a single, undignified spray, directly onto the back of Shawn’s head and the collar of his jacket, and there was absolutely nothing I could do about it because it had already happened.</p>
 <p>The man stopped walking.</p>
 <p>Cindy made a sound beside me that was halfgasp, halflaugh, quickly smothered behind her hand. Daisy had both hands pressed over her mouth, eyes wide.</p>
@@ -102,11 +102,11 @@ chapter = 280
 <p>In this city, surprises rarely came in good varieties though.</p>
 <p>We walked.</p>
 <p>Then...</p>
-<p>"Ngh—"</p>
+<p>"Ngh "</p>
 <p>I turned.</p>
 <p>Cindy had one hand pressed to the side of her head, her expression caught somewhere between discomfort and concentration, like a sound had gone off just below the range of hearing and her brain was trying to process it.</p>
 <p>"You alright?" I asked, already stepping toward her.</p>
-<p>"Yeah," she said, dropping her hand and looking at me. Her eyes were slightly different, not wrong, just sharper around the edges somehow, like something behind them had adjusted. "Ryan—"</p>
+<p>"Yeah," she said, dropping her hand and looking at me. Her eyes were slightly different, not wrong, just sharper around the edges somehow, like something behind them had adjusted. "Ryan "</p>
 <p>She glanced ahead. Maribel and Shawn had pulled a few steps further forward, their conversation continuing, neither of them looking back. Daisy was close but focused on her footing around a section of broken pavement.</p>
 <p>Cindy waited until the gap was wide enough. Then she looked at me directly, her voice dropping low.</p>
 <p>"I think," she said carefully, "I just awakened some kind of ability."</p>

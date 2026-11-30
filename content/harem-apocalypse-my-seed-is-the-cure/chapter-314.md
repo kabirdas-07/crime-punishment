@@ -6,7 +6,7 @@ chapter = 314
 +++
 
 <p>In Brigantine...</p>
-<p>Mei woke later than usual that morning. The weak grey light leaking through the boarded window didn’t feel like sunlight anymore—just another sign that another day had come. Her eyes burned from lack of sleep; again, she hadn’t managed more than a few uneasy hours. This place, since they’d brought her here, never let her rest. Every creak in the floorboards, every shift of shadow outside the window made her heart jump.</p>
+<p>Mei woke later than usual that morning. The weak grey light leaking through the boarded window didn’t feel like sunlight anymore just another sign that another day had come. Her eyes burned from lack of sleep; again, she hadn’t managed more than a few uneasy hours. This place, since they’d brought her here, never let her rest. Every creak in the floorboards, every shift of shadow outside the window made her heart jump.</p>
 <p>Sleep? That was a luxury for people who didn’t have a pack of dangerous men camped around them.</p>
 <p>Out there was a Symbiote Host, unstable and unpredictable, and other men even worse. Real criminals, the kind who thrived now that law and hope were both dead. One of them had blatantly threatened to rape her, his tone making clear what he meant to do if he ever caught her alone. The memory made her stomach knot and her skin go cold.</p>
 <p>It was hard to breathe thinking about it. Harder to pretend it would all somehow be fine.</p>
@@ -15,7 +15,7 @@ chapter = 314
 <p>There was, however, a way out. Keith had told her so.</p>
 <p>She didn’t believe at first but hearing his plans, she thought it could actually work.</p>
 <p>It wouldn’t be easy, and it might get them killed, but what other choice did she have? Staying meant being trapped here, surrounded by men who looked at her like she was something to take. She’d rather take her chances outside, with the infected than keep sleeping under the same roof as these people.</p>
-<p>Still, she thought about the ones she’d lost, the ones she’d felt safe with. When she let her mind wander, it drifted back to that smaller group which formed at Lexington Charter. Back to Ryan and the others—the ones who hadn’t treated her like property. It was peaceful there. Safe even. She realized she’d taken it all for granted, the quiet, the trust, the odd warmth that came from being around capable, brave, decent people. That kind of good didn’t come often anymore.</p>
+<p>Still, she thought about the ones she’d lost, the ones she’d felt safe with. When she let her mind wander, it drifted back to that smaller group which formed at Lexington Charter. Back to Ryan and the others the ones who hadn’t treated her like property. It was peaceful there. Safe even. She realized she’d taken it all for granted, the quiet, the trust, the odd warmth that came from being around capable, brave, decent people. That kind of good didn’t come often anymore.</p>
 <p>Her throat tightened. She needed to leave, and to do that, Keith said they’d have to convince Tommy first. That wouldn’t be easy either.</p>
 <p>She didn’t get far in the thought before someone banged on the door.</p>
 <p>"Get out, Princess. Time for breakfast."</p>

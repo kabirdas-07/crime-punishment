@@ -10,17 +10,17 @@ chapter = 41
 <p>"Why do we have to wait for you?" Sydney asked her voice filled with disdain as she glared at him.</p>
 <p>"I mean, we’re supposed to be together in this, right?"</p>
 <p>Desmond shifted uncomfortably under her stare, his mouth opening and closing like a fish gasping for air.</p>
-<p>"No, we aren’t," Sydney replied. "You were ready to throw us away like yesterday’s garbage, even though Elena was clearly not infected." Her gaze swept across the group of students huddled behind Tobias. "You shunned us. So no—we aren’t together in this anymore."</p>
+<p>"No, we aren’t," Sydney replied. "You were ready to throw us away like yesterday’s garbage, even though Elena was clearly not infected." Her gaze swept across the group of students huddled behind Tobias. "You shunned us. So no we aren’t together in this anymore."</p>
 <p>I watched Elena flinch at the reminder, her hand unconsciously moving to her hand where the bandages had been.</p>
 <p>"We’ll be better off on our own," Sydney continued. "So just back off until we’re done here."</p>
 <p>But Tobias wasn’t ready to give up that easily.</p>
 <p>"It’s not about that," he said,. "You found the radio, right?"</p>
 <p>Cindy crossed her arms. "So what if we did?"</p>
-<p>"The radio belongs to all of us," Tobias declared. "You can’t just take it and leave. It could save every one of us—you don’t have the right to make a unilateral decision to snatch it for yourselves."</p>
+<p>"The radio belongs to all of us," Tobias declared. "You can’t just take it and leave. It could save every one of us you don’t have the right to make a unilateral decision to snatch it for yourselves."</p>
 <p>The audacity of this guy.</p>
 <p>Here was someone who hadn’t lifted a finger to help, who had actively worked against us, now claiming ownership of something we’d nearly died to retrieve. Elena’s face darkened, and I could see her knuckles whitening as her hands clenched into fists.</p>
-<p>"Are you kidding me?!" She snapped. "You didn’t even bother to help us! We’re the ones who gambled our lives to recover it—we have every right to keep it!"</p>
-<p>"That doesn’t matter," Tobias said dismissively, waving his hand as if brushing away an annoying insect. "It belongs to everyone. If you want to leave on your own, so be it—but we’re keeping the radio."</p>
+<p>"Are you kidding me?!" She snapped. "You didn’t even bother to help us! We’re the ones who gambled our lives to recover it we have every right to keep it!"</p>
+<p>"That doesn’t matter," Tobias said dismissively, waving his hand as if brushing away an annoying insect. "It belongs to everyone. If you want to leave on your own, so be it but we’re keeping the radio."</p>
 <p>"This bastard..." Christopher also seemed quite pissed off.</p>
 <p>But before Christopher could move, Scott stepped forward with a smirk.</p>
 <p>"You heard him," he said. "Just give it up."</p>
@@ -35,13 +35,13 @@ chapter = 41
 <p>I held his gaze without flinching.</p>
 <p>"I said we won’t give back the radio," I replied. "And if you want it so much, you can follow us like the dog you are."</p>
 <p>Scott’s smirk returned, but there was something desperate about it now. Without another word, his fist came flying toward my face.</p>
-<p>I should have just dodged it and deescalated. That would have been the smart thing to do maybe. But watching him try to intimidate us—it all combined into a swirling vortex of anger that I couldn’t quite contain.</p>
+<p>I should have just dodged it and deescalated. That would have been the smart thing to do maybe. But watching him try to intimidate us it all combined into a swirling vortex of anger that I couldn’t quite contain.</p>
 <p>I tilted my head just enough for his fist to whistle past my ear, feeling the displaced air ruffle my hair. For a moment that stretched like eternity, I watched his arm extend fully past me, his body offbalance and committed to the failed strike.</p>
 <p>Then I drove my own fist forward with surgical precision.</p>
 <p>CRaaaak!</p>
 <p>The sound of cartilage snapping filled the rooftop like a gunshot. My knuckles connected with the bridge of Scott’s nose, and I felt it give way completely under the impact. The force of the blow lifted him off his feet for a moment before sending him flying backward into the cluster of students behind him.</p>
 <p>"Guh!" Scott’s grunt of pain was muffled by the blood now streaming down his face as he collapsed into his friends, taking two of them down with him in a tangle of limbs.</p>
-<p>The silence that followed was deafening. Every person in that corridor—both groups—stared at me with expressions of shock. Even Christopher looked surprised, though there was definite approval in his eyes.</p>
+<p>The silence that followed was deafening. Every person in that corridor both groups stared at me with expressions of shock. Even Christopher looked surprised, though there was definite approval in his eyes.</p>
 <p>"I’m not here to fight," I said waving my bloodied fist. "And I don’t wish death on any of you. But the radio belongs to us because we’re the ones who put our lives on the line to get it."</p>
 <p>We nearly died for it.</p>
 <p>Elena nearly died because of it.</p>
@@ -56,14 +56,14 @@ chapter = 41
 <p>I let that threat hang in the air for a moment, watching Scott’s face pale as the implications sank in. Being unable to run in this place was essentially a death sentence, and we all knew it.</p>
 <p>"Now unless you want to test whether I’m bluffing," I added, narrowing my eyes, "I suggest you stay back."</p>
 <p>Scott flinched as if I’d struck him again, and I could see the exact moment when his bravado finally crumbled. His friends weren’t moving to help him, weren’t backing up his play. He was alone, injured, and facing someone who had just demonstrated that his reputation as a bully meant exactly nothing here.</p>
-<p>I couldn’t believe someone this pathetic had ever been a student at Lexington Charter Academy. Then again, money could buy a lot of things—including admission to prestigious schools—but it couldn’t buy courage or character.</p>
+<p>I couldn’t believe someone this pathetic had ever been a student at Lexington Charter Academy. Then again, money could buy a lot of things including admission to prestigious schools but it couldn’t buy courage or character.</p>
 <p>"Let’s go," I said, turning away from their group dismissively.</p>
 <p>I walked toward the emergency stairs that led down into the ground below.</p>
 <p>Looking down the fire escape stairs, I peered into the shadows below. Fortunately I didn’t see any movement.</p>
 <p>"Christopher, go first just in case," I called back to our group.</p>
 <p>"Got it," Christopher nodded, his expression serious as he moved past me to take point.</p>
 <p>"Rachel, Elena, and I will go last," I said, glancing back at the two girls.</p>
-<p>Both of them looked at me strangely—Rachel with curiosity, Elena with something that might have been concern. But I couldn’t tell them the real reason for the arrangement, couldn’t explain about the white lady’s warning in my dream.</p>
+<p>Both of them looked at me strangely Rachel with curiosity, Elena with something that might have been concern. But I couldn’t tell them the real reason for the arrangement, couldn’t explain about the white lady’s warning in my dream.</p>
 <p>The infected were attracted to my scent because I had the Dullahan Virus. I didn’t know the exact range of this attraction, but I knew it was dangerous. And while Rachel and Elena probably carried traces of the same viral infection that was changing me, their levels were much lower. They shouldn’t attract nearly as much attention.</p>
 <p>By positioning ourselves at the back, we could ensure that if infected were drawn to us, the others would have time to escape safely. It was a calculated risk, but one I was willing to take.</p>
 <p>As our group began to descend below, I took one last look back at Tobias and his followers. They seemed to be discussing seriously.</p>
@@ -71,20 +71,20 @@ chapter = 41
 <p>I descended.</p>
 <p>"Could you hurry up?"</p>
 <p>The voice drifted down from above. I paused on the metal stairs, my hand gripping the cold railing as I looked up through the gap between the flights.</p>
-<p>Being the last one descending, I had a clear view of everyone still gathered on the rooftop above. But there was someone else there now—someone who wanted to follow us down.</p>
+<p>Being the last one descending, I had a clear view of everyone still gathered on the rooftop above. But there was someone else there now someone who wanted to follow us down.</p>
 <p>Miss Ivy stood at the top of the stairwell, her pristine white nurse’s uniform somehow still spotless despite everything we’d been through. Her perfectly styled blonde hair was pulled back in its usual tight bun and her blue eyes seemed as calm as ever behind her glasses.</p>
-<p>Right—she had mentioned having a car. As the school nurse, she could leave whenever she wanted, could abandon this nightmare and drive to safety without a backward glance. Part of me had expected her to do exactly that hours ago.</p>
+<p>Right she had mentioned having a car. As the school nurse, she could leave whenever she wanted, could abandon this nightmare and drive to safety without a backward glance. Part of me had expected her to do exactly that hours ago.</p>
 <p>As a medical professional, I’d thought she would naturally take charge, would feel some responsibility for the students’ welfare or at least try to organize our survival efforts. But throughout this short moment we had been in the same place, she’d remained conspicuously absent from any leadership role, content to let us teenagers figure things out on our own.</p>
 <p>Then again, maybe I was being unfair.</p>
 <p>It was the apocalypse outside.</p>
 <p>Who cares about duty or whatever responsibility anymore.</p>
-<p>I couldn’t really blame her for that. In a situation like this, selfpreservation wasn’t selfishness—it was sanity.</p>
+<p>I couldn’t really blame her for that. In a situation like this, selfpreservation wasn’t selfishness it was sanity.</p>
 <p>I nodded up at her and picked up my pace, taking the stairs two at a time until I reached the bottom where the others were waiting.</p>
 <p>Once I joined them, we instinctively huddled together in a tight circle, our voices dropping to barely audible whispers.</p>
-<p>"The parking lot is just around the left corner," Rebecca began, her voice so quiet I had to strain to hear her. "We’ll have to climb through the same portal we used before since we don’t have a staff key card to—"</p>
+<p>"The parking lot is just around the left corner," Rebecca began, her voice so quiet I had to strain to hear her. "We’ll have to climb through the same portal we used before since we don’t have a staff key card to "</p>
 <p>She froze midsentence, her eyes widening as the same realization struck all of us simultaneously. As one, our heads turned to look at Miss Ivy, who had just finished her descent and was smoothing down her white coat.</p>
 <p>"Do you perhaps have one?" Rebecca asked hopefully.</p>
-<p>Miss Ivy reached into her pocket. "This? Yes." She held up a small plastic rectangle—a staff access card that gleamed like a golden ticket.</p>
+<p>Miss Ivy reached into her pocket. "This? Yes." She held up a small plastic rectangle a staff access card that gleamed like a golden ticket.</p>
 <p>Thank God.</p>
 <p>At least we wouldn’t have to waste precious time and energy climbing through the gate and hoping we didn’t attract attention in the process.</p>
 <p>"Wait for us, Miss Ivy," Rachel said, stepping closer to the nurse with an earnest expression. "We should all go together."</p>
@@ -103,17 +103,17 @@ chapter = 41
 <p>"I’ll stay with my sister," Rebecca said, raising her hand.</p>
 <p>"I’ll go in Sydney’s car then," Christopher said right after.</p>
 <p>"Same here," Cindy added quickly.</p>
-<p>"I... I..." Daisy stammered, her gaze flickering back and forth between Elena and Alisha like a tennis ball caught in an endless rally. Her internal conflict was written clearly across her face—she wanted to stay with her friends.</p>
+<p>"I... I..." Daisy stammered, her gaze flickering back and forth between Elena and Alisha like a tennis ball caught in an endless rally. Her internal conflict was written clearly across her face she wanted to stay with her friends.</p>
 <p>The poor girl had been through enough trauma already. The last thing she needed was to feel abandoned by the people she cared about most.</p>
 <p>Alisha sighed, her expression softening as she recognized Daisy’s distress. "I’ll go in Sydney’s car with Daisy," she said gently.</p>
 <p>"Then Jason, you’re with us," I said.</p>
 <p>"O..okay," he nodded quickly.</p>
-<p>"Then we’re all set—"</p>
+<p>"Then we’re all set "</p>
 <p>"Hmm, it stinks down here."</p>
-<p>A new voice cut through our planning session—distinctly feminine, with a slight accent that marked it as belonging to someone who wasn’t a native English speaker. We all turned as one toward the emergency stairs, where a figure was just emerging from the shadows above.</p>
+<p>A new voice cut through our planning session distinctly feminine, with a slight accent that marked it as belonging to someone who wasn’t a native English speaker. We all turned as one toward the emergency stairs, where a figure was just emerging from the shadows above.</p>
 <p>Liu Mei descended the final few steps with the fluid grace of someone who was used to moving quietly. Her long black hair was pulled back in a practical ponytail, and her dark eyes swept over our group.</p>
 <p>"Don’t look at me like that," Liu Mei said with a casual shrug, apparently amused by our surprised expressions. "I have more trust in your little group than those idiots up there."</p>
 <p>"You’ll have to take Miss Ivy’s car then," Alisha pointed out. "We don’t have room anywhere else."</p>
-<p>She was right, of course. Even though there were no traffic cops around to enforce vehicle capacity laws, it was still more comfortable—and safer—to respect the normal limits of how many people could fit in each car. Overcrowding would just make us all more vulnerable if we needed to move quickly.</p>
+<p>She was right, of course. Even though there were no traffic cops around to enforce vehicle capacity laws, it was still more comfortable and safer to respect the normal limits of how many people could fit in each car. Overcrowding would just make us all more vulnerable if we needed to move quickly.</p>
 <p>Liu Mei’s gaze shifted to Miss Ivy.</p>
 <p>"I don’t mind," Miss Ivy said.</p>

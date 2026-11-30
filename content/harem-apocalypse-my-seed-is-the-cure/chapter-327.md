@@ -66,7 +66,7 @@ chapter = 327
 <p>"Of course." Carmen smiled like the idea pleased her. "I’d be glad to help however I can."</p>
 <p>"Then can I visit your place?" Shannon jumped in, already leaning forward like the answer was obviously going to be yes.</p>
 <p>"Shannon," Carmen sighed.</p>
-<p>"What? We’re allies, right?" Shannon pressed. "Aren’t you curious to meet them too? Come on —" She turned to the others. "Maribel? Summer? What do you think?"</p>
+<p>"What? We’re allies, right?" Shannon pressed. "Aren’t you curious to meet them too? Come on " She turned to the others. "Maribel? Summer? What do you think?"</p>
 <p>Summer tilted her head slightly, turning it over. "Well... I don’t know."</p>
 <p>"We don’t have time for that," Maribel said, not even looking up from her plate.</p>
 <p>She wasn’t wrong, technically. But a short visit wasn’t exactly a military operation either. If they wanted to come, it probably wouldn’t hurt anything.</p>
@@ -85,7 +85,7 @@ chapter = 327
 <p>"You can come eat with us any time, Ryan," she said warmly.</p>
 <p>"Yeah, any time!" Shannon echoed with full enthusiasm. "Please come, actually, wait, shouldn’t you just move in already? Maribel stuffed you into a abandoned store without even giving you a decent bed." She shot a pointed look across the table.</p>
 <p>"Why am I the villain here?!" Maribel’s voice jumped an octave.</p>
-<p>"I really do appreciate the offer but—" I glanced at Carmen halfexpecting her to politely close it down, but she just sat there with that same soft smile, perfectly still, perfectly okay with it.</p>
+<p>"I really do appreciate the offer but " I glanced at Carmen halfexpecting her to politely close it down, but she just sat there with that same soft smile, perfectly still, perfectly okay with it.</p>
 <p>Huh.</p>
 <p>Was she genuinely fine with that?</p>
 <p>"I’ll think about it," I said carefully.</p>

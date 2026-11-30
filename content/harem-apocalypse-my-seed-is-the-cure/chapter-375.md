@@ -91,7 +91,7 @@ chapter = 375
 <p>Still, the way ahead was clear.</p>
 <p>For now.</p>
 <p>Summer stepped around the last body and hurried forward before I could stop her.</p>
-<p>"Hey—"</p>
+<p>"Hey "</p>
 <p>She ignored me and ran ahead through the upper stretch leading toward the terrace access. I followed with a grimace, already expecting her to stop in front of some stupidly specific shop full of shoes or books or some random thing only she would cross half a dead mall for.</p>
 <p>Instead, she stopped in front of a store with bright faded letters over the entrance.</p>
 <p>Fun Birthday.</p>

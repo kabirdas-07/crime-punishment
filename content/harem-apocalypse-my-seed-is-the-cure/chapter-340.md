@@ -86,5 +86,5 @@ chapter = 340
 <p>The answer was an obvious no.</p>
 <p>I caught her slender pale arm and before she could pull away I drew her in gently but without hesitation, and she collided with my chest like something that weighed almost nothing, and I wrapped my arms around her and held on gently.</p>
 <p>She stiffened immediately.</p>
-<p>"L... let g—"</p>
+<p>"L... let g "</p>
 <p>"Listen to me," I said quietly, cutting across it.</p>

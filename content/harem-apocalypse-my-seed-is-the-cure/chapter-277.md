@@ -22,7 +22,7 @@ chapter = 277
 <p>"Then we have a deal." He turned back to me. "I’ll assume your community knows what you’ve committed them to here?"</p>
 <p>"Not entirely," I admitted. "It’s complicated. There’s a smaller group within the larger one, the people who actually know the full situation, who can fight and who understand what we’re dealing with. Those are the ones coming in with us. They’re good. All of them, talented in different ways, trust me on that." I paused, then added: "And we’ll also have a Starakian on our side."</p>
 <p>Marlon’s eyes widened, just slightly. Coming from a man who kept most of his reactions locked down, it was practically a gasp.</p>
-<p>"You mean—"</p>
+<p>"You mean "</p>
 <p>"Kunta, yeah. She agreed to help us. Getting Zakthar back from Callighan’s people lines up exactly with what she wants, so our goals overlap enough that she’s in." I smiled. "Having a Starakian in our corner is not nothing, Marlon."</p>
 <p>"And what does she bring to the table beyond the obvious?" Maribel asked, sitting up straighter.</p>
 <p>"She has a Matrix," I said.</p>
