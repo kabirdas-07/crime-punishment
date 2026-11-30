@@ -1,5 +1,5 @@
 +++
-title = "Chapter 33: Curing Elena [2] [R18 Contents!]"
+title = "Chapter 33: Curing Elena [2] [R18]"
 weight = 33
 [extra]
 chapter = 33

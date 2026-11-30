@@ -1,5 +1,5 @@
 +++
-title = "Chapter 240"
+title = "Chapter 240: Through the Window"
 weight = 240
 [extra]
 chapter = 240
