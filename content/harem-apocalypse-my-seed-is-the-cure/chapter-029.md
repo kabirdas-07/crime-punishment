@@ -84,7 +84,7 @@ chapter = 29
 <p>"Do you really want to die that badly, Sydney?" I asked, still unable to fully comprehend why she was so eager to volunteer for what was essentially a suicide mission.</p>
 <p>Sydney turned to me with that mischievous grin I was beginning to recognize as trouble. "As long as I’m beside you, the Hero, I’m not worried about dying. Just make sure to share some of that plot armor with me, okay?"</p>
 <p>I felt my cheeks twitch involuntarily at her words.</p>
-<p>"Hero?" Elena raised an eyebrow, glancing between Sydney and me with obvious confusion.ɴᴇᴡ ɴᴏᴠᴇʟ ᴄʜᴀᴘᴛᴇʀs ᴀʀᴇ ᴘᴜʙʟɪsʜᴇᴅ ᴏɴ ɴovᴇl(F)ɪre.ɴet</p>
+<p>"Hero?" Elena raised an eyebrow, glancing between Sydney and me with obvious confusion.</p>
 <p>"Don’t you know?" Sydney leaned in conspiratorially, dropping her voice to what she probably thought was a whisper but was still perfectly audible to anyone within ten feet. "Ryan here has this amazing ability to fight his way through dangerous situations and always come out alive. Plus, he has this weird habit of constantly saving people—mostly women, which is kind of suspicious if you ask me, but it still makes him like the protagonist of some action novel or video game, don’t you think?"</p>
 <p>"I mean..." Elena trailed off, clearly at a loss for how to respond to Sydney’s bizarre analysis of my survival skills.</p>
 <p>"She’s from Lexington Charter," I said to Sydney. "Do you really expect her to understand references to video games and adventure novels?"</p>

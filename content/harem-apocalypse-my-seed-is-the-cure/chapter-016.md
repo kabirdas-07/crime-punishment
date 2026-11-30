@@ -44,7 +44,7 @@ chapter = 16
 <p>"Yes!" Rebecca’s response was immediate and enthusiastic. She had been crying tears of joy after learning her sister had nothing dangerous eventually.</p>
 <p>Rachel’s eyebrows rose with concern. "It looks quite heavy. Are you sure you can manage it, Rebecca?"</p>
 <p>"I can handle it," Rebecca insisted. "Besides, Ryan said he has a car waiting for us."</p>
-<p>"Right," Rachel nodded slowly, her gaze drifting to me once more. Then she reached for her own bag, a sleek black pack that looked military-grade, and slung it over her shoulders with ease.ᴛʜɪs ᴄʜᴀᴘᴛᴇʀ ɪs ᴜᴘᴅᴀᴛᴇ ʙʏ</p>
+<p>"Right," Rachel nodded slowly, her gaze drifting to me once more. Then she reached for her own bag, a sleek black pack that looked military-grade, and slung it over her shoulders with ease.</p>
 <p>"Are you ready?" She then asked me.</p>
 <p>"I am," I replied, forcing what I hoped was a smile. I grabbed my own bag—lighter than theirs, packed with only the essentials I’d need for survival—and moved toward the door.</p>
 <p>I pressed my ear against the door, listening for any sounds of movement in the hallway beyond.</p>

@@ -29,7 +29,7 @@ chapter = 3
 <p>Inviting.</p>
 <p>She leaned back on her hands, her eyes never leaving mine.</p>
 <p>"You want to do it?" She asked, a teasing glint flashing in her eyes. "Or should I?"</p>
-<p>I stepped in between her thighs, my hands already moving, sliding under her skirt. "I’ve got this."ʀᴇᴀᴅ ʟᴀᴛᴇsᴛ ᴄʜᴀᴘᴛᴇʀs ᴀᴛ ɴovel(ꜰ)ɪre.nᴇt</p>
+<p>I stepped in between her thighs, my hands already moving, sliding under her skirt. "I’ve got this."</p>
 <p>She froze for a moment, not really believing I would do it. And then—she exhaled, leaning back further, trusting.</p>
 <p>I reached inside, fingers slipping beneath her waistband, finding the soft cotton warmth of her panties. "Ah..." She let out, just a breath of sound, barely a word, more like a sound of surrender.</p>
 <p>My hand slid around her thigh, wrapping her leg around my forearm as I pulled. Her panties slid down slowly, dragged over the softness of her hips, thighs, knees. I dropped to one knee to trace them down her calves. I kissed her shin on the way. Why? I don’t know. It just felt right.</p>

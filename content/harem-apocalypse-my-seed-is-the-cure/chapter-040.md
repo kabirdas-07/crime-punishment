@@ -52,7 +52,7 @@ chapter = 40
 <p>"Then let’s not waste any more time," I said. "If everyone’s ready, we should leave now."</p>
 <p>Me, Sydney, Rachel, Rebecca, Alisha, Elena, Christopher, Cindy, Daisy, and Jason. Ten people total. With Sydney’s car and the director’s vehicle, two cars would be just enough for our group if we packed tight.</p>
 <p>"Yeah, let’s get out of here," Sydney said. "I’m sick of being stuck with these rich, entitled idiots anyway."</p>
-<p>Her words were purposefully loud enough for everyone to hear, and I caught several of the other survivors shooting wounded or angry looks in our direction.New ɴᴏᴠᴇʟ ᴄhapters are published on ɴoᴠel Fɪre.nᴇt</p>
+<p>Her words were purposefully loud enough for everyone to hear, and I caught several of the other survivors shooting wounded or angry looks in our direction.</p>
 <p>"Wait, where do you think you’re going?" Tobias asked frowning.</p>
 <p>"We’re leaving," Elena replied simply.</p>
 <p>"What? Do you even have cars?" Tobias asked.</p>

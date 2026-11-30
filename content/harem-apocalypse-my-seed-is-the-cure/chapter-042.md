@@ -16,7 +16,7 @@ chapter = 42
 <p>"Jesus," Christopher whispered, his face draining of color. "There are so many more than before."</p>
 <p>He was right. The number seemed to have doubled since we’d first arrived at the facility. They moved in loose clusters, some drawn to mysterious sounds or movements only they could perceive, others standing motionless until something triggered their predatory instincts.</p>
 <p>I felt my heart hammering against my ribs, the sound so loud I was certain the creatures outside would hear it. Around me, I could see the same terror reflected in everyone’s faces—the wide eyes, the shallow breathing, the way their hands trembled despite their attempts to appear calm.</p>
-<p>This was beyond dangerous.ɴᴇᴡ ɴᴏᴠᴇʟ ᴄʜᴀᴘᴛᴇʀs ᴀʀᴇ ᴘᴜʙʟɪsʜᴇᴅ ᴏɴ</p>
+<p>This was beyond dangerous.</p>
 <p>"Listen carefully," I said, gathering everyone closer so I could speak in the barest whisper. "The parking lot is crawling with them. One sound—just one—too loud, and they’ll swarm us faster than we can blink. But they’re also making their own noise, all that growling and shuffling, which might work in our favor."</p>
 <p>"Stay calm. Hold your breath if you have to. They’re primarily attracted to sound and movement, so avoid their direct gaze. Move in a crouch, keep your knees bent, and use the cars as cover. Don’t run unless I give the signal—running makes noise and draws attention. And whatever happens, don’t look back to help anyone who falls behind. It sounds cruel, but one person’s mistake can’t doom us all."</p>
 <p>Sydney swallowed hard but nodded.</p>

@@ -33,7 +33,7 @@ chapter = 38
 <p>"Others with gifts, yes. But none quite like yours." The luminous figure seemed to drift closer, her radiance casting dancing shadows across the lake’s surface. "You see, you’re not actually curing these women. You’re infecting them."</p>
 <p>"What?"</p>
 <p>"You carry within you a virus—one far more powerful and ancient than the plague that has devastated your world. This pathogen cannot be transmitted through casual contact or airborne particles. It requires the most intimate of connections, passed through the union of bodies, carried in the essence of life itself."</p>
-<p>I felt the blood drain from my face as the implications began to sink in. "You’re saying I’ve been... infecting them with something else?"Thɪs Novᴇ(l)Fɪre .ɴᴇt</p>
+<p>I felt the blood drain from my face as the implications began to sink in. "You’re saying I’ve been... infecting them with something else?"</p>
 <p>"The virus you carry devours other pathogens entirely. It’s not a cure in the traditional sense, but rather a complete replacement—the stronger predator consuming the weaker prey. The women you believe you’ve saved now host a fragment of something far more powerful than the original infection."</p>
 <p>My legs felt weak. "W...what have I done?"</p>
 <p>"You have done what you were born to do," she said. "You are the host of Dullahan—an entity that will soon merge completely with your consciousness. In exchange for this union, you will inherit complete immunity to any form of infection, along with capabilities that extend far beyond mere resistance to disease."</p>

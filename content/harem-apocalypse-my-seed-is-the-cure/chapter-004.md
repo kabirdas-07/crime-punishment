@@ -80,7 +80,7 @@ chapter = 4
 <p>"I’ll go," I told her without hesitation. "I’ll leave this place and give you the key."</p>
 <p>She nodded. A quiet understanding passed between us. We had both been bitten. Not long ago. We weren’t sure how much time we had left. But we knew it wouldn’t be much.</p>
 <p>"You should sleep," I told her gently.</p>
-<p>She gave me a tired smile, her head resting on my shoulder like it belonged there.ᴜᴘᴅᴀᴛᴇ ꜰʀᴏᴍ NoᴠᴇFɪre.nᴇt</p>
+<p>She gave me a tired smile, her head resting on my shoulder like it belonged there.</p>
 <p>"Just don’t bite me while I’m asleep," she said, trying to make light of it.</p>
 <p>I chuckled. "I’m going to sleep too, so we’ll see."</p>
 <p>Then we leaned into each other, two fading lights, and closed our eyes.</p>

@@ -29,7 +29,7 @@ chapter = 32
 <p>Finally, after what felt like an eternity, she set the knife aside on a nearby chair.</p>
 <p>"O..okay," she stuttered, the word barely escaping her lips.</p>
 <p>"Are you absolutely sure about this?" I asked, needing to hear her confirm it one more time. The last thing I wanted was for her to feel pressured or coerced into something she wasn’t truly willing to do.</p>
-<p>She nodded, though her entire body was trembling and her face was completely flushed with embarrassment. "I... I don’t want to die. And I definitely don’t want to become one of those things."Follow current novels on</p>
+<p>She nodded, though her entire body was trembling and her face was completely flushed with embarrassment. "I... I don’t want to die. And I definitely don’t want to become one of those things."</p>
 <p>"Okay," I nodded. "We should start soon. I don’t know how long the curing process takes, and we need to make sure we have enough time."</p>
 <p>She nodded again but remained frozen in place like a statue, clearly having no idea what to do next. Her inexperience was obvious—not just with this supernatural situation, but with intimate contact in general.</p>
 <p>I looked around the small office space, trying to find the most appropriate place for what we needed to do. The floor was covered in debris, broken glass, and blood stains that I didn’t want to think about too closely. That left the furniture.</p>

@@ -43,7 +43,7 @@ chapter = 13
 <p>Joking obviously.</p>
 <p>I mean she won’t right?</p>
 <p>Rebecca rushed toward her room, pausing at the threshold to look back at me one more time. "Don’t let her down," she said quietly, then disappeared inside, closing the door with a soft click.</p>
-<p>Taking another deep breath, I approached Rachel’s door again. This was it—the moment of truth. Everything I’d learned about manipulation, persuasion, and human psychology would need to come into play so in short nothing. But I will have to do it.ᴛʜɪs ᴄʜᴀᴘᴛᴇʀ ɪs ᴜᴘᴅᴀᴛᴇ ʙʏ NovᴇlFɪre.nᴇt</p>
+<p>Taking another deep breath, I approached Rachel’s door again. This was it—the moment of truth. Everything I’d learned about manipulation, persuasion, and human psychology would need to come into play so in short nothing. But I will have to do it.</p>
 <p>The thought made me feel dirty, but Rachel’s life was worth more than my conscience.</p>
 <p>"Miss Rachel," I called softly, pressing my palm against the door. "I sent your sister back to her room. She’ll be safe there while we talk. Can you let me enter now? Please. I can help you, but I need you to trust me."</p>
 <p>"Ryan... it’s dangerous—"</p>

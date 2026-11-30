@@ -5,7 +5,7 @@ weight = 36
 chapter = 36
 +++
 
-<p>"Guys! You made it!"The latest_epɪ_sodes are on_the Novᴇ(l)Fɪre .ɴᴇt</p>
+<p>"Guys! You made it!"</p>
 <p>"Yeah," I smiled back. "You as well, it seems." I peered through the doorway, relief washing over me as I spotted Sydney, Cindy, and Jason huddled together but clearly unharmed.</p>
 <p>"Yeah, come over quick," Christopher urged, his eyes darting nervously down the hallway behind us.</p>
 <p>Elena and I slipped inside, and Christopher immediately slammed the door shut, the metallic click of the lock echoing in the silence.</p>

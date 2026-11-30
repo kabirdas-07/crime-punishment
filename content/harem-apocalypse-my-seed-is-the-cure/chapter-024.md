@@ -67,7 +67,7 @@ chapter = 24
 <p>"Don’t move," Alisha instructed softly, her fingers now working to wrap the makeshift bandage around my head. I obediently lowered my head to make her task easier as she worked.</p>
 <p>Her touch was surprisingly gentle, careful not to aggravate the injury as she secured the fabric. I found myself holding my breath, hyperaware of every brush of her fingers against my scalp.</p>
 <p>"Done," she said, stepping back to examine her handiwork.</p>
-<p>"Thank you," I said, reaching up to scratch my cheek self-consciously. The bandage felt secure, and already the throbbing in my head seemed more manageable.Tʜe sourcᴇ of thɪs content ɪs NovᴇlFɪre.ɴet</p>
+<p>"Thank you," I said, reaching up to scratch my cheek self-consciously. The bandage felt secure, and already the throbbing in my head seemed more manageable.</p>
 <p>Of the two sisters, Alisha was clearly the more level-headed one. Where Elena was all fire and unpredictable emotion.</p>
 <p>When I glanced over at Elena, I noticed she had turned away, her gaze fixed intently on something outside the window. Her shoulders were tense, and she was clenching and unclenching her free hand in a nervous rhythm. The guilt was written across her posture as clearly as if she’d spoken it aloud.</p>
 <p>Despite everything—the attack, the harsh words, the suspicion—I found myself feeling a stab of sympathy for her. She wasn’t truly malicious, just scared and overwhelmed like the rest of us and clearly she wasn’t good with words.</p>

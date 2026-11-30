@@ -35,7 +35,7 @@ chapter = 61
 <p>"We didn’t see anything unusual," one of them said. "Perimeter looks clear. Same ambient noise level as always."</p>
 <p>The others nodded in agreement, and I could see the relief beginning to creep across some faces. But I knew what I’d sensed out there. The danger was real, whether they could see it or not.</p>
 <p>"No," I said, stepping forward. "Trust me, they’re coming. All of you need to prepare yourselves now."</p>
-<p>That’s when Brad decided to make his entrance.Nᴇw ɴovel chaptᴇrs are published on NovᴇlFirᴇ.ɴet</p>
+<p>That’s when Brad decided to make his entrance.</p>
 <p>"And why exactly should we believe you?" He asked, his voice dripping with skepticism and barely concealed hostility.</p>
 <p>I kept my voice level, refusing to be drawn into an argument when there were more important things at stake. "Because I’m telling the truth."</p>
 <p>My calm response seemed to irritate him further. His face flushed red.</p>

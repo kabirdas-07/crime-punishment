@@ -6,7 +6,7 @@ chapter = 71
 +++
 
 <p>Elena was still trembling, her chest rising and falling rapidly after that first shuddering orgasm I had just coaxed out of her with nothing more than my fingers. Her breathless pants filled the quiet of the room, little gasps of haa... haa... slipping past her lips as her body relaxed into the sheets.</p>
-<p>My middle finger glistened, wet and slick from her. I lifted it to my mouth, tasting her. The flavor was strange, a mix of sweetness and musk, yet somehow addictive, something that always pulled me back in. My tongue slid across my finger slowly, savoring it, before I licked my lips clean.Follow current novᴇls on NovᴇlFɪre.ɴet</p>
+<p>My middle finger glistened, wet and slick from her. I lifted it to my mouth, tasting her. The flavor was strange, a mix of sweetness and musk, yet somehow addictive, something that always pulled me back in. My tongue slid across my finger slowly, savoring it, before I licked my lips clean.</p>
 <p>Elena’s hazy blue eyes met mine, dazed but sharp enough to catch me in the act. Her cheeks flushed even more, and she let out a shy sound, torn between embarrassment and desire.</p>
 <p>"I’ll take this off, Elena," I murmured, nodding toward the little piece of soaked fabric still clinging to her hips. "Otherwise it’s just going to get in the way."</p>
 <p>Her head moved faintly in a nod, but her body was too weak to resist as I slid my hands down, lifting her legs carefully. Her delicate feet rested lightly on my shoulders as I tugged the panties down, inch by inch, peeling them from her thighs, past her knees, then down to her ankles before sliding them away completely. I tossed them aside, my eyes falling immediately to the bare, glistening heat of her pussy.</p>

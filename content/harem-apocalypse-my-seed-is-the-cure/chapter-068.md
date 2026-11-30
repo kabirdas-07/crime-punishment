@@ -33,7 +33,7 @@ chapter = 68
 <p>"Jasmine!"</p>
 <p>Jason’s voice cut through our conversation as he appeared from behind, slightly out of breath as though he’d been hurrying.</p>
 <p>"What’s up, Jason?" I asked, noting the slightly frantic edge to his appearance.</p>
-<p>"Oh, nothing major," he said quickly. "It’s just that Jasmine’s mother was calling for her. Family meeting or something."The most update n0vels are published on</p>
+<p>"Oh, nothing major," he said quickly. "It’s just that Jasmine’s mother was calling for her. Family meeting or something."</p>
 <p>Jasmine’s expression shifted to one of clear disappointment, and she shot Jason a look that suggested this interruption wasn’t entirely welcome. But she nodded and headed toward the interior of the building without arguing.</p>
 <p>"I’ll talk to you later, Ryan," she said over her shoulder, emphasizing the words in a way that made it clear she intended to continue whatever conversation Jason had interrupted.</p>
 <p>I watched her go, then raised an eyebrow at Jason. His explanation felt a bit convenient, and Jasmine’s reaction suggested she hadn’t been expecting any family meeting.</p>

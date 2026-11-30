@@ -64,7 +64,7 @@ chapter = 53
 <p>"Should we look for another route?" Rachel asked, her hands still gripping the steering wheel as she scanned the imposing wall of metal. "Maybe if we backtrack and try to circle around?"</p>
 <p>I shook my head, thinking through the logistics. "If they went to all this trouble to block this main artery, they’ve probably done the same to every other major road leading into the town center. Besides," I gestured back the way we’d come, "I’d prefer to keep the car here. If things go sideways, we’ll want a clear escape route back to the house, and this road is our most direct path home."</p>
 <p>"So we’re going in on foot?" Elena asked, already reaching for her pack.</p>
-<p>"That’s what I’m thinking," I confirmed. "Unless someone has a better idea?"ᴜᴘᴅᴀᴛᴇ ꜰʀᴏᴍ NovᴇlFɪre.ɴet</p>
+<p>"That’s what I’m thinking," I confirmed. "Unless someone has a better idea?"</p>
 <p>Elena shouldered her bag and tested the weight of her crowbar. "No, it makes sense. If the people inside really knew what they were doing when they built this barrier, there shouldn’t be too many infected wandering around in there. The fortifications should have done their job."</p>
 <p>"Let’s hope you’re right," Christopher said.</p>
 <p>With our plan decided, all four of us climbed out of the car.</p>

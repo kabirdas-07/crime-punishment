@@ -57,7 +57,7 @@ chapter = 23
 <p>"If you’re still here, I assume you dealt with them?" I asked, my anger cooling into something more like understanding.</p>
 <p>"Yes," Alisha nodded, but a shadow passed over her face. "But some people didn’t have that chance." Her voice dropped to barely above a whisper. "And we think others might still come after us."</p>
 <p>I could see it now—the way both sisters carried themselves, the hypervigilance, the quick resort to violence. They’d seen things, done things, that no high school student should ever have to face.</p>
-<p>"I understand your concern," I said, my voice softer now. "But I think you can see I’m not like them. I’m a high schooler too—from Abraham Lincoln High School."Follow current ɴᴏᴠᴇʟs on ɴoᴠel Fɪre.nᴇt</p>
+<p>"I understand your concern," I said, my voice softer now. "But I think you can see I’m not like them. I’m a high schooler too—from Abraham Lincoln High School."</p>
 <p>Alisha studied my face for a long moment, as if reading the truth written in my expression. Whatever she saw there must have satisfied her, because she finally began working at the knots around my wrists.</p>
 <p>The fabric bonds were sloppy, improvised from torn school uniforms. With my recovered strength, I probably could have broken free on my own with my current strength, but it was better to let them release me willingly. Trust had to start somewhere.</p>
 <p>As the last of the restraints fell away, I stood slowly, groaning as my muscles protested. Alisha stepped back, giving me space but keeping her eyes on me.</p>

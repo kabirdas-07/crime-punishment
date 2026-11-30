@@ -51,7 +51,7 @@ chapter = 47
 <p>My eyes widened in surprise. I hadn’t expected her to piece it together so quickly, so directly. "Yeah," I managed. "But how did you...?"</p>
 <p>She finally looked at me then, really looked at me, her green eyes searching my face for confirmation of what she’d already suspected. "I... I felt something change in my body after we..." She paused, color rising in her cheeks. "After we had sex. I just started connecting the dots, even though it seemed completely absurd. But I feel different—stronger than before. And you’re obviously not normal either, so I figured..." She trailed off, waiting for me to confirm or deny her theory.</p>
 <p>I nodded slowly, impressed despite the gravity of the situation. "You’re right. I was able to cure your infection through... through that. But Rachel, that’s not the whole story."</p>
-<p>Her expression shifted from embarrassment to concern. "What do you mean?"The most update n0vels are published on NovᴇlFɪre.nᴇt</p>
+<p>Her expression shifted from embarrassment to concern. "What do you mean?"</p>
 <p>This was the part I’d been dreading. "The way I cured you—I had to infect you with a different virus. One that could destroy the original infection."</p>
 <p>"What?" The word came out strangled, and I watched the color drain from her face.</p>
 <p>"The virus I gave you entered your system and eliminated the infected cells, but now it’s inside you," I explained, hating every word I had to say. "It’s not going to turn you into a monster or anything like that, but—"</p>

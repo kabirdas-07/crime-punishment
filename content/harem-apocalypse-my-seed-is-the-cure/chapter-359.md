@@ -45,7 +45,7 @@ chapter = 359
 <p>I didn’t stop. I continued with the same careful, letting her entrance slowly accommodate the intrusion of my fingertip.</p>
 <p>"Haa!" Her breath came out sharp as I pushed in the first third of my finger, her inner walls fluttering around the gentle intrusion.</p>
 <p>"Breathe through it," I said quietly. "Your body knows what to do. Just let it."</p>
-<p>My left hand moved from her knee to her hip, resting there with light warmth - not restraining, just present. An anchor point. Something to tell her nervous system that this was controlled, that she was safe, that nothing here would hurt her.</p>
+<p>My left hand moved from her knee to her hip, resting there with light warmth not restraining, just present. An anchor point. Something to tell her nervous system that this was controlled, that she was safe, that nothing here would hurt her.</p>
 <p>"Haah... hnn... this..."</p>
 <p>I began to move my finger in the most minimal way, barely a motion at all, just the slightest coaxing movement designed to encourage her body to relax further, to produce more of the natural arousal that would make everything that followed comfortable rather than painful.</p>
 <p>She was incredibly tight nonetheless.</p>

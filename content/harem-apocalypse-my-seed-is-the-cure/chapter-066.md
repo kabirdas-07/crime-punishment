@@ -72,7 +72,7 @@ chapter = 66
 <p>"A shame," Martin sighed, though he gave me a respectful nod. "But our doors are open to you. Don’t hesitate to return."</p>
 <p>Clara lifted her hand in a cheerful wave. "Take care, Ryan! You too, Rachel."</p>
 <p>Rachel returned the gesture with a smile, while I gave a simple nod of acknowledgment.</p>
-<p>I was just about to turn away when something prickled at the back of my neck. A gaze.Follow current novels on NovᴇlFir(e).nᴇt</p>
+<p>I was just about to turn away when something prickled at the back of my neck. A gaze.</p>
 <p>My eyes flicked toward one of the nearby buildings.</p>
 <p>There—through the cracked window—two piercing red eyes stared back at me.</p>
 <p>Wanda.</p>

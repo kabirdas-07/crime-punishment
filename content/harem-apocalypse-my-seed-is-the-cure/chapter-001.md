@@ -79,7 +79,7 @@ chapter = 1
 <p>"It must have broken when I fell in the hallway," she said quietly.</p>
 <p>I’d lost my phone during our escape, probably when I’d vaulted over the overturned desk in the chemistry lab. So that was it. No way to call my mom, no way to tell her I loved her, no way to hear her voice one last time or even know if she was still alive to hear it.</p>
 <p>The hopelessness of it all crashed over me, and I slid down the door until I was sitting on the floor, my back against the wood.</p>
-<p>"How much time...do you think we have?" Emily asked.Follow current novels on</p>
+<p>"How much time...do you think we have?" Emily asked.</p>
 <p>I thought about Mrs. Henderson, about how quickly she’d changed. The bite, the fever, the confusion, then the violence. It had been textbook—if there was a textbook for zombie apocalypses.</p>
 <p>"A little less than an hour, maybe," I said, trying to keep my voice steady. "Based on what we saw happen to Mrs. Henderson."</p>
 <p>It didn’t matter anyway. We were dead. Unless some miracle cure was discovered in the next hour, unless the military swooped in with some secret weapon, unless this was all just some elaborate nightmare I’d wake up from—none of which seemed likely.</p>

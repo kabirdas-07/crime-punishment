@@ -51,7 +51,7 @@ chapter = 75
 <p>I quickly slipped it back into my pocket. This changed everything. The stone wasn’t just a curiosity or a trophy from a defeated enemy—it was a weapon.</p>
 <p>I need a few more test however to see what it was capable of. Until then I will keep it. It really can be useful.</p>
 <p>Anyway.</p>
-<p>I headed back inside the house.Follow current ɴᴏᴠᴇʟs on ɴovel(ꜰ)ɪre.nᴇt</p>
+<p>I headed back inside the house.</p>
 <p>Inside the house, the atmosphere had settled somewhat from the earlier drama. I could hear muffled voices from upstairs—Rachel’s gentle tones mixing with Rebecca’s more agitated responses as they worked through their sister conflict. The kitchen had been cleaned, dishes put away.</p>
 <p>Miss Ivy had set up what looked like an impromptu medical station on the living room couch, a small black medical kit open beside her with its contents neatly organized. The sight reminded me that she’d been indeed a nurse and at Lexington Charter on top of that.</p>
 <p>"Sit," she instructed, patting the cushion beside her.</p>

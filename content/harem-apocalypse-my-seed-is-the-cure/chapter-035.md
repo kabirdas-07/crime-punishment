@@ -36,7 +36,7 @@ chapter = 35
 <p>Going out there without access to my Time Freeze would be suicide. I needed to be sure I could use it if we got cornered, and right now I wasn’t sure I could manage anything more complex than standing upright.</p>
 <p>Elena used the time to break another chair leg. She really needed another weapon.</p>
 <p>I made a mental note that we needed to find her something more substantial, assuming we survived long enough.</p>
-<p>When I finally felt steady enough to move, I pulled myself to my feet. My right arm was still numb, but at least the pain had faded to a dull ache that I could function through.ᴛhis ᴜpdated by NovᴇlFirᴇ.ɴet</p>
+<p>When I finally felt steady enough to move, I pulled myself to my feet. My right arm was still numb, but at least the pain had faded to a dull ache that I could function through.</p>
 <p>"Stay close to me, Elena," I said, testing the door handle. "I can freeze time for both of us, but only if I’m touching you when I do it."</p>
 <p>She nodded, moving closer until I could feel the warmth of her presence beside me. Despite everything that had happened between us, despite the awkwardness and the trauma, she trusted me which I was feeling strangely grateful and good about it.</p>
 <p>I eased the door open, peering out into the hallway. There were more infected now—I could see at least four of them shambling around—but they seemed to be concentrated toward the left side of the corridor. The path we needed to take, toward the stairwell marked on the map, was relatively clear.</p>

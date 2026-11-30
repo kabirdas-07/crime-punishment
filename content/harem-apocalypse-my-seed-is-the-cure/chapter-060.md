@@ -48,7 +48,7 @@ chapter = 60
 <p>"Sometimes crisis has a way of speeding up relationships," I said carefully. "When you’re depending on someone to watch your back, to keep you alive... normal social rules kind of go out the window."</p>
 <p>"Is that what this is?" She asked, and there was something in her tone that made me look at her more closely. "Just crisis bonding?"</p>
 <p>The truth was, I’d been asking myself the same thing. What I felt when I looked at Rachel, the way my pulse quickened when she smiled, the protective instinct that flared whenever she was in danger—was it real, or just the intensity of shared survival?</p>
-<p>"I..." I started, then stopped, suddenly aware of how careful I needed to be. "I mean, we’re friends. Good friends. We can say."ᴛʜɪs ᴄʜᴀᴘᴛᴇʀ ɪs ᴜᴘᴅᴀᴛᴇ ʙʏ N(o)vᴇl(F)ire.nᴇt</p>
+<p>"I..." I started, then stopped, suddenly aware of how careful I needed to be. "I mean, we’re friends. Good friends. We can say."</p>
 <p>Even as I said it, I knew it wasn’t the whole truth. But it felt safer than admitting that somewhere between our first supply run together and this moment under the stars, something had shifted for me. That when I imagined a future beyond mere survival, she was in it.</p>
 <p>Rachel nodded, but I caught the flicker of something in her eyes—disappointment, maybe, or resignation.</p>
 <p>"Friends," she repeated quietly, taking another bite of her omelet.</p>

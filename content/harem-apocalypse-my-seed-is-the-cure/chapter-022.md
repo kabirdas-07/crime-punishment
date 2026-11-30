@@ -66,7 +66,7 @@ chapter = 22
 <p>Christ, the strength in this thing was incredible. My arms trembled as I fought to keep those snapping jaws away from my neck. The infected teacher’s hands clawed at my jacket, and I could feel the fabric tearing under his grip.</p>
 <p>That’s when my foot found the patch of blood.</p>
 <p>The crimson puddle had been spreading slowly across the polished floor, fed by some unseen source. In my focus on the immediate threat, I hadn’t noticed it until my sneaker hit the slick surface and shot out from under me.</p>
-<p>"Huh?"Follow current novᴇls on NovᴇlFɪre.nᴇt</p>
+<p>"Huh?"</p>
 <p>The world tilted sideways as I lost my balance. The ceiling tiles, with their water stains and flickering fluorescent bulbs, filled my vision as gravity claimed me. The infected teacher came down with me, his weight pressing against my chest as we tumbled toward the stairs leading to the first floor.</p>
 <p>"R—RYAN!!" Rachel’s voice was pure anguish as she started to move toward me.</p>
 <p>"Run!!" I managed to shout even as I felt myself falling backward, the edge of the first step catching me in the ribs.</p>

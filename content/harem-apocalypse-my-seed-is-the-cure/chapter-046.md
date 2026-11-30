@@ -24,7 +24,7 @@ chapter = 46
 <p>"I asked what you’re looking for, Abraham Lincoln." The nickname rolled off her tongue with just enough sarcasm to sting.</p>
 <p>It wasn’t a question I expected from her. I found myself staring at the cracked asphalt beneath my boots, searching for an answer.</p>
 <p>"I’m just trying to survive," I replied, the words tasting hollow even as they left my mouth. It was the truth, but only the surface of it. Underneath lay the real answer: I was trying to find meaning in a world that had stripped away everything that once mattered.</p>
-<p>Mei’s expression shifted, disappointment flickering across her features. "So boring," she sighed, turning her gaze away.ɴᴇᴡ ɴᴏᴠᴇʟ ᴄʜᴀᴘᴛᴇʀs ᴀʀᴇ ᴘᴜʙʟɪsʜᴇᴅ ᴏɴ NoᴠᴇFɪre.nᴇt</p>
+<p>Mei’s expression shifted, disappointment flickering across her features. "So boring," she sighed, turning her gaze away.</p>
 <p>Before I could say something Sydney appeared appeared besides me.</p>
 <p>"What’s up, Ryan?"</p>
 <p>"She called me boring," I muttered.</p>

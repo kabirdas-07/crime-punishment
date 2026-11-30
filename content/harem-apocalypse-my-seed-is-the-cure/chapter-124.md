@@ -51,7 +51,7 @@ chapter = 124
 <p>"I love you too," she replied, pulling me down for another kiss that tasted like hope and new beginnings.</p>
 <p>Outside the abandoned house, the sun was climbing higher into the sky, and we knew we’d need to return to Jackson Township soon to deliver the frequency data to Mark. But for now, in this quiet moment of intimacy and newly declared love, the rest of the world could wait.</p>
 <p>°°°</p>
-<p>That same night - Municipal Office Building</p>
+<p>That same night Municipal Office Building</p>
 <p>Jason jolted awake in a cold sweat, his heart hammering against his ribs as if trying to escape his chest. The makeshift sleeping area arranged in one of the converted office rooms felt suffocating, the air thick with an oppressive weight that hadn’t been there when he’d gone to sleep hours earlier.</p>
 <p>Something had woken him. A sound—no, not exactly a sound. More like a vibration that seemed to resonate directly through his skull, bypassing his ears entirely. He sat up on the thin mattress he’d salvaged from the building’s break room, wiping perspiration from his forehead with a trembling hand.</p>
 <p>The sensation came again—a low, haunting call that seemed to whisper his name in frequencies just below human hearing. It wasn’t coming from inside the building. The pull was external, drawing his attention toward the darkened windows that faced east.</p>

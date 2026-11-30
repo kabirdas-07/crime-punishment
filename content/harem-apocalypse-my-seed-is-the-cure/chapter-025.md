@@ -79,7 +79,7 @@ chapter = 25
 <p>The first two infected reached us simultaneously, their movements uncoordinated but filled with predatory hunger. Elena raised her makeshift weapon while I made a split-second decision.</p>
 <p>Time to use my ace in the hole.</p>
 <p>I activated my time-freeze ability, and suddenly the world went completely silent. The infected froze mid-stride, their grasping hands suspended in the air like grotesque statues. Elena’s chair leg was caught mid-swing, and even the dust motes in the air seemed to hang motionless.</p>
-<p>Ten seconds. That’s all I had.ʀᴇᴀᴅ ʟᴀᴛᴇsᴛ ᴄʜᴀᴘᴛᴇʀs ᴀᴛ ɴo(v)elFɪre.ɴet</p>
+<p>Ten seconds. That’s all I had.</p>
 <p>I moved with desperate efficiency, driving my knife deep into the skull of the infected directly in front of me. The blade penetrated with surprising ease—whatever process had reanimated these corpses had apparently made their bones more brittle. I grabbed the body and used it as a battering ram against the second infected, sending both creatures stumbling toward the window.</p>
 <p>With a grunt of effort, I hefted the first body and hurled it through the glass. The window exploded outward in a shower of crystalline fragments, and the infected disappeared into the courtyard below with a distant crash.</p>
 <p>I spun toward the second infected, gripping my knife with both hands. Putting every ounce of strength I could muster behind the blow, I swung the blade in a wide arc. The infected’s head separated from its shoulders with a wet sound that I felt more than heard, rolling across the classroom floor like a gruesome bowling ball.</p>

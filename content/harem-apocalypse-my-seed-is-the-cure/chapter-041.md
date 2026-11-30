@@ -63,7 +63,7 @@ chapter = 41
 <p>"Christopher, go first just in case," I called back to our group.</p>
 <p>"Got it," Christopher nodded, his expression serious as he moved past me to take point.</p>
 <p>"Rachel, Elena, and I will go last," I said, glancing back at the two girls.</p>
-<p>Both of them looked at me strangely—Rachel with curiosity, Elena with something that might have been concern. But I couldn’t tell them the real reason for the arrangement, couldn’t explain about the white lady’s warning in my dream.ɴᴇᴡ ɴᴏᴠᴇʟ ᴄʜᴀᴘᴛᴇʀs ᴀʀᴇ ᴘᴜʙʟɪsʜᴇᴅ ᴏɴ ɴo(v)elFɪre.ɴet</p>
+<p>Both of them looked at me strangely—Rachel with curiosity, Elena with something that might have been concern. But I couldn’t tell them the real reason for the arrangement, couldn’t explain about the white lady’s warning in my dream.</p>
 <p>The infected were attracted to my scent because I had the Dullahan Virus. I didn’t know the exact range of this attraction, but I knew it was dangerous. And while Rachel and Elena probably carried traces of the same viral infection that was changing me, their levels were much lower. They shouldn’t attract nearly as much attention.</p>
 <p>By positioning ourselves at the back, we could ensure that if infected were drawn to us, the others would have time to escape safely. It was a calculated risk, but one I was willing to take.</p>
 <p>As our group began to descend below, I took one last look back at Tobias and his followers. They seemed to be discussing seriously.</p>

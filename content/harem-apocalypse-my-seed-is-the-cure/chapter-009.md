@@ -35,7 +35,7 @@ chapter = 9
 <p>A few people snickered at the nickname, but I ignored them. "I’m leaving."</p>
 <p>The room went quiet. Conversations stopped mid-sentence, and all eyes turned toward us. Even Emily, who had been talking quietly with Jessica, looked up with a startled expression.</p>
 <p>"You’re leaving?" Liam repeated, a small laugh escaping his lips. "As in, leaving the the place? Leaving the school? Leaving your mind?"</p>
-<p>"I need to check on my mom," I said, ignoring his mockeries. "She may be still in our apartment, and I need to know if she’s okay."New ɴᴏᴠᴇʟ ᴄhapters are published on NovᴇlFirenᴇt</p>
+<p>"I need to check on my mom," I said, ignoring his mockeries. "She may be still in our apartment, and I need to know if she’s okay."</p>
 <p>I’d already asked around about using someone’s phone to call her, but apparently, all the cell towers in the area were down. Whether it was just local or something bigger—maybe all of New York, maybe the whole country—nobody knew.</p>
 <p>Liam smiled. "And how exactly are you planning to reach mommy dearest with all those fuckers roaming around outside?" He stepped closer, using his height advantage to loom over me. "You got some kind of death wish we should know about?"</p>
 <p>In the past, Liam’s intimidation tactics would have worked. I would have backed down, mumbled some excuse, and slunk back to my corner. But something had changed in me over the past few hours. Maybe it was seeing those things in the hallway, maybe it was the adrenaline still coursing through my system, or maybe it was just that after facing down actual monsters, a high school bully didn’t seem quite as scary anymore.</p>

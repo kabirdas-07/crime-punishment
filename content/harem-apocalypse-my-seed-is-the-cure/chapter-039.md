@@ -79,7 +79,7 @@ chapter = 39
 <p>"Hey!" Christopher’s voice echoed from below, snapping me out of the trance. "Heads up!"</p>
 <p>I looked down over the ledge just in time to catch the bundled-up ropes he tossed toward me. Three makeshift ropes, fashioned out of jackets and blazers, tied tightly with duct tape and what looked like strips of torn curtains. Smart. Just one rope wouldn’t have been quick enough. They’d thought it through.</p>
 <p>I tested the ropes with a strong tug. The knots held. Good. I could feel the tension in the fabric and the way the tape gripped. It would hold, but still—I wasn’t trusting my life to it, not without testing it more.</p>
-<p>"You ready?" I called down.Follow current novels on NovᴇlFirenᴇt</p>
+<p>"You ready?" I called down.</p>
 <p>Christopher looked up at me, confused. "What? Me?"</p>
 <p>"Yeah, I need you to help pull people up, faster," I said, wrapping one rope securely around my wrist.</p>
 <p>Christopher blinked, then nodded. "Right! Got it. Just drop the rope, man!"</p>

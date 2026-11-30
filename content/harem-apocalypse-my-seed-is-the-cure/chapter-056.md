@@ -22,7 +22,7 @@ chapter = 56
 <p>Unfortunately, Brad didn’t seem to be the type to take hints, subtle or otherwise.</p>
 <p>"Oh, come on now," he said, taking another step closer and lowering his voice to what he probably thought was a seductive tone. "No need to be so standoffish. We’re all friends here, and I bet you’ve been through a lot getting here from the big city. Why don’t you let me show you around, maybe find you somewhere more... private to rest?"</p>
 <p>This guy...</p>
-<p>But before any of us could act, another voice rang out.ʀᴇᴀᴅ ʟᴀᴛᴇsᴛ ᴄʜᴀᴘᴛᴇʀs ᴀᴛ Novᴇ(l)Fɪre .ɴᴇt</p>
+<p>But before any of us could act, another voice rang out.</p>
 <p>"That’s enough, Brad."</p>
 <p>The voice belonged to an older woman who emerged from the deeper recesses of the building. She had to be in her sixties, with silver hair and the kind of commanding presence that suggested she’d been in positions of authority long before the world ended. Despite her age, she moved with confidence and carried herself with the kind of dignity that made everyone in the room—including Brad—pay attention.</p>
 <p>"These people are guests," she continued, "And even if they weren’t, your behavior is completely inappropriate and reflects poorly on all of us."</p>

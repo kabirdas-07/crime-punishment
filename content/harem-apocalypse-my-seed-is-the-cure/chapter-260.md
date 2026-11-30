@@ -18,25 +18,25 @@ chapter = 260
 <p>"Are you even asking that?" I responded, slightly incredulous. "Rachel, I just came all over your face in record time. I think that answers your question pretty definitively."</p>
 <p>I quickly reached for my bag and extracted several tissues, handing them to her. She accepted them gratefully and began wiping her face and neck clean, though the thorough cleaning only seemed to make her skin look more radiant than before, the flush of exertion and arousal making her glow in the flashlight’s warm illumination.</p>
 <p>"It didn’t take very long though," Rachel pointed out.</p>
-<p>I looked down at my cock and had to acknowledge her point - I was already hardening again. In fact, I hadn’t even gone fully limp after my release, maintaining that semi-erect state that promised quick recovery.</p>
+<p>I looked down at my cock and had to acknowledge her point I was already hardening again. In fact, I hadn’t even gone fully limp after my release, maintaining that semi-erect state that promised quick recovery.</p>
 <p>That was the kind of effect Rachel had on me.</p>
 <p>"I think I’m ready again," I said with a knowing smile, watching my cock swell to full hardness as if to prove my point.</p>
 <p>"Then let’s hurry up," Rachel said with sudden urgency, her hands moving to the waistband of her panties.</p>
 <p>She pinched the delicate fabric and lowered it down her thighs and legs in one smooth motion, then kicked it away carelessly. The simple cotton underwear landed somewhere in the darkness, forgotten and irrelevant.</p>
-<p>And there she was - completely bare from the waist down, her pussy already glistening with arousal, a small neat patch of red curls above her slit that somehow made the sight even more erotic.</p>
+<p>And there she was completely bare from the waist down, her pussy already glistening with arousal, a small neat patch of red curls above her slit that somehow made the sight even more erotic.</p>
 <p>I gulped audibly, my mouth suddenly dry at the view before me.</p>
 <p>I moved closer and spread her legs wider, positioning myself between her thighs, drinking in every detail of her exposed sex.</p>
 <p>"Wait, Ryan..." Rachel called out suddenly, making me pause.</p>
 <p>"Yeah?" I looked up at her face, ready to stop immediately if she’d changed her mind.</p>
 <p>She was blushing deeply, her teeth worrying at her lower lip.</p>
 <p>"We don’t have time for... for foreplay," she said, her voice small but determined. "I’m already wet enough. You don’t need to..."</p>
-<p>Oh. I’d been planning to repay her oral efforts by giving her pussy the attention it deserved - licking and sucking until she came on my tongue. But it seemed she was either genuinely okay without it, or...</p>
+<p>Oh. I’d been planning to repay her oral efforts by giving her pussy the attention it deserved licking and sucking until she came on my tongue. But it seemed she was either genuinely okay without it, or...</p>
 <p>She looked at me meaningfully while spreading her thighs even wider in clear invitation.</p>
 <p>"Just fuck me," she said bluntly, her usual eloquence abandoned in favor of raw need.</p>
 <p>Maybe she was just incredibly horny and didn’t want to wait any longer.</p>
 <p>And I was definitely turned on right now, aroused beyond measure by this rare display from the usually composed and graceful Rachel. Seeing her reduced to desperate, direct demands was incredibly hot.</p>
 <p>I immediately positioned myself properly between her legs, my hands gripping her thighs and raising them, spreading them apart and positioning them on either side of me for optimal access and depth.</p>
-<p>Then I gripped my cock and pointed it toward her entrance. She was indeed already very wet - I could see her arousal coating her pink folds, could feel the slick heat as I rubbed my swollen head through her wetness. I coated myself thoroughly in her fluids while Rachel squirmed beneath me, soft gasps escaping as my hot tip teased along her entrance without penetrating.</p>
+<p>Then I gripped my cock and pointed it toward her entrance. She was indeed already very wet I could see her arousal coating her pink folds, could feel the slick heat as I rubbed my swollen head through her wetness. I coated myself thoroughly in her fluids while Rachel squirmed beneath me, soft gasps escaping as my hot tip teased along her entrance without penetrating.</p>
 <p>"Haaah~" She gasped out, her lips parting beautifully, her eyes fluttering.</p>
 <p>Watching her face transform with pleasure, I felt like I could cum again just from that sight alone.</p>
 <p>"I’m going in, Rachel," I said, my hand gripping one of her legs firmly for leverage.</p>
@@ -77,7 +77,7 @@ chapter = 260
 <p>Rachel’s arms trembled slightly as she supported her weight, still shaky from her recent orgasm. Her red hair fell forward around her face in a disheveled curtain. Her ass was raised beautifully, presenting herself to me, her pussy glistening with our combined fluids.</p>
 <p>I positioned myself behind her, gripping her hips with both hands, my fingers digging into her soft flesh hard enough to leave marks. Then I lined up my cock with her entrance and thrust back inside in one powerful motion.</p>
 <p>"HAAAAHNN!" Rachel’s moan was immediately louder in this position, the angle allowing me to penetrate even deeper than before.</p>
-<p>I groaned at how incredible she felt from this angle - the tightness, the heat, the way her pussy gripped my entire length as I filled her completely.</p>
+<p>I groaned at how incredible she felt from this angle the tightness, the heat, the way her pussy gripped my entire length as I filled her completely.</p>
 <p>Then I began to fuck her again, establishing a hard, driving rhythm that had the bed frame creaking beneath us.</p>
 <p>Pah! PAH! Pah! PAH!</p>
 <p>The sound of my hips slamming against her ass echoed loudly in the room, mixing with her increasingly desperate moans and the obscene wet sounds of her arousal.</p>
@@ -89,7 +89,7 @@ chapter = 260
 <p>My hands slid from her hips up under her shirt, which was still on despite everything else. I pushed the fabric up roughly, bunching it above her breasts, revealing the simple bra she wore underneath.</p>
 <p>Her breasts were swaying enticingly with each thrust, straining against the confines of her bra. The sight made me even more desperate to touch them, to feel them properly.</p>
 <p>Without breaking my rhythm, I reached around and quickly unhooked her bra. The clasp released and the straps loosened, allowing me to pull the garment off completely and toss it aside.</p>
-<p>Her large breasts spilled free immediately, bouncing heavily with each of my thrusts. They were absolutely perfect - full and soft, crowned with pink nipples that were already hard with arousal.</p>
+<p>Her large breasts spilled free immediately, bouncing heavily with each of my thrusts. They were absolutely perfect full and soft, crowned with pink nipples that were already hard with arousal.</p>
 <p>"Fuck, Rachel..." I breathed, my hands immediately moving to cup them from behind.</p>
 <p>I filled my palms with her soft flesh, squeezing and massaging as I continued to pound into her from behind. My fingers found her nipples and began to roll and pinch them, adding another layer of stimulation.</p>
 <p>"AHHH! Ryan! My breasts are...Haaahn!!!"</p>

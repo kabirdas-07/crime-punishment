@@ -56,7 +56,7 @@ chapter = 44
 <p>Christopher nodded, already moving toward his entry point. We’d done this dance enough times to have developed an unspoken communication. He’d circle around to the pharmacy while I approached from the front, trapping our targets between us.</p>
 <p>The automatic doors scraped against their tracks as we forced them wider, the sound echoing through the empty store like a dinner bell. Somewhere in the darkness between the aisles, I heard an answering moan—low, hungry, and entirely too close for comfort.</p>
 <p>Time to get to work.</p>
-<p>The moment we stepped through the doorway, the infected nearest to me turned with that jerky, unnatural movement they all shared. Its head snapped toward the sound of our entry, milky eyes focusing on me with predatory hunger. What had once been a middle-aged man in a grocery store uniform now shambled forward, his name tag still reading "MANAGER - STEVE" in cheerful blue letters that seemed obscenely bright against his gray, mottled skin.</p>
+<p>The moment we stepped through the doorway, the infected nearest to me turned with that jerky, unnatural movement they all shared. Its head snapped toward the sound of our entry, milky eyes focusing on me with predatory hunger. What had once been a middle-aged man in a grocery store uniform now shambled forward, his name tag still reading "MANAGER STEVE" in cheerful blue letters that seemed obscenely bright against his gray, mottled skin.</p>
 <p>I didn’t hesitate. The time for horror and revulsion had passed already, burned away by necessity and survival.</p>
 <p>The infected reached for me with grasping fingers, black blood crusted under its fingernails. I pivoted on my heel and drove my boot into its chest, the impact sending it sprawling backward across the linoleum floor. Its skull cracked against the base of a checkout counter with a wet sound that echoed through the store.</p>
 <p>Before it could attempt to rise, I was on it. My knees pinned its shoulders to the ground as I drew my knife.</p>
@@ -79,7 +79,7 @@ chapter = 44
 <p>Elena started forward to help, but Rachel’s voice stopped her cold.</p>
 <p>"N...no! Please let me do it..." The words came out strained, desperate, but there was steel underneath the fear.</p>
 <p>Elena hesitated, clearly torn between helping and respecting Rachel’s wishes. Rebecca looked worried, her hands wringing together as she watched her sister struggling.</p>
-<p>I kept my hand near my handgun, ready to intervene if things went south, but something in Rachel’s voice made me wait. She needed this—needed to prove to herself that she could do what was necessary to survive in this new world.The source of thɪs content is ɴoᴠel Fɪre.nᴇt</p>
+<p>I kept my hand near my handgun, ready to intervene if things went south, but something in Rachel’s voice made me wait. She needed this—needed to prove to herself that she could do what was necessary to survive in this new world.</p>
 <p>Rachel continued to thrust with her knife, most of her strikes hitting empty air as the infected twisted and writhed in her grip. Frustration built in her face, mixing with fear and determination in equal measure.</p>
 <p>Then something changed.</p>
 <p>"Get away from me!" Rachel snarled through gritted teeth, and there was a fury in her voice that I’d never heard before. She planted her feet more firmly and shoved back against the infected with every ounce of strength in her compact frame.</p>

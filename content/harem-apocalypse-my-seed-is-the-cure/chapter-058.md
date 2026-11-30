@@ -45,7 +45,7 @@ chapter = 58
 <p>"W...We are!" Rachel replied, her face flushing with embarrassment as she realized how their conversation must have looked to outsiders. She quickly walked past me toward the building, clearly eager to escape the attention.</p>
 <p>I couldn’t help but laugh at her reaction and followed her inside.</p>
 <p>"What can we do to help you guys?" I asked Margaret as we rejoined the main group.</p>
-<p>Since we were going to be staying the night anyway, it seemed only right to contribute to the community’s defensive preparations. Besides, staying busy would help keep my mind off the various worst-case scenarios that kept trying to surface in my thoughts.The latest_epɪ_sodes are on_the Novᴇ(l)Fɪre .ɴᴇt</p>
+<p>Since we were going to be staying the night anyway, it seemed only right to contribute to the community’s defensive preparations. Besides, staying busy would help keep my mind off the various worst-case scenarios that kept trying to surface in my thoughts.</p>
 <p>Margaret’s face lit up with genuine appreciation. "If you’re willing, we could really use help filling the gap left in the southern perimeter after the barrier was destroyed. Several of our people are currently working in that area, trying to patch the hole with cars and whatever else we can find before nightfall."</p>
 <p>I nodded. "What about you, Rachel?"</p>
 <p>"I’ll help as well," she said without hesitation, already looking toward the area Margaret had indicated.</p>

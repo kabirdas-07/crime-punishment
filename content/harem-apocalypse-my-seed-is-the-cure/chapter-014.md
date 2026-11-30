@@ -66,7 +66,7 @@ chapter = 14
 <p>I stopped immediately, frozen.</p>
 <p>"Wait a minute..." I looked at her face—eyes squeezed shut, arm thrown over her eyes like a shield. "You’re a virgin?" I asked aloud, unable to keep the shock from my voice.</p>
 <p>She didn’t answer. Just nodded faintly, arm still hiding her face.</p>
-<p>Fuck.ɴᴇᴡ ɴᴏᴠᴇʟ ᴄʜᴀᴘᴛᴇʀs ᴀʀᴇ ᴘᴜʙʟɪsʜᴇᴅ ᴏɴ</p>
+<p>Fuck.</p>
 <p>This wasn’t what I expected. Not at all. I clenched my fists at my sides, my cock still poised at her entrance but now pulsing with a mix of guilt and frustrated heat.</p>
 <p>If I forced myself in now, I’d tear her. I’d hurt her. And I couldn’t do that. Not to Rachel.</p>
 <p>I lowered myself slowly, moving away from her sex and down, wrapping my arms around her thighs. She stiffened, breath catching. Then I spread her legs just a little wider and lowered my head, pressing my face between them.</p>

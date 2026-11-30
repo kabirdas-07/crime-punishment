@@ -27,7 +27,7 @@ chapter = 62
 <p>Rachel’s expression softened for just a moment, but then her jaw set again. "Nothing’s going to happen to me because I’m strong, and you’ll be there to watch my back, right?" She gave me a smile.</p>
 <p>Now you’re putting a lot of pressure on me, I thought, but I knew there was no point in arguing further.</p>
 <p>"Stay close and follow my lead," I said, accepting the inevitable. "We move fast, we stay quiet, and we don’t engage anything unless we have to."</p>
-<p>We headed toward the hole that the fireball had melted in the main entrance.Google seaʀᴄh No(ᴠ)ᴇlFire.nᴇt</p>
+<p>We headed toward the hole that the fireball had melted in the main entrance.</p>
 <p>"Ryan!"</p>
 <p>Martin’s voice called out behind us as we reached the opening. I turned to see him jogging toward us, something dark and metallic in his hands.</p>
 <p>He tossed it to me, and I caught it reflexively. It was a shotgun.</p>

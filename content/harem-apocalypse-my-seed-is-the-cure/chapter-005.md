@@ -25,7 +25,7 @@ chapter = 5
 <p>"Look outside," she said, pointing toward the small window near the ceiling. "It’s night now."</p>
 <p>I followed her gaze and felt my stomach drop. The window that had shown bright afternoon sunlight when we’d first hidden in here now revealed the deep purple-black of night. Stars twinkled in the distance, and the pale glow of the moon cast everything in silver shadows.</p>
 <p>"How is that possible?" I whispered, staring at the impossible passage of time. "We should be... we should be dead by now. Or worse."</p>
-<p>Emily’s hand found mine, her fingers intertwining with mine in a grip that was both desperate and relieved. "I don’t know. Maybe the bites weren’t as deep as we thought? Maybe we got lucky?"ᴛʜɪs ᴄʜᴀᴘᴛᴇʀ ɪs ᴜᴘᴅᴀᴛᴇ ʙʏ ɴovel(ꜰ)ɪre.nᴇt</p>
+<p>Emily’s hand found mine, her fingers intertwining with mine in a grip that was both desperate and relieved. "I don’t know. Maybe the bites weren’t as deep as we thought? Maybe we got lucky?"</p>
 <p>I looked down at my leg, rolling up my pant to examine the place where the infected had sunk its teeth into my flesh. Both Emily and I gasped at the same time.</p>
 <p>Where there had been a ragged, bleeding wound just hours before, now there was only a faint scar—pink and raised, but clearly healed. It looked like something that had happened weeks ago, not hours.</p>
 <p>"Emily," I said quietly. "If I tell you something, promise me you won’t think I’ve lost my mind. And promise me you won’t tell anyone else."</p>

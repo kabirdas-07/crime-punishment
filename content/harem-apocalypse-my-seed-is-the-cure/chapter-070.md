@@ -16,7 +16,7 @@ chapter = 70
 <p>I gave her time. I didn’t push.</p>
 <p>But three days ago, the first signs of the virus began showing. The headaches I warned her about finally struck. That was when she came to me again. We had another talk—long, awkward, filled with silences that seemed to stretch forever. Her cheeks flushed crimson the whole time, her eyes never meeting mine. And yet, beneath her embarrassment, she understood the truth. She didn’t have the luxury of ignoring it anymore.</p>
 <p>That night, after fumbling through explanations neither of us wanted to voice, we agreed. Tonight would be her first stabilisation.</p>
-<p>Three days had passed since that conversation. Enough time for the weight of the decision to sink in, enough time for us to accept the inevitable—at least on the surface.The source of thɪs content is ɴovel(ꜰ)ɪre.nᴇt</p>
+<p>Three days had passed since that conversation. Enough time for the weight of the decision to sink in, enough time for us to accept the inevitable—at least on the surface.</p>
 <p>When the moment finally came, I found myself walking down the steps into the basement.</p>
 <p>The room had been transformed. Dozens of candles flickered along the rough stone walls, filling the space with a soft, golden glow that danced against the shadows. I had set the candles down earlier, but it was Elena who had lit them. Their faint smell of melted wax and smoke hung in the cool underground air.</p>
 <p>On the hard concrete floor lay a thick bedsheet. I had dragged it down myself, but Elena had spread it neatly, smoothing out the wrinkles as though preparing a place of rest... or surrender.</p>

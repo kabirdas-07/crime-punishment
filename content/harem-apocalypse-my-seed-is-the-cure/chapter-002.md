@@ -26,7 +26,7 @@ chapter = 2
 <p>"Remove it," she said softly.</p>
 <p>I shrugged out of my shirt, letting it fall to join the growing pile of clothing on the floor. The cool air of the supply closet hit my bare chest, raising goosebumps along my arms.</p>
 <p>Before I could say anything, before I could even process what was happening, Emily rose up on her tiptoes and pressed her lips to mine.</p>
-<p>My eyes flew wide open in shock. I’d imagined what it might be like to kiss Emily Johnson countless times, usually late at night when I couldn’t sleep, but nothing in my imagination had prepared me for the reality.The source of this content ɪs ɴoᴠel Fɪre.nᴇt</p>
+<p>My eyes flew wide open in shock. I’d imagined what it might be like to kiss Emily Johnson countless times, usually late at night when I couldn’t sleep, but nothing in my imagination had prepared me for the reality.</p>
 <p>Her lips were impossibly soft, warm and slightly damp. They moved against mine with gentleness. I could taste her lip gloss—something fruity, maybe strawberry—and feel the slight tremor in her breathing.</p>
 <p>Her hands came up to rest on my chest, her palms warm against my skin. The touch sent electricity through my entire body, and I felt my knees begin to wobble. Without thinking, I took a step backward, my shoulders hitting the supply closet door.</p>
 <p>Emily didn’t break the kiss. Instead, she followed me, pressing closer as we sank down together, her body fitting against mine as we slid to the floor. The cold door was a shock against my back, but I barely noticed it over the sensation of Emily’s lips moving against mine, more insistent now.</p>

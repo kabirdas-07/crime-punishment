@@ -68,7 +68,7 @@ chapter = 49
 <p>"Haaah!" Sydney yelped softly at the sudden squeeze, her body jerking slightly in my lap. Her wide eyes darted down to mine. "W...what was that, Ryan?" She asked, flustered and almost breathless.</p>
 <p>I tapped my hands gently against them, still holding her. "Just... appreciating how ridiculously soft you are down here."</p>
 <p>She blinked, then laughed in disbelief, though her cheeks burned red. "Really? God..."</p>
-<p>But her laughter was cut short when she froze—her body stiffening as something poked firmly against her intimate area. Given the way she was straddling me, it was inevitable.ɪꜰ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ʀᴇᴀᴅ ᴍᴏʀᴇ ᴄʜᴀᴘᴛᴇʀs, ᴘʟᴇᴀsᴇ ᴠɪsɪᴛ ɴovel(ꜰ)ɪre.nᴇt</p>
+<p>But her laughter was cut short when she froze—her body stiffening as something poked firmly against her intimate area. Given the way she was straddling me, it was inevitable.</p>
 <p>"Ryan..." She muttered, her voice quieter this time, her face flushing as the realization hit her.</p>
 <p>I sighed, tilting my head. "Sorry... I can’t really control that. Not with someone like you sitting on me like this."</p>
 <p>Her blush deepened, but instead of pulling away, she nodded, almost shyly. "I... I see."</p>

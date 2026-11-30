@@ -69,7 +69,7 @@ chapter = 259
 <p>The wet seal of her lips closing around me made me draw a sharp breath. The warmth spread through me, hitting somewhere behind my sternum and radiating outward.</p>
 <p>Rachel held still for a moment, her jaw working slightly to accommodate the stretch, saliva beginning to gather and ease what would otherwise be uncomfortable friction. I could feel her adjusting, preparing herself.</p>
 <p>Then she began to move.</p>
-<p>Small bobs at first, and cautiously. Her lips slid down maybe an inch before drawing back, the suction inconsistent at this stage - releasing and rebuilding as she tried to find the right rhythm. A soft "slhck" escaped from the corner of her mouth on the upstroke, a wet sound she clearly didn’t realize she was making. Her hand gripped the base of my shaft tightly, knuckles turning pale from the pressure.</p>
+<p>Small bobs at first, and cautiously. Her lips slid down maybe an inch before drawing back, the suction inconsistent at this stage releasing and rebuilding as she tried to find the right rhythm. A soft "slhck" escaped from the corner of her mouth on the upstroke, a wet sound she clearly didn’t realize she was making. Her hand gripped the base of my shaft tightly, knuckles turning pale from the pressure.</p>
 <p>"Hmphh~~hmmmf~~hmmm~~"</p>
 <p>Her breathing came through her nose in shallow, measured bursts. Beneath those sounds, I could hear the small adjustments she was making, the learning happening in real-time as she tried to figure out what worked, what felt good, what she could handle.</p>
 <p>"Rachel..." Her name came out rough and strained from my lips. "Keep going... that feels—"</p>

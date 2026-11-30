@@ -81,7 +81,7 @@ chapter = 74
 <p>"He is alive," she said. "He sent me a message, but I disconnected the main chip so he couldn’t track us down."</p>
 <p>She had actively hidden from her own father, gone to great lengths to avoid being found, and now she was considering calling him back into their lives. What kind of man inspired that level of fear in his own daughter?</p>
 <p>I mean in the case of my father I might have done the same thing maybe...</p>
-<p>I stood there in silence, trying to process everything she’d revealed.ᴜᴘᴅᴀᴛᴇ ꜰʀᴏᴍ Novᴇ(l)Fɪre .ɴᴇt</p>
+<p>I stood there in silence, trying to process everything she’d revealed.</p>
 <p>"Regardless," Alisha said finally, giving me a small smile that didn’t reach her eyes, "thank you for saving Elena."</p>
 <p>She turned and began walking back toward the house, leaving me standing alone in the garden with more questions than answers and the devastating knowledge that I was about to lose Elena.</p>
 <p>I stood there before raising my hand to my beating heart.</p>

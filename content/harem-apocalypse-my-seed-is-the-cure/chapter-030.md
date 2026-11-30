@@ -63,7 +63,7 @@ chapter = 30
 <p>Elena looked at the scissors with the same enthusiasm one might reserve for a particularly unappetizing meal, but she gripped them tightly nonetheless.</p>
 <p>I took a deep breath, running through the strategy one more time in my head. "Okay, here’s how this works. I’ll slam the door open and push the first infected away. Christopher and I go out first, then you follow behind us. While we keep the sides clear, you jump one by one to the next roof." I paused, looking at each of their faces. "Who among you feels the most confident about jumping first?"</p>
 <p>The question was crucial—the first jump would set the tone for everything that followed. If the first person made it safely, it would give the others courage. If they didn’t... I couldn’t bear to think about the psychological impact of watching someone fall to their death just before attempting the same leap.</p>
-<p>To my surprise, Jason raised his trembling hand first. His voice shook as he spoke, but there was something different in his eyes—a steely resolve I hadn’t seen before. "I... I’m confident in jumping."Googlᴇ search novᴇl(ꜰ)ire.ɴet</p>
+<p>To my surprise, Jason raised his trembling hand first. His voice shook as he spoke, but there was something different in his eyes—a steely resolve I hadn’t seen before. "I... I’m confident in jumping."</p>
 <p>I looked at his face, remembering his earlier comment about being good at climbing. Maybe his athletic background would serve him well here. "Alright, next?"</p>
 <p>"I’ll go second," Sydney replied.</p>
 <p>"Third," Cindy added next.</p>

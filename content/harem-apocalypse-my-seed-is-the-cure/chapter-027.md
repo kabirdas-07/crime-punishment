@@ -105,5 +105,5 @@ chapter = 27
 <p>Alisha nodded slowly, her expression growing thoughtful. "Yes, that’s correct. Lexington Charter was actually a military school during the Cold War – it was used as a testing and training facility. The director does indeed have specialized equipment, including short-wave radios that I’ve seen myself. Besides that, he maintains connections with military personnel, so I assume he has reliable means to contact people in positions of authority."</p>
 <p>Well just by seeing the status of students he had, I guess he had to have every means to help them in case the worst happens.</p>
 <p>Alisha paused, looking at my face carefully as if trying to gauge whether I understood the full implications of what I was suggesting. "But..."</p>
-<p>I met her gaze directly, wanting her to see that I was completely serious about this. "I’m planning on getting inside that building to contact anyone who might be able to help us get out of this situation."Follow current novᴇls on novᴇl(ꜰ)ire.ɴet</p>
+<p>I met her gaze directly, wanting her to see that I was completely serious about this. "I’m planning on getting inside that building to contact anyone who might be able to help us get out of this situation."</p>
 <p>Everyone around me fell speechless at my words.</p>

@@ -73,7 +73,7 @@ chapter = 26
 <p>We moved forward carefully.</p>
 <p>No Infected in sight as we approached the library door. The absence of immediate threat should have been comforting, but instead, it made me more nervous. I’d been on edge for so long recently that this smooth progress felt wrong.</p>
 <p>When we finally reached the library door, Elena stepped forward and knocked gently, trying to keep the sound as quiet as possible while still being audible to anyone inside.</p>
-<p>"Hey," she whispered.Nᴇw ɴovel chaptᴇrs are published on NovᴇlFirenᴇt</p>
+<p>"Hey," she whispered.</p>
 <p>I noticed a corridor extending around the corner that we hadn’t had a chance to check. From that direction, I could hear faint sounds: low growls that could only mean one thing. We weren’t as alone on this floor as we’d hoped.</p>
 <p>"Open!" Elena tried again, knocking a bit louder this time, urgency creeping into her voice.</p>
 <p>After a moment that stretched like an eternity, a face appeared behind the small circular window in the door. The glass was thick and slightly distorted, but I could make out the features of a young man, probably a student.</p>

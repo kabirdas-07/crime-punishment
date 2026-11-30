@@ -40,7 +40,7 @@ chapter = 8
 <p>Tommy was there, standing slightly behind a tall, broad-shouldered classmate I recognized from the football team. Tommy’s usually neat hair was disheveled, and there were dark circles under his eyes, but he was alive. He was studying my face with a confused expression, his brow furrowed as if he was trying to place me.</p>
 <p>"You are..." Tommy squinted, tilting his head slightly. I could practically see the wheels turning in his head as he tried to remember my name.</p>
 <p>Really? We’ve been in the same classes for the last year man...</p>
-<p>I mean, we weren’t best friends or anything, but come on. I was about to say something when I felt Emily’s presence beside me.Follow current novᴇls on NovᴇlFirenᴇt</p>
+<p>I mean, we weren’t best friends or anything, but come on. I was about to say something when I felt Emily’s presence beside me.</p>
 <p>"Tommy..." Her voice was soft, almost breathless.</p>
 <p>The change in Tommy’s expression was immediate and dramatic. His eyes widened, his mouth falling open slightly, and without warning, he pushed past the other students and rushed toward her.</p>
 <p>"Emily!" The relief and joy in his voice was unmistakable as he wrapped his arms around her in a tight embrace.</p>

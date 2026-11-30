@@ -5,7 +5,7 @@ weight = 37
 chapter = 37
 +++
 
-<p>"That was... absolutely incredible, man," Christopher said as we descended the stairs to the fourth floor of the main building, his voice filled with genuine awe and excitement. "I mean, seriously incredible."ᴛʜɪs ᴄʜᴀᴘᴛᴇʀ ɪs ᴜᴘᴅᴀᴛᴇ ʙʏ ɴovᴇl(F)ɪre.ɴet</p>
+<p>"That was... absolutely incredible, man," Christopher said as we descended the stairs to the fourth floor of the main building, his voice filled with genuine awe and excitement. "I mean, seriously incredible."</p>
 <p>"You think so?" I asked, attempting to sound casual while internally cringing at how unconvincing I probably sounded.</p>
 <p>"Are you kidding me? I swear I’ve only seen moves like that in action movies!" Christopher’s enthusiasm was infectious, and I could see the others nodding in agreement. "Do you have some kind of martial arts background? Maybe gymnastics? That flying kick was something else entirely."</p>
 <p>I scrambled for a plausible explanation, my mind racing through possible responses that wouldn’t reveal the truth. "Not really, but I’ve watched a ton of action films over the years. You know how it is—you start to pick up on the movements, the timing. I guess I just got lucky with the execution."</p>

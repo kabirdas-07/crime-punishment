@@ -61,7 +61,7 @@ chapter = 51
 <p>I thought about the White Lady’s warning, the dread that had settled in my stomach when she’d spoken about the dangers I was attracting. And I knew deep down the danger was real, I could feel it as if the Virus itself was warning me to brace myself and run.</p>
 <p>Rachel and Elena might draw infected because of the virus I’d given them, but I was the original host. What I attracted would be far worse—other survivors, dangerous ones, who knew what I carried and wanted it for themselves.</p>
 <p>When they found me—not if, but when—they wouldn’t just kill me. They’d kill everyone around me to get what they wanted.</p>
-<p>Maybe I should leave. Maybe I should stabilize Rachel and Elena’s conditions and then disappear before I brought that danger down on everyone else.Nᴇw novel chapters are publɪshed on NovᴇlFirenᴇt</p>
+<p>Maybe I should leave. Maybe I should stabilize Rachel and Elena’s conditions and then disappear before I brought that danger down on everyone else.</p>
 <p>"Hey," Sydney said softly, and I realized my expression must have darkened. "Don’t get depressed because of my shitty parents."</p>
 <p>I forced a smile, not wanting to burden her with my fears. "Sorry. Just thinking."</p>
 <p>She studied my face for a moment, her eyes serious. "You’re not thinking about my parents."</p>

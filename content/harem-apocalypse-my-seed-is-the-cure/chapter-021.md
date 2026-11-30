@@ -41,7 +41,7 @@ chapter = 21
 <p>"What?" I was dumbfounded. Nothing was making sense anymore.</p>
 <p>"We have a complicated relationship with our father," Rachel explained, and I could hear years of pain and anger in those few words. "He can’t find us because he thinks we’re living at a different address. But there’s a possibility we could see him or contact him from Lexington. It’s a very secure school with multiple communication systems—even if the networks have been broken across the world, they might still have working satellite uplinks or emergency broadcasting equipment."</p>
 <p>Sydney let out a short laugh, but there was no humor in it. "So that’s why you really thought Lexington could be a good idea. I thought you were just being dumb when you suggested it yesterday, but I guess you’re not completely stupid."</p>
-<p>She was nothing if not direct.Thɪs ɴovᴇl(F)ɪre.ɴet</p>
+<p>She was nothing if not direct.</p>
 <p>"Regardless," Sydney continued, bringing the van to a stop at what looked like a service entrance on the far side of the campus, "I can accept the insane idea of getting inside that school." She turned to look at me directly, her blue eyes serious. "Are you up for it, Ryan?"</p>
 <p>I looked at the three of them at Rachel and Rebecca, then I looked back at the school, at the infected wandering through what had once been hallowed halls of learning.</p>
 <p>"Yeah," I said with a smile. "Let’s do this."</p>

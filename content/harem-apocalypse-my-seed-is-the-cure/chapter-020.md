@@ -40,7 +40,7 @@ chapter = 20
 <p>"You better make sure she doesn’t need it first," I replied, my voice rougher than I intended.</p>
 <p>Rachel turned back to me, and for the first time since this conversation started, she smiled. It was small, tentative, but genuine. "You’re right. I’ll be more careful."</p>
 <p>She opened the door but looked back at me one last time.</p>
-<p>"I don’t hold any grudge against you, Ryan. I still think you wanted to have sex with me for some reason beyond just attraction—maybe so I wouldn’t notice the injection, or maybe there’s something else I don’t understand. But I do know one thing, and I’m completely sure of it now." Her eyes met mine. "You’re a good person as I had thought.Thᴇ link to the origɪn of this information rᴇsts ɪn ɴo(v)elFɪre.ɴet</p>
+<p>"I don’t hold any grudge against you, Ryan. I still think you wanted to have sex with me for some reason beyond just attraction—maybe so I wouldn’t notice the injection, or maybe there’s something else I don’t understand. But I do know one thing, and I’m completely sure of it now." Her eyes met mine. "You’re a good person as I had thought.</p>
 <p>The door closed behind her with a soft click, leaving me alone with the weight of her words.</p>
 <p>I stood frozen for a long moment, her voice echoing in my head. The relief was so overwhelming it made my knees weak. I collapsed onto the bed, my hands shaking as the adrenaline finally began to fade.</p>
 <p>She didn’t hate me. She didn’t think I was a monster. Despite everything—the threats, the manipulation, the lies—she somehow saw something good in me.</p>

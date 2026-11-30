@@ -59,7 +59,7 @@ chapter = 50
 <p>"Don’t—hhnn! don’t touch... haaah, what are you—haaahhh~~" Her thighs shivered, her voice breaking into a helpless whine.</p>
 <p>I pressed my index finger just barely into her, only the tip nudging inside before sliding back out, smearing her wetness against her folds. My tongue returned to her breast, dragging slowly across the flushed skin, then I closed my mouth firmly around her nipple and sucked.</p>
 <p>"Nnnnhaaa~!" Sydney cried out, head tossing back against the blanket. Her body spasmed beneath me, her thighs locking around my wrist as her pussy clenched hard, spilling slick heat over my hand. She was cumming, sudden and violent, from nothing but breast and fingertip teasing.</p>
-<p>Her climax left her dazed, chest heaving, eyes unfocused. I scooped a streak of her wetness on my finger and slipped it past my lips. Salty-sweet, musky, nectarous—it was different than Emily, Rachel, or Elena, but no less addictive. I groaned softly at the taste.Thɪs</p>
+<p>Her climax left her dazed, chest heaving, eyes unfocused. I scooped a streak of her wetness on my finger and slipped it past my lips. Salty-sweet, musky, nectarous—it was different than Emily, Rachel, or Elena, but no less addictive. I groaned softly at the taste.</p>
 <p>Sydney blinked, flushed and trembling, as if she couldn’t process what just happened.</p>
 <p>"Damn..." I muttered, watching her pussy still twitch with aftershocks, juice glistening across her thighs. "You came just from that?"</p>
 <p>Her face turned scarlet, but she gave a tiny nod, hiding half her face with her arm.</p>
