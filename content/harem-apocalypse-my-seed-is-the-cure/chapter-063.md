@@ -1,12 +1,12 @@
 +++
-title = "Chapter 63: Pharmacy Night With Rachel [1] [R-18 Contents!]"
+title = "Chapter 63: Pharmacy Night With Rachel [1] [R18 Contents!]"
 weight = 63
 [extra]
 chapter = 63
 +++
 
 <p>"Rachel," I said quietly, "if you need me to stabilize the process, there’s no better time than right now."</p>
-<p>Her body stiffened, shoulders rising, her hands pausing mid-motion as though every muscle had frozen under the weight of my words. She knew exactly what I meant; there was no mistaking it.</p>
+<p>Her body stiffened, shoulders rising, her hands pausing midmotion as though every muscle had frozen under the weight of my words. She knew exactly what I meant; there was no mistaking it.</p>
 <p>"H...here?" She whispered, her voice small, almost shy.</p>
 <p>"It’s cramped, sure," I admitted, my eyes roaming the narrow pharmacy backroom where shelves hemmed us in. "But it’s just us. No one’s going to walk in. Not your sister, not the others. It’s safer here than anywhere else. At home we’d risk too much, and I don’t want to drag this out. You’ve already felt the first symptoms."</p>
 <p>My tone softened then.</p>
@@ -32,13 +32,13 @@ chapter = 63
 <p>"Tell me if you don’t like it," I whispered, and before she could answer, I leaned in and caught her lips.</p>
 <p>"Hhmm!" Her eyes widened, surprise flashing across her face. But then her lips softened under mine, hesitant at first, then answering, moving tentatively as if learning how to kiss for the first time.</p>
 <p>Her taste filled me, soft and sweet, and I knew this had to be different. The first time had been mechanical, necessary, devoid of joy for her. This time I wanted to draw her out of her fear, to make her body relax, to make her remember this as something good.</p>
-<p>I let my hand slip from her cheek down the line of her neck, my thumb grazing her throat before resting lightly against her collarbone. She made a faint sound—"mmnnh"—half-moan, half-whimper, that melted straight through me.</p>
+<p>I let my hand slip from her cheek down the line of her neck, my thumb grazing her throat before resting lightly against her collarbone. She made a faint sound—"mmnnh"—halfmoan, halfwhimper, that melted straight through me.</p>
 <p>Her fingers dug tighter into the desk edge, knuckles pale from the pressure, while I leaned closer, my chest brushing hers. One of her trembling hands I caught in mine, holding it firm so she wouldn’t feel like she was hanging there alone in her nerves. My other hand stayed at her cheek, stroking gently as our lips moved together.</p>
 <p>When I finally broke the kiss, a silver thread of spit clung between us, stretching then snapping. Rachel’s lips glistened, parted as she breathed heavily, the softest hint of moisture shining at their corners. Her cheeks burned with color, and when her green eyes lifted to mine, they held a glimmer that left me swallowing hard.</p>
 <p>"Ryan..." She whispered, voice hoarse from breathlessness.</p>
 <p>God, she was beautiful—green eyes glowing under the dim light, lips swollen from kissing, her hair a little messy around her face. I couldn’t resist more. My hand slid down, resting against the swell of her breasts, cupping her through the thin cotton of her shirt.</p>
 <p>She gasped softly, her body twitching in surprise, but when I lifted my gaze to hers, she only turned her head away, cheeks hotter than before. She didn’t protest, didn’t stop me.</p>
-<p>I began undoing her buttons slowly, one by one, savoring the small sound of the threads loosening, the gradual reveal. The only soundtrack was our mingled breathing—ragged, uneven, charged. When the last button slipped free, I eased the fabric apart, baring a glimpse of light-blue lace stretched across the weight of her chest.</p>
+<p>I began undoing her buttons slowly, one by one, savoring the small sound of the threads loosening, the gradual reveal. The only soundtrack was our mingled breathing—ragged, uneven, charged. When the last button slipped free, I eased the fabric apart, baring a glimpse of lightblue lace stretched across the weight of her chest.</p>
 <p>My breath caught.</p>
 <p>Her breasts were just as I remembered—full, heavy, straining the bra, her cleavage deep and flawless. My pulse thudded so loudly it filled my ears.</p>
 <p>Unable to resist, I bent and pressed a lingering kiss against the soft swell above the lace.</p>
@@ -69,7 +69,7 @@ chapter = 63
 <p>She turned her face away, embarrassed, her breath shuddering. But her body betrayed her, hips shifting slightly against my palm as if she couldn’t help seeking the pressure.</p>
 <p>I rubbed my hand slowly up and down, the heel of my palm grazing over the damp spot in her panties. The heat radiating through the fabric was staggering.</p>
 <p>"Hmnnnhhh... R...Ryan..." Her legs trembled, knees pressing together only to part again in frustration.</p>
-<p>I let two fingers trace along the outline of her slit, the wetness seeping through enough that I could feel her folds beneath the barrier of lace. I pressed gently, dragging upward until I found the stiff nub hidden there. Even through the panty, her clit reacted, her body jolting as she let out a desperate, high-pitched moan.</p>
+<p>I let two fingers trace along the outline of her slit, the wetness seeping through enough that I could feel her folds beneath the barrier of lace. I pressed gently, dragging upward until I found the stiff nub hidden there. Even through the panty, her clit reacted, her body jolting as she let out a desperate, highpitched moan.</p>
 <p>"Haaa~ ohhh goddd..."</p>
 <p>Her voice quivered, her grip on the desk so tight her knuckles were pale. She couldn’t stop shaking under the teasing strokes of my fingers.</p>
 <p>"Does it feel good?" I whispered, my lips brushing her ear now as I continued flicking at her nipple with my tongue.</p>

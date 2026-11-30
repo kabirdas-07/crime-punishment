@@ -35,8 +35,8 @@ chapter = 41
 <p>I held his gaze without flinching.</p>
 <p>"I said we won’t give back the radio," I replied. "And if you want it so much, you can follow us like the dog you are."</p>
 <p>Scott’s smirk returned, but there was something desperate about it now. Without another word, his fist came flying toward my face.</p>
-<p>I should have just dodged it and de-escalated. That would have been the smart thing to do maybe. But watching him try to intimidate us—it all combined into a swirling vortex of anger that I couldn’t quite contain.</p>
-<p>I tilted my head just enough for his fist to whistle past my ear, feeling the displaced air ruffle my hair. For a moment that stretched like eternity, I watched his arm extend fully past me, his body off-balance and committed to the failed strike.</p>
+<p>I should have just dodged it and deescalated. That would have been the smart thing to do maybe. But watching him try to intimidate us—it all combined into a swirling vortex of anger that I couldn’t quite contain.</p>
+<p>I tilted my head just enough for his fist to whistle past my ear, feeling the displaced air ruffle my hair. For a moment that stretched like eternity, I watched his arm extend fully past me, his body offbalance and committed to the failed strike.</p>
 <p>Then I drove my own fist forward with surgical precision.</p>
 <p>CRaaaak!</p>
 <p>The sound of cartilage snapping filled the rooftop like a gunshot. My knuckles connected with the bridge of Scott’s nose, and I felt it give way completely under the impact. The force of the blow lifted him off his feet for a moment before sending him flying backward into the cluster of students behind him.</p>
@@ -78,11 +78,11 @@ chapter = 41
 <p>Then again, maybe I was being unfair.</p>
 <p>It was the apocalypse outside.</p>
 <p>Who cares about duty or whatever responsibility anymore.</p>
-<p>I couldn’t really blame her for that. In a situation like this, self-preservation wasn’t selfishness—it was sanity.</p>
+<p>I couldn’t really blame her for that. In a situation like this, selfpreservation wasn’t selfishness—it was sanity.</p>
 <p>I nodded up at her and picked up my pace, taking the stairs two at a time until I reached the bottom where the others were waiting.</p>
 <p>Once I joined them, we instinctively huddled together in a tight circle, our voices dropping to barely audible whispers.</p>
 <p>"The parking lot is just around the left corner," Rebecca began, her voice so quiet I had to strain to hear her. "We’ll have to climb through the same portal we used before since we don’t have a staff key card to—"</p>
-<p>She froze mid-sentence, her eyes widening as the same realization struck all of us simultaneously. As one, our heads turned to look at Miss Ivy, who had just finished her descent and was smoothing down her white coat.</p>
+<p>She froze midsentence, her eyes widening as the same realization struck all of us simultaneously. As one, our heads turned to look at Miss Ivy, who had just finished her descent and was smoothing down her white coat.</p>
 <p>"Do you perhaps have one?" Rebecca asked hopefully.</p>
 <p>Miss Ivy reached into her pocket. "This? Yes." She held up a small plastic rectangle—a staff access card that gleamed like a golden ticket.</p>
 <p>Thank God.</p>

@@ -6,7 +6,7 @@ chapter = 211
 +++
 
 <p>"Could someone please tell me what all of you are doing here?"</p>
-<p>Mei’s voice rang through. She sat perched on an ornate armchair in the living room like a queen surveying her court, her posture ramrod straight and her hands folded primly in her lap. The book she’d been reading—some leather-bound volume that looked older than any of us—rested on the chair’s arm.</p>
+<p>Mei’s voice rang through. She sat perched on an ornate armchair in the living room like a queen surveying her court, her posture ramrod straight and her hands folded primly in her lap. The book she’d been reading—some leatherbound volume that looked older than any of us—rested on the chair’s arm.</p>
 <p>"Why are you asking?" Christopher asked, claiming a spot on the sofa a bit tired. He almost collapsed into the cushions, leaning back with an exhausted sigh.</p>
 <p>"Maybe because this is my house?" Mei replied.</p>
 <p>"Nope, this house actually belongs to Mr. and Mrs. Sharp," Cindy countered cheerfully, holding up what appeared to be an old piece of correspondence. She shook it gently, sending a small cloud of dust particles through the air. Her smile was almost triumphant as she waved the evidence.</p>
@@ -25,7 +25,7 @@ chapter = 211
 <p>She caught my glance and immediately scoffed. Without a word, she moved deeper into the room and claimed a spot on another sofa;</p>
 <p>"That’s very considerate of you, Ryan," Rachel said warmly, offering me an encouraging smile as she took a seat beside her younger sister. "Don’t mind Rebecca. She’s just processing things in her own way."</p>
 <p>"As always, you’re taking his side in any disagreement between the two of us, big sister," Rebecca said annoyed. "It’s like you can’t help yourself."</p>
-<p>"Please, Rebecca," Rachel sighed, her voice carrying the long-suffering patience of someone who’d had this argument too many times to count. "Can we not do this today? Just for once?"</p>
+<p>"Please, Rebecca," Rachel sighed, her voice carrying the longsuffering patience of someone who’d had this argument too many times to count. "Can we not do this today? Just for once?"</p>
 <p>"Can we just move on already?" Mei spoke with obvious exhaustion coloring her voice. "I need to sleep, and this conversation is keeping me from doing that."</p>
 <p>"It’s four in the afternoon, Mei," Sydney pointed out.</p>
 <p>"I saw Emily," I blurted out before the cyclical bickering could gain any more momentum and derail the entire conversation.</p>

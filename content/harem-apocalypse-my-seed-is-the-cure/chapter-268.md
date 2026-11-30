@@ -53,7 +53,7 @@ chapter = 268
 <p>Though it definitely gave me a weird impression mainly because I had never seen them wearing such clothes and mostly saw them wearing pants and trousers.</p>
 <p>This boldness was more Sydney like, or maybe not actually. She didn’t seem to actually like skirts, I didn’t see her really wearing ones but she loved wearing shorts just to ’provoke’ me and it worked quite well...</p>
 <p>"Hum..."</p>
-<p>I realized I’d been looking for a moment too long when Daisy’s already-present blush deepened noticeably and she reached up to adjust her glasses nervously.</p>
+<p>I realized I’d been looking for a moment too long when Daisy’s alreadypresent blush deepened noticeably and she reached up to adjust her glasses nervously.</p>
 <p>"You both look good," I said, and turned back to face forward.</p>
 <p>"T...Thanks," Daisy managed with a blush, pushing the glasses back up her nose.</p>
 <p>Cindy, walking beside me now close enough that her arm occasionally brushed mine, said nothing for a moment.</p>
@@ -74,7 +74,7 @@ chapter = 268
 <p>I was fairly certain she was fighting the same thing.</p>
 <p>"Cindy?"</p>
 <p>Daisy’s voice came from a few steps behind us, confused and slightly concerned at finding us stopped in the middle of the street.</p>
-<p>Cindy blinked. The moment broke cleanly and she pulled back, the color still sitting in her cheeks as she turned and moved back toward Daisy with the slightly over-corrected energy of someone rejoining reality after a brief absence.</p>
+<p>Cindy blinked. The moment broke cleanly and she pulled back, the color still sitting in her cheeks as she turned and moved back toward Daisy with the slightly overcorrected energy of someone rejoining reality after a brief absence.</p>
 <p>"Sorry, sorry!" she said brightly, falling into step beside Daisy and slipping naturally into the easier register she used with her. "I was just going to say—you look genuinely beautiful today, you know that? If you just took the glasses off for like five minutes, every man in Margaret’s community would completely lose their mind over you."</p>
 <p>Daisy blinked behind the cracked lenses. "I—I wouldn’t be able to see anything without them," she said quietly. "And I don’t really... I’m not comfortable with people I don’t know."</p>
 <p>That tracked. I remembered Elena mentioning it once in passing—how she and Alisha had originally gotten close to Daisy because of exactly that. Other students at Lexington Charter who’d tried to take advantage of how easily overwhelmed she got in social situations. Elena had inserted herself between Daisy and that problem with her characteristic complete lack of subtlety, and Alisha had followed, and that was apparently how the three of them had become what they were.</p>

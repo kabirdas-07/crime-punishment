@@ -19,7 +19,7 @@ chapter = 338
 <p>"Let’s hope that doesn’t happen anytime soon," she said carefully.</p>
 <p>Yeah. Let’s not even think about it.</p>
 <p>We reached Kunta’s door and I turned the handle quietly, easing it open, then stopped halfway through as voices drifted out from inside.</p>
-<p>"What? Seriously?" That was Kunta, and I could already picture the expression on her face without needing to see it, cross-legged somewhere on that oversized bed, eyebrows up, completely absorbed in whatever she’d just been told.</p>
+<p>"What? Seriously?" That was Kunta, and I could already picture the expression on her face without needing to see it, crosslegged somewhere on that oversized bed, eyebrows up, completely absorbed in whatever she’d just been told.</p>
 <p>"Yeah." Rebecca’s voice, dry, coming from somewhere near the edge of the bed. "We knew Ryan before all of this. And trust me, he was nothing like he is now. He was, God, how do I put this withdrawn. Couldn’t really hold eye contact with Rachel for more than two seconds without his ears going red. He’d stutter sometimes. Around me too, honestly."</p>
 <p>"So what changed?" Kunta asked, leaning in.</p>
 <p>"The Symbiote, probably. Or maybe he just took advantage of the fact that nobody out here knew who he used to be and decided to reinvent himself entirely. Who knows."</p>
@@ -29,7 +29,7 @@ chapter = 338
 <p>"He changed too much," she said. "I don’t even remember him being that tall before, for one thing."</p>
 <p>"Really?" Daisy’s voice immediately shifted into something more curious, lighter. "What else? What about his face, his eyes?"</p>
 <p>There was a brief silence following Daisy’s question.</p>
-<p>"His face is mostly the same," Rebecca said, her tone a little more measured now. "Jaw looks sharper maybe. And his eyes were always..." She trailed off, like the words had gotten away from her mid-sentence. "They were always that... beautiful gray..."</p>
+<p>"His face is mostly the same," Rebecca said, her tone a little more measured now. "Jaw looks sharper maybe. And his eyes were always..." She trailed off, like the words had gotten away from her midsentence. "They were always that... beautiful gray..."</p>
 <p>I pushed the door the rest of the way open.</p>
 <p>Rebecca’s gaze snapped up at exactly the wrong moment and locked straight onto mine. Every muscle in her body went rigid. She sat there for a half second completely frozen, staring at me standing in the doorway, and then the color hit her face all at once, deep, mortified red climbing from her neck up.</p>
 <p>Rachel let out a quiet sigh beside me.</p>
@@ -43,12 +43,12 @@ chapter = 338
 <p>Were they doing this every time I wasn’t around? Just sitting up here picking me apart like some kind of group hobby?</p>
 <p>"You’re not that interesting, don’t worry about it," Kunta said, waving a hand dismissively. Sonny tilted his mechanical head beside her as if nodding along in agreement.</p>
 <p>That robot dog was something else.</p>
-<p>"Funny," I said, "considering I just walked in on a pretty in-depth discussion about me."</p>
+<p>"Funny," I said, "considering I just walked in on a pretty indepth discussion about me."</p>
 <p>"Because you are interesting, Ryan," Rachel said, laughing softly beside me.</p>
 <p>"He’s, he’s not! I didn’t even want to talk about him in the first place!" Rebecca cut in immediately, her voice pitching up slightly.</p>
 <p>"But you’re the one who brought him up, Rebecca," Daisy pointed out, perfectly calm, which somehow made it worse.</p>
 <p>"Hey!" The red was back on Rebecca’s face, deeper this time, spreading all the way to the tips of her ears.</p>
-<p>She looked really embarrassed, like a kid who’d been caught by a parent mid-act, hand still in the cookie jar, no plausible excuse left to reach for. There was something almost endearing about it that I had no business finding endearing.</p>
+<p>She looked really embarrassed, like a kid who’d been caught by a parent midact, hand still in the cookie jar, no plausible excuse left to reach for. There was something almost endearing about it that I had no business finding endearing.</p>
 <p>"I’m leaving!" She let out, pushing off the bed and making a beeline for the door.</p>
 <p>She got about two steps before she realized I was still standing in the doorway, filling the frame, and had nowhere to go. She pulled up short and looked up at me, not quite meeting my eyes, more like a silent, loaded request for me to move.</p>
 <p>I found myself smiling a little at her.</p>

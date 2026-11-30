@@ -30,18 +30,18 @@ chapter = 274
 <p>Marlon looked down at her. There wasn’t any malice in his expression, if anything, he looked almost amused, the way adults get when a kid says something unexpectedly direct. Cindy barely came up to his chest, and still she held her ground without flinching.</p>
 <p>"I apologize then," he said, reaching out and patting the top of her blonde head with one big hand. "Little girl."</p>
 <p>Cindy stiffened like she’d been struck by lightning.</p>
-<p>"W...What?" The word came out half-strangled. Her face went pink from the ears inward.</p>
-<p>"Forgive my father." Summer came from behind, with a tired, long-suffering smile that suggested this was not the first time she’d had to say those exact words. "He’s a dad type. He genuinely cannot help himself around girls your age and younger. It’s like a reflex."</p>
+<p>"W...What?" The word came out halfstrangled. Her face went pink from the ears inward.</p>
+<p>"Forgive my father." Summer came from behind, with a tired, longsuffering smile that suggested this was not the first time she’d had to say those exact words. "He’s a dad type. He genuinely cannot help himself around girls your age and younger. It’s like a reflex."</p>
 <p>"He’s your father?" I stared at her.</p>
 <p>I looked at Marlon. Then back at Summer. Then at Marlon again. I was genuinely trying to find a single shared feature and coming up completely empty. Marlon was a wall of muscle and hard edges, built like someone who’d spent decades doing things the hard way. Summer looked like she’d been assembled entirely from softer materials, delicate where he was rough, light where he was shadow.</p>
 <p>"What?" Summer tilted her head at me.</p>
 <p>"You just...don’t look anything like each other," I said carefully. "I was surprised, that’s all."</p>
-<p>My eyes had drifted slightly, doing that automatic top-to-bottom sweep you do when you’re trying to figure something out, and I was still processing the complete visual mismatch between father and daughter when—</p>
+<p>My eyes had drifted slightly, doing that automatic toptobottom sweep you do when you’re trying to figure something out, and I was still processing the complete visual mismatch between father and daughter when—</p>
 <p>A pain hit my ear.</p>
 <p>"Will you stop giving girls those long, slow stares?" Cindy had reached up and grabbed my ear, twisting it just enough to make a point.</p>
 <p>"M...My bad," I said quickly, looking away. "Sorry."</p>
 <p>"Don’t blame him, blond head." Marlon’s voice had shifted into something warmer, softer at the edges. He smiled widely. "My daughter is indeed beautiful. Like a flower. You can’t help yourself. All of it inherited from her mother, who was a blossom in full bloom."</p>
-<p>He said those embarrassing, over-the-top, completely sincere words like they were the most natural thing in the world. Like he’d said them a hundred times and intended to say them a hundred more.</p>
+<p>He said those embarrassing, overthetop, completely sincere words like they were the most natural thing in the world. Like he’d said them a hundred times and intended to say them a hundred more.</p>
 <p>There was a beat of silence.</p>
 <p>Then Summer’s face went from normal to scarlet in about half a second flat.</p>
 <p>"Dad." Her voice came out low and controlled, trying hard to hold back a scream. "Please. Stop doing this when there are people around. This is embarrassing."</p>
@@ -51,7 +51,7 @@ chapter = 274
 <p>"But any man who dares to touch her," he said, his voice dropping just enough to make it clear he wasn’t joking, "will have to come through me first."</p>
 <p>He was looking directly at me when he said it.</p>
 <p>Why are you looking at me for that?</p>
-<p>"I guess your family line ends with her then," I said, mostly because my brain-to-mouth filter has never worked properly under pressure.</p>
+<p>"I guess your family line ends with her then," I said, mostly because my braintomouth filter has never worked properly under pressure.</p>
 <p>"What did you say..."</p>
 <p>His eyes narrowed.</p>
 <p>"My little girl will give me a healthy grandchild one day," he said. "Strong like their grandfather. Beautiful like their grandmother."</p>
@@ -104,7 +104,7 @@ chapter = 274
 <p>"Pffhh—"</p>
 <p>I turned slightly my head. Maribel had her hand pressed over her mouth, shoulders shaking with something she was actively fighting not to let out. The moment she realized I was looking at her, she straightened up and stared very hard at a spot on the ground.</p>
 <p>"And you, glass girl," Marlon said, turning his attention fully to Daisy now. "How do you intend to manage going forward? You’re essentially working with one eye."</p>
-<p>"Y...Yes, I know," Daisy said, adjusting her glasses self-consciously. "But we think there might be optical centers in the area...some of them had pre-ordered stock sitting uncollected. There’s a chance some of the prescriptions could be close enough to work for me."</p>
+<p>"Y...Yes, I know," Daisy said, adjusting her glasses selfconsciously. "But we think there might be optical centers in the area...some of them had preordered stock sitting uncollected. There’s a chance some of the prescriptions could be close enough to work for me."</p>
 <p>Marlon considered that for a moment, then nodded. "Smart thinking. Don’t wait on it though. Vision is not something to gamble with out here."</p>
 <p>"I’ll handle it," I said. "There should be options in Atlantic City?"</p>
 <p>"There are, yeah. You’d just need to go past the cleared zone, we haven’t pushed that far out yet," he said.</p>
@@ -121,4 +121,4 @@ chapter = 274
 <p>"R...Ryan! Cindy!" Daisy’s whisper had gone loud, her eyes wide behind her cracked lens. "He can hear you. He is right there."</p>
 <p>"He’s literally standing next to us," Maribel added, her face doing something complicated between a wince and a suppressed smile.</p>
 <p>But Marlon just laughed. Easy and genuine, without a single trace of offense.</p>
-<p>Alright. So he wasn’t as bad as the knife-throwing entrance had suggested. Not bad at all, actually. And out here, in a world where the wrong people were in charge of the wrong places and the wrong weapons, that was worth more than it sounded.</p>
+<p>Alright. So he wasn’t as bad as the knifethrowing entrance had suggested. Not bad at all, actually. And out here, in a world where the wrong people were in charge of the wrong places and the wrong weapons, that was worth more than it sounded.</p>

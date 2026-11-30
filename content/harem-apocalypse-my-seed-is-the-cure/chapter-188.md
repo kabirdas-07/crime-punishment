@@ -6,7 +6,7 @@ chapter = 188
 +++
 
 <p>The Atlantic City Memorial building.</p>
-<p>It rose before us—a substantial structure built in a roughly square architectural footprint, standing two full stories high with solid construction that suggested it had originally been designed to last. The architecture carried that distinctive early-to-mid-twentieth-century aesthetic that characterized many of Atlantic City’s older public buildings—clean lines, functional design, built to make a statement about civic permanence.</p>
+<p>It rose before us—a substantial structure built in a roughly square architectural footprint, standing two full stories high with solid construction that suggested it had originally been designed to last. The architecture carried that distinctive earlytomidtwentiethcentury aesthetic that characterized many of Atlantic City’s older public buildings—clean lines, functional design, built to make a statement about civic permanence.</p>
 <p>Even in darkness, I could make out details that indicated its transformation from memorial to fortified refuge. The windows had been systematically reinforced or blocked entirely, reducing vulnerable entry points. The main entrance showed signs of heavy modification—additional barriers, and even firing positions...if I wasn’t wrong.</p>
 <p>We had a relatively clear, straight path leading directly to the entrance without any infected in sight—a luxury that spoke to Rico’s group having thoroughly cleaned this approach route before our arrival.</p>
 <p>Lights flickered in several windows—lanterns or possibly candles rather than electric lighting, but still representing safety, warmth, human presence.</p>
@@ -21,7 +21,7 @@ chapter = 188
 <p>"Ask her yourself what she’s doing here," Maribel said before carefully lowering Shannon into a wooden chair that had been positioned near one of the lanterns. "I just spent the last hour tracking her down."</p>
 <p>When everyone’s collective gaze fell on Shannon, the girl lowered her eyes with visible shame.</p>
 <p>"I just... I wanted to help everyone," Shannon said quietly. "I’m tired of being useless and protected all the time."</p>
-<p>"She ran away after having another fight with Carmen," Maribel clarified bluntly, stripping away Shannon’s more noble-sounding explanation. "This was about family conflict, not some heroic desire to contribute to the community."</p>
+<p>"She ran away after having another fight with Carmen," Maribel clarified bluntly, stripping away Shannon’s more noblesounding explanation. "This was about family conflict, not some heroic desire to contribute to the community."</p>
 <p>"It wasn’t like that!" Shannon protested, but the denial sounded weak even to my ears.</p>
 <p>"Sure looks like it from where we’re standing," Rico said with a heavy sigh, and the others around him seemed to silently agree based on their expressions and knowing nods. This clearly wasn’t Shannon’s first time pulling this kind of stunt.</p>
 <p>"And to make matters worse, she managed to injure herself during this little solo adventure," Molly said, moving to kneel beside Shannon’s chair to examine the girl’s twisted ankle. Her fingers probed gently but thoroughly, assessing swelling and checking for breaks. "This is badly sprained, maybe worse. You’re not walking on this for at least a week, girl."</p>
@@ -41,12 +41,12 @@ chapter = 188
 <p>"Then isn’t that even better for everyone?" Kyle said with oblivious enthusiasm, apparently missing or ignoring all the subtle tension in the room. "We can help each other! Combine resources, share defensive duties, build a stronger community together!"</p>
 <p>"It’s not remotely that simple," I said, cutting through his naive optimism before it could build momentum. "They already have enough mouths to feed with their existing two hundred people. Adding sixty additional mouths from our group wouldn’t help either community—it would strain their resources past sustainability while making us dependent on their charity."</p>
 <p>"What exactly are you implying?" Billy said with immediate defensiveness, his face flushing with annoyance. "We’re plenty capable of feeding ourselves independently! We brought supplies with us—enough food for at least two weeks, maybe more if we ration carefully!"</p>
-<p>"Then why the fuck would you want to join up with us if you’re so self-sufficient?" Jake scoffed, his voice dripping with contempt. "Sounds like you just want to mooch off the infrastructure and security we built while contributing nothing."</p>
+<p>"Then why the fuck would you want to join up with us if you’re so selfsufficient?" Jake scoffed, his voice dripping with contempt. "Sounds like you just want to mooch off the infrastructure and security we built while contributing nothing."</p>
 <p>"What did you just say to us?" Billy glared at Jake, his hands clenching into fists.</p>
 <p>"Stop this already," I called out, trying to defuse the escalating confrontation before it could explode into actual violence.</p>
 <p>As much as Jake was genuinely an irritating person with poor social skills, he hadn’t actually said anything wrong in this instance. If anything, he was completely right.</p>
 <p>"Fuck off, Ryan!" Billy whirled on me instead. "You’re always acting tough and aggressive toward us while being a complete pussy when dealing with outsiders! Why don’t you defend your own people for once?"</p>
-<p>"He didn’t say anything wrong," I replied, refusing to rise to the bait. "And besides all those concerns, we genuinely shouldn’t plan on staying in Atlantic City long-term anyway. There’s another survivor community here that’s apparently extremely dangerous and hostile. People have been killed in conflicts between these groups."</p>
+<p>"He didn’t say anything wrong," I replied, refusing to rise to the bait. "And besides all those concerns, we genuinely shouldn’t plan on staying in Atlantic City longterm anyway. There’s another survivor community here that’s apparently extremely dangerous and hostile. People have been killed in conflicts between these groups."</p>
 <p>"Are you serious?" Christopher asked, his eyes widening. "You’re saying there’s active warfare between survivor community here?"</p>
 <p>Sydney, Rachel, and Martin also looked at me with shocked expressions, clearly not having anticipated that particular complication.</p>
 <p>"Yeah, that’s the situation," I nodded. "So do we really want to voluntarily involve ourselves in somebody else’s war? Haven’t we lost enough already without walking into another combat zone?"</p>
@@ -54,7 +54,7 @@ chapter = 188
 <p>"What decision?" Sydney asked with an incredulous scoff, apparently recognizing the same warning signs I did.</p>
 <p>Brad sneered at Jake and Rico, his expression transforming into open contempt. "If you people are refusing to let us join your community, then we’ll simply go make contact with that other community instead. I’m sure they’ll be much more welcoming and reasonable than you’ve been."</p>
 <p>The entire room went silent.</p>
-<p>Complete, absolute, shocked silence where everyone seemed to freeze mid-breath.</p>
+<p>Complete, absolute, shocked silence where everyone seemed to freeze midbreath.</p>
 <p>Then the temperature in the space seemed to drop about twenty degrees as Rico, Maribel, Jake, Molly, and every other member of their group turned to stare at Brad with expressions ranging from disbelief to open hostility.</p>
 <p>"You..." Rico narrowed his eyes. "You want to join Callighan? That man who’s been systematically hunting and killing anyone who doesn’t obey him?"</p>
 <p>"That’s the stupidest thing I’ve ever heard anyone say," Jake said flatly. "And I’ve heard a lot of stupid shit in my life."</p>
@@ -76,7 +76,7 @@ chapter = 188
 <p>"Say it, Sydney," Kyle chimed in with a cocky grin, apparently thrilled by the chaos. He raised his own gun and Brad and Billy followed suit.</p>
 <p>"Wait a minute, we’re not here to fight," I snapped, stepping in between the two lines of guns before someone’s nervous finger twitched.</p>
 <p>"Yes, please!" Martin shouted from the side.</p>
-<p>He stood next to Clara, who was still unconscious, slumped in the chair and bleeding through the makeshift bandages. Her face was waxy-pale, sweat dampening her hairline, breath shallow and uneven.</p>
+<p>He stood next to Clara, who was still unconscious, slumped in the chair and bleeding through the makeshift bandages. Her face was waxypale, sweat dampening her hairline, breath shallow and uneven.</p>
 <p>"You said you have a doctor nearby, remember?" Martin’s voice cracked as he addressed Rico and Molly. "Please—take Clara to him. She’s not doing well. If we keep wasting time like this, she’s going to die. We have to hurry."</p>
 <p>Rico and Maribel both glanced toward Clara, then back at the tangle of guns. For a heartbeat, their weapons wavered, the conflict written across their faces.</p>
 <p>"No, Rico!" Jake barked, like a pit bull yanked back to full alert. "These idiots just said they’ll run straight to Callighan, and you want to bring them deeper into our territory? Are you out of your mind?"</p>

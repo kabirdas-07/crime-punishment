@@ -6,30 +6,30 @@ chapter = 248
 +++
 
 <p>Tommy followed silently behind Gaspar as they both headed through the darkening streets of Brigantine toward a particular house positioned in an isolated section of the small coastal city—separated from the more densely populated areas where Callighan’s main forces were concentrated.</p>
-<p>The house itself was unremarkable from the outside—a standard two-story residential structure that had probably belonged to a middle-class family before the outbreak. But its value lay precisely in that isolation, in being far enough from prying eyes and ears that whatever happened inside wouldn’t draw unwanted attention.</p>
+<p>The house itself was unremarkable from the outside—a standard twostory residential structure that had probably belonged to a middleclass family before the outbreak. But its value lay precisely in that isolation, in being far enough from prying eyes and ears that whatever happened inside wouldn’t draw unwanted attention.</p>
 <p>Getting inside through the front entrance, Tommy immediately spotted three armed men lounging lazily on the living room sofa, their weapons resting within easy reach but their postures suggesting boredom rather than alertness.</p>
 <p>Tommy gave them a sharp, hostile glare that communicated exactly what he thought of their presence and their role.</p>
 <p>These were the people Gaspar had personally assigned to survey the house and ensure Emily wouldn’t attempt another escape—guards whose main job was imprisonment rather than protection.</p>
-<p>At first, such heavy-handed supervision hadn’t been necessary. Tommy had insisted strongly and repeatedly that he was perfectly capable of handling Emily’s condition by himself, that he understood her better than anyone and could manage her episodes without external intervention.</p>
+<p>At first, such heavyhanded supervision hadn’t been necessary. Tommy had insisted strongly and repeatedly that he was perfectly capable of handling Emily’s condition by himself, that he understood her better than anyone and could manage her episodes without external intervention.</p>
 <p>But after what had happened two days ago—after Emily had nearly killed one of Callighan’s people during a violent outburst and then almost succeeded in escaping entirely indirectly because of Tommy, Gaspar had taken matters completely into his own hands and implemented this new security protocol.</p>
 <p>"Don’t forget, gentlemen—if she tries to run away again or becomes violent, shoot her down immediately," Gaspar said the guards with a smile. "Not in the head, of course, since that might actually kill her permanently. But anywhere else on her body is fair game. She’ll be fine afterward—she’ll regenerate the damage quickly enough. The Symbiote inside her ensures that."</p>
-<p>Tommy glared at Gaspar with barely-contained anger at hearing those callous instructions.</p>
+<p>Tommy glared at Gaspar with barelycontained anger at hearing those callous instructions.</p>
 <p>But Gaspar simply ignored his obvious anger, not even bothering to acknowledge the hostile look.</p>
 <p>"Yeah, we know that, Gaspar," one of the guards replied with a nervous laugh, still clearly struggling to fully accept what he’d witnessed these enhanced individuals do. "But damn, seriously—how many freaks like you and that girl actually exist in this world? Are there hundreds of you? Thousands?"</p>
 <p>"Trust me, you genuinely don’t want to find out the real answer to that question," Gaspar said with a smirk. "Ignorance is probably safer for your mental health."</p>
-<p>One of the other guards stood up then and approached a reinforced door at the back of the living room—one that had been fitted with multiple heavy-duty locks and chain reinforcements that were clearly recent additions.</p>
+<p>One of the other guards stood up then and approached a reinforced door at the back of the living room—one that had been fitted with multiple heavyduty locks and chain reinforcements that were clearly recent additions.</p>
 <p>He methodically unlocked each securing mechanism, the metallic sounds echoing in the quiet house, before finally pulling the door open to reveal a staircase descending into darkness below.</p>
 <p>The basement entrance.</p>
-<p>Tommy immediately grabbed the portable flashlight he’d brought and clicked it on, pointing the beam ahead to illuminate the steep stairs as Gaspar began descending casually into the pitch-black basement space.</p>
+<p>Tommy immediately grabbed the portable flashlight he’d brought and clicked it on, pointing the beam ahead to illuminate the steep stairs as Gaspar began descending casually into the pitchblack basement space.</p>
 <p>Their footsteps echoed with hollow, ominous sounds against the concrete stairs—each step seeming unnaturally loud in the oppressive silence.</p>
 <p>When they finally reached the bottom and their feet hit the basement floor, Gaspar turned to the side and his smirk widened.</p>
 <p>"Dear Emily," he called out in a sweet tone. "We’ve come to check on you."</p>
 <p>There, chained against the far wall in the dim illumination from Tommy’s flashlight, was Emily.</p>
-<p>Heavy metal restraints encircled both her wrists and ankles—chains that were connected to massive bolts driven deep into the concrete wall, ensuring she couldn’t possibly pull free even with enhanced strength. She was positioned on the cold ground in an uncomfortable half-sitting, half-laying posture, seemingly unmoving and unresponsive.</p>
+<p>Heavy metal restraints encircled both her wrists and ankles—chains that were connected to massive bolts driven deep into the concrete wall, ensuring she couldn’t possibly pull free even with enhanced strength. She was positioned on the cold ground in an uncomfortable halfsitting, halflaying posture, seemingly unmoving and unresponsive.</p>
 <p>Hearing the sounds of approaching footsteps echoing against the hard basement floor, Emily’s body suddenly shivered slightly—a involuntary flinch as if even those relatively quiet sounds were painfully, unbearably loud to her enhanced and overwhelmed senses.</p>
 <p>"Emily," Tommy spoke first, moving ahead of Gaspar with visible relief that she at least appeared to have calmed down somewhat from whatever violent episode had necessitated calling for help. "It’s me—it’s Tommy. I’m here now. Are you okay? Can you hear me?"</p>
 <p>He approached carefully, slowly, reaching out his hand toward her with cautious movements.</p>
-<p>But Emily’s head suddenly snapped upward with inhuman speed, her movement so abrupt and violent that Tommy’s outstretched hand froze mid-reach.</p>
+<p>But Emily’s head suddenly snapped upward with inhuman speed, her movement so abrupt and violent that Tommy’s outstretched hand froze midreach.</p>
 <p>He found himself staring directly into her eyes—and his breath caught in his throat.</p>
 <p>Her eyes, which had once been a soft, gentle light green that he’d fallen in love with months ago, were now an unnaturally dark, threatening shade of green that seemed to glow faintly in the darkness.</p>
 <p>The softness and warmth of her expression—the kindness and vulnerability that had defined Emily’s face for as long as he’d known her—was completely gone, replaced by something cold and alien.</p>
@@ -60,7 +60,7 @@ chapter = 248
 <p>Tommy himself had nearly been attacked by her during that aftermath—she’d turned toward him with those terrifying dark green eyes and raised hands that had begun transforming into claws.</p>
 <p>But Gaspar had arrived and intervened at that critical moment, somehow calming or subduing Emily before she could attack Tommy.</p>
 <p>And that violent, traumatic incident was how they’d ended up meeting Callighan’s organization and becoming reluctant members of his group.</p>
-<p>Callighan’s recruitment speech had won them over completely at first—a group of barely-surviving high school students who were desperately seeking any form of stability or protection in the collapsed world.</p>
+<p>Callighan’s recruitment speech had won them over completely at first—a group of barelysurviving high school students who were desperately seeking any form of stability or protection in the collapsed world.</p>
 <p>He’d promised safety from the Infected, regular food supplies, and shelter—exactly what they’d needed most after weeks of scraping by on the edge of starvation and constant terror. And to his credit, Callighan had actually provided those basic necessities as promised.</p>
 <p>But when Tommy and the other students gradually came to understand what kind of man Callighan truly was beneath the charismatic exterior—the casual brutality, the complete lack of moral restraint, the willingness to murder anyone who opposed him—they’d quickly come to regret their decision to join his organization.</p>
 <p>By then, however, leaving had become impossible. They were trapped by circumstance and fear.</p>
@@ -103,7 +103,7 @@ chapter = 248
 <p>She collapsed onto the cold concrete floor, curling instinctively around the pain.</p>
 <p>Gaspar turned and walked casually back toward the stairs without another word or backward glance.</p>
 <p>"Drag that pathetic moron back upstairs," he ordered the guards waiting above. "And don’t let him see her for more than five minutes at a time from now on."</p>
-<p>The men nodded obediently and descended to roughly drag Tommy’s semi-conscious form out of the basement, hauling him up the stairs by his arms.</p>
+<p>The men nodded obediently and descended to roughly drag Tommy’s semiconscious form out of the basement, hauling him up the stairs by his arms.</p>
 <p>The heavy reinforced door slammed shut behind them with a decisive boom, and multiple locks clicked back into place.</p>
 <p>Darkness immediately flooded back into the basement space, broken only by the faintest sliver of light filtering through a crack in the door frame.</p>
 <p>Emily lay motionless on the ground where she’d fallen, her breathing shallow and pained, her eyes staring blankly at nothing.</p>

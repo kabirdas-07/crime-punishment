@@ -24,7 +24,7 @@ chapter = 42
 <p>Miss Ivy took with the plastic card hanging from her lanyard, and she handed it over.</p>
 <p>Sydney slipped the keycard into the reader, and the electronic lock disengaged with a soft click that seemed to thunder in the silence. She eased the door open just wide enough for her group to slip through.</p>
 <p>I held the gate steady, watching as Sydney led her group inside. They moved like ghosts, crouching low and darting from car to car with an agility born of desperation. Sydney had parked her car relatively close to the building.</p>
-<p>An Infected in a torn security guard uniform wandered past just yards from where Cindy crouched behind a red pickup truck. She pressed herself against the vehicle’s side, her eyes squeezed shut as if not seeing the creature might make her invisible. The thing paused, its head tilting with that disturbing bird-like motion they all seemed to share, but after a moment it continued its aimless patrol.</p>
+<p>An Infected in a torn security guard uniform wandered past just yards from where Cindy crouched behind a red pickup truck. She pressed herself against the vehicle’s side, her eyes squeezed shut as if not seeing the creature might make her invisible. The thing paused, its head tilting with that disturbing birdlike motion they all seemed to share, but after a moment it continued its aimless patrol.</p>
 <p>"They’re almost there," Rachel breathed beside me;</p>
 <p>Through the narrow gap, we watched as Sydney’s group reached her car. Sydney fumbled with her keys for what felt like an eternity, her hands shaking so badly she dropped them once. Christopher quickly retrieved them, and finally, blessedly, they heard the soft chirp of the car’s electronic locks disengaging.</p>
 <p>One by one, they slipped inside the vehicle. Sydney in the driver’s seat, Christopher riding shotgun, the three girls crowding into the back. For a moment, they just sat there in the darkness of the car’s interior, probably taking a moment to process that they’d actually made it.</p>
@@ -59,7 +59,7 @@ chapter = 42
 <p>Several Infected had turned away from the general pursuit of Sydney’s car and were now focused on us.</p>
 <p>"Miss Ivy!" I shouted, abandoning all pretense of quiet.</p>
 <p>Miss Ivy reached her car first. She yanked the door open and threw herself into the driver’s seat.</p>
-<p>"Get in!" I yelled to the others, making a split-second decision that would haunt me.</p>
+<p>"Get in!" I yelled to the others, making a splitsecond decision that would haunt me.</p>
 <p>It didn’t matter which car we took anymore. Miss Ivy’s car was right here, the engine was already starting, and the Director’s car was still twenty yards away through an increasingly dense crowd of Infected. Mathematics of survival were simple: seven people, one available car, no time for alternative plans.</p>
 <p>Liu Mei claimed the passenger seat. Rachel, Rebecca, and Elena piled into the back seat in a tangle of limbs and desperation. That left Jason and me standing outside as the Infected closed in.</p>
 <p>"B...Behind you!" Jason’s shout snapped my attention to the immediate threat.</p>
@@ -83,7 +83,7 @@ chapter = 42
 <p>It was closer than the Director’s car. Quicker, too. Narrow enough to weave through the wreckage, fast enough to leave this nightmare behind.</p>
 <p>No time to hesitate.</p>
 <p>I clenched my teeth and triggered the freeze—the world shuddered and then fell still, the air itself locking in place like glass.</p>
-<p>I sprinted weaving between statues of monsters frozen mid-lunge. My fingers wrapped around the handlebars as I reached the bike.</p>
+<p>I sprinted weaving between statues of monsters frozen midlunge. My fingers wrapped around the handlebars as I reached the bike.</p>
 <p>I’d only ever ridden one once before a year ago, clumsy and unsteady—but it didn’t matter. Right now, it was my only shot.</p>
 <p>I turned the key. The engine coughed, then roared to life, vibrating beneath me.</p>
 <p>And then, with my grip tight and my pulse pounding, I let the world move again—and tore off into the chaos.</p>

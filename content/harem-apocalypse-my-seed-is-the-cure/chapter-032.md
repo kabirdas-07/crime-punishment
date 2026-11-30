@@ -1,5 +1,5 @@
 +++
-title = "Chapter 32: Curing Elena [1] [R-18 Contents!]"
+title = "Chapter 32: Curing Elena [1] [R18 Contents!]"
 weight = 32
 [extra]
 chapter = 32
@@ -74,11 +74,11 @@ chapter = 32
 <p>Her eyes darted away, face burning, her hands clenching again at the edge of the table. Her legs trembled on either side of me.</p>
 <p>"But... licking me there... that’s... th...that’s too embarrassing!" She protested weakly, her body betraying her as it arched slightly toward my mouth, trembling with each breath.</p>
 <p>I said nothing, just met her eyes briefly, then dipped my head again. My tongue slid slowly over her slit, dragging heat and wetness from her skin.</p>
-<p>"Haa... n-no! I... I told you!" Elena’s hands flew to her face again, but her glare peeked out from behind splayed fingers, cheeks flushed crimson, eyes wide in indignation.</p>
+<p>"Haa... nno! I... I told you!" Elena’s hands flew to her face again, but her glare peeked out from behind splayed fingers, cheeks flushed crimson, eyes wide in indignation.</p>
 <p>I looked up from between her legs, my hands resting lightly on her trembling thighs. "Do you want to get hurt that badly?" I asked quietly.</p>
 <p>"N...no, but!" She protested, tears threatening at the corners of her eyes as her gaze darted away, lost in the tangle of her own thoughts. "This is... it’s weird and..."</p>
 <p>"It’ll be fine," I said. My fingers traced light, soothing circles on her skin. "I’m just licking it."</p>
 <p>"It’s not just ...!" She choked out.</p>
 <p>"Besides... you smell amazing." I smiled faintly, trying to ease her nerves, though I meant every word. That scent—faint sweat, her natural musk, her arousal—it pulled at me, urging me to dive in deeper.</p>
-<p>Elena drew a sharp breath and then, with a soft, half-defeated noise, she let herself fall back onto the table with a dull thud , arms splaying slightly as if she’d collapsed under the weight of her embarrassment. "D...do it quick..." She mumbled, face turned to the side, neck flushed all the way down to the collarbone.</p>
+<p>Elena drew a sharp breath and then, with a soft, halfdefeated noise, she let herself fall back onto the table with a dull thud , arms splaying slightly as if she’d collapsed under the weight of her embarrassment. "D...do it quick..." She mumbled, face turned to the side, neck flushed all the way down to the collarbone.</p>
 <p>I didn’t hesitate. That was all I needed.</p>

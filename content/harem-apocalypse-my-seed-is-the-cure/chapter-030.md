@@ -36,7 +36,7 @@ chapter = 30
 <p>Sydney held the door open behind me as I left. I crouched low, making myself as small as possible. Each step felt like it took an eternity.</p>
 <p>The infected continued their mindless wandering, oblivious to my presence. One repeatedly walked into the wall with dull thuds, maybe its damaged brain unable to process the obstacle. Another stood swaying in place, its head tilted at an unnatural angle. They were once people—teachers, students, janitors—but now they were just empty shells driven by an insatiable hunger.</p>
 <p>When I finally reached the rooftop door, I gripped the bloodied handle. I ignored the unease I felt and wrapped my fingers around the cold metal and pulled, praying it would open silently. The door swung wide, revealing the stairway to the roof, and I positioned myself behind it to hide from the infected still lurking in the hallway.</p>
-<p>I caught Sydney’s eye and nodded. One by one, they crossed the danger zone. Jason moved with surprising stealth despite his obvious terror, his face ghost-white but serious. Elena followed, her broken chair leg ready for action. Cindy and Christopher brought up the rear, their makeshift weapons gripped tightly in their hands.</p>
+<p>I caught Sydney’s eye and nodded. One by one, they crossed the danger zone. Jason moved with surprising stealth despite his obvious terror, his face ghostwhite but serious. Elena followed, her broken chair leg ready for action. Cindy and Christopher brought up the rear, their makeshift weapons gripped tightly in their hands.</p>
 <p>When everyone had made it safely through, I eased the door closed with agonizing slowness, holding my breath until I heard the soft click of the latch. We’d made it past the first obstacle.</p>
 <p>"Phew, that was scary," Cindy whispered, her voice shaky with relief.</p>
 <p>Sydney wiped sweat from her forehead despite the cold. "Let’s hope the roof is empty."</p>
@@ -44,7 +44,7 @@ chapter = 30
 <p>The stairs to the roof were narrow and steep, our footsteps echoing softly in the confined space.</p>
 <p>Finally, we reached the top. The rooftop access door stood before us, heavy and metallic, with small windows that had been painted over long ago. This was it—our moment of truth. I reached out with my hand hand, grasped the cold metal handle, and slowly began to turn it.</p>
 <p>The door opened with a soft groan, and immediately I was face to face with our worst nightmare. The rooftop wasn’t empty—far from it. At least ten infected stood scattered across the concrete surface.</p>
-<p>One of them, a former security guard still wearing the tattered remains of his uniform, noticed the movement of the door opening. His head snapped toward me with unnatural speed, revealing a face that was barely recognizable as human. His jaw hung at an impossible angle, half-eaten and exposing yellowed teeth and blackened gums.</p>
+<p>One of them, a former security guard still wearing the tattered remains of his uniform, noticed the movement of the door opening. His head snapped toward me with unnatural speed, revealing a face that was barely recognizable as human. His jaw hung at an impossible angle, halfeaten and exposing yellowed teeth and blackened gums.</p>
 <p>"Shit," I breathed.</p>
 <p>I slammed the door shut just as the creature lunged forward. The impact of his body hitting the metal barrier sent vibrations through my arms, followed immediately by the horrible sound of fingernails scraping against steel as he clawed desperately at the door.</p>
 <p>"How many?" Elena asked, trying to hold back her panic.</p>
@@ -85,14 +85,14 @@ chapter = 30
 <p>He broke into a run. At the edge, he launched himself into space with the fluid motion of someone who had done this before—maybe not between buildings, but certainly in track and field or gymnastics. He sailed across the gap with room to spare, landing smoothly on the other side and rolling to absorb the impact.</p>
 <p>"I... I did it!" His laughter rang out across the rooftops, pure joy and relief mixing in his voice.</p>
 <p>"Sydney, you’re next!" I shouted, punctuating my words by driving my foot into the chest of an approaching infected. The creature stumbled backward into two of its companions, buying us precious seconds.</p>
-<p>But even as I fought, I kept glancing toward Sydney with worry gnawing at my stomach. Could she really pull off such a jump? She seemed agile enough, but there was a big difference between being nimble and launching yourself across an eight-foot gap three stories above the street.</p>
-<p>My concerns proved unfounded. Sydney approached the jump with the same calm focus I’d seen her display throughout our ordeal. She took her running start, hit the edge with perfect timing, and sailed across the gap with surprising ease. Her landing was just as smooth as Jason’s, complete with a professional-looking roll that would have made a gymnast proud.</p>
+<p>But even as I fought, I kept glancing toward Sydney with worry gnawing at my stomach. Could she really pull off such a jump? She seemed agile enough, but there was a big difference between being nimble and launching yourself across an eightfoot gap three stories above the street.</p>
+<p>My concerns proved unfounded. Sydney approached the jump with the same calm focus I’d seen her display throughout our ordeal. She took her running start, hit the edge with perfect timing, and sailed across the gap with surprising ease. Her landing was just as smooth as Jason’s, complete with a professionallooking roll that would have made a gymnast proud.</p>
 <p>"Nice!" Jason called out, helping her to her feet.</p>
 <p>Cindy was up next. She took several deep breaths, backing up to give herself running room.</p>
 <p>"You better come back alive, Chris," she said to Christopher.</p>
 <p>Christopher paused in his battle with two infected to flash her that cocky grin of his. "No way I’m leaving you behind. You can’t survive alone."</p>
 <p>Despite everything, Cindy actually rolled her eyes and smiled at his response. Then she took a deep breath, ran forward, and jumped.</p>
-<p>Her form wasn’t as perfect as the others—the jump was more desperate than graceful—but she made it across, barely catching the metal safety rail on the other side. For a heart-stopping moment, she dangled there, feet scrambling for purchase.</p>
+<p>Her form wasn’t as perfect as the others—the jump was more desperate than graceful—but she made it across, barely catching the metal safety rail on the other side. For a heartstopping moment, she dangled there, feet scrambling for purchase.</p>
 <p>"I got you!" Sydney immediately rushed to help, grabbing Cindy’s arms and hauling her up to safety.</p>
 <p>I saw Christopher’s shoulders sag with relief, and I felt the same tension leave my own body. She’d made it. Three down, three to go.</p>
 <p>"Elena," I called out, smashing my kitchen knife into the shoulder of an infected that had gotten too close.</p>
@@ -115,8 +115,8 @@ chapter = 30
 <p>My foot hit something slippery on the concrete—blood, maybe, or some other fluid I didn’t want to think about. Instead of the solid launch I’d planned, I felt my foot slide, robbing my jump of precious momentum and power.</p>
 <p>I stretched desperately toward the other building, my fingers barely catching the metal safety rail. For a moment, relief flooded through me—I’d made it, barely, but I’d made it.</p>
 <p>Then I heard the ominous creak of metal under stress.</p>
-<p>"No way!" I gasped, watching in horror as the rail began to bend under my weight. The metal was old, corroded, never designed to catch a full-grown person falling from height.</p>
-<p>I felt my grip slipping, my fingers sliding along the deteriorating metal. I was about to fall three stories to the infected-filled street below when a strong hand clamped around my wrist.</p>
+<p>"No way!" I gasped, watching in horror as the rail began to bend under my weight. The metal was old, corroded, never designed to catch a fullgrown person falling from height.</p>
+<p>I felt my grip slipping, my fingers sliding along the deteriorating metal. I was about to fall three stories to the infectedfilled street below when a strong hand clamped around my wrist.</p>
 <p>Elena. She’d thrown herself flat on the rooftop, reaching down to grab me just as I lost my hold on the failing rail.</p>
 <p>"Grasp my other hand—" She started to say, but her words cut off in a grunt of strain. My weight was too much for her alone, and I felt her being dragged toward the edge.</p>
 <p>Christopher and Sydney rushed forward, reaching out desperately, but they were just inches short as both Elena and I slipped over the edge together.</p>

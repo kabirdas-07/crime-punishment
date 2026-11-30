@@ -7,7 +7,7 @@ chapter = 358
 
 <p>"I can cure you," I said to her.</p>
 <p>Maribel didn’t react immediately. She just stood there in the dim hall, the torchlight casting uneven shadows across her face, and for a moment the only sound was the distant groaning from somewhere deeper in the building.</p>
-<p>Then her hazel-brown eyes widened. Slowly, like the words were arriving in pieces rather than all at once.</p>
+<p>Then her hazelbrown eyes widened. Slowly, like the words were arriving in pieces rather than all at once.</p>
 <p>"W...What?" The word came out small and stripped of everything except pure bewilderment.</p>
 <p>She’d made her peace with it. I could see that clearly, somewhere between the bite and now she’d done the quiet internal work of accepting what it meant, had folded herself around it and decided how she was going to carry it. And then I’d walked back in and pulled the floor out from under that acceptance entirely.</p>
 <p>"I can cure you," I said again. "With my Symbiote. I mean it."</p>
@@ -86,7 +86,7 @@ chapter = 358
 <p>The sounds of fabric moving filled the quiet, the soft slide of the cargo pants, the small sounds of her getting them off her feet. Then silence. She didn’t say anything for a stretch that felt longer than it probably was.</p>
 <p>"Just—" Her voice came out lower than before. "Just do it quickly."</p>
 <p>I turned around.</p>
-<p>She was sitting on the dais, knees drawn up and crossed in front of her, arms wrapped around her shins, bare legs pale in the dim light. Her cargo pants lay discarded a few feet away, and resting on top of them, a blue hipster-style underwear she’d folded off alongside them.</p>
+<p>She was sitting on the dais, knees drawn up and crossed in front of her, arms wrapped around her shins, bare legs pale in the dim light. Her cargo pants lay discarded a few feet away, and resting on top of them, a blue hipsterstyle underwear she’d folded off alongside them.</p>
 <p>Something I hadn’t been expecting hit me squarely in the chest.</p>
 <p>I’d managed to stay calm about the whole conversation, pragmatic, straightforward, focused on the urgency. That had served me well right up until this exact moment. Standing here, looking at her sitting there trying to make herself small, flushed from her collarbones to her hairline, arms tight around her knees—</p>
 <p>My heart had started going considerably faster than I’d have liked.</p>

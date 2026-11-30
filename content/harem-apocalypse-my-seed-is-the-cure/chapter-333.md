@@ -24,7 +24,7 @@ chapter = 333
 <p>"I said no, Keith, that’s your brilliant plan? You want me to ask a man I barely know to escort me while I— " She stopped herself, jaw tight. "No."</p>
 <p>Keith held up a hand like he was trying to calm something down. "Listen. Nobody’s going to question it. It’s normal, it’s simple, and it doesn’t look like anything because it isn’t anything weird. It’s just Tommy walking you a little bit away from everyone else so you can talk without half the yard hearing you."</p>
 <p>Mei said nothing. She looked away from him and stabbed at what was left in her plate.</p>
-<p>"It’s the cleanest way in," Keith pressed. "No made-up stories, no suspicious timing. You need a moment away from the group, Tommy goes with you, you get your conversation. That’s it."</p>
+<p>"It’s the cleanest way in," Keith pressed. "No madeup stories, no suspicious timing. You need a moment away from the group, Tommy goes with you, you get your conversation. That’s it."</p>
 <p>She hated that it was logical. She really did. It was still mortifying in a way that made her want to tell him to go think of something else, but she turned it over in her head and kept arriving at the same frustrating conclusion.</p>
 <p>"Fine..."</p>
 <p>It wasn’t like she was really going to relieve herself anyway.</p>
@@ -79,7 +79,7 @@ chapter = 333
 <p>After Ryan left, Emily had changed. Quietly at first, then in ways that were harder to ignore. She’d worried about him out loud, saying they shouldn’t have let him go like that, that he was out there alone, that it wasn’t right. Tommy had listened. He’d even understood it, at the beginning, Ryan had been part of their class, of course she was concerned.</p>
 <p>But it kept going. Ryan’s name kept coming up, again and again, and something inside Tommy had started to fray under the weight of it. He’d already lost so much by then, his parents almost certainly gone, the world he knew completely unrecognizable. Emily had become the one thing he was still holding onto, the one constant in all of it. And she couldn’t stop talking about another man.</p>
 <p>Nothing inappropriate. Nothing that should have meant what it felt like it meant. He knew that, even then. But the stress had been eating at him for so long and the pressure had nowhere else to go, and one day it just snapped. He’d lashed out at her. Hard. Harder than he should have, harder than he’d ever spoken to her before.</p>
-<p>Emily had gone quiet after that. Not upset-quiet, more like something in her had simply stepped back and closed a door. She’d grown distant in a way that felt final, and when she’d tried to leave the group on her own not long after, Tommy had had to talk her down, convince her to stay. She had. But things were different between them after that, and they both knew it.</p>
+<p>Emily had gone quiet after that. Not upsetquiet, more like something in her had simply stepped back and closed a door. She’d grown distant in a way that felt final, and when she’d tried to leave the group on her own not long after, Tommy had had to talk her down, convince her to stay. She had. But things were different between them after that, and they both knew it.</p>
 <p>Then the sickness started. The changes in her behavior, slow at first and then less slow, until she was in the state she was in now, unstable, unpredictable, a version of herself that scared him in ways he didn’t have words for yet.</p>
 <p>"Ryan can help her."</p>
 <p>Tommy’s eyes snapped back to Mei.</p>

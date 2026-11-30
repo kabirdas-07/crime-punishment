@@ -19,7 +19,7 @@ chapter = 290
 <p>Her hand was reaching for me.</p>
 <p>I didn’t have time to think about it. I released the axe, let it go with a full snap of my wrist, spinning, aimed at center mass, hard enough to matter.</p>
 <p>What happened next I hadn’t seen before except in description.</p>
-<p>Something erupted from her body, yellowish, dense, expanding outward from her torso like a membrane of living flesh, spreading between us in the half-second before the axe arrived. It hit the barrier and stopped. Not deflected but stopped, absorbed, held in place and then simply expelled to the side with a casual, almost contemptuous force.</p>
+<p>Something erupted from her body, yellowish, dense, expanding outward from her torso like a membrane of living flesh, spreading between us in the halfsecond before the axe arrived. It hit the barrier and stopped. Not deflected but stopped, absorbed, held in place and then simply expelled to the side with a casual, almost contemptuous force.</p>
 <p>I’d heard about this. The others had described watching Gaspar do it to bullets, the entire volley swallowed by that barrier and neutralized before it reached him. Hearing about it was one thing. Watching my axe disappear into it from three feet away was considerably more instructive.</p>
 <p>She was still coming.</p>
 <p>I didn’t have time to recover my stance. I crossed my arms in front of me and braced.</p>
@@ -28,12 +28,12 @@ chapter = 290
 <p>I felt myself leave the ground, the momentum of her punch transferring through my crossed guard and sending me skidding backward across the concrete, boots dragging furrows, the friction the only thing keeping me upright.</p>
 <p>I stopped myself. Barely. My arms were screaming. I’d stopped her fist from reaching my chest, which was the only reason I was still standing, but the guard had cost me, my forearms felt like they’d been used to stop a vehicle.</p>
 <p>She hadn’t stopped moving.</p>
-<p>She was already covering the ground between us again, and I made the decision in the half-second available to me: stop retreating.</p>
+<p>She was already covering the ground between us again, and I made the decision in the halfsecond available to me: stop retreating.</p>
 <p>If I kept giving ground I was going to run out of it, and I was going to do it having absorbed damage without landing any. That wasn’t a strategy. That was a slow loss with extra steps.</p>
 <p>I pushed off the ground toward her instead.</p>
 <p>The wind blade expanded around my right fist as I closed the distance, the green light spreading further up my arm than usual, the edges of it sharp enough to throw actual lines of cut air ahead of me as I moved. I watched her body, not her eyes, watched the shoulder, the hip, and tracked the tentacles as they reorganized.</p>
 <p>They gathered.</p>
-<p>That was new. Instead of spreading into the multi-pronged formation from before, they were consolidating, pulling toward each other, braiding, thickening at her wrist until what had been a collection of independent extensions had become a single dense spear of yellowish biological matter, tapered to a point that caught the light like something machined.</p>
+<p>That was new. Instead of spreading into the multipronged formation from before, they were consolidating, pulling toward each other, braiding, thickening at her wrist until what had been a collection of independent extensions had become a single dense spear of yellowish biological matter, tapered to a point that caught the light like something machined.</p>
 <p>My heartbeat was very loud.</p>
 <p>If that connected, if it hit anywhere central, this fight was over in a way that I wouldn’t walk away from. The weight and density of it alone, moving at her speed, would punch through anything short of a solid wall.</p>
 <p>But I’m not dying here.</p>

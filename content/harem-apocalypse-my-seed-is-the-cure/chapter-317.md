@@ -21,7 +21,7 @@ chapter = 317
 <p>I frowned. "What are you talking about?"</p>
 <p>He glanced sideways at me, the look narrow. "Lucy. If you truly wanted Mei back, you wouldn’t have let your leverage simply walk away. Not if she had truly run away." The last part he added lightly, like a footnote he didn’t much need to make.</p>
 <p>I didn’t answer.</p>
-<p>He wasn’t wrong to be skeptical. The excuse was thin, I’d known it the moment it left my mouth outside. I hadn’t been able to come up with anything better in time, anything that explained why we were suddenly showing up empty-handed without pointing directly at Gaspar. And that was the problem. Naming Gaspar meant cracking something open inside Callighan’s group that I wasn’t prepared to deal with yet, not while Mei was still inside, not while Emily was still somewhere in the picture. Callighan might be the one running things on paper, but against a Symbiote Host he’d be just as outmatched as anyone else. Gaspar had to be handled separately, quietly, on terms we controlled.</p>
+<p>He wasn’t wrong to be skeptical. The excuse was thin, I’d known it the moment it left my mouth outside. I hadn’t been able to come up with anything better in time, anything that explained why we were suddenly showing up emptyhanded without pointing directly at Gaspar. And that was the problem. Naming Gaspar meant cracking something open inside Callighan’s group that I wasn’t prepared to deal with yet, not while Mei was still inside, not while Emily was still somewhere in the picture. Callighan might be the one running things on paper, but against a Symbiote Host he’d be just as outmatched as anyone else. Gaspar had to be handled separately, quietly, on terms we controlled.</p>
 <p>So I said nothing, and the silence between us settled like a fine layer of dust as we moved deeper into the hotel.</p>
 <p>The main hall of the casino opened up around us, a wide, hollow space that had once been full of light and noise and the mechanical rhythm of slot machines. Now the machines sat dark and still in their rows like monuments to something that had stopped mattering. The carpet was thick and faded, the chandeliers overhead clouded with dust but still hanging. We passed through it and stopped in front of a closed door off one of the side corridors.</p>
 <p>Callighan stayed behind me. I could feel the weight of the armed men behind him without needing to turn around, five of them at least, positioned.</p>
@@ -59,7 +59,7 @@ chapter = 317
 <p>I didn’t like a bit how she was trying to pull away from the group. She was already an important member of it. Everyone wanted her back, especially Rebecca.</p>
 <p>Something shifted behind her eyes, brief and unguarded before she shut it down.</p>
 <p>"Important to you," she said. Her gaze came back to mine slowly. "In the same way Sydney is? Rachel? Elena? Cindy?"</p>
-<p>I blinked. The question caught me completely flat-footed. "What—"</p>
+<p>I blinked. The question caught me completely flatfooted. "What—"</p>
 <p>She turned her face away from my hand, pulling back just enough that the contact broke.</p>
 <p>"Leave," she said.</p>
 <p>"Mei—"</p>

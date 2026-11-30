@@ -15,7 +15,7 @@ chapter = 48
 <p>"Who wants to room with Liu Mei?" Sydney asked us, her voice carefully neutral.</p>
 <p>Everyone suddenly found their shoes or hands incredibly interesting. The ticking of an old grandfather clock in the corner seemed to grow louder with each passing second.</p>
 <p>Finally, Miss Ivy spoke. "I will," she said quietly.</p>
-<p>She stood up, and picked up her well-organized travel bag and made her way toward the guest room.</p>
+<p>She stood up, and picked up her wellorganized travel bag and made her way toward the guest room.</p>
 <p>Christopher, sprawled across the sectional sofa, let out a low chuckle. "I guess they’re fitting together."</p>
 <p>"Christopher!" Cindy’s sharp rebuke cut through the air like a whip. She shot him a withering look from her position on the loveseat. "Don’t be such an ass. We’re all dealing with this differently."</p>
 <p>Christopher raised his hands in mock surrender.</p>
@@ -33,7 +33,7 @@ chapter = 48
 <p>"Sounds perfect," Alisha said.</p>
 <p>Christopher stretched dramatically, his joints popping audibly. "Well, I don’t know about you all, but I’m absolutely knackered. This has been the longest day of my life." He paused, his expression growing more serious. "Let’s just make sure we secure everything properly before we crash."</p>
 <p>Rebecca stood up, brushing dust from her jeans. "Good idea. We should do a full perimeter check."</p>
-<p>What followed was a methodical sweep of the entire house. We moved from room to room like a well-practiced team, checking every window latch, drawing every curtain, and testing every lock. The old house creaked and groaned around us as we worked, its aged bones settling in the cooling evening air.</p>
+<p>What followed was a methodical sweep of the entire house. We moved from room to room like a wellpracticed team, checking every window latch, drawing every curtain, and testing every lock. The old house creaked and groaned around us as we worked, its aged bones settling in the cooling evening air.</p>
 <p>By the time we reconvened in the living room, the house felt like a fortress. Every possible entry point had been locked, blocked, or secured. The protective barrier that surrounded the property should keep the Infected at bay, but none of us were taking any chances.</p>
 <p>The exhaustion of the day was finally catching up with all of us. We’d been running on adrenaline and fear since dawn, when we’d made our desperate escape from New York City.</p>
 <p>"I think that’s everything," Sydney said, stifling a yawn. "The house is as secure as we can make it."</p>
@@ -43,7 +43,7 @@ chapter = 48
 <p>"Sleep well," Alisha replied softly, and left with Elena toward their chosen room.</p>
 <p>I followed Christopher and Jason up the creaking wooden stairs to the master bedroom, our footsteps muffled by the worn carpet runner. The room was larger than I’d expected, with tall windows that overlooked the front yard and its mysterious protective barrier. Heavy curtains blocked out most of the fading daylight, creating a cocoon of shadows.</p>
 <p>But then we all stopped and stared at the bed.</p>
-<p>It was indeed large—a king-size mattress with an ornate wooden headboard that spoke of better times. But looking at it now, imagining three teenage boys trying to share that space...</p>
+<p>It was indeed large—a kingsize mattress with an ornate wooden headboard that spoke of better times. But looking at it now, imagining three teenage boys trying to share that space...</p>
 <p>"This is going to be awkward as hell," Christopher muttered, voicing what we were all thinking.</p>
 <p>Jason shifted uncomfortably beside me. "Maybe we could... take turns? One night on the bed, two on the floor, then rotate?"</p>
 <p>"Someone’s got to take the floor tonight though," Christopher said, his entrepreneurial spirit already kicking in. "Only fair way to decide this is rock, paper, scissors. Winner gets the bed."</p>
@@ -51,13 +51,13 @@ chapter = 48
 <p>Two minutes and several rounds later, I found myself staring at Christopher’s rock, which had thoroughly crushed my scissors.</p>
 <p>"Damn it," I muttered under my breath.</p>
 <p>Christopher, trying to mask his grin with sympathy, grabbed some spare sheets from the dresser. "Here, these should help make the floor a bit more comfortable," he said, tossing me a set of clean linens and a thick comforter.</p>
-<p>Jason, who’d also lost the rock-paper-scissors tournament, looked genuinely apologetic. "We’ll rotate tomorrow night, I promise. It’s only fair."</p>
+<p>Jason, who’d also lost the rockpaperscissors tournament, looked genuinely apologetic. "We’ll rotate tomorrow night, I promise. It’s only fair."</p>
 <p>"Don’t worry about it," I said, settling down beside the bed and arranging the makeshift bedding. The hardwood floor wasn’t ideal, but after sleeping in abandoned buildings and cars for the past week, it felt like luxury. Plus, Christopher and Jason had given me the largest, fluffiest pillow from the bed—a small consolation prize.</p>
 <p>"Well, good night, guys," Christopher said as he and Jason settled into bed. Then, with his typical inappropriate humor, he added, "Let’s just hope we don’t wake up as zombies tomorrow morning."</p>
 <p>"Don’t even joke about that!" Jason replied in panic.</p>
 <p>I sighed and closed my eyes, trying to find a comfortable position on the floor. The house gradually grew quiet around us, filled only with the settling sounds of old wood and the distant murmur of conversation from the other rooms as everyone got ready for bed.</p>
 <p>But as the minutes stretched into hours, sleep remained elusive. My mind raced with thoughts of everything that had happened—and everything that might happen next. The virus that had torn apart our world, and another Virus was tearing me apart in some way as well.</p>
-<p>And then... there were Christopher’s thunderous snores, punctuated by Jason’s occasional whimpers and sleep-talking. Every few minutes, one of them would shift or mumble something unintelligible, sending a fresh wave of noise through the room.</p>
+<p>And then... there were Christopher’s thunderous snores, punctuated by Jason’s occasional whimpers and sleeptalking. Every few minutes, one of them would shift or mumble something unintelligible, sending a fresh wave of noise through the room.</p>
 <p>I stared up at the ceiling, counting the cracks in the old plaster and listening to the symphony of snores beside me. Outside, I could hear the wind picking up, rattling the windows and sending tree branches scraping against the house’s exterior.</p>
 <p>After what felt like hours of tossing and turning on the hardwood floor, I finally gave up. My body was exhausted, but my mind refused to shut down. Sometimes having great stamina was more of a curse than a blessing—I needed to tire myself out completely before sleep would claim me.</p>
 <p>I stood up as quietly as possible, careful not to wake my snoring roommates, and slipped out of the bedroom. The hallway was bathed in shadows, but as I reached the top of the staircase, I noticed something odd: a flickering blue light emanating from the living room below.</p>

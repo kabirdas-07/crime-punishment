@@ -58,7 +58,7 @@ chapter = 384
 <p>"I suppose so," she said. Then after a moment she added, "But why do you want him so much?"</p>
 <p>The question came out plain, without accusation, but it still made the others pay attention.</p>
 <p>I stepped over a broken chunk of pavement and tightened my grip around the handle of my axe before answering. "Because he’s a Starakian, and he knows things. A lot of things. We can’t leave him in Callighan’s hands for long. He’s already preparing some kind of weapon for him too, and we need to know what and prevent him before he could finish it."</p>
-<p>"You were with him for a while, right?" Sydney said, her tone instantly picking up that dry, annoying edge she always seemed to have ready. "What was it, long-term babysitting? Did you get attached to the alien? God, that’s so cliché."</p>
+<p>"You were with him for a while, right?" Sydney said, her tone instantly picking up that dry, annoying edge she always seemed to have ready. "What was it, longterm babysitting? Did you get attached to the alien? God, that’s so cliché."</p>
 <p>Lucy’s expression hardened at once.</p>
 <p>"I’m not attached to him," she replied, sharper now. "Far from it. And I wasn’t personally watching over him all the time."</p>
 <p>Sydney lifted a shoulder like she had only asked because she was bored enough to enjoy being irritating.</p>

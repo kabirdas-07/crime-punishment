@@ -13,10 +13,10 @@ chapter = 115
 <p>"You don’t know anything about my sister," Rebecca snapped, her pace quickening as we turned another corner. "She’s too careless and always acts submissive toward others, even when it’s clearly the other person’s fault. People are constantly taking advantage of her kindness."</p>
 <p>"Aren’t you doing the same thing with your sister?" I asked, glancing at her profile.</p>
 <p>"What?" She whipped around to glare at me, her green eyes flashing with indignation.</p>
-<p>"Speaking to her harshly and raising your voice, even though she’s your elder sister," I said matter-of-factly.</p>
+<p>"Speaking to her harshly and raising your voice, even though she’s your elder sister," I said matteroffactly.</p>
 <p>"My relationship with my big sister has always been good until you came along," Rebecca said, her voice getting more heated. "Now she keeps hanging around you all the time."</p>
 <p>"Are you jealous of that?" I asked, hitting what I suspected was the real issue. "Do you think I’m going to steal your big sister away from you? Because if that’s what you’re worried about, you don’t need to be. Rachel would never abandon you."</p>
-<p>"W...what do you even know about how I feel!" Rebecca retorted, but the stutter in her voice told me I’d hit the mark dead-center.</p>
+<p>"W...what do you even know about how I feel!" Rebecca retorted, but the stutter in her voice told me I’d hit the mark deadcenter.</p>
 <p>Looks like I’d aimed at exactly the right spot. The girl was clearly terrified of losing the most important person in her world to some guy she barely knew.</p>
 <p>"I never said I knew what you feel," I replied with a slight smile. "But I can tell just by looking at you."</p>
 <p>"Whatever!" Rebecca said, quickening her pace even more as she stormed down the corridor.</p>
@@ -80,7 +80,7 @@ chapter = 115
 <p>"Want to talk?" He asked.</p>
 <p>"Yeah..." I nodded, relief flooding through me. "I think we need to."</p>
 <p>With that decision made, we both headed for the exit. The walk through the municipal building felt calm—our footsteps echoing in the empty corridors.</p>
-<p>The main doors opened with a soft hiss, and we stepped out into the courtyard. The fresh air was a welcome relief after the stale, recycled atmosphere of the building. The courtyard wasn’t large, but it was well-maintained, with several wooden benches arranged around for everyone to seat.</p>
+<p>The main doors opened with a soft hiss, and we stepped out into the courtyard. The fresh air was a welcome relief after the stale, recycled atmosphere of the building. The courtyard wasn’t large, but it was wellmaintained, with several wooden benches arranged around for everyone to seat.</p>
 <p>Christopher stopped near a bench and turned to face me, taking a seat.</p>
 <p>"How is everyone doing?" He asked, trying for a casual tone. "I hope my absence didn’t completely shatter the balance of the house."</p>
 <p>"Your absence has left quite a hole, yeah," I admitted. "With Jason away at college and you living in your own place, I’m the only guy around the house now."</p>

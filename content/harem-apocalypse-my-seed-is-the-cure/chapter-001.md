@@ -9,10 +9,10 @@ chapter = 1
 <p>I’ve always hated it, but never more than right now.</p>
 <p>"RUN! FUCKING RUN!"</p>
 <p>The voice belongs to Marcus, I think—or maybe it was Jake. Hard to tell when terror strips away everything that makes a person recognizable. We’re all just prey now, sprinting through the familiar hallways that have become a hunting ground.</p>
-<p>My sneakers squeak against the polished linoleum as I pump my arms, lungs already burning. Behind me, the sound of our footsteps creates a frantic rhythm— thud-thud-thud-thud —like a drumbeat counting down to our deaths.</p>
+<p>My sneakers squeak against the polished linoleum as I pump my arms, lungs already burning. Behind me, the sound of our footsteps creates a frantic rhythm— thudthudthudthud —like a drumbeat counting down to our deaths.</p>
 <p>I make the mistake of glancing back.</p>
 <p>Jesus Christ.</p>
-<p>They’re gaining on us. The things that used to be people—our teachers, maybe even some students from other classes—move with a terrifying, single-minded purpose. Their clothes hang in tatters, skin gray and mottled, but it’s their eyes that freeze my blood. Empty. Hungry. Fixed on us with the kind of focus I’ve never seen in any living person.</p>
+<p>They’re gaining on us. The things that used to be people—our teachers, maybe even some students from other classes—move with a terrifying, singleminded purpose. Their clothes hang in tatters, skin gray and mottled, but it’s their eyes that freeze my blood. Empty. Hungry. Fixed on us with the kind of focus I’ve never seen in any living person.</p>
 <p>"No, no, no," I mutter through gritted teeth, forcing my legs to move faster. "I can’t die like this. Not here. Not in this shithole."</p>
 <p>All those times I fantasized about never having to come back to Roosevelt High, and now I might never leave.</p>
 <p>We round the corner by the science wing, and I can hear my classmates’ ragged breathing mixing with my own. There were twelve of us when we started running from the cafeteria. Now I count eight sets of footsteps behind me, maybe less.</p>
@@ -20,7 +20,7 @@ chapter = 1
 <p>The scream comes from somewhere behind us, high and desperate. Sarah Chen, I realize with a sick twist in my stomach. She sits two seats behind me in AP English, always raises her hand, always has the right answer. Always seemed like she had everything figured out.</p>
 <p>The wet, tearing sounds that follow make my skin crawl. I’ve heard that sound before—when my dad cleaned fish at the lake house last summer. But this is different. This is human .</p>
 <p>"Keep running!" I shout, though I’m not sure if I’m talking to the others or myself. "Don’t stop, don’t look back!"</p>
-<p>My throat feels like sandpaper, and there’s a sharp stitch developing in my side, but adrenaline keeps pushing me forward. Coach Peterson always said I was decent at cross-country, but I never thought those skills would mean the difference between life and death.</p>
+<p>My throat feels like sandpaper, and there’s a sharp stitch developing in my side, but adrenaline keeps pushing me forward. Coach Peterson always said I was decent at crosscountry, but I never thought those skills would mean the difference between life and death.</p>
 <p>We’re down to five now. I can tell without looking—the footsteps behind me have thinned out, replaced by more of those awful feeding sounds that seem to echo off the lockers.</p>
 <p>God, we were just eating lunch twenty minutes ago!!</p>
 <p>I remember sitting at my usual spot by the windows, picking at a turkey sandwich and watching Emily Johnson laugh with her friends across the cafeteria. She had this way of throwing her head back when something really amused her, her blond hair catching the light. I’d been working up the courage to maybe say something to her after lunch, maybe ask about the history assignment.</p>
@@ -75,7 +75,7 @@ chapter = 1
 <p>The whole city was probably overrun by now. Maybe the entire country. The news reports had been fragmentary and confusing before the broadcasts cut out entirely. Something about isolated incidents, then widespread outbreaks, then nothing but emergency alerts telling people to stay indoors.</p>
 <p>Mom. The thought hit me like a physical blow. Was she even alive? Was she safe at home, or was she wandering the streets with those same dead eyes I’d seen in our teacher?</p>
 <p>"Do you have your phone, Emily?" I asked, suddenly desperate to hear my mother’s voice one more time.</p>
-<p>Emily reached into her skirt pocket and pulled out her phone, but when she looked at the screen, her face fell. The display was completely shattered, spider-webbed with cracks, and when she pressed the power button, nothing happened.</p>
+<p>Emily reached into her skirt pocket and pulled out her phone, but when she looked at the screen, her face fell. The display was completely shattered, spiderwebbed with cracks, and when she pressed the power button, nothing happened.</p>
 <p>"It must have broken when I fell in the hallway," she said quietly.</p>
 <p>I’d lost my phone during our escape, probably when I’d vaulted over the overturned desk in the chemistry lab. So that was it. No way to call my mom, no way to tell her I loved her, no way to hear her voice one last time or even know if she was still alive to hear it.</p>
 <p>The hopelessness of it all crashed over me, and I slid down the door until I was sitting on the floor, my back against the wood.</p>

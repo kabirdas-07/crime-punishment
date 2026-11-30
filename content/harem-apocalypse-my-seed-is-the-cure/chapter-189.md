@@ -10,10 +10,10 @@ chapter = 189
 <p>Shannon, still in the chair, looked between us with wide worried eyes, clearly torn and not knowing what to say.</p>
 <p>"I care about my group," I replied simply, still looking at Maribel and the others, my voice like ice. "That comes first."</p>
 <p>Silence fell in the hall like a dropped curtain.</p>
-<p>Brad, Billy, and Kyle actually looked pleased at that line, smug validation written all over their faces. Christopher, Sydney, and Martin, by contrast, were dead serious, weapons steady, watching everyone’s hands. Rachel was the only one not armed or posturing, her entire world narrowed to Clara’s labored breathing as she held a blood-soaked rag to the wound.</p>
-<p>"Pull the damn trigger already, Rico!" Jake shouted, eyes fever-bright. "Just give the word and we end this!"</p>
+<p>Brad, Billy, and Kyle actually looked pleased at that line, smug validation written all over their faces. Christopher, Sydney, and Martin, by contrast, were dead serious, weapons steady, watching everyone’s hands. Rachel was the only one not armed or posturing, her entire world narrowed to Clara’s labored breathing as she held a bloodsoaked rag to the wound.</p>
+<p>"Pull the damn trigger already, Rico!" Jake shouted, eyes feverbright. "Just give the word and we end this!"</p>
 <p>"Give me the word, Ryan," Christopher said from behind me, voice flat with annoyance. "I’ll blow that idiot’s head off first and we’ll see who’s left standing."</p>
-<p>Jake flinched at that and jerked his aim away from Billy to plant his sights squarely on Christopher’s chest. The lines shifted again, balance of firepower re-aligning in subtle but deadly ways.</p>
+<p>Jake flinched at that and jerked his aim away from Billy to plant his sights squarely on Christopher’s chest. The lines shifted again, balance of firepower realigning in subtle but deadly ways.</p>
 <p>Rico clenched his jaw. He hesitated, gun still raised but eyes flickering between Clara, Shannon, Maribel, Molly, and me.</p>
 <p>I took one step further forward and planted myself directly in front of his barrel, blocking his aim at Christopher and Sydney.</p>
 <p>"If you’re going to pull that trigger," I said quietly, "you’ll need to do it fast. And once you do, there’s no coming back from it. No truces. No second chances. Whatever happens after—that’s on you."</p>
@@ -28,7 +28,7 @@ chapter = 189
 <p>"You think Marlon would have hesitated over something like this?" Molly asked softly, a small, sad smile tugging at the corner of her mouth.</p>
 <p>That seemed to land where nothing else had. Rico’s shoulders dropped the slightest fraction. Then, finally, he lowered his gun.</p>
 <p>"We’ll take only the woman," he said. "Her, to the doctor. The rest of you stay put."</p>
-<p>"There’s no way in hell we’re leaving her alone with a bunch of gun-obsessed lunatics," Sydney shot back instantly, eyes narrowing.</p>
+<p>"There’s no way in hell we’re leaving her alone with a bunch of gunobsessed lunatics," Sydney shot back instantly, eyes narrowing.</p>
 <p>"Don’t you ever run out of things to say?" Maribel groaned, her patience for Sydney’s commentary clearly at its limit.</p>
 <p>"Not even slightly," Sydney replied sweetly. "I can keep going for hours if you want to find out."</p>
 <p>Maribel’s expression twisted further.</p>
@@ -37,7 +37,7 @@ chapter = 189
 <p>"I’ll stay," I said immediately, before anyone else could volunteer or object.</p>
 <p>If there was any chance—however remote—to scout for oceanworthy ships capable of crossing the Atlantic, it had to be now. We clearly weren’t going to establish a settlement in Atlantic City given the hostile warlord situation and the tensions already fracturing between our group and Rico’s community. With relationships this strained, we wouldn’t be allowed anywhere near the Boardwalk again anytime soon.</p>
 <p>So I needed to take this opportunity while it existed to look around the marina areas, assess what vessels remained seaworthy, and gather informations about Atlantic crossing possibilities.</p>
-<p>Yeah, it was probably stupid—bordering on delusional, actually. Even if I somehow managed to find a ship genuinely capable of crossing the Atlantic Ocean safely, I’d still need an experienced crew. Navigating thousands of miles of open ocean required specialized knowledge: understanding weather patterns, reading nautical charts, operating complex sailing equipment, performing emergency repairs on mechanical and electrical systems, managing food and water supplies for weeks-long voyages.</p>
+<p>Yeah, it was probably stupid—bordering on delusional, actually. Even if I somehow managed to find a ship genuinely capable of crossing the Atlantic Ocean safely, I’d still need an experienced crew. Navigating thousands of miles of open ocean required specialized knowledge: understanding weather patterns, reading nautical charts, operating complex sailing equipment, performing emergency repairs on mechanical and electrical systems, managing food and water supplies for weekslong voyages.</p>
 <p>The equipment requirements alone were staggering.</p>
 <p>And that didn’t even account for the physical and mental demands. Crossing the Atlantic meant dealing with rough seas that could literally levitate you off your bunk as the vessel pitched through massive swells, enduring isolation and confinement for potentially months, maintaining constant vigilance for mechanical failures or weather changes that could turn deadly in minutes.</p>
 <p>But I had nothing else concrete in my hands right now. No better leads on Elena’s location, no alternative plans for reaching Europe, no magical solutions that would make this easier. I had to start somewhere, even if ’somewhere’ meant gathering preliminary information that might never lead anywhere.</p>
@@ -50,13 +50,13 @@ chapter = 189
 <p>I could see what Sydney was doing—purposefully riling up Brad, Billy, and Kyle by voicing their grievances in ways that seemed to validate their entitled attitudes. Whether she was doing it consciously as manipulation or just expressing genuine frustration, the effect was the same: the three idiots felt encouraged in their worst impulses.</p>
 <p>Maribel was quite fuming at Sydney now.</p>
 <p>"Alright Sydney, come here for a minute," Rachel said quickly, moving to physically intervene before the situation could escalate again. She grabbed Sydney’s arm and started dragging her toward the back of the memorial hall. "We need to get ready to leave anyway."</p>
-<p>"Hey! Let go—they’re going to think I’m running away!" Sydney protested, though she allowed herself to be pulled. "Especially that skinny Gollum-looking bastard!"</p>
+<p>"Hey! Let go—they’re going to think I’m running away!" Sydney protested, though she allowed herself to be pulled. "Especially that skinny Gollumlooking bastard!"</p>
 <p>Jake frowned, clearly sensing he was being insulted but not quite catching the specific reference or understanding the Lord of the Rings allusion.</p>
 <p>I sighed with genuine relief that this hadn’t devolved into an actual bloodbath.</p>
 <p>I glanced at Rico and the others, and as expected, whatever small progress we’d made toward mutual understanding during the small journey here had completely evaporated after Brad’s catastrophic stupidity and the subsequent standoff.</p>
 <p>Maribel looked away when my gaze found her, her posture radiating annoyance and disappointment—probably feeling betrayed that I’d threatened to join Callighan after she’d explained exactly what kind of monster he was.</p>
 <p>Jake was still shooting me hostile glares, though I ignored them completely. His opinion had never mattered and wasn’t going to start mattering now.</p>
-<p>"Thank God you were here, Molly," I said instead, turning to address the one person in Rico’s group who’d actually advocated for de-escalation.</p>
+<p>"Thank God you were here, Molly," I said instead, turning to address the one person in Rico’s group who’d actually advocated for deescalation.</p>
 <p>"You played your part too," Molly replied, though her eyes narrowed slightly with lingering suspicion. "But I genuinely hope you weren’t serious about those words regarding joining Callighan. That was just some maneuvering to force a decision, right?"</p>
 <p>"If he’s truly the monster you’ve described—and I have no reason to doubt your assessment—then I want absolutely nothing to do with someone like that," I said, meeting her gaze directly. "I was leveraging the threat to break the deadlock, not making an actual statement of intent."</p>
 <p>"Then we’re good," Molly smiled. She patted my shoulder briefly before moving away to speak with Jake, who was clearly still opposed to allowing any cooperation with our group.</p>
@@ -71,7 +71,7 @@ chapter = 189
 <p>"Alright, alright—I understand the risks," I said, gently grasping her hand and lowering it from my face. "Just be careful on your way back to Galloway. The route has infected, and we don’t know if Callighan’s people are actively patrolling or watching movement through the city."</p>
 <p>"Yeah, don’t worry about us," Christopher said, glancing toward where Brad, Billy, and Kyle were clustering together and muttering among themselves. "I’m more worried about managing those three idiots without you here to run interference. They don’t understand how close we came to disaster."</p>
 <p>"Can you really blame them, though?" I found myself asking despite my own frustration with the trio. "We all came to Atlantic City with hopes that this would be our new permanent home. Now we have to pack up and start searching again. That’s going to seriously demoralize some people in Margaret’s community who are already exhausted from the evacuation."</p>
-<p>"But we genuinely don’t have any choice," Sydney sighed. "It really does look too dangerous to stay here long-term. We’d just be importing ourselves into someone else’s war, and we’ve barely survived our own disasters."</p>
+<p>"But we genuinely don’t have any choice," Sydney sighed. "It really does look too dangerous to stay here longterm. We’d just be importing ourselves into someone else’s war, and we’ve barely survived our own disasters."</p>
 <p>"Exactly," Rachel agreed quietly. "Better to keep searching than to settle somewhere that might get us all killed within weeks."</p>
 <p>"What about exploring other locations within Atlantic City?" Martin asked suddenly. "Other spots that might work for settlement?"</p>
 <p>"Other spots?" I turned to look at him, genuinely curious where he was going with this.</p>
@@ -84,7 +84,7 @@ chapter = 189
 <p>I actually hadn’t considered the situation from that perspective, but Martin was raising very valid points...</p>
 <p>Callighan clearly wanted something specific from the Boardwalk community—maybe their prime Boardwalk territory, maybe their resource stockpiles, maybe something else entirely. But that conflict didn’t automatically extend to every other survivor group in the region.</p>
 <p>If we established ourselves in a completely different area of Atlantic City—far enough away to avoid territorial overlap but close enough to benefit from urban infrastructure—we might be able to exist independently without triggering Callighan’s aggression. We wouldn’t be competing for the same fishing grounds, the same scavenging territories, the same positions.</p>
-<p>"That’s... actually not a terrible idea," I admitted slowly. "We’d essentially be establishing a third neutral faction that isn’t involved in the existing conflict. As long as we maintained strict non-involvement and didn’t threaten Callighan’s interests, he might simply ignore us as irrelevant."</p>
+<p>"That’s... actually not a terrible idea," I admitted slowly. "We’d essentially be establishing a third neutral faction that isn’t involved in the existing conflict. As long as we maintained strict noninvolvement and didn’t threaten Callighan’s interests, he might simply ignore us as irrelevant."</p>
 <p>"Exactly!" Martin said, clearly pleased his argument was landing. "We could even potentially establish trade relationships with both communities eventually—neutral ground that both factions could interact with without directly confronting each other."</p>
 <p>"That’s extremely optimistic thinking," Sydney pointed out. "You’re assuming Callighan is a rational actor who makes logical decisions rather than a paranoid tyrant who sees any independent group as potential threat."</p>
 <p>"True," Martin conceded. "But we won’t know which type of leader he is until we actually try. And the alternative is abandoning Atlantic City entirely and starting from scratch somewhere else—which has its own massive risks and uncertainties."</p>

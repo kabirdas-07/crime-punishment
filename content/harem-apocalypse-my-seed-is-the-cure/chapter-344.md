@@ -25,12 +25,12 @@ chapter = 344
 <p>"Assist us," Maribel repeated, and the skepticism in her voice was thick enough to cut. "A Starakian coming to Earth specifically to help humanity. You actually believe that?"</p>
 <p>"I know how it sounds," I said. "I was exactly where you are with Kunta not that long ago."</p>
 <p>That seemed to land, even if she didn’t say anything to it.</p>
-<p>"What I do know," I continued, "is that before Gaspar got hold of him, Zakthar handed Marlon weapons. Real ones, not human-made. That’s not nothing. Now, whether that was genuine goodwill or a calculated move to get Marlon strong enough to take Gaspar out and free him from the situation he was stuck in—"</p>
+<p>"What I do know," I continued, "is that before Gaspar got hold of him, Zakthar handed Marlon weapons. Real ones, not humanmade. That’s not nothing. Now, whether that was genuine goodwill or a calculated move to get Marlon strong enough to take Gaspar out and free him from the situation he was stuck in—"</p>
 <p>"It was definitely the second one," Maribel said.</p>
 <p>"I can’t argue with that," I nodded. "And it worked, partly, Marlon did manage to hurt Gaspar, right?"</p>
 <p>"I wasn’t there for it," she said. "But yes."</p>
 <p>"With some kind of rifle, from what I heard?" I asked, keeping my tone casual.</p>
-<p>"Some kind of long-range weapon, yes. Clearly not manufactured anywhere on this planet," she said, nodding.</p>
+<p>"Some kind of longrange weapon, yes. Clearly not manufactured anywhere on this planet," she said, nodding.</p>
 <p>"And that collar he used on me," I said, more to myself than to her. "Designed to restrain Symbiote Hosts." I glanced over. "What else does Marlon have? Other weapons, other tools that could work against a Host?"</p>
 <p>The look she gave me shifted almost immediately, a suspicious sideways stare.</p>
 <p>"Why exactly do you want to know what weapons we have?"</p>
@@ -57,7 +57,7 @@ chapter = 344
 <p>That thought was the one I couldn’t sit with. The one that made failure feel unacceptable in a way that went beyond pride or stubbornness.</p>
 <p>"I won’t get a second chance when it actually comes down to it," I said quietly. "So I have to be ready before it does. Completely ready. And I can’t afford to fail... not because of what it means for me, but because of what it means for everyone else if I do. Everyone I care about..."</p>
 <p>Yeah, I couldn’t fail.</p>
-<p>The street stretched ahead of us, empty and sun-bleached and still.</p>
+<p>The street stretched ahead of us, empty and sunbleached and still.</p>
 <p>Getting only silence from Maribel, I glanced sideways and found Maribel looking at me with an expression I couldn’t immediately understand.</p>
 <p>The moment I turned toward her she looked away, fast, redirecting her gaze forward. Her cheeks seemed slightly flushed I couldn’t tell exactly.</p>
 <p>The sun was blazing overhead, hot enough to put color in anyone’s face.</p>

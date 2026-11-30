@@ -48,10 +48,10 @@ chapter = 51
 <p>I waited, sensing there was more.</p>
 <p>"They gave me a house, money, and basically threw me away, telling me to take care of myself," she continued, still staring at the TV screen. "I was fifteen when they handed me the keys and said they were moving to Europe for Dad’s work. No invitation, no discussion. Just... ’Here’s your independence, figure it out.’"</p>
 <p>I’d known Sydney came from wealth I mean her House was gigantic—but I’d never realized the cost of that privilege.</p>
-<p>"You really didn’t want to stay in that house, did you?" I said, finally understanding why she’d been this eager to leave New York despite having a massive, well-protected home.</p>
+<p>"You really didn’t want to stay in that house, did you?" I said, finally understanding why she’d been this eager to leave New York despite having a massive, wellprotected home.</p>
 <p>"That house was never home," she said quietly. "It was just... a place they parked me."</p>
 <p>"We all have complicated relationships with our parents," I said, thinking of my own mother’s struggles with depression, Rachel and Rebecca’s absent father. "At least you, me, Rachel, and Rebecca understand each other in that way."</p>
-<p>Sydney shifted slightly, lifting her head to look at me. "What about the others? Miss Ivy seems pretty put-together."</p>
+<p>Sydney shifted slightly, lifting her head to look at me. "What about the others? Miss Ivy seems pretty puttogether."</p>
 <p>I shrugged. "I honestly have no idea what her story is. Christopher, Cindy and Jason are pretty normal. And Liu Mei... she’s almost too casual about all this. Like the apocalypse is just another Tuesday for her."</p>
 <p>Sydney laughed softly at that. "Maybe some people are just built for chaos."</p>
 <p>We fell quiet again then peacefully watching the movie.</p>

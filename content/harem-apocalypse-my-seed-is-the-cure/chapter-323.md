@@ -71,7 +71,7 @@ chapter = 323
 <p>I’d essentially have to push it up in one clean movement.</p>
 <p>I adjusted my grip, planted my feet, and lifted the box up above my head with both arms extended.</p>
 <p>"Wait!"</p>
-<p>Maribel’s voice cut in sharply. I froze, half-turning, the box still held overhead.</p>
+<p>Maribel’s voice cut in sharply. I froze, halfturning, the box still held overhead.</p>
 <p>"W...What...?" I started, slightly thrown.</p>
 <p>"If you shove it up there it’ll be impossible to get back down without a ladder and we don’t always have one available," she said, already moving toward the far corner of the room, pointing at a lower section of shelving near the wall. "Just put it here. On the ground, that corner."</p>
 <p>I blinked. Then lowered the box.</p>
@@ -95,7 +95,7 @@ chapter = 323
 <p>"Alright, easy," I said, pushing myself up off the floor without rushing. I stood, then turned and extended a hand toward her.</p>
 <p>She looked up at it. Then at me.</p>
 <p>She took it.</p>
-<p>I pulled her up and she came up quickly enough that she took a small half-step to catch herself, almost surprised by the speed of it.</p>
+<p>I pulled her up and she came up quickly enough that she took a small halfstep to catch herself, almost surprised by the speed of it.</p>
 <p>She looked at her own hand in mine for a moment, then up at me.</p>
 <p>"You’re strong," she said. It came out less like a compliment and more like someone filing away a fact they hadn’t fully processed before.</p>
 <p>"After everything you’ve watched me do," I said, "you’re only noting that now?"</p>

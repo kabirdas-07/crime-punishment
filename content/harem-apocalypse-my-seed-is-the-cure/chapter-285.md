@@ -30,7 +30,7 @@ chapter = 285
 <p>I found myself laughing a bit.</p>
 <p>"Cindy," I said. "Do you understand how amazing that is?"</p>
 <p>She blinked. "Is it good?"</p>
-<p>"It’s extraordinary," I said. "Real-time environmental awareness within an active radius, no line of sight required, and you capture sound on top of it? Do you have any idea how amazing this is?"</p>
+<p>"It’s extraordinary," I said. "Realtime environmental awareness within an active radius, no line of sight required, and you capture sound on top of it? Do you have any idea how amazing this is?"</p>
 <p>"Okay, okay," she laughed, the sound coming out a little unsteady with relief and something that was edging toward emotion. "You can stop listing things."</p>
 <p>"I’m not even done with the list," I said.</p>
 <p>She smiled, then the smile softened into something more honest.</p>
@@ -48,7 +48,7 @@ chapter = 285
 <p>Cindy laughed and wrapped her arms around my neck, closing the remaining distance between us.</p>
 <p>"That does change a lot of things," she said.</p>
 <p>"Area clear?" I asked, raising an eyebrow.</p>
-<p>She giggled, eyes closing for just a half-second, that new awareness of hers doing its quiet work. "Clear."</p>
+<p>She giggled, eyes closing for just a halfsecond, that new awareness of hers doing its quiet work. "Clear."</p>
 <p>I leaned in and kissed her.</p>
 <p>She kissed me back. Gentle at first, then warmer, her fingers finding the back of my neck and staying there. I felt her smile against my mouth once, briefly, and then the smile dissolved into something more focused.</p>
 <p>My hands moved to her back, finding the curve of it, pulling her closer by increments.</p>
@@ -68,7 +68,7 @@ chapter = 285
 <p>"You’re using the Dullahan as a justification."</p>
 <p>She held my gaze for exactly three seconds.</p>
 <p>"Is it working?" she asked.</p>
-<p>I looked at her. The white and red summer top with the cut shoulders, the knee-length skirt, the way she was watching me with that particular mixture of boldness and nerves that I was increasingly finding impossible to think clearly around. Her thighs were warm against mine where she’d shifted her weight forward and I was not thinking about the Dullahan at all.</p>
+<p>I looked at her. The white and red summer top with the cut shoulders, the kneelength skirt, the way she was watching me with that particular mixture of boldness and nerves that I was increasingly finding impossible to think clearly around. Her thighs were warm against mine where she’d shifted her weight forward and I was not thinking about the Dullahan at all.</p>
 <p>"Definitely," I admitted.</p>
 <p>She parted her lips. Then smiled and leaned back in.</p>
 <p>I caught her shoulders gently. "Not here," I said, glancing toward the far corner of the room where a staff door sat slightly ajar, the kind of functional, unmarked door that led somewhere private and out of the way. "There."</p>

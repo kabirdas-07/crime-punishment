@@ -28,7 +28,7 @@ chapter = 321
 <p>"Right." He said it like a door closing. "I’m going up there. I’m talking to her. Right now."</p>
 <p>"Oh, I am definitely coming," Sydney said, already standing.</p>
 <p>Cindy watched them both head toward the staircase, and then followed.</p>
-<p>Somebody had to make sure this didn’t become a disaster. They needed Lucy, not just for Mei, not just for Emily, but for whatever came next with Callighan and Gaspar. This wasn’t the moment for Christopher’s barely-contained irritation or Sydney’s complete inability to read a room.</p>
+<p>Somebody had to make sure this didn’t become a disaster. They needed Lucy, not just for Mei, not just for Emily, but for whatever came next with Callighan and Gaspar. This wasn’t the moment for Christopher’s barelycontained irritation or Sydney’s complete inability to read a room.</p>
 <p>"If things keep going like this, the whole top floor is going to be fully booked," Sydney remarked as they reached the last landing, glancing down the corridor with an air of mild amusement.</p>
 <p>"You’re not wrong," Cindy said, though her smile came out more tired than she intended.</p>
 <p>It was becoming a quietly strange situation, the top floor. Kunta had a room up here, that alone was the kind of thing that would make most people do a double take. Then there was Mark, who had practically moved in beside the Nexon Battery at this point, had slept there last night, and showed every sign of doing it again indefinitely. And now Lucy had been given her own room up here as well, separated from the others, which made a certain practical sense and yet still had the feeling of something deeply surreal.</p>

@@ -60,7 +60,7 @@ chapter = 52
 <p>The sight of her in normal clothes, reading a book like this was just another quiet morning was quite strange and once again, I was reminded she was truly a beautiful woman.</p>
 <p>Rather I was only surrounded by very beautiful women.</p>
 <p>What kind of luck was that?</p>
-<p>Mei’s callous words hung in the air, but none of us were surprised anymore. We’d all grown accustomed to her narcissistic tendencies, the way she could dismiss human suffering with the casual indifference of someone choosing what to have for breakfast. Her decision to stay behind was as predictable as the sunrise—self-preservation wrapped in the thin veneer of practicality.</p>
+<p>Mei’s callous words hung in the air, but none of us were surprised anymore. We’d all grown accustomed to her narcissistic tendencies, the way she could dismiss human suffering with the casual indifference of someone choosing what to have for breakfast. Her decision to stay behind was as predictable as the sunrise—selfpreservation wrapped in the thin veneer of practicality.</p>
 <p>I turned toward Christopher.</p>
 <p>"Christopher and I should definitely go," I said. "We need to scout ahead first, right?"</p>
 <p>Christopher ran a hand through his disheveled hair.</p>
@@ -76,7 +76,7 @@ chapter = 52
 <p>I watched them for a moment, noting the way Cindy’s shoulders gradually relaxed under Christopher’s patient explanation, before Rachel stepped forward and claimed my attention.</p>
 <p>"I’ll come," she said.</p>
 <p>Almost immediately, Rebecca chimed in, "I’m coming too."</p>
-<p>Rachel’s response was swift and non-negotiable. "No, Rebecca. You’re staying here."</p>
+<p>Rachel’s response was swift and nonnegotiable. "No, Rebecca. You’re staying here."</p>
 <p>Rebecca’s face crumpled with disappointment and frustration. "W...Why?! I want to come with you! Maybe we’ll find people who can help us. Maybe there are other survivors who—"</p>
 <p>"If there are people who can help us, we’ll talk to them and bring back information," Rachel said. "You don’t need to put yourself in danger for that, Rebecca."</p>
 <p>"Sister, I want to come—"</p>
@@ -113,7 +113,7 @@ chapter = 52
 <p>Damn her quick mind.</p>
 <p>"I just wanted to be prepared," I said weakly.</p>
 <p>Sydney stared at me for a long moment, and I could practically see the gears turning in her head. Then, unexpectedly, she laughed.</p>
-<p>"You’re really something, Ryan," she said, shaking her head. "So you were already thinking about the possibility of sleeping with me? Or were you planning this with someone else? Either way, it’s impressively forward-thinking and creepy at the same time."</p>
+<p>"You’re really something, Ryan," she said, shaking her head. "So you were already thinking about the possibility of sleeping with me? Or were you planning this with someone else? Either way, it’s impressively forwardthinking and creepy at the same time."</p>
 <p>"I wasn’t planning anything!" I protested, feeling my cheeks burn with embarrassment.</p>
 <p>Sydney’s smile turned mischievous, and for a moment she looked more like her old self. "You’re hopeless, you know that? If you hadn’t finished inside me, we wouldn’t be having this conversation."</p>
 <p>"I couldn’t help myself," I admitted.</p>

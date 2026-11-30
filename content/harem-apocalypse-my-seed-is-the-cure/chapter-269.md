@@ -77,7 +77,7 @@ chapter = 269
 <p>"He’s right," Maribel said from above, looking down. "Leave them."</p>
 <p>I looked at her for a second. Then at Theo.</p>
 <p>"Fine," I said.</p>
-<p>"Whatever," Cindy said breezily, already swinging her bag off her shoulder and unzipping it. She produced a compact handgun and the spike-handled knife she kept strapped inside the front pocket and held them out toward Theo with a pleasant smile. "Happy?"</p>
+<p>"Whatever," Cindy said breezily, already swinging her bag off her shoulder and unzipping it. She produced a compact handgun and the spikehandled knife she kept strapped inside the front pocket and held them out toward Theo with a pleasant smile. "Happy?"</p>
 <p>"Very," Theo said, taking them with considerably more warmth than he’d shown me. "Thank you."</p>
 <p>"Ryan barehanded could take every single one of you anyway," Cindy added, still smiling. "Just so you know. That’s what I meant by whatever."</p>
 <p>The warmth in Theo’s expression became strained around the edges.</p>
@@ -85,7 +85,7 @@ chapter = 269
 <p>Flinn came down from the barricade with a short, dismissive laugh. "This kid barely out of high school taking on our guys? Let him try Jake first. Then we’ll talk."</p>
 <p>I decided the most productive thing I could do with that was nothing, and I did it thoroughly.</p>
 <p>I looked up for Maribel.</p>
-<p>She wasn’t at the top of the barricade anymore—she’d already swung over and was dropping down the interior side, moving with the clean confidence of someone who’d done it a hundred times. It was actually a good jump. Controlled, well-timed—</p>
+<p>She wasn’t at the top of the barricade anymore—she’d already swung over and was dropping down the interior side, moving with the clean confidence of someone who’d done it a hundred times. It was actually a good jump. Controlled, welltimed—</p>
 <p>Her foot came down directly onto a crushed juice carton someone had left on the ground.</p>
 <p>The cardboard skidded.</p>
 <p>"Ha—no—!"</p>

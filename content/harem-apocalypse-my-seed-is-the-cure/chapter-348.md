@@ -64,7 +64,7 @@ chapter = 348
 <p>It didn’t take long. Gunshots cracked from somewhere inside, followed by shouting, overlapping voices bouncing off hard walls.</p>
 <p>"Kill them, idiots!"</p>
 <p>Loud, chaotic. They’d walked straight into Infected the moment they got through the door. I was just about to lean out and peek inside when something made me pull back, instinct, or maybe the Symbiote reacting before I consciously clocked the threat.</p>
-<p>An Infected came stumbling out of the entrance directly toward me. Moving with that particular locked-in focus, it had sensed Dullahan, drawn to the Symbiote like they sometimes were.</p>
+<p>An Infected came stumbling out of the entrance directly toward me. Moving with that particular lockedin focus, it had sensed Dullahan, drawn to the Symbiote like they sometimes were.</p>
 <p>No time to think. I stepped into it and swung the hand axe in a short clean arc, taking its head off before it could make noise. But two more were already pushing through behind it, and I could hear movement to my left as well.</p>
 <p>"Behind you!" Maribel’s voice cut sharp through the noise.</p>
 <p>I grabbed the Infected directly in front of me by the collar, twisted, and shoved it hard into the one coming up behind, both of them going down in a crash of limbs. One kick sent them skidding back. Then I turned and crossed to Maribel in three steps, putting down the one closing in on her before it reached her.</p>

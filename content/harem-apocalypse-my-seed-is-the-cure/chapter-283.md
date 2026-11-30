@@ -74,13 +74,13 @@ chapter = 283
 <p>Mei looked at him.</p>
 <p>"A fishing boat," he said, dropping his voice another register. "Small, wooden, paddles. I know it’s there because I used it before they locked me up. They keep it moored on the south side of the property, right where the garden backs up to the water."</p>
 <p>"And you think it’s still there," Mei said.</p>
-<p>"No reason for them to move it. It’s not exactly a tactical asset, it’s a beat-up fishing boat. They probably haven’t thought twice about it." He paused. "But we’d need someone to get it positioned. Behind the house, in the water, ready to go when we move. Otherwise we’re standing on the bank trying to untie a boat while people with guns figure out what the noise is."</p>
+<p>"No reason for them to move it. It’s not exactly a tactical asset, it’s a beatup fishing boat. They probably haven’t thought twice about it." He paused. "But we’d need someone to get it positioned. Behind the house, in the water, ready to go when we move. Otherwise we’re standing on the bank trying to untie a boat while people with guns figure out what the noise is."</p>
 <p>"Good luck with that part," Mei said.</p>
 <p>"I know someone who might," Keith said.</p>
 <p>His gaze had shifted.</p>
 <p>Mei followed the line of it across the yard.</p>
 <p>Tommy.</p>
-<p>He was standing apart from the others, holding his bowl without eating from it, his eyes on the dark-haired woman from the corridor — the one he’d guided out earlier, the one with the raw hands and the absent expression. He was watching her making sure she wasn’t going to run and was eating.</p>
+<p>He was standing apart from the others, holding his bowl without eating from it, his eyes on the darkhaired woman from the corridor — the one he’d guided out earlier, the one with the raw hands and the absent expression. He was watching her making sure she wasn’t going to run and was eating.</p>
 <p>"Him," Mei said.</p>
 <p>"You heard him in the corridor," Keith said. "He’s done. Whatever arrangement he thought he was part of, he’s checked out of it. He wants out and he wants to take her with him."</p>
 <p>Mei watched Tommy for a moment.</p>

@@ -10,7 +10,7 @@ chapter = 255
 <p>"But didn’t you tell her to leave?" Cindy pressed, her footsteps quickening to match mine, a note of panic threading through her voice now.</p>
 <p>"I did," I replied grimly. "Let’s just check and assess the situation. Stay behind me, Cindy—and I mean it this time."</p>
 <p>She nodded wordlessly, her expression sharpening into something more alert and serious.</p>
-<p>I needed to handle this quickly and quietly. Whatever Kunta was doing up there, every second she remained posed a potential threat to the sixty-plus people sleeping just floors below us. They’d just settled in for what they hoped would be their first real rest in days. The last thing any of them needed was a Starakian incident unfolding directly above their heads.</p>
+<p>I needed to handle this quickly and quietly. Whatever Kunta was doing up there, every second she remained posed a potential threat to the sixtyplus people sleeping just floors below us. They’d just settled in for what they hoped would be their first real rest in days. The last thing any of them needed was a Starakian incident unfolding directly above their heads.</p>
 <p>We bypassed several floors in quick succession, our footsteps muffled against the dusty carpet. When we finally reached the thirteenth floor—the same cramped, grimy room where I’d first discovered Kunta what felt like a lifetime ago—I swept my flashlight through every shadow and corner.</p>
 <p>Empty. Just dust motes and the skeletal remains of abandoned furniture.</p>
 <p>"She’s not here," Cindy murmured beside me.</p>
@@ -25,7 +25,7 @@ chapter = 255
 <p>Cindy was quiet for a moment, absorbing that. Then from somewhere far above us, a faint metallic sound drifted down—a clatter, followed by something distinctly mechanical. A whirring, intermittent and struggling.</p>
 <p>I knew that sound.</p>
 <p>We took the remaining stairs quickly, the Symbiote’s perception sharpening with every floor we gained, guiding me with increasing precision toward the source of that energy signature. Past the twentieth floor and up the final narrow staircase that I suspected few people had climbed in years.</p>
-<p>The twenty-first floor.</p>
+<p>The twentyfirst floor.</p>
 <p>The last hotel floor of the Whitesun Hotel.</p>
 <p>The corridor stretched before us in near total darkness, but at the far end, warm light leaked insistently through a gap in a partially open door—a trembling, amber glow that pulsed faintly, almost organically. I stretched my arm back instinctively, a silent signal for Cindy to stop and hold her position behind me.</p>
 <p>I approached the door slowly, controlling my breathing, letting the Symbiote energy gather beneath my skin and pool at my fingertips—ready to trigger the Time Freeze the instant I needed it.</p>
@@ -41,7 +41,7 @@ chapter = 255
 <p>Kunta winced, gritting her teeth in frustration—though whether at me or at herself, I couldn’t quite tell.</p>
 <p>"Damn it all..." She muttered darkly, hunching her shoulders. "I forgot how acute a Symbiote’s perception becomes with a compatible host. I completely miscalculated the detection radius—"</p>
 <p>"What part of ’leave this building’ was unclear to you?" I asked, crossing the remaining distance and looking down at her. "My entire group is living just floors below us. Children, elderly people, survivors who’ve been through hell. And you’re up here doing whatever this is with your dog—" I gestured at the tools and the sparking dog, "—in a room you haven’t bothered to conceal yourself in."</p>
-<p>"Sonny isn’t a dog!" Kunta snapped reflexively, hugging the mechanical creature with fierce protectiveness. "He’s a precision-engineered companion unit and he deserves more respect than—"</p>
+<p>"Sonny isn’t a dog!" Kunta snapped reflexively, hugging the mechanical creature with fierce protectiveness. "He’s a precisionengineered companion unit and he deserves more respect than—"</p>
 <p>"So you’re a Starakian."</p>
 <p>Cindy’s voice came quietly from behind me. I turned to find that she’d ignored my demand to stay back and had stepped into the doorway, her flashlight lowered as she studied Kunta with unconcealed fascination. Her eyes moved slowly over tunique features as Starakians from Kunta, grayish pale skin and horns.</p>
 <p>Kunta immediately tensed, drawing Sonny closer and watching Cindy with undisguised wariness.</p>
@@ -68,7 +68,7 @@ chapter = 255
 <p>Kunta pressed the back of her hand to her cheek roughly, as though annoyed at herself for the display of emotion.</p>
 <p>"I just..." Her voice came out fragile now. "I just want to see Zakthar again. That’s all I want. Once I find him—once I know he’s safe—I promise we’ll leave. Sonny and I will go and we won’t come near your people again..."</p>
 <p>The words dissolved into the dusty silence of the room.</p>
-<p>I looked at her for a long moment—this alien girl kneeling on the floor of an abandoned hotel at the top of the world, clutching a broken mechanical dog and crying over someone she’d lost. The anger I’d carried all the way up twenty-one flights of stairs began to diminish already.</p>
+<p>I looked at her for a long moment—this alien girl kneeling on the floor of an abandoned hotel at the top of the world, clutching a broken mechanical dog and crying over someone she’d lost. The anger I’d carried all the way up twentyone flights of stairs began to diminish already.</p>
 <p>I understood that feeling more than I wanted to admit.</p>
 <p>The ache of missing someone. Right now I was missing Mei, Elena and Alisha too.</p>
 <p>Grief had a universal language, it seemed. Even across species.</p>
@@ -77,7 +77,7 @@ chapter = 255
 <p>Just like Rachel, Cindy had a tendency toward softness that occasionally frustrated me a little bit, especially toward Starakians.</p>
 <p>But standing here in this dusty, silent room at the top of the world, watching a girl cry over someone she’d lost, I was beginning to think that softness might occasionally be the smarter instinct.</p>
 <p>"I might know where your companion Zakthar is," I said.</p>
-<p>Kunta’s head snapped up from the floor, her tear-streaked face transformed instantly by shock.</p>
+<p>Kunta’s head snapped up from the floor, her tearstreaked face transformed instantly by shock.</p>
 <p>"W—What?" She asked. "You—how would you—"</p>
 <p>"Do you really want to see him that badly?" I asked her.</p>
 <p>"I—Yes! Yes, I want to see him, of course I do—" She started, then seemed to catch herself, forcing her voice to steady. "I want to see him more than anything."</p>

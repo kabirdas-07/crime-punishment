@@ -51,7 +51,7 @@ chapter = 371
 <p>"Right," I said quietly, then nodded. "Okay, thanks."</p>
 <p>"Come on," Shannon said at once, tugging my sleeve again. "My brother’s room is upstairs."</p>
 <p>She dragged me toward the staircase before I could linger on the awkwardness too long, and I followed her up.</p>
-<p>The room she brought me to was clean. Not just tidy in the lazy way people pretended a room was tidy, but properly kept. The bed was made. The shelves were dust-free. The few things left out looked placed rather than abandoned. If nobody had told me, I never would’ve guessed the boy who used to live there was dead.</p>
+<p>The room she brought me to was clean. Not just tidy in the lazy way people pretended a room was tidy, but properly kept. The bed was made. The shelves were dustfree. The few things left out looked placed rather than abandoned. If nobody had told me, I never would’ve guessed the boy who used to live there was dead.</p>
 <p>Carmen had to be the one keeping it that way.</p>
 <p>That thought hit harder than I expected.</p>
 <p>A mother keeping a dead son’s room in order. Making the bed. Wiping the shelves. Leaving the space ready as if someone might still walk back into it.</p>

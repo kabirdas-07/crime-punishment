@@ -5,21 +5,21 @@ weight = 47
 chapter = 47
 +++
 
-<p>I was almost dark as we approached the two-story colonial house. I gripped my hand axe tighter.</p>
+<p>I was almost dark as we approached the twostory colonial house. I gripped my hand axe tighter.</p>
 <p>Christopher walked beside me, his own axe held. Behind us, the rest of our group maintained their position.</p>
 <p>The front door stood slightly ajar, no deadbolt or chain securing it from the inside. A promising sign, though we’d learned not to trust first impressions. I pushed it open slowly, listening for any sound of movement within.</p>
-<p>The interior revealed itself gradually as our eyes adjusted. I raised my torchlight illuminating a living room that told a story. The furniture remained—a burgundy leather couch, matching armchairs, an entertainment center with a flat-screen TV. But the personal touches were missing. No family photos on the mantelpiece, no books on the shelves, no throw pillows or decorative items that made a house a home.</p>
+<p>The interior revealed itself gradually as our eyes adjusted. I raised my torchlight illuminating a living room that told a story. The furniture remained—a burgundy leather couch, matching armchairs, an entertainment center with a flatscreen TV. But the personal touches were missing. No family photos on the mantelpiece, no books on the shelves, no throw pillows or decorative items that made a house a home.</p>
 <p>"It seems they packed and left in a hurry," Alisha said. She stood near the kitchen entrance as she looked around.</p>
-<p>In our new reality, houses fell into categories: those where families had evacuated safely, and those where... they hadn’t. The absence of bloodstains, the lack of that distinctive sweet-sick smell of decay, the way cabinet doors hung open as if someone had grabbed essentials and run—all good signs.</p>
+<p>In our new reality, houses fell into categories: those where families had evacuated safely, and those where... they hadn’t. The absence of bloodstains, the lack of that distinctive sweetsick smell of decay, the way cabinet doors hung open as if someone had grabbed essentials and run—all good signs.</p>
 <p>"We should sweep the entire house just to be certain," I said. "I’ll take the upper floor. You guys check down here—every closet, every room."</p>
 <p>Rachel stepped forward without hesitation. "I’m coming with you."</p>
-<p>There was something different in her voice, a confidence that hadn’t been a moment ago. The guilt that had weighed on her after she’d been infected—the feeling of being a burden, a liability—had transformed into determination after she’d killed that infected creature single-handedly.</p>
+<p>There was something different in her voice, a confidence that hadn’t been a moment ago. The guilt that had weighed on her after she’d been infected—the feeling of being a burden, a liability—had transformed into determination after she’d killed that infected creature singlehandedly.</p>
 <p>That was good for her.</p>
 <p>I nodded, grateful for the company. The stairs creaked under our weight as we climbed, each step echoing in the quiet house. My enhanced hearing—a side effect of everything that had happened to me—picked up nothing but the sound of our own breathing and the muffled voices of our companions below.</p>
-<p>The upstairs hallway stretched before us, doors on either side like silent sentinels. We moved methodically, clearing each room. Two smaller bedrooms, probably belonging to children based on the superhero wallpaper and glow-in-the-dark stars still clinging to one ceiling. A bathroom with towels neatly folded on the rack, as if the family had intended to return from a short trip. And finally, the master bedroom.</p>
+<p>The upstairs hallway stretched before us, doors on either side like silent sentinels. We moved methodically, clearing each room. Two smaller bedrooms, probably belonging to children based on the superhero wallpaper and glowinthedark stars still clinging to one ceiling. A bathroom with towels neatly folded on the rack, as if the family had intended to return from a short trip. And finally, the master bedroom.</p>
 <p>I tested the faucet in the ensuite bathroom—water flowed freely, still carrying the faint chill that suggested the utilities hadn’t been cut long. Small mercies in a world where hot showers had become luxury items. By the way electricity was still working.</p>
 <p>I pressed the switch on of the fourth and last room.</p>
-<p>The master bedroom was spacious, dominated by a king-sized bed with a thick comforter that looked impossibly inviting after weeks of sleeping on floors or thin camping mats. I couldn’t resist; I sat down on the edge and immediately sank into the memory foam mattress.</p>
+<p>The master bedroom was spacious, dominated by a kingsized bed with a thick comforter that looked impossibly inviting after weeks of sleeping on floors or thin camping mats. I couldn’t resist; I sat down on the edge and immediately sank into the memory foam mattress.</p>
 <p>"God, this is amazingly comfortable," I said, closing my eyes for a moment. "These people must have been doing well for themselves."</p>
 <p>Rachel settled beside me, though her posture remained more reserved. The mattress barely moved under her slight weight. "That’s... true," she agreed, but something in her tone suggested this level of comfort wasn’t foreign to her.</p>
 <p>I opened one eye. "You sound like you’ve slept on better beds than this."</p>
@@ -59,7 +59,7 @@ chapter = 47
 <p>"But it can cause... complications. Headaches, disorientation, pain that gets progressively worse until it could potentially..." I couldn’t finish the sentence.</p>
 <p>"Until it kills me?"</p>
 <p>"Until it damages your brain beyond repair," I said quietly. "But there is a way to prevent that. I might be able to stabilize the virus so it won’t harm you, so you’ll stay in complete control of yourself."</p>
-<p>A spark of hope flickered in her eyes. "Really? How do you—" She stopped mid-sentence, and I watched as understanding dawned on her face.</p>
+<p>A spark of hope flickered in her eyes. "Really? How do you—" She stopped midsentence, and I watched as understanding dawned on her face.</p>
 <p>When I looked away, unable to meet her gaze, her face flushed crimson and she turned her head sharply to the side.</p>
 <p>"This... this is..." She stammered.</p>
 <p>"I’m sorry," I said quickly, the words tumbling out in a rush. "I know how this sounds, and I swear I’m not lying to you or trying to manipulate you. You might die from this virus—at least from everything I understand about it—and it seems like we should act before symptoms really start manifesting. But I won’t force you, Rachel. Maybe I’m wrong. Maybe you don’t need stabilization. We could wait and see, but..."</p>
@@ -68,7 +68,7 @@ chapter = 47
 <p>She nodded slowly.</p>
 <p>I started to stand, thinking I should give her space to process, but something made me pause. "Rachel, there’s one more thing you need to know before you decide."</p>
 <p>She looked up at me, and I could see she was bracing herself for more bad news.</p>
-<p>"The stabilization process... it’s not a one-time thing. I would need to... we would need to..." I struggled with the words. "It would require multiple sessions to ensure the virus is properly stabilized."</p>
+<p>"The stabilization process... it’s not a onetime thing. I would need to... we would need to..." I struggled with the words. "It would require multiple sessions to ensure the virus is properly stabilized."</p>
 <p>"Multiple times?" She repeated, her voice catching slightly as a fresh wave of embarrassment colored her cheeks.</p>
 <p>"Yes," I confirmed, feeling heat rise in my own face. "I wish there was another way, but that’s what it takes."</p>
 <p>Rachel lowered her gaze, and I could practically see her mind racing, weighing her options, trying to process everything I’d just told her.</p>

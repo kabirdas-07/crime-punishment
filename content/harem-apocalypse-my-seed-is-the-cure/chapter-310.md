@@ -36,7 +36,7 @@ chapter = 310
 <p>Cindy and I said it at the same time, both of us turning to look at him with a shared flatness that apparently communicated itself clearly, because he held our gaze for exactly two seconds, then lowered himself back against the headboard with a sigh that came from somewhere defeated.</p>
 <p>"So it’s you, me, Sydney, and Rachel?" Cindy asked, turning back to me.</p>
 <p>"That’s the four of us, yeah. And I spoke to Marlon this morning, he’s going to send some of his people along to back us up. We’ll have more than just ourselves watching the perimeter."</p>
-<p>Cindy nodded, but her expression shifted slightly concerned. "Going in empty-handed though, not bringing Lucy, not doing the exchange — won’t that put Mei at risk? If Callighan realizes we never intended to follow through—"</p>
+<p>Cindy nodded, but her expression shifted slightly concerned. "Going in emptyhanded though, not bringing Lucy, not doing the exchange — won’t that put Mei at risk? If Callighan realizes we never intended to follow through—"</p>
 <p>"As long as he believes I still have Lucy, he has every reason to keep Mei safe," I said. "She’s his insurance. The moment he hurts her, he loses his leverage entirely and he knows it. I just need him to stay patient long enough."</p>
 <p>"But he’s going to ask why we haven’t brought her," Cindy pressed, working through it carefully. "We can’t just show up with nothing and no explanation. And we can’t tell him about the threat Gaspar made against her brother, Ryan, if that comes out—"</p>
 <p>"I know," I said. "We don’t touch that. Under any circumstances."</p>

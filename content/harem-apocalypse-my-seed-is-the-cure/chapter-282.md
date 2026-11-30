@@ -6,9 +6,9 @@ chapter = 282
 +++
 
 <p>Mei stood with her back against the closed door and looked at what Liam had brought her.</p>
-<p>Black trousers. White t-shirt. Both clean, both folded.</p>
+<p>Black trousers. White tshirt. Both clean, both folded.</p>
 <p>She turned the shirt over in her hands once, then set the thought aside. She needed to change. That was the only thing that mattered right now. The fact that the clothes had come from Liam’s hands was a detail she was going to file away in the same place she was filing everything else, the dark back corner of her mind where she put things she needed to function around without letting them touch her.</p>
-<p>She stripped out of the skirt and top she’d been wearing since before all of this, which had long since passed the point of comfort, and pulled on the trousers. They fit reasonably well. The t-shirt was another matter, too wide in the shoulders, too long in the torso, clearly not selected with her frame in mind. She tucked it in as best she could, adjusted the waist, and stood there for a moment in the quiet of the room, looking at nothing in particular.</p>
+<p>She stripped out of the skirt and top she’d been wearing since before all of this, which had long since passed the point of comfort, and pulled on the trousers. They fit reasonably well. The tshirt was another matter, too wide in the shoulders, too long in the torso, clearly not selected with her frame in mind. She tucked it in as best she could, adjusted the waist, and stood there for a moment in the quiet of the room, looking at nothing in particular.</p>
 <p>Then she reached for the door handle.</p>
 <p>She’d barely pulled it open when the corridor outside exploded.</p>
 <p>A body hit the metal railing directly across from her, loud and sharp and close enough to make her flinch backward. The door to her left had swung open at the same moment, and the person who’d just been thrown against the railing was Tommy, who was scrabbling for purchase with both hands and a look on his face that had gone well past surprised into genuinely frightened.</p>
@@ -42,7 +42,7 @@ chapter = 282
 <p>Keith dropped. His knees hit the floor and he stayed there for a moment, hands braced against the ground, dragging air back. The coughing came in waves, bent him forward, shook through him.</p>
 <p>Romero looked down at him smiling.</p>
 <p>"Small warning," he said, to no one in particular, spreading his hands in a lazy shrug. "He keeps pushing. We keep offering him the same arrangement, stay quiet, stay useful, and nothing happens to him." He glanced at the man behind him. "He doesn’t seem to want to learn."</p>
-<p>"Go to hell," Keith managed, between coughs. He raised his eyes from the floor, red-rimmed and furious. "Go to fucking hell."</p>
+<p>"Go to hell," Keith managed, between coughs. He raised his eyes from the floor, redrimmed and furious. "Go to fucking hell."</p>
 <p>"Definitely her brother," Romero said, as if this confirmed something he’d always suspected. He reached into his jacket and produced a cigarette, the lighter following in the same unhurried motion. He lit it, took a slow, considered drag, and then leaned forward slightly and exhaled the smoke directly into Keith’s face, at close range, watching the reaction with a smile that had nothing behind it.</p>
 <p>"You know your situation, little Keith," he said. "You eat when we let you eat, you sleep when we let you sleep, and everything your sister is working her ass off out there to maintain, the arrangements, the civility, the reason you’re breathing right now, that all goes away the moment we decide you’re not worth the trouble." He straightened up, tucking the cigarette between his lips. "So sit down. Eat. Shit. Repeat. It’s a simple schedule."</p>
 <p>He paused, eyes narrowing to slits.</p>
@@ -68,7 +68,7 @@ chapter = 282
 <p>A moment passed. Then another.</p>
 <p>Then he came back out, one hand wrapped carefully around a woman’s arm, guiding her forward as gently as possible but it was difficult.</p>
 <p>Mei looked at her.</p>
-<p>She appeared to be in her mid-twenties, though the state of her made the exact number difficult to land on. Her dark hair was tangled and unwashed, hanging around a face that had gone gaunt.</p>
+<p>She appeared to be in her midtwenties, though the state of her made the exact number difficult to land on. Her dark hair was tangled and unwashed, hanging around a face that had gone gaunt.</p>
 <p>Bruises mapped her forearms in overlapping patterns, some faded to yellow and green, some newer and still dark. Her hands were the worst of it: the fingernails cracked and bloodied, the tips of her fingers raw and scraped, as though she’d spent significant time dragging them against a hard surface. A wall, maybe.</p>
 <p>The woman’s eyes moved across the corridor fearfully.</p>
 <p>Keith saw her.</p>
@@ -79,7 +79,7 @@ chapter = 282
 <p>Liam moved fast and without warning, the hand holding the knife swinging in a sharp arc, hitting with the pommel.</p>
 <p>Keith went down, momentum carrying him backward, landing hard at Mei’s feet with his hand already coming up to cover his nose, blood appearing immediately between his fingers. He sat there for a moment, stunned, blinking through it.</p>
 <p>Mei looked down at him wondering how many time he was going to get beaten up today.</p>
-<p>Tommy meanwhile had frozen in place, still holding the dark-haired woman’s arm, watching the spot where Keith had been standing with an expression that had stopped being neutral and was currently doing several complicated things at once. When he looked at Liam, something in his face had made a decision.</p>
+<p>Tommy meanwhile had frozen in place, still holding the darkhaired woman’s arm, watching the spot where Keith had been standing with an expression that had stopped being neutral and was currently doing several complicated things at once. When he looked at Liam, something in his face had made a decision.</p>
 <p>"I’m done with this," he said, low and tight. "I’m done with it, Liam. I didn’t sign up for—"</p>
 <p>"You didn’t sign up for anything, that’s the point," Liam said, already straightening up like nothing had happened. "You’re here. This is what here looks like."</p>
 <p>"Emily." Tommy’s jaw tightened. "I’m getting her out. Once this whole thing with the Boardwalk group wraps up, I’m taking her and we’re leaving."</p>

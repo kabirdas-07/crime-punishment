@@ -10,7 +10,7 @@ chapter = 372
 <p>Yeah.</p>
 <p>Turns out I’d been lying to myself yesterday about being fine sleeping on the ground.</p>
 <p>One night in an actual bed and suddenly all my standards came crawling back from the dead.</p>
-<p>What made it worse was how completely I’d been out. No half-waking. No shifting around. No snapping awake at every little sound like somebody might decide to split my skull open while I slept. I had just dropped and stayed gone.</p>
+<p>What made it worse was how completely I’d been out. No halfwaking. No shifting around. No snapping awake at every little sound like somebody might decide to split my skull open while I slept. I had just dropped and stayed gone.</p>
 <p>Honestly, I’d slept even better than I had back in the Whitesun Hotel.</p>
 <p>That thought lasted right up until I looked toward the window and noticed how bright it already was.</p>
 <p>I froze.</p>
@@ -94,7 +94,7 @@ chapter = 372
 <p>She kept going like she hadn’t just said something weird. "He probably fell for her pretty eyes."</p>
 <p>"No, it’s not about that," I said at once.</p>
 <p>Then, annoyingly, my brain betrayed me.</p>
-<p>Because Summer’s eyes were... yeah. Hard to ignore. That aqua-green color of hers was the kind of thing you noticed whether you wanted to or not, bright enough to almost look turquoise in the light. Not a normal color. Not the kind you forgot after seeing once.</p>
+<p>Because Summer’s eyes were... yeah. Hard to ignore. That aquagreen color of hers was the kind of thing you noticed whether you wanted to or not, bright enough to almost look turquoise in the light. Not a normal color. Not the kind you forgot after seeing once.</p>
 <p>I paused for half a second.</p>
 <p>Probably from her mother, I thought.</p>
 <p>Honestly, she probably got everything from her mother. I still didn’t see a single damn resemblance between her and Marlon. Nothing. Not in the face, not in the attitude, not in the way either of them moved. If someone told me they weren’t related, I’d believe it on the spot.</p>

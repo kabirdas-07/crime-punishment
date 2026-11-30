@@ -10,11 +10,11 @@ chapter = 9
 <p>"I mean, she’ll sleep with anyone, but still..." Another added, followed by more snickers.</p>
 <p>I kept my face neutral, staring at a crack in the wall as if it was the most fascinating thing I’d ever seen. Inside, though, I was kicking myself. Why the hell did I have to use Sara’s name? Of all the girls in school, why her? I could have picked literally anyone else—Jennifer from chemistry class, or that quiet girl from the library, or even made up a completely fictional person.</p>
 <p>But no, in my panic, Sara Clinton was the first name that popped into my head. Maybe because she was infamous enough that everyone would believe it without question. Sara had a reputation that preceded her by about three hallways—the kind of girl who was whispered about in locker rooms and discussed in hushed tones during lunch. She was beautiful, sure, but she was also known for being... generous with her affections.</p>
-<p>I wanted to laugh. These same people found it completely believable that I could hook up with Sara Clinton, but the idea of me being with Emily Johnson? That was apparently so far-fetched it never even crossed their minds which was understandable in some ways.</p>
+<p>I wanted to laugh. These same people found it completely believable that I could hook up with Sara Clinton, but the idea of me being with Emily Johnson? That was apparently so farfetched it never even crossed their minds which was understandable in some ways.</p>
 <p>Maybe that was exactly why they bought the Sara story so easily. In their minds, I was the type of guy who would chase after the school’s most easiest girl rumoured and proved to be a prostiture, not the type who could win over someone like Emily, the Princess of the school.</p>
 <p>The laughter continued, but I noticed it had a different quality to it now—almost forced, like they were trying too hard to find something funny. Maybe they needed this distraction. Maybe mocking me was their way of coping with the fact that there were literal monsters roaming outside, that their normal lives had been shattered in the span of a few hours.</p>
 <p>I let them have their moment. If my humiliation could give them a few minutes of normalcy, then so be it.</p>
-<p>For the next several hours, I remained in my corner like a social pariah. No one approached me, no one tried to include me in their conversations. I watched as Liam gathered the core group around him—Tommy, Emily, Jessica, Mat, and a few others I recognized from various classes. They huddled together near the windows, speaking in low voices, occasionally gesturing toward the barricaded door or pointing at what looked like a hand-drawn map of the school.</p>
+<p>For the next several hours, I remained in my corner like a social pariah. No one approached me, no one tried to include me in their conversations. I watched as Liam gathered the core group around him—Tommy, Emily, Jessica, Mat, and a few others I recognized from various classes. They huddled together near the windows, speaking in low voices, occasionally gesturing toward the barricaded door or pointing at what looked like a handdrawn map of the school.</p>
 <p>They were planning something. An escape route, maybe.</p>
 <p>Whatever it was, they clearly didn’t think I was worth including.</p>
 <p>Emily kept glancing back at me, her eyes silently pleading for me to join them. Each time our eyes met, she would tilt her head slightly toward the group, raising her eyebrows in a way that clearly said, "Get over here." But I just looked away, focusing on anything else.</p>
@@ -26,14 +26,14 @@ chapter = 9
 <p>Maybe if I’d been bolder earlier, if I’d made my move before Tommy did, things would have been different. Maybe if I’d been more selfish when I spotted Tommy in the gymnasium, not saying anything about seeing him.... We could have been on the road by now, just the two of us, and maybe I would have had the time to show her that I could be what she needed.</p>
 <p>But I hadn’t done any of that, had I? Even in the middle of a crisis, even when I had the perfect opportunity to be selfish, I’d done what I thought was right. I’d helped her find Tommy because I knew that’s what she wanted, because I loved her enough to want her to be happy, even if it wasn’t with me.</p>
 <p>God, I was such an idiot.</p>
-<p>I shook my head, trying to dislodge these thoughts. This wasn’t the time for self-pity or what-ifs. There were bigger things to worry about than my pathetic love life. Like survival. Like finding out if my mom was still alive.</p>
+<p>I shook my head, trying to dislodge these thoughts. This wasn’t the time for selfpity or whatifs. There were bigger things to worry about than my pathetic love life. Like survival. Like finding out if my mom was still alive.</p>
 <p>The group meeting dragged on for what felt like hours. I watched Liam gesturing animatedly, his voice rising and falling as he outlined whatever brilliant plan he’d come up with. Tommy nodded along, occasionally adding his own comments, while Emily seemed to listen but also thinking about something else.</p>
 <p>Finally, as the shadows were growing longer and the light outside was beginning to fade, their huddle broke up. It was time to make my move.</p>
 <p>I stood up slowly, my legs stiff from sitting in the same position for so long, and walked over to where Liam was standing near the center of the hall.</p>
 <p>"I need to talk to you," I said.</p>
 <p>Liam looked up from the map he was folding, his eyebrows raising in surprise. "Well, well. Look who finally decided to join the land of the living. What’s up, lover boy?"</p>
 <p>A few people snickered at the nickname, but I ignored them. "I’m leaving."</p>
-<p>The room went quiet. Conversations stopped mid-sentence, and all eyes turned toward us. Even Emily, who had been talking quietly with Jessica, looked up with a startled expression.</p>
+<p>The room went quiet. Conversations stopped midsentence, and all eyes turned toward us. Even Emily, who had been talking quietly with Jessica, looked up with a startled expression.</p>
 <p>"You’re leaving?" Liam repeated, a small laugh escaping his lips. "As in, leaving the the place? Leaving the school? Leaving your mind?"</p>
 <p>"I need to check on my mom," I said, ignoring his mockeries. "She may be still in our apartment, and I need to know if she’s okay."</p>
 <p>I’d already asked around about using someone’s phone to call her, but apparently, all the cell towers in the area were down. Whether it was just local or something bigger—maybe all of New York, maybe the whole country—nobody knew.</p>
@@ -61,7 +61,7 @@ chapter = 9
 <p>Emily smiled at my words, her expression softening. "Yeah..." She turned around, her smile fading into an emotion I couldn’t quite decipher before she walked away.</p>
 <p>I turned to leave, feeling Mat clear the way out for me. But just as I was about to step out, another voice called out, stopping me in my tracks.</p>
 <p>"Wait, I’m coming with you."</p>
-<p>I turned around to see a striking very pretty dark-haired girl, who looked about a year older than me. She was wearing the same uniform as the rest of us, but her style was distinctly gothic. Her lips were glossed black, and she wore a black jacket, her black bag adorned with various gothic accessories.</p>
+<p>I turned around to see a striking very pretty darkhaired girl, who looked about a year older than me. She was wearing the same uniform as the rest of us, but her style was distinctly gothic. Her lips were glossed black, and she wore a black jacket, her black bag adorned with various gothic accessories.</p>
 <p>"What are you blabbering about, Sydney?" Liam asked, clearly annoyed.</p>
 <p>"I’m not going to repeat myself. I’m leaving this shithole," Sydney said, walking toward me.</p>
 <p>"You serious?" I asked, taken aback by her sudden decision.</p>

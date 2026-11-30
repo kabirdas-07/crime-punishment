@@ -41,7 +41,7 @@ chapter = 364
 <p>"I’m not stupid enough to approach him like that," Mei said. "I told him plainly, if he wants any real chance of getting Emily out, he needs to work with us. That’s not management, that’s just the truth."</p>
 <p>"His girlfriend," Keith muttered, dragging his spoon around the bottom of his bowl with thinly veiled irritation. "He wants to save his girlfriend. Meanwhile Emily’s been in a basement for weeks and if she were mine I’d have found a way to—"</p>
 <p>"Weren’t you the one calling her a monster?" Mei turned to look at him, eyes narrowed. "Specifically and repeatedly, if I remember correctly. That it was dangerous to let her out."</p>
-<p>"That’s completely different," Keith said, without a trace of self-awareness.</p>
+<p>"That’s completely different," Keith said, without a trace of selfawareness.</p>
 <p>"Is it."</p>
 <p>"Obviously. If she was my girlfriend, or my sister, it changes everything. You can’t hold that against me."</p>
 <p>"You are a hypocrite," Mei snorted.</p>

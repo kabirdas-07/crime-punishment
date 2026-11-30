@@ -6,7 +6,7 @@ chapter = 328
 +++
 
 <p>Marlon and I stepped outside together, leaving the warmth of the house and the noise of the table behind us.</p>
-<p>I walked beside him without saying much at first. I knew Marlon well enough by now to understand he didn’t call people out for small talk. He had a reason for everything, and he’d get to it in his own time. So I kept my mouth shut and waited, already half-certain I knew where this was going.</p>
+<p>I walked beside him without saying much at first. I knew Marlon well enough by now to understand he didn’t call people out for small talk. He had a reason for everything, and he’d get to it in his own time. So I kept my mouth shut and waited, already halfcertain I knew where this was going.</p>
 <p>"You met him again, didn’t you," he said. Not really a question.</p>
 <p>"I did," I nodded.</p>
 <p>A few more steps passed in silence. The gravel crunched softly under our feet.</p>
@@ -46,7 +46,7 @@ chapter = 328
 <p>And on top of everything else, the enemy wasn’t some desperate survivor swinging a bat. Gaspar was an experienced Symbiote Host. Whatever I thought I was capable of, I had to factor that in every single time.</p>
 <p>"You’re worrying," Marlon said beside me, not looking over.</p>
 <p>"Yeah," I said. I didn’t bother denying it.</p>
-<p>He was quiet for a moment. Then, in that gruff, matter-of-fact way of his — "I don’t think Callighan is scum enough to let a girl her age die. So don’t lose sleep over that part."</p>
+<p>He was quiet for a moment. Then, in that gruff, matteroffact way of his — "I don’t think Callighan is scum enough to let a girl her age die. So don’t lose sleep over that part."</p>
 <p>"It’s not just Mei," I said, and my expression shifted into something I couldn’t quite keep clean. "It’s getting Mei back. Getting Emily back. Making sure nobody else dies in the process. Making sure the peace we were barely starting to rebuild doesn’t get torn apart again before it even has a chance to hold."</p>
 <p>The thought of Jackson Township moved through me before I could stop it.</p>
 <p>I pressed my lips together.</p>
@@ -59,7 +59,7 @@ chapter = 328
 <p>"You’re making a good face."</p>
 <p>Marlon’s voice cut through the noise in my head.</p>
 <p>I blinked. "Huh?"</p>
-<p>He glanced over at me, and the corner of his mouth pulled into something that was almost a smirk, rare enough on him that it actually registered. Then he reached over and slapped me hard across the back, open-palmed, the kind of hit that rattled your teeth.</p>
+<p>He glanced over at me, and the corner of his mouth pulled into something that was almost a smirk, rare enough on him that it actually registered. Then he reached over and slapped me hard across the back, openpalmed, the kind of hit that rattled your teeth.</p>
 <p>I grunted.</p>
 <p>"That’s the face of a leader," he said simply. "Now you have to act like one. Be strong enough to face whatever comes and protect your own."</p>
 <p>I turned the word over in my head.</p>

@@ -10,7 +10,7 @@ chapter = 61
 <p>I stood slowly, every muscle in my body tense as a bowstring. "Something," I replied, already moving toward the makeshift barrier that protected us.</p>
 <p>I approached it cautiously.</p>
 <p>But beyond the barrier, in the growing darkness, something else entirely waited.</p>
-<p>I pressed my face close to a gap between two metal sheets, peering into the gloom. At first, there was nothing but the familiar urban wasteland—abandoned cars, broken streetlights standing like dead sentinels, and the ever-present smell of decay that had become the world’s new perfume.</p>
+<p>I pressed my face close to a gap between two metal sheets, peering into the gloom. At first, there was nothing but the familiar urban wasteland—abandoned cars, broken streetlights standing like dead sentinels, and the everpresent smell of decay that had become the world’s new perfume.</p>
 <p>Then I heard it. The groans.</p>
 <p>They’d always been there. But this time something was slightly different. The groans seemed... coordinated. Purposeful.</p>
 <p>And they were getting closer.</p>
@@ -18,7 +18,7 @@ chapter = 61
 <p>What I heard made my blood run cold.</p>
 <p>"There are more of them," I whispered to myself, watching the darkness seem to shift and writhe with barely visible movement. "And they’re not just wandering anymore."</p>
 <p>I turned and went back inside the Municipality building.</p>
-<p>Inside, about thirty people were scattered around makeshift tables, sharing what passed for dinner in our post-apocalyptic world.</p>
+<p>Inside, about thirty people were scattered around makeshift tables, sharing what passed for dinner in our postapocalyptic world.</p>
 <p>Margaret sat at the central table, discussing something in low tones with several of the settlement’s defenders.</p>
 <p>The conversation died as I approached, my urgency apparently written across my face.</p>
 <p>"Margaret," I said. "The infected—they’re approaching. And I think those people you mentioned, the ones who destroyed the gates, they might be coming too."</p>
@@ -45,7 +45,7 @@ chapter = 61
 <p>Martin, bless him, stepped forward immediately. "Brad, what the hell are you saying? I told you—this man saved Joel’s life. Risked his own neck to save him from an Infected Dog."</p>
 <p>But Brad was on a roll now, feeding off his own paranoia. "Look, I’m just saying he could be a spy or something. You know how it works—gain our trust, infiltrate our group, gather intelligence about our defenses, our numbers, our resources. Then report back to his real masters."</p>
 <p>"You’ve been watching too many movies, Brad," I said glaring.</p>
-<p>"Movies?" He practically spit the word. "There are fucking zombies walking around outside trying to eat our faces, and you think having enemy spies is too far-fetched? Wake up, man! The old rules don’t apply anymore!"</p>
+<p>"Movies?" He practically spit the word. "There are fucking zombies walking around outside trying to eat our faces, and you think having enemy spies is too farfetched? Wake up, man! The old rules don’t apply anymore!"</p>
 <p>Rachel, who’d been quietly supportive until now, finally spoke up. Her voice carried a sharp edge that I’d rarely heard from her. "He’s trying to help you people. Can’t you see that?"</p>
 <p>Brad’s attention shifted to her, and his expression changed. He looked her up and down with the kind of predatory appraisal that had probably gotten him in trouble even before the world ended. "What’s a hot piece like you doing with a guy like him anyway?" He asked with a smirk.</p>
 <p>"Brad." Margaret sighed. "That’s enough."</p>
@@ -70,7 +70,7 @@ chapter = 61
 <p>"Hold on," I told her, working to lift the debris. "We’re going to get you out of here."</p>
 <p>Rachel appeared beside me, already tending to another injured defender. "W...hat could do something like this?" She asked, her voice tight with panic. "Is there some kind of weapon that could cause this much damage? Maybe a fire arm"</p>
 <p>I continued working to free the trapped woman. "I... I have no idea," I said, finally managing to pull her clear of the wreckage. Her leg was definitely broken, possibly in multiple places. "We need to get everyone injured inside. Now."</p>
-<p>The injured were quickly carried into the Municipality building by those too young or too old to fight. I watched as the settlement’s non-combatants—elderly residents, parents with small children, anyone not equipped for battle—transformed into a medical team, using torn clothing for bandages and furniture as stretchers.</p>
+<p>The injured were quickly carried into the Municipality building by those too young or too old to fight. I watched as the settlement’s noncombatants—elderly residents, parents with small children, anyone not equipped for battle—transformed into a medical team, using torn clothing for bandages and furniture as stretchers.</p>
 <p>They were quite ready even though it had been only four days.</p>
 <p>Rachel and I returned to the perimeter, where the full scope of our situation was becoming clear.</p>
 <p>"Infected!" Came a shout from one of them. "A whole group of them! At least fifty, maybe more!"</p>

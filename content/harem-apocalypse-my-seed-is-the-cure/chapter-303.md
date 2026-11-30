@@ -8,7 +8,7 @@ chapter = 303
 <p>A couple of minutes before Rebecca came bursting through Kunta’s door, the room down the hall had been running calmly or maybe not that much.</p>
 <p>Christopher and Sydney had, at some point during the long hours of the evening, pulled a table into the center of the room and positioned themselves behind it on their chairs. The effect, unintentionally, was exactly that of two detectives who had just sat their suspects down for a long conversation and had nowhere else to be.</p>
 <p>Across from them, Lucy and Penny had nowhere to go and no means to get there regardless.</p>
-<p>Lucy was secured with rope, the same practical, no-nonsense arrangement that had been in place since the beginning. Penny had chains, which had required more effort to source but were considerably more appropriate given what she was capable of. She’d shown no signs of slipping back into whatever state Gaspar had left inside her, hours had passed and she’d remained quiet and present and entirely herself but nobody was in a position to take that for granted yet, so the chains stayed.</p>
+<p>Lucy was secured with rope, the same practical, nononsense arrangement that had been in place since the beginning. Penny had chains, which had required more effort to source but were considerably more appropriate given what she was capable of. She’d shown no signs of slipping back into whatever state Gaspar had left inside her, hours had passed and she’d remained quiet and present and entirely herself but nobody was in a position to take that for granted yet, so the chains stayed.</p>
 <p>Both women had resigned themselves to the reality of their situation, which mostly involved sitting there while Christopher and Sydney talked.</p>
 <p>Sydney was leaning back in her chair with her elbow on the table, chin resting in her palm, staring at Christopher with the look of someone who has just been handed a story they intend to get every detail out of.</p>
 <p>"There is no fucking way," she said.</p>
@@ -32,7 +32,7 @@ chapter = 303
 <p>"Fine." Sydney adjusted. She pointed at Lucy again, this time with more restrained outrage. "How about I will never forgive you for what you did to Mei!! How’s that? More natural?"</p>
 <p>"Worse, somehow," Christopher said.</p>
 <p>Sydney crossed her arms and leaned back, reconsidering her approach.</p>
-<p>The room had, by this point, settled into a rhythm that nobody had exactly planned for. Sydney’s commentary ran at a near-constant pace, shifting targets fluidly between Lucy, abstract concepts, and Christopher himself whenever she felt he was getting too comfortable. Christopher responded to roughly forty percent of it and ignored the rest. Lucy had stopped trying to engage and had retreated into a flat, burning silence. Penny had not said a word in a considerable amount of time.</p>
+<p>The room had, by this point, settled into a rhythm that nobody had exactly planned for. Sydney’s commentary ran at a nearconstant pace, shifting targets fluidly between Lucy, abstract concepts, and Christopher himself whenever she felt he was getting too comfortable. Christopher responded to roughly forty percent of it and ignored the rest. Lucy had stopped trying to engage and had retreated into a flat, burning silence. Penny had not said a word in a considerable amount of time.</p>
 <p>"So, Christopher," Sydney said, shifting gears suddenly. A small smile crept in at the corner of her mouth. "How are you feeling?"</p>
 <p>"About what?" Christopher said, yawning into the back of his hand.</p>
 <p>"About Lucy." She gestured toward her. "You’ve been with her all day. Just the two of you, mostly. That’s more quality time than some couples manage in a week." She tilted her head, the smile growing. "Did anything stir inside you? Any feelings you weren’t expecting?"</p>
@@ -48,13 +48,13 @@ chapter = 303
 <p>"Just us girls now," she said cheerfully.</p>
 <p>Neither of them said anything.</p>
 <p>Sydney, predictably, had not let the silence last.</p>
-<p>Even with Christopher gone and only two tied-up women left in the room as her audience, she had continued the conversation or rather, her side of it. Lucy’s expression had been doing something involuntary and increasingly strained in response to each new comment, the muscle in her jaw working steadily against whatever she kept deciding not to say.</p>
+<p>Even with Christopher gone and only two tiedup women left in the room as her audience, she had continued the conversation or rather, her side of it. Lucy’s expression had been doing something involuntary and increasingly strained in response to each new comment, the muscle in her jaw working steadily against whatever she kept deciding not to say.</p>
 <p>Penny had on the other hand chose to stay silent but then her whole body stiffened.</p>
 <p>The warmth hit first. A sudden flush running up through her body from somewhere she couldn’t identify, spreading fast and unwelcome, followed immediately by goosebumps racing down both arms in the same moment. Her skin prickled. Her stomach dropped.</p>
 <p>She knew this despicable feeling.</p>
 <p>No, she thought, and the word barely made it past her lips before her eyes were no longer her own.</p>
-<p>The yellow bled in from the edges like ink dropped in water, spreading, filling, swallowing the color of her irises entirely until there was nothing left of her in them. Her head dropped forward on a slack neck, hair falling across her face, her body going momentarily still with the awful stillness of a puppet mid-handoff.</p>
-<p>Sydney’s attention sharpened immediately. She’d been mid-sentence when something in the air shifted and her Dullahan instincts caught it before her conscious mind did, a change in temperature.</p>
+<p>The yellow bled in from the edges like ink dropped in water, spreading, filling, swallowing the color of her irises entirely until there was nothing left of her in them. Her head dropped forward on a slack neck, hair falling across her face, her body going momentarily still with the awful stillness of a puppet midhandoff.</p>
+<p>Sydney’s attention sharpened immediately. She’d been midsentence when something in the air shifted and her Dullahan instincts caught it before her conscious mind did, a change in temperature.</p>
 <p>She glanced sideways. "Hey? You okay over there? What’s her name again?"</p>
 <p>"Penny," Lucy said, her eyes fixed on the woman beside her warily.</p>
 <p>Lucy knew Penny, had seen her around Brigantine, in Gaspar’s orbit, in the way all of the broken ones tended to orbit him. She’d written her off as another casualty of whatever Gaspar did to people when he decided they were useful to him. She hadn’t known about the attack on Ryan, they hadn’t told her the details but looking at Penny now, she was starting to fill in the gaps herself.</p>
@@ -66,9 +66,9 @@ chapter = 303
 <p>"Hnngh—"</p>
 <p>Penny was already moving. The chains binding her to the chair had gone taut as she threw herself against them, her body working with unthinking ferocity just in getting free and getting to the target.</p>
 <p>"What is happening—" Lucy’s voice pitched up sharply.</p>
-<p>And then Penny’s eyes found her. That terrible yellow gaze swung and landed on Lucy. There was nothing behind those eyes right now, no recognition, no decision-making, no person.</p>
+<p>And then Penny’s eyes found her. That terrible yellow gaze swung and landed on Lucy. There was nothing behind those eyes right now, no recognition, no decisionmaking, no person.</p>
 <p>The tentacle coiled and struck.</p>
-<p>Lucy’s body reacted before her mind caught up, she slammed her foot into the floor and threw her weight backward, tipping the chair out from under herself and crashing to the ground. The tentacle punched into the concrete where she’d been sitting a half-second before, leaving a crack in the floor that hadn’t been there.</p>
+<p>Lucy’s body reacted before her mind caught up, she slammed her foot into the floor and threw her weight backward, tipping the chair out from under herself and crashing to the ground. The tentacle punched into the concrete where she’d been sitting a halfsecond before, leaving a crack in the floor that hadn’t been there.</p>
 <p>"Release me!" Lucy shouted, already wrenching her wrists against the rope binding them, fighting the knot. "Get me out of this—"</p>
 <p>"I’m a little occupied at the moment!" Sydney called back, blood trickling from the corner of her mouth as she pushed herself upright against the wall, one arm pressed against her ribs where the impact had done something unpleasant.</p>
 <p>She grabbed the wooden rod she’d set aside earlier and got back to her feet, forcing her breath to even out despite the sharp protest from her side.</p>
@@ -83,7 +83,7 @@ chapter = 303
 <p>Penny had already turned her attention back to Lucy.</p>
 <p>Lucy was on the ground, chair cracked beneath her, working the rope binding her wrists against a broken chair leg with everything she had. She was close, she could feel the fibers starting to give but the tentacle was already tracking toward her, gathering speed aimed at her with deadly intent.</p>
 <p>BANG!</p>
-<p>The sound hit the room like a thunderclap and the tentacle burst apart mid-trajectory, yellow residue spraying across the floor.</p>
+<p>The sound hit the room like a thunderclap and the tentacle burst apart midtrajectory, yellow residue spraying across the floor.</p>
 <p>Sydney exhaled and turned toward the doorway, a strained smile pulling at the corner of her bloodied mouth.</p>
 <p>"Finally done out there?"</p>
 <p>"Shut up," Christopher said, already in motion, scanning the room in a single sweep, Lucy on the ground, Penny in the chair with one chain broken, Sydney battered and bleeding. His gun was up, barrel tracking.</p>

@@ -10,18 +10,18 @@ chapter = 235
 <p>I didn’t really have a choice in the matter. I pushed myself up from my crouch and started chasing after her, my longer stride allowing me to begin closing the gap despite her head start.</p>
 <p>I needed to resolve this misunderstanding immediately, before she managed to alert her community and create a cascade of serious problems. If the Boardwalk Community received a panicked report that Callaghan’s men were lurking suspiciously outside their defensive perimeter, armed and covered in blood they would almost certainly respond with overwhelming force.</p>
 <p>Their fighters would immediately grab weapons and pour out into the streets, tense and ready for conflict. And if they ended up stumbling across Martin’s clearing teams who were innocently working to secure the area around the Whitesun Hotel, the Boardwalk guards would likely open fire first and ask questions later.</p>
-<p>The resulting firefight would be quite catastrophic—friendly survivors killing each other based on a simple miscommunication, creating exactly the kind of inter-community violence that would doom any hope of cooperation or alliance.</p>
+<p>The resulting firefight would be quite catastrophic—friendly survivors killing each other based on a simple miscommunication, creating exactly the kind of intercommunity violence that would doom any hope of cooperation or alliance.</p>
 <p>Dozens could die. The fragile relationship I’d been carefully building with Marlon’s community would be destroyed instantly. And it would all be my fault for failing to properly explain my presence to one frightened girl.</p>
 <p>I absolutely needed to prevent that nightmare scenario, which meant I had to catch up to her and force a conversation before she reached anyone who could mobilize a response.</p>
 <p>"Wait a minute!" I shouted, my voice carrying across the open space as I accelerated into a full sprint. "Just stop and listen—I can explain!"</p>
 <p>But obviously she didn’t slow down or even glance back.</p>
 <p>Instead, I watched with growing disbelief as she abruptly changed direction and ran directly through the shattered glass entrance of the Piers Shop Mall, disappearing into the darkened interior.</p>
 <p>Are you actually kidding me right now?</p>
-<p>This was quite possibly the worst location she could have chosen if her goal was to escape pursuit and find safety. The mall was a massive, multi-level labyrinth that almost certainly contained numerous Infected wandering through its corridors and retail spaces. Running blindly into that kind of environment was suicidal.</p>
+<p>This was quite possibly the worst location she could have chosen if her goal was to escape pursuit and find safety. The mall was a massive, multilevel labyrinth that almost certainly contained numerous Infected wandering through its corridors and retail spaces. Running blindly into that kind of environment was suicidal.</p>
 <p>Infected could be lurking anywhere inside behind every corner, in every darkened store, waiting in bathrooms and maintenance areas. Without knowing the layout or having cleared the space beforehand, she was essentially gambling her life on blind luck.</p>
-<p>Despite the insanity of following her into unknown, potentially Infected-filled territory, I found myself racing toward the same entrance she’d used.</p>
-<p>What was she actually planning by going inside? Did she know this building well enough to navigate it safely, or was this just blind panic overriding rational decision-making?</p>
-<p>Perhaps she was planning to hide somewhere in the mall’s vast interior, hoping I’d give up the pursuit rather than waste time searching hundreds of potential hiding spots. If that was her strategy, it could genuinely become extremely annoying and time-consuming to track her down.</p>
+<p>Despite the insanity of following her into unknown, potentially Infectedfilled territory, I found myself racing toward the same entrance she’d used.</p>
+<p>What was she actually planning by going inside? Did she know this building well enough to navigate it safely, or was this just blind panic overriding rational decisionmaking?</p>
+<p>Perhaps she was planning to hide somewhere in the mall’s vast interior, hoping I’d give up the pursuit rather than waste time searching hundreds of potential hiding spots. If that was her strategy, it could genuinely become extremely annoying and timeconsuming to track her down.</p>
 <p>Should I just let her go and abandon this pursuit? Ignore the whole situation and hope it resolved itself somehow?</p>
 <p>The thought was tempting, offering an easy escape from an increasingly complicated situation.</p>
 <p>But damn it, I couldn’t make myself just walk away and leave things like this.</p>
@@ -50,7 +50,7 @@ chapter = 235
 <p>She was really fast.</p>
 <p>I sprinted toward the staircase, dodging between the Infected that were beginning to converge on my position. Their moans and shambling pursuit created a growing commotion that echoed through the vast space, but I couldn’t afford to stop and eliminate them properly.</p>
 <p>I hit the stairs and began ascending rapidly, my enhanced strength allowing me to match the girl’s pace despite her head start.</p>
-<p>She reached the second-floor landing and immediately veered right, disappearing through another doorway without even glancing back to check if I was still following.</p>
+<p>She reached the secondfloor landing and immediately veered right, disappearing through another doorway without even glancing back to check if I was still following.</p>
 <p>I finally caught up to the landing moments later, breathing only slightly harder from the exertion, and moved through the same door she’d used.</p>
 <p>Once inside, I found myself in yet another long hallway on the second floor—this one lined with more shops on both the left and right sides, creating a canyon of retail spaces that extended into shadow.</p>
 <p>But the girl was nowhere to be seen.</p>
@@ -59,7 +59,7 @@ chapter = 235
 <p>The girl had completely vanished. No running footsteps, no visible movement, no indication of which direction she’d gone or which of the many shops she might have ducked into.</p>
 <p>I’d been baited. Led into a confined space with multiple threats and no clear escape route.</p>
 <p>She’d known this building’s layout well enough to set a trap, using her apparent panic and flight as cover to lure me into an increasingly dangerous position. Now she’d either found a hiding spot to wait me out, or she’d taken some alternate route back toward the exit that I didn’t know about.</p>
-<p>Either way, I was now stuck in a second-floor corridor with a dozen Infected between me and the staircase, no clear target to pursue, and a growing likelihood that this entire chase had been a complete waste of time and energy.</p>
+<p>Either way, I was now stuck in a secondfloor corridor with a dozen Infected between me and the staircase, no clear target to pursue, and a growing likelihood that this entire chase had been a complete waste of time and energy.</p>
 <p>The Infected nearest to me—maybe twenty feet away—let out a gurgling moan and began shambling forward, its dead eyes fixed on my position.</p>
 <p>Others were converging from both directions along the corridor, slowly closing the distance and limiting my options.</p>
 <p>I gripped the handle of my hand axe.</p>

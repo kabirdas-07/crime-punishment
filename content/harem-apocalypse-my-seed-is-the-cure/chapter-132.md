@@ -32,10 +32,10 @@ chapter = 132
 <p>I licked up the length of her slit, circling the swollen bud, savoring her desperate cries. My hands gripped her thighs, thumbs spreading her wider as I feasted.</p>
 <p>Her voice rang out high and trembling: "Nnnnnhh—ahhh! D...Don’t stop—please, don’t stop!"</p>
 <p>Her hips rocked against my mouth, grinding herself onto me shamelessly, each movement smearing her wetness across my lips, my chin. The taste of her was dizzying, sweet and sharp, nectar and salt, and I devoured her greedily, dragging moan after moan from her throat.</p>
-<p>"Fuuuuhh~! Hhhhaaahhh~! Y-You’re... driving me—haaahhh!"</p>
+<p>"Fuuuuhh~! Hhhhaaahhh~! YYou’re... driving me—haaahhh!"</p>
 <p>Her thighs trembled against my face, her heels drumming on the wood.</p>
 <p>Her pussy was tremblingly sensitive, twitching at every stroke of my tongue. I dragged the flat of it over her lips, kissing them wetly, savoring the heat. Then I slipped my finger between the folds, pressing into her tightness while my tongue circled her entrance, teasing her mercilessly.</p>
-<p>"Haaa—haaahhhsshh!" Elena’s cry spilled out, high-pitched, her thighs clamping against my ribs as though she could trap me there forever.</p>
+<p>"Haaa—haaahhhsshh!" Elena’s cry spilled out, highpitched, her thighs clamping against my ribs as though she could trap me there forever.</p>
 <p>I didn’t stop. My index finger pressed, sliding deeper into her dripping cunt, curling slightly as my mouth fastened onto her pussy. I licked hard, sucking at her clit before spreading her open with my fingers.</p>
 <p>Then I shoved my tongue inside, driving it deep, writhing against the pulsing walls within.</p>
 <p>"Hhhhaaahhh! R...Ryan—mmmhhhnnn!" Her voice cracked, her legs locking harder behind me, heels digging into my back.</p>
@@ -84,7 +84,7 @@ chapter = 132
 <p>"R...Ryan... I... feeel... haaaahhhh!" Her cry broke, her head tipping back as her pussy clenched violently around me.</p>
 <p>I smiled through the sweat on my face, eyes locked on hers. "I know," I whispered, kissing her hard before slamming her back against the door. The wood rattled as I pinned her there, my hips snapping faster, pounding into her pussy.</p>
 <p>"HHhhhaahhhhnnnnn! Hhhnnnnnmmmhhhnnnn! Y...yesss~! Ryan—ahhhhnnnn~! I...feel it, I...feel something—hhaaahhhh!!" Elena sobbed, her voice broken, eyes rolling back.</p>
-<p>Her body writhed, breasts bouncing beneath her dress, hair plastered to her forehead with sweat, the flush of her skin glowing in the dim sun-streaked room. She was mesmerisingly beautiful right now.</p>
+<p>Her body writhed, breasts bouncing beneath her dress, hair plastered to her forehead with sweat, the flush of her skin glowing in the dim sunstreaked room. She was mesmerisingly beautiful right now.</p>
 <p>"Yeah... me too," I grunted, my cock driving deeper, grinding against every fold inside her, swollen and throbbing. "Just... just keep it with me, Elena."</p>
 <p>Pah! Pah! Pah!</p>
 <p>The sound of my hips smacking against her slick cunt echoed through the room, wet and raw. I tried to steady the rhythm—not too fast, not loud enough to betray us—but her pussy was milking me, her moans breaking free even when she bit her lip hard.</p>

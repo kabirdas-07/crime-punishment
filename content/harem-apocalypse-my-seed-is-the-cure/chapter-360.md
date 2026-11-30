@@ -68,7 +68,7 @@ chapter = 360
 <p>When the head of my cock made contact with her slit, pressing against her slick, swollen entrance, I stopped.</p>
 <p>"Hng..." Maribel groaned softly at the sensation of heat against heat, her fingers curling against the carpet.</p>
 <p>I exhaled slowly through my nose.</p>
-<p>This was testing every limit of my self-control. The heat of her against my cock, the visual of her spread before me, the sounds she was making, the months of various biological pressures my Symbiote had been amplifying, all of it was screaming at me to just drive forward, to stop being careful, to take what was right there.</p>
+<p>This was testing every limit of my selfcontrol. The heat of her against my cock, the visual of her spread before me, the sounds she was making, the months of various biological pressures my Symbiote had been amplifying, all of it was screaming at me to just drive forward, to stop being careful, to take what was right there.</p>
 <p>I held that back firmly.</p>
 <p>Instead, I held still and let her natural arousal slick the head of my cock thoroughly, rolling slightly against her entrance to coat myself in her wetness. The motion made Maribel shudder beneath me, a fresh seep of her arousal releasing against my tip.</p>
 <p>When I judged myself adequately coated, I tightened my grip on her knee and pressed forward with more pressure.</p>

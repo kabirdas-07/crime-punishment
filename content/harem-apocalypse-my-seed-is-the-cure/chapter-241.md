@@ -37,8 +37,8 @@ chapter = 241
 <p>"You didn’t get bitten..." I finally exhaled in profound relief, releasing my grip on her arm.</p>
 <p>"W...what?"</p>
 <p>Next to me, Summer suddenly took a step forward and now she was the one grabbing Ivy’s arm and examining it with intense scrutiny, clearly not trusting my assessment.</p>
-<p>"What are you doing?" I asked, confused by her insistence on double-checking.</p>
-<p>"I... I was absolutely certain she got bitten," Summer said, confused as she searched Ivy’s blood-covered skin for wounds. "I saw it happen right in front of me. The teeth broke skin, there was definitely blood drawn..."</p>
+<p>"What are you doing?" I asked, confused by her insistence on doublechecking.</p>
+<p>"I... I was absolutely certain she got bitten," Summer said, confused as she searched Ivy’s bloodcovered skin for wounds. "I saw it happen right in front of me. The teeth broke skin, there was definitely blood drawn..."</p>
 <p>"The long sleeves protected her from a direct bite," I said "The fabric created a barrier that prevented the teeth from fully penetrating. She got lucky."</p>
 <p>"N...no, listen to me—that’s not what I saw," Summer insisted. "That Infected attacked us when we came in here, and she reached out her arm, and the creature bit down on it hard enough that I saw blood getting drawn from her flesh, like it was definitely her blood spurting out..."</p>
 <p>She trailed off, clearly struggling to articulate what she’d witnessed.</p>
@@ -89,13 +89,13 @@ chapter = 241
 <p>"They’re dead, and that’s the only thing that actually matters," I replied curtly, absolutely unwilling to explain the supernatural wind attack I’d used or provide any kind of coherent excuse for the impossible damage. "We’re all safe. That’s what counts."</p>
 <p>I was frankly too exhausted—physically and mentally—to construct elaborate lies or deflections right now.</p>
 <p>Stepping out of the shop first, I looked carefully around the immediate area for any signs of additional Hybrid threats or coordinated attacks.</p>
-<p>Thankfully, only the standard slow-moving Infected seemed to be shambling around in the visible distance. The Enhanced variants and their coordinated hunting pack appeared to be genuinely eliminated.</p>
+<p>Thankfully, only the standard slowmoving Infected seemed to be shambling around in the visible distance. The Enhanced variants and their coordinated hunting pack appeared to be genuinely eliminated.</p>
 <p>It was over.</p>
 <p>For today, at least. I desperately hoped we wouldn’t face anything else dangerous before getting everyone safely back.</p>
 <p>"Can you make it back to your community on your own?" I asked Summer.</p>
 <p>She only had to travel roughly two miles along relatively familiar territory, and she should definitely be capable of evading or outrunning ordinary Infected. But I wanted to confirm rather than assume, especially after everything she’d just survived.</p>
 <p>"Y...Yeah, I’m fine," she nodded, though I noticed her grasping the straps of her shoulder bag quite tightly.</p>
-<p>Well, after experiencing multiple near-death encounters and being hunted by Enhanced Infected who were running like in horror movies, I certainly didn’t expect her to be completely calm and collected. Some residual fear and adrenaline was completely normal and healthy.</p>
+<p>Well, after experiencing multiple neardeath encounters and being hunted by Enhanced Infected who were running like in horror movies, I certainly didn’t expect her to be completely calm and collected. Some residual fear and adrenaline was completely normal and healthy.</p>
 <p>"Everything’s going to be fine," I said. "And maybe don’t be too hasty about retrieving those bags of shoes we dropped earlier? Or at minimum, try to bring someone trustworthy and actually capable with you next time you attempt a supply run. Safety in numbers."</p>
 <p>I couldn’t help myself from offering unsolicited advice, wanting to make certain she wouldn’t do anything similarly reckless in the future.</p>
 <p>"I’m not a complete idiot," Summer said with a flat stare.</p>

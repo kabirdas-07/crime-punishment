@@ -23,7 +23,7 @@ chapter = 279
 <p>"And your response to that suspicion was Capoeira moves with a lance?" Cindy looked at Maribel with what appeared to be genuine admiration.</p>
 <p>"It wasn’t, I wasn’t doing Capoeira at him specifically," Maribel said, the words coming out slightly faster than usual. "I was using movement to control distance and angle while I had the lance, that’s all. The Capoeira is just how I move when I’m—"</p>
 <p>"When you’re trying to kill someone," I said helpfully.</p>
-<p>"When I’m in a high-pressure situation!" She turned around fully now and pointed at me, then apparently decided engaging further was counterproductive and spun back around. "We’re almost there. Stop talking."</p>
+<p>"When I’m in a highpressure situation!" She turned around fully now and pointed at me, then apparently decided engaging further was counterproductive and spun back around. "We’re almost there. Stop talking."</p>
 <p>"I think she’s embarrassed," Cindy said softly, just loud enough for me and Daisy.</p>
 <p>Daisy nodded with a tiny giggle.</p>
 <p>"By the way," Cindy said, raising her voice back to normal conversational level, "are you Brazilian?"</p>
@@ -39,7 +39,7 @@ chapter = 279
 <p>At least the first person who looked like Maribel, that specific combination of features and coloring.</p>
 <p>"I am not an animal at a zoo," Maribel said, stopping and turning around again with a look of profound exasperation aimed at all three of us simultaneously. "Stop staring and analyzing me like you’re filling out a form."</p>
 <p>"We’re not analyzing," Cindy said, waving a hand. "If anything we’re appreciating. You’re genuinely really pretty, you know that?"</p>
-<p>The bluntness of it seemed to short-circuit something in Maribel. She opened her mouth, then closed it. The hard line of her expression softened by exactly one degree before she caught herself and looked away.</p>
+<p>The bluntness of it seemed to shortcircuit something in Maribel. She opened her mouth, then closed it. The hard line of her expression softened by exactly one degree before she caught herself and looked away.</p>
 <p>"W...Whatever," she muttered blushing. "Come on."</p>
 <p>I found myself smiling a little as I followed.</p>
 <p>It wasn’t hard to understand why that particular compliment had landed differently for her. She’d mentioned it in earlier, the way people had treated her for being tomboyish, for not fitting whatever image they’d decided girls were supposed to project. The mockery that had followed her for dressing the way she dressed, moving the way she moved, caring about the things she cared about. That kind of thing accumulates quietly over years. You get used to carrying it, but you don’t forget it.</p>
@@ -57,9 +57,9 @@ chapter = 279
 <p>Maribel raised her foot.</p>
 <p>The door swung open.</p>
 <p>"You’re not breaking anything today, you feisty woman," Shawn said, growling as he stepped out finally.</p>
-<p>He looked, if anything, worse than the last time I’d seen him. His hair was doing several different things simultaneously, with threads of grey running through the darker parts in a way that suggested it hadn’t met a comb recently. He was wearing a faded t-shirt that had given up trying to communicate what it used to say on the front, and below that — shorts. Just shorts. Legs fully on display, completely unannounced, in the open air of the Atlantic City afternoon.</p>
+<p>He looked, if anything, worse than the last time I’d seen him. His hair was doing several different things simultaneously, with threads of grey running through the darker parts in a way that suggested it hadn’t met a comb recently. He was wearing a faded tshirt that had given up trying to communicate what it used to say on the front, and below that — shorts. Just shorts. Legs fully on display, completely unannounced, in the open air of the Atlantic City afternoon.</p>
 <p>Legs that none of us had asked to see and all of us were now stuck with having seen.</p>
-<p>"Is that..." Cindy turned to me slowly, the sentence trailing off as her eyes completed their reluctant top-to-bottom assessment. "Is that the doctor you mentioned, Ryan?"</p>
+<p>"Is that..." Cindy turned to me slowly, the sentence trailing off as her eyes completed their reluctant toptobottom assessment. "Is that the doctor you mentioned, Ryan?"</p>
 <p>"I think the actual doctor might still be somewhere inside," Daisy said quietly from beside me, her voice thoughtful and genuinely charitable, "and this could be someone else. Maybe a patient."</p>
 <p>The silence that followed was exquisite.</p>
 <p>Maribel burst out laughing.</p>
@@ -85,13 +85,13 @@ chapter = 279
 <p>"Anyway," Shawn said, crossing his arms and leaning against the doorframe. "What do you want at my door at this hour?"</p>
 <p>"It is the afternoon," Maribel said.</p>
 <p>"Everyone has their own relationship with time," he said simply.</p>
-<p>"We don’t want to take much of it," I said, stepping slightly aside so Daisy was more visible and gesturing toward her glasses, the cracked lens catching the light in a way that made the damage look even worse than usual in direct daylight. "We’re looking for optical centers. Anywhere that might have had pre-orders sitting uncollected, spare stock, anything that might give us a prescription close enough to work for her. Do you know the area well enough to point us somewhere?"</p>
+<p>"We don’t want to take much of it," I said, stepping slightly aside so Daisy was more visible and gesturing toward her glasses, the cracked lens catching the light in a way that made the damage look even worse than usual in direct daylight. "We’re looking for optical centers. Anywhere that might have had preorders sitting uncollected, spare stock, anything that might give us a prescription close enough to work for her. Do you know the area well enough to point us somewhere?"</p>
 <p>Shawn looked at Daisy. At the glasses. At the single cracked lens she’d been managing with for longer than was reasonable.</p>
 <p>"That must be genuinely unpleasant to live with," he said.</p>
 <p>"It is what it is," Daisy said quietly slumping her shoulders.</p>
-<p>"I’m a doctor," Shawn said, turning back to me with the tone of a man setting the record straight. "I appreciate that you assume I have a comprehensive mental map of every medical-adjacent facility in Atlantic City, but that is not a thing I have."</p>
+<p>"I’m a doctor," Shawn said, turning back to me with the tone of a man setting the record straight. "I appreciate that you assume I have a comprehensive mental map of every medicaladjacent facility in Atlantic City, but that is not a thing I have."</p>
 <p>"Fair enough," I said. "We’ll figure it out ourselves."</p>
-<p>What had I been hoping for exactly? A man who answered his door in shorts and answered knocking on the third attempt wasn’t necessarily a walking directory of local optometry services. We’d just have to cover ground the old-fashioned way.</p>
+<p>What had I been hoping for exactly? A man who answered his door in shorts and answered knocking on the third attempt wasn’t necessarily a walking directory of local optometry services. We’d just have to cover ground the oldfashioned way.</p>
 <p>"I didn’t say I couldn’t help," Shawn said.</p>
 <p>Cindy tilted her head. "Really?"</p>
 <p>"I know a few places. Not because I catalogued them, just because you pay attention to what’s around you when you’re moving through a city and trying not to get eaten." He glanced past us toward the street, something shifting in his expression to something more alert. "I assume you’re going now."</p>

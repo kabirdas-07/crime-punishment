@@ -34,7 +34,7 @@ chapter = 13
 <p>"Get back in your room," I said. "Prepare a bag with only the important necessities—things you might need outside. We’ll be leaving soon."</p>
 <p>"I am not leaving without my sister!" She glared at me, raising the knife slightly. The blade caught the light.</p>
 <p>Can you please stop pointing that thing at me? !</p>
-<p>"I know you won’t," I said, taking a half-step back to give her space. "But I have to convince her first, and she won’t let me enter as long as you’re around. She’s trying to protect you, even now. So let me deal with her while you take a shower and get ready. Not for me," I added quickly, seeing the suspicion flare in her eyes, "but for your sister. She needs to know you’ll be safe."</p>
+<p>"I know you won’t," I said, taking a halfstep back to give her space. "But I have to convince her first, and she won’t let me enter as long as you’re around. She’s trying to protect you, even now. So let me deal with her while you take a shower and get ready. Not for me," I added quickly, seeing the suspicion flare in her eyes, "but for your sister. She needs to know you’ll be safe."</p>
 <p>Rebecca’s hand trembled, the knife wavering as conflicting emotions warred across her face.</p>
 <p>"Can..." she started, then stopped, swallowing hard. "Can you really save her?"</p>
 <p>"I promise you," I said, meeting her eyes directly. "Take your time to get ready, and I’ll come back with your sister. We’ll all leave together, safe. I have a car parked underground—we can be out of here in thirty minutes."</p>
@@ -50,7 +50,7 @@ chapter = 13
 <p>"If it gets too dangerous, I promise I’ll leave immediately," I replied.</p>
 <p>A long moment of silence stretched between us but then I heard it—the scraping of heavy furniture being dragged across the floor. She’d barricaded herself in, probably using her dresser or bookshelf to keep the door secure from the inside.</p>
 <p>The door creaked open slowly, revealing a sliver of the room beyond. Then it widened, and I saw Rachel for the first time since this nightmare began.</p>
-<p>I’d known she was beautiful—both sisters were blessed with the kind of natural beauty that turned heads wherever they went. At twenty, Rachel possessed an ethereal quality that made her seem almost untouchable. Her auburn hair, usually lustrous and perfectly styled, was now pulled back in a hasty ponytail that did little to contain the unruly strands framing her face. Those striking hazel-green eyes still sparkled despite her situation.</p>
+<p>I’d known she was beautiful—both sisters were blessed with the kind of natural beauty that turned heads wherever they went. At twenty, Rachel possessed an ethereal quality that made her seem almost untouchable. Her auburn hair, usually lustrous and perfectly styled, was now pulled back in a hasty ponytail that did little to contain the unruly strands framing her face. Those striking hazelgreen eyes still sparkled despite her situation.</p>
 <p>But it was the change in her appearance that surprised me. Her skin was slightly pale, sweat beaded on her forehead and upper lip, and I could see the slight tremor in her hands as she gripped the doorframe for support.</p>
 <p>The moment I stepped inside, Rachel retreated like a frightened animal, backing against the far wall with quick, jerky movements. H</p>
 <p>"Close the door," she whispered, wrapping her arms tightly around herself.</p>
@@ -71,7 +71,7 @@ chapter = 13
 <p>I could picture her working double shifts at whatever job she’d managed to find, counting every penny, denying herself small luxuries so she could save for Rebecca’s future. Maybe college tuition, or a deposit on a better apartment, or just the security of knowing they’d be okay if something happened.</p>
 <p>My face threatened to betray me, emotions warring beneath the surface. I felt like the worst kind of predator, taking advantage of a dying woman’s desperation. Every instinct screamed at me to tell her the truth, to explain about the cure, to find another way.</p>
 <p>But I couldn’t. Not if I wanted to save her life.</p>
-<p>I forced my expression back into a cold mask, burying the self-loathing deep where she couldn’t see it. "Who said I wanted money?"</p>
+<p>I forced my expression back into a cold mask, burying the selfloathing deep where she couldn’t see it. "Who said I wanted money?"</p>
 <p>Rachel blinked, confusion replacing the exhaustion in her eyes. "What?"</p>
 <p>I let my gaze drop purposefully, pointedly, letting it linger on the curve of her body beneath the oversized black turtleneck she wore. The gesture was calculated, predatory—everything I despised about myself in that moment.</p>
 <p>Understanding hit her right after thanks to my obvious gaze "You..."</p>

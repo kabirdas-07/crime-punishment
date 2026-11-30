@@ -8,7 +8,7 @@ chapter = 123
 <p>Rachel was still shivering, her thighs trembling faintly, chest heaving as though she’d run a great distance. She lay there flushed and undone, red hair clinging wet to her temples, her bra strained tight against her breasts. Her lips parted around soft, broken sounds as if each breath were a confession of how far I had taken her.</p>
 <p>I rose up slowly, the taste of her still thick on my tongue, the scent of her release heavy in the air. My face was damp, my chin slick from her orgasm, and I wiped at my mouth with the back of my hand as my eyes locked onto hers. She looked utterly ruined, her green eyes hazy, her body still twitching with aftershocks.</p>
 <p>I could no longer resist the ache burning low in my body, the insistent hardness straining against the soaked fabric of my pants. Every moment of holding back until now had been torture, and I wasn’t capable of restraint any longer. My hands moved to the waistband, shoving the drenched fabric down my hips with impatient force, kicking them away until I was finally free.</p>
-<p>My cock sprang forward, thick and swollen, glistening at the tip with pre-cum, standing proud from the intensity of holding myself back for so long. Rachel’s eyes flicked down, widening faintly as she took in the sight of me. Her lips parted further, and her breath caught on a shaky inhale.</p>
+<p>My cock sprang forward, thick and swollen, glistening at the tip with precum, standing proud from the intensity of holding myself back for so long. Rachel’s eyes flicked down, widening faintly as she took in the sight of me. Her lips parted further, and her breath caught on a shaky inhale.</p>
 <p>I stroked myself once, and leaned closer, looming over her trembling form. "Rachel, I’m going in."</p>
 <p>Her eyes, glazed with exhaustion and pleasure, lifted to meet mine. Her lashes fluttered, and she gave a tiny nod. "Y...yes..."</p>
 <p>That single word nearly broke me apart.</p>
@@ -45,7 +45,7 @@ chapter = 123
 <p>Pah! Pah! Pah!</p>
 <p>The sound of my hips slamming into her wet core echoed, the bed trembling beneath us, the headboard smacking faintly against the wall with each thrust. Her cries mingled with the rhythm.</p>
 <p>I gasped, the pressure coiling in my gut sharp and unbearable. I was on the brink, teetering so close to spilling inside her that my balls ached. But I didn’t want to end it. Not yet. I wanted more of her—needed more.</p>
-<p>With a groan, I brushed the damp strands of black hair back from my face. Sweat rolled down my temples, stinging my eyes, but I didn’t care. My gaze locked on Rachel beneath me, her flushed cheeks, her tear-bright green eyes, her lips parted on moans that made my cock throb violently inside her.</p>
+<p>With a groan, I brushed the damp strands of black hair back from my face. Sweat rolled down my temples, stinging my eyes, but I didn’t care. My gaze locked on Rachel beneath me, her flushed cheeks, her tearbright green eyes, her lips parted on moans that made my cock throb violently inside her.</p>
 <p>"Rachel," I grunted, shifting my hold. My hands slid beneath her thighs, fingers pressing deep into the soft flesh as I pulled her knees up, bending them high against her chest. Her legs trembled in my grip, feet curling helplessly.</p>
 <p>"Wh...what are you—HaaaaHHNNN~!" She didn’t finish the thought, her voice breaking into another scream as I pressed her into a mating press. Her body folded beneath me, her knees pinned back almost beside her head. The angle tightened her pussy around me so fiercely it stole my breath.</p>
 <p>I rammed into her. Hard. Deep.</p>
@@ -77,10 +77,10 @@ chapter = 123
 <p>"Uhhhhnnnnnn, fuuuuuck—Rachel!" I roared, my cock throbbing as I exploded inside her. Hot spurts of cum filled her pussy, pulse after pulse shooting deep until I was shaking, gripping her hips so hard I thought I might bruise her.</p>
 <p>Rachel’s moans cracked into small, broken sobs of bliss as she felt it, her walls clenching around me as if to drink every drop. "Haaaahh, yesssss—ohhhh god, it’s so hot—hmmmNNN!!~!"</p>
 <p>Her body twitched beneath me, her legs kicking weakly, her toes curling harder as the gush of warmth spread inside her.</p>
-<p>I leaned down, collapsing over her back, my chest pressing against her sweat-slick body, my mouth kissing her shoulder as I groaned with the last spurts of my release.</p>
+<p>I leaned down, collapsing over her back, my chest pressing against her sweatslick body, my mouth kissing her shoulder as I groaned with the last spurts of my release.</p>
 <p>Her moans softened into whimpers, her body trembling beneath me, her breasts still crushed against the bed, her fingers twisted deep in the pillow.</p>
 <p>When it was finally over, I remained inside her, still buried deep, my arms wrapping around her waist as I held her shaking body close.</p>
-<p>Rachel panted weakly, eyes half-closed, a dazed smile tugging faintly at her swollen lips as drool trickled from the corner of her mouth onto the sheets.</p>
+<p>Rachel panted weakly, eyes halfclosed, a dazed smile tugging faintly at her swollen lips as drool trickled from the corner of her mouth onto the sheets.</p>
 <p>Her pussy fluttered faintly around me, milking the last of me even as exhaustion weighed her down.</p>
 <p>I kissed her damp red hair, whispering her name against her ear as the aftershocks left us both trembling.</p>
 <p>And together we lay there, spent, and entangled.</p>

@@ -34,7 +34,7 @@ chapter = 334
 <p>Keith went completely still.</p>
 <p>"...What?"</p>
 <p>"She was the hostage Ryan was supposed to exchange for me at the Golden Nugget," Mei said, keeping her voice even. "The exchange didn’t go through."</p>
-<p>She’d suspected it first, piecing it together from fragments and half-heard conversations. Then she’d heard Callighan’s men talking and the guess had become a fact.</p>
+<p>She’d suspected it first, piecing it together from fragments and halfheard conversations. Then she’d heard Callighan’s men talking and the guess had become a fact.</p>
 <p>"You... are you serious?!" Keith turned on her fully, and whatever composure he had left evaporated in an instant. His hands came up and closed around her shoulders, eyes wide. "Is she okay?! I mean... will she be okay?!"</p>
 <p>"Probably," Mei said, holding steady under the grip. "They don’t kill people without reason. And she’s a valuable hostage. That keeps her protected for now."</p>
 <p>"Then why didn’t they just bring her?!" Keith’s hands tightened. "Why didn’t they exchange her and take you back?! What happened?!"</p>

@@ -64,7 +64,7 @@ chapter = 34
 <p>"N...No, it’s just..." Elena’s face had gone pale.There was panic in her eyes now, raw and undisguised. "Just give me time...it still feels strange for me."</p>
 <p>I could see her struggling to process what had happened—not just the physical act, but everything that came with it. The intimacy, the vulnerability, the way her world had shifted in the span of a few desperate minutes. She was trying to reconcile the Elena she had been an hour ago with the Elena she was now, and I could see the battle playing out across her features.</p>
 <p>I nodded slowly, giving her the space she needed. "Yeah, take your time," I said, my voice gentler now. "I’ll check outside, give you a moment to..." I gestured vaguely, not sure how to finish that sentence. "Just rest a bit."</p>
-<p>I turned away from her, partly to give her privacy and partly because seeing her in such distress was twisting something painful in my gut. My footsteps echoed hollowly on the concrete as I made my way toward the door. It was closed and secured with an old-fashioned key that hung from a simple hook beside the frame.</p>
+<p>I turned away from her, partly to give her privacy and partly because seeing her in such distress was twisting something painful in my gut. My footsteps echoed hollowly on the concrete as I made my way toward the door. It was closed and secured with an oldfashioned key that hung from a simple hook beside the frame.</p>
 <p>As I approached it, I reached for the key, my fingers closing around the cool metal. We’d fallen from the rooftop, but not too far—maybe one floor down from where the Director’s office was supposed to be. At least, that’s what I hoped. Sydney and the others should have made it inside by now, assuming they’d managed to avoid the worst of the chaos outside.</p>
 <p>The key turned with a soft click that seemed unnaturally loud in the silence.</p>
 <p>Almost immediately, I could hear them—the grunts and shuffling footsteps that had become the soundtrack to this nightmare. I eased the door open just a crack, peering through the narrow gap into the hallway beyond.</p>
@@ -96,7 +96,7 @@ chapter = 34
 <p>"Grr!"</p>
 <p>The sound came from directly behind me, close enough that I could feel breath on the back of my neck. My blood ran cold as I realized the other three had closed the distance while I’d been fighting.</p>
 <p>"Freeze!" The word exploded from my lips, and the world around me ground to a halt.</p>
-<p>I turned slowly, fighting through the pain, and assessed my situation. Three infected, frozen mid-lunge, their faces twisted into masks of hunger and rage. One was so close I could see the individual threads in its torn clothing, the dried blood caked under its fingernails.</p>
+<p>I turned slowly, fighting through the pain, and assessed my situation. Three infected, frozen midlunge, their faces twisted into masks of hunger and rage. One was so close I could see the individual threads in its torn clothing, the dried blood caked under its fingernails.</p>
 <p>I had to end this quickly. The headache was already building to unbearable levels, and I could feel the power slipping away from me like water through my fingers.</p>
 <p>I raised the knife, but hesitated. Beheading them would be the surest way to ensure they stayed down, but the kitchen knife was slick with blood and gore now. The handle was becoming slippery, and I wasn’t sure I had the strength or the right angle to cut through bone and sinew.</p>
 <p>Still, I had to try.</p>
@@ -108,6 +108,6 @@ chapter = 34
 <p>The knife cut through the first infected’s neck as if it were made of butter, sending the head spinning away in a perfect arc. But it didn’t stop there—the blade continued its path and took the head clean off the second infected as well, the supernatural edge parting flesh and bone without the slightest resistance.</p>
 <p>The third infected was still frozen in time, its arms outstretched, mouth agape. I could see my own reflection in its glassy eyes as I brought the glowing blade around one more time. Another perfect cut, another head separated from its body.</p>
 <p>Then the glow flickered and died, and time resumed its normal flow.</p>
-<p>"Wh...what?" I stammered, staring at the knife in my hand. It looked completely ordinary now—just a blood-stained kitchen blade with a worn wooden handle. But I’d seen what it had done, felt the power flowing through it.</p>
+<p>"Wh...what?" I stammered, staring at the knife in my hand. It looked completely ordinary now—just a bloodstained kitchen blade with a worn wooden handle. But I’d seen what it had done, felt the power flowing through it.</p>
 <p>And then I noticed something else.</p>
 <p>I glanced down at my right arm and gasped. There, wrapped around my forearm like a chain, was a tattoo that definitely hadn’t been there before. The design was complex and beautiful, all flowing lines and geometric patterns that seemed to shift and move when I wasn’t looking directly at them. It was a dark green hue flickering.</p>

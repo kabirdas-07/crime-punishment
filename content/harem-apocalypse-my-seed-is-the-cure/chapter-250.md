@@ -9,8 +9,8 @@ chapter = 250
 <p>"Honestly, I’m not sure about it at all," I admitted, doubtfully "It’s probably unlikely she’s here—Gaspar more likely took her somewhere more secure, further from potential rescue attempts. But I can’t just go back and sleep peacefully without trying. I need to find any clues, anything at all about her current whereabouts or condition. Even negative information would be better than nothing."</p>
 <p>"Yeah you are right," Christopher nodded. "So are you planning to somehow slip inside the hotel to get something."</p>
 <p>"I was thinking of it, yes," I said, studying the illuminated building carefully. "But looking at the sheer number of guards patrolling around it seems impossible to get in undetected. Even using Time Freeze wouldn’t guarantee success because I’d still need to physically navigate past multiple guards before the ability expires."</p>
-<p>"Maybe there are other entrances we could exploit instead of the heavily-watched front approach," Christopher suggested thoughtfully. "Buildings this size usually have multiple access points—service entrances, emergency exits, loading docks in the rear."</p>
-<p>"Yeah, that’s definitely possible," I agreed. "There should be back entrances and side doors that might be less heavily guarded. But the fundamental problem remains—these guys are doing good patrols with good spacing and discipline. And I really don’t want to waste Time Freeze just getting inside the building. If I find myself suddenly face-to-face with Gaspar once I’m in there, I want all my abilities available to fight him. Using my best ability for infiltration could be fatal."</p>
+<p>"Maybe there are other entrances we could exploit instead of the heavilywatched front approach," Christopher suggested thoughtfully. "Buildings this size usually have multiple access points—service entrances, emergency exits, loading docks in the rear."</p>
+<p>"Yeah, that’s definitely possible," I agreed. "There should be back entrances and side doors that might be less heavily guarded. But the fundamental problem remains—these guys are doing good patrols with good spacing and discipline. And I really don’t want to waste Time Freeze just getting inside the building. If I find myself suddenly facetoface with Gaspar once I’m in there, I want all my abilities available to fight him. Using my best ability for infiltration could be fatal."</p>
 <p>"Right..." Christopher nodded, then fell silent for a long moment.</p>
 <p>I could see his expression shifting as he worked through various scenarios in his mind.</p>
 <p>After perhaps a full minute of contemplative silence, he looked directly at me with an intensity I didn’t usually see from him.</p>
@@ -20,7 +20,7 @@ chapter = 250
 <p>"Yeah..." I nodded quietly. "I understand that."</p>
 <p>"Then..." Christopher paused, choosing his words carefully. "If the situation requires it—if it becomes necessary for survival, are we prepared to kill them? Human beings, not just Infected? Are you ready to cross that line?"</p>
 <p>I turned my gaze away slightly, staring at the illuminated hotel while processing the weight of what he was asking.</p>
-<p>"I think... ever since I killed Jason back in Jackson Township, that particular line was already crossed for me," I said slowly, then glanced back at Christopher. "I won’t hesitate to kill if they’re actively trying to kill me first. Self-defense is clear. What about you? Are you prepared for that?"</p>
+<p>"I think... ever since I killed Jason back in Jackson Township, that particular line was already crossed for me," I said slowly, then glanced back at Christopher. "I won’t hesitate to kill if they’re actively trying to kill me first. Selfdefense is clear. What about you? Are you prepared for that?"</p>
 <p>"I won’t hesitate either when the moment comes," Christopher nodded as well. "But I want to be honest—this world isn’t anything like what it was before the outbreak, and I know I’ll definitely feel profound guilt and remorse afterward. I don’t even want to imagine what my parents would think of me if they could see what I’m becoming, what choices I’m making to survive."</p>
 <p>He added that last part with a soft, slightly bitter laugh, but then his expression grew more serious as he sighed heavily.</p>
 <p>"But we have to prioritize ourselves and the people we care about, right?" he continued. "And they’re the ones who started this conflict. Callighan’s people are the aggressors here—they attacked our group first, killed someone, kidnapped Mei. We’re just responding to their violence."</p>
@@ -28,10 +28,10 @@ chapter = 250
 <p>"Then it’s morally justified," Christopher said with finality, suddenly standing up from his crouched position. "Alright—I’ll act as a decoy to draw their attention away from the entrance."</p>
 <p>"What?! No, absolutely fucking not," I immediately denied it, reaching out to grab his arm. "That’s way too dangerous."</p>
 <p>"Don’t worry about me—I’ll maintain safe distance from their firing lines," Christopher said too confidently. "But creating a disturbance will force them to redirect themselves to investigate. That’ll give you a window of opportunity to slip inside undetected and search for anything useful about Mei."</p>
-<p>"You’ve got to be kidding me with this plan," I protested. "It’s dangerous! They’ll shoot at you even if you maintain distance. These people have military-grade rifles with effective ranges of hundreds of meters!"</p>
+<p>"You’ve got to be kidding me with this plan," I protested. "It’s dangerous! They’ll shoot at you even if you maintain distance. These people have militarygrade rifles with effective ranges of hundreds of meters!"</p>
 <p>"Then you’ll just have to work very quickly inside," Christopher said with a calm smile.</p>
 <p>"Wait, just hold on!" I grasped his arm more firmly, refusing to let him rush into this. "We’re both supposed to get out of this alive, remember? That’s the whole point!"</p>
-<p>"You’re planning to take more risks than I am—do I really need to remind you of that buddy?" Christopher retorted. "You’re going to be infiltrating an enemy-controlled building filled with armed guys."</p>
+<p>"You’re planning to take more risks than I am—do I really need to remind you of that buddy?" Christopher retorted. "You’re going to be infiltrating an enemycontrolled building filled with armed guys."</p>
 <p>"And I have supernatural powers that make me harder to kill, you idiot!" I shot back.</p>
 <p>"And I’m an exceptionally good swimmer," Christopher countered.</p>
 <p>"What does that have to do with anything?"</p>
@@ -51,7 +51,7 @@ chapter = 250
 <p>Moments later I caught brief glimpses of him swimming with strong, confident strokes through the shadowed spaces between the docked boats—moving deeper into the marina complex and away from the illuminated shoreline.</p>
 <p>Soon enough I completely lost sight of him among the maze of vessels.</p>
 <p>Let’s just hope he genuinely knows what he’s doing.</p>
-<p>I waited tensely for several long minutes, my eyes scanning the marina area and mentally tracking the approximate five-minute timeline Christopher had requested.</p>
+<p>I waited tensely for several long minutes, my eyes scanning the marina area and mentally tracking the approximate fiveminute timeline Christopher had requested.</p>
 <p>Then suddenly I caught sight of his signal—unmistakable and deliberately dramatic..</p>
 <p>From somewhere in the middle of the State Marina, whether fired from within the water itself or from one of the boats, a loud burst of gunfire echoed across the night—sharp cracks accompanied by visible muzzle flashes sparkling in the darkness.</p>
 <p>"What the hell was that?!"</p>
@@ -120,7 +120,7 @@ chapter = 250
 <p>"It was his stupid idea to keep that alien bastard here in the first place," the woman—Lucy—said with obvious disgust. "I’m absolutely sick of babysitting him."</p>
 <p>My eyes widened slightly hearing that.</p>
 <p>I pressed myself further into concealment behind the door as they walked past my position and entered the casino room I’d just left.</p>
-<p>I caught a brief glimpse of the woman—Lucy appeared to be in her mid-twenties with distinctive blonde curly hair and sharp light brown eyes. Her expression was stern and no-nonsense. The man following her was considerably taller and more physically imposing, but he was clearly deferring to her authority and judgment.</p>
+<p>I caught a brief glimpse of the woman—Lucy appeared to be in her midtwenties with distinctive blonde curly hair and sharp light brown eyes. Her expression was stern and nononsense. The man following her was considerably taller and more physically imposing, but he was clearly deferring to her authority and judgment.</p>
 <p>She seemed to be one of the important lieutenants directly under Callighan.</p>
 <p>But regardless of her position, she’d just said something extremely important.</p>
 <p>She’d spoken about an alien being held prisoner here.</p>

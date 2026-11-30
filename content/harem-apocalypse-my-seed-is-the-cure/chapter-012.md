@@ -39,7 +39,7 @@ chapter = 12
 <p>That’s all I had, but if I used them wisely, it might be enough.</p>
 <p>Taking a deep breath, I pressed my finger firmly against the center of the hourglass.</p>
 <p>The world ground to a halt.</p>
-<p>The infected froze mid-motion, their claws suspended inches from the door.</p>
+<p>The infected froze midmotion, their claws suspended inches from the door.</p>
 <p>I pushed through the stairwell door and moved quickly but carefully down the hallway. The infected were heavier than they looked—death had made their bodies dense and unwieldy. I grabbed the first one by the shoulders and hauled it away from the door, surprised by how much effort it took. The body felt wrong in my hands, cold and stiff despite the fact that it had been moving moments before.</p>
 <p>One by one, I dragged them toward the stairwell. The first one I managed to position at the top of the stairs, ready to tumble down when time resumed. The second joined it quickly, but the third fought me even in its frozen state, its weight seeming to increase with each step.</p>
 <p>By the time I had all three positioned and ready to fall, I could feel the familiar tingle that meant my time was almost up. I sprinted back to the stairwell door and pulled it shut just as the hourglass completed its cycle.</p>
@@ -69,10 +69,10 @@ chapter = 12
 <p>It was obviously a lie.</p>
 <p>The silence stretched on, broken only by Rebecca’s occasional sniffles and the distant sound of something moving in the depths of the building. Finally, after what felt like hours but was probably only a minute or two, I heard the soft click of multiple locks being undone.</p>
 <p>The door opened just enough to reveal a sliver of the apartment beyond, and the girl standing behind it.</p>
-<p>Rebecca was beautiful in the way that tragedy makes people beautiful—her pain so raw and immediate that it seemed to make her features more vivid, more alive. She looked to be maybe a year or two younger than me, with wavy auburn hair cut in a stylish pixie that framed her face perfectly. Her eyes were a striking hazel-green, the kind that seemed to shift color depending on the light, but right now they were red-rimmed and swollen from crying.</p>
+<p>Rebecca was beautiful in the way that tragedy makes people beautiful—her pain so raw and immediate that it seemed to make her features more vivid, more alive. She looked to be maybe a year or two younger than me, with wavy auburn hair cut in a stylish pixie that framed her face perfectly. Her eyes were a striking hazelgreen, the kind that seemed to shift color depending on the light, but right now they were redrimmed and swollen from crying.</p>
 <p>What caught my attention most, however, was the large kitchen knife she held in both hands, pointed directly at my chest. It was the kind of heavy cleaver used for cutting through thick meat and bone, and despite her tears and obvious emotional state, her grip on it was steady and serious.</p>
 <p>"D—Don’t try anything funny," she said, attempting to glare at me with fierce intensity. The effect was somewhat undermined by her swollen eyes and the fresh tears she’d hastily tried to wipe away.</p>
-<p>I raised my hands immediately, palms out in the universal gesture of surrender. "I just want to check on your sister," I said softly, keeping my voice as non-threatening as possible. "I’m not here to hurt anyone."</p>
+<p>I raised my hands immediately, palms out in the universal gesture of surrender. "I just want to check on your sister," I said softly, keeping my voice as nonthreatening as possible. "I’m not here to hurt anyone."</p>
 <p>"Rebecca?! Who is that?!"</p>
 <p>The voice came from behind a closed door deeper in the apartment—presumably the bedroom where her sister had barricaded herself. There was something familiar about that voice, something that tickled at the edges of my memory. The tone was strained with pain and the effort of fighting off whatever was happening to her body, but underneath that...</p>
 <p>I knew that voice.</p>

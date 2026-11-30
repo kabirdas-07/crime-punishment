@@ -10,7 +10,7 @@ chapter = 299
 <p>And Lucy who had been sitting silently until now looked just as thrown as the rest of them.</p>
 <p>"Yeah," I said. "When I was going after Penny and caught up to her, she’d been heading back toward the hotel. I heard his men shouting his name and then he just... walked out. Calm as anything."</p>
 <p>"Okay but what does he look like?" Sydney asked, leaning forward slightly. "Like, genuinely, is he the full apocalyptic villain? Does he have the coat and the gravelly voice and all of it?"</p>
-<p>Christopher stared at her. "That’s your follow-up question."</p>
+<p>Christopher stared at her. "That’s your followup question."</p>
 <p>"I’m just asking what everyone else is thinking," she said, completely unapologetic.</p>
 <p>"He looked like a former marine," I said, cutting across it before this derailed entirely. "Composed. Controlled. Nothing like the way Marlon described him, not the version I was expecting based on that."</p>
 <p>"Marlon?" Christopher’s eyebrows went up. "The Boardwalk leader? Wait, they knew each other? Before all this?"</p>
@@ -38,7 +38,7 @@ chapter = 299
 <p>"Yeah, I know," I said. "And my impression of Callighan, honestly, he struck me as someone who actually means what he says. But impressions aren’t guarantees and I’m not walking in there banking on one man’s word alone. Gaspar could be there. It could be built to look like a handoff and turn into something else entirely the second we’re in range." I shook my head. "I’m not taking risks with this one."</p>
 <p>"So we’re all going?" Sydney asked.</p>
 <p>I looked at her and nodded.</p>
-<p>She waited, watching my face, and then her expression shifted into something surprised. "Okay, hold on. I was fully prepared for the whole ’stay here, I’ll handle it alone, don’t worry about me’ routine. I had a whole counter-argument prepared."</p>
+<p>She waited, watching my face, and then her expression shifted into something surprised. "Okay, hold on. I was fully prepared for the whole ’stay here, I’ll handle it alone, don’t worry about me’ routine. I had a whole counterargument prepared."</p>
 <p>"I had mine ready too," Christopher said.</p>
 <p>I felt my face do something slightly uncomfortable. "I mean, I can’t do this alone, realistically. If it goes wrong and Mei’s actually there, we need to be ready to move fast." I cleared my throat. "So yes. We go together."</p>
 <p>"Personal growth," Sydney said solemnly, pressing a hand briefly to her chest.</p>
@@ -56,7 +56,7 @@ chapter = 299
 <p>"She still needs watching, though," I added. "She could be dangerous even now, even calmed down, we don’t fully know what Gaspar left in her."</p>
 <p>"Right, but here’s the problem," Sydney said, tilting her head. "Tomorrow we’re all walking out of here. You’re not seriously thinking of leaving Rebecca on watch duty for that."</p>
 <p>"God, no," Christopher said immediately, his expression making it very clear that the image that had just appeared in his head was not a good one. "Absolutely not. That’s a disaster scenario."</p>
-<p>He wasn’t wrong. I hadn’t even considered Rebecca for it but now that it was said out loud, the picture assembled itself quickly and it was not reassuring. Rebecca, alone, watching over a woman with Symbiote-given abilities, with a chip on her shoulder and a point to prove.</p>
+<p>He wasn’t wrong. I hadn’t even considered Rebecca for it but now that it was said out loud, the picture assembled itself quickly and it was not reassuring. Rebecca, alone, watching over a woman with Symbiotegiven abilities, with a chip on her shoulder and a point to prove.</p>
 <p>Yeah. No.</p>
 <p>"What about Kunta?" I said, the thought landing as I said her name.</p>
 <p>Rachel opened her mouth immediately. "Ryan, you can’t seriously expect her to—"</p>

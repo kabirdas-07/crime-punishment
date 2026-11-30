@@ -1,5 +1,5 @@
 +++
-title = "Chapter 50: Eating Sydney [2] [R-18 Contents!]"
+title = "Chapter 50: Eating Sydney [2] [R18 Contents!]"
 weight = 50
 [extra]
 chapter = 50
@@ -17,7 +17,7 @@ chapter = 50
 <p>"It is," she whispered. "I checked when we looked around earlier."</p>
 <p>I found the switch and flicked it. A single bulb buzzed alive overhead, flooding the basement with pale light. It was ordinary—laundry machines against one wall, bicycles leaning crookedly, shelves cluttered with tools and boxes. But the center was surprisingly open, and against the far wall sat a sofa, worn and sagging but functional.</p>
 <p>Sydney tugged me inside. She unrolled a carpet on the cleared space, smoothing her palms across it like she was claiming territory, then spread her blanket neatly over it. When she turned back, she lowered herself onto the makeshift bedding, legs folding gracefully, bare skin flashing as she crossed them toward me.</p>
-<p>"What do you think?" Her voice was half-daring, half-shy, her eyes wide as they flicked up to mine.</p>
+<p>"What do you think?" Her voice was halfdaring, halfshy, her eyes wide as they flicked up to mine.</p>
 <p>I let a smirk tug at my mouth. "You want to lose your virginity in a basement. That’s... just like you."</p>
 <p>Her cheeks flared, and she swatted at me verbally. "Shut up and come here before they wake up."</p>
 <p>I stripped my shirt off, then shoved my pants down, my cock already stiffening at the sight of her sitting there with her legs drawn out like bait. Crawling closer, I let my hand trail down her smooth thighs, my fingertips grazing the hem of her shorts.</p>
@@ -36,9 +36,9 @@ chapter = 50
 <p>"I’ll help you," I offered, reaching for the hem of her camisole. My knuckles grazed her stomach as I tugged the fabric upward, slow enough that goosebumps spread in my wake. Her belly quivered, her tiny navel winking at me. "Raise your arms," I coaxed.</p>
 <p>Timidly, reluctantly, she did. The camisole slid over her head, and in an instant her breasts spilled free, heavy and round, bouncing slightly before settling into a perfect curve.</p>
 <p>"Holy fuck..." The words tumbled out of me.</p>
-<p>D-cups, perfectly shaped, capped with stiff pink nipples that begged for my tongue.</p>
+<p>Dcups, perfectly shaped, capped with stiff pink nipples that begged for my tongue.</p>
 <p>I reached out instinctively, unable to stop myself.</p>
-<p>"W–wait—haaan~!" Sydney gasped mid-protest, her voice cracking into a moan as my palms cupped her.</p>
+<p>"W–wait—haaan~!" Sydney gasped midprotest, her voice cracking into a moan as my palms cupped her.</p>
 <p>"They look unreal..." I murmured, my thumbs brushing over the hard tips. My eyes roamed her—flushed face, bare breasts, slick pussy glistening between her thighs. "You look unreal."</p>
 <p>"Glad... you like my body this much," she whispered, turning her head aside, unable to meet my stare.</p>
 <p>I smiled against her skin as I kneaded her breast, her nipple digging into my palm. She bit her lip but didn’t push me away, only arched slightly, offering more.</p>
@@ -59,7 +59,7 @@ chapter = 50
 <p>"Don’t—hhnn! don’t touch... haaah, what are you—haaahhh~~" Her thighs shivered, her voice breaking into a helpless whine.</p>
 <p>I pressed my index finger just barely into her, only the tip nudging inside before sliding back out, smearing her wetness against her folds. My tongue returned to her breast, dragging slowly across the flushed skin, then I closed my mouth firmly around her nipple and sucked.</p>
 <p>"Nnnnhaaa~!" Sydney cried out, head tossing back against the blanket. Her body spasmed beneath me, her thighs locking around my wrist as her pussy clenched hard, spilling slick heat over my hand. She was cumming, sudden and violent, from nothing but breast and fingertip teasing.</p>
-<p>Her climax left her dazed, chest heaving, eyes unfocused. I scooped a streak of her wetness on my finger and slipped it past my lips. Salty-sweet, musky, nectarous—it was different than Emily, Rachel, or Elena, but no less addictive. I groaned softly at the taste.</p>
+<p>Her climax left her dazed, chest heaving, eyes unfocused. I scooped a streak of her wetness on my finger and slipped it past my lips. Saltysweet, musky, nectarous—it was different than Emily, Rachel, or Elena, but no less addictive. I groaned softly at the taste.</p>
 <p>Sydney blinked, flushed and trembling, as if she couldn’t process what just happened.</p>
 <p>"Damn..." I muttered, watching her pussy still twitch with aftershocks, juice glistening across her thighs. "You came just from that?"</p>
 <p>Her face turned scarlet, but she gave a tiny nod, hiding half her face with her arm.</p>
@@ -99,7 +99,7 @@ chapter = 50
 <p>I growled, my fingers digging into her breasts, kneading them as her nipples stabbed into my palms.</p>
 <p>Her cries were broken now, shattered between sobs and moans, her back arching so hard it lifted her completely off the blanket. "Hhhhaaahhh~! Nnnnnnnhhh! Haaan!"</p>
 <p>I sucked one nipple into my mouth, biting down gently, tugging it with my lips as I pounded deeper, harder, filling her with every inch. She screamed again, the sound dissolving into a keening moan.</p>
-<p>"AAAHhhhhhhnnnnn~~! Y-yesss~~! Hhhhnnnnnn~!" Her hands fisted in my hair, pulling me against her chest, begging without words.</p>
+<p>"AAAHhhhhhhnnnnn~~! Yyesss~~! Hhhhnnnnnn~!" Her hands fisted in my hair, pulling me against her chest, begging without words.</p>
 <p>Her walls fluttered wildly around me, spasming, clutching, milking my cock as if her body was demanding I give in. Her thighs shook violently, toes curling, her pussy drowning me in fresh wetness as her orgasm ripped through her.</p>
 <p>"HAAAAAHHHHnnn~~! Hhhhnnnnnnnghh~~! I’m c...cumminggggg~~~!" She screamed, her voice breaking, body thrashing beneath me as waves of climax seized her.</p>
 <p>Her pussy clamped down, squeezing me so brutally tight that I lost control.</p>

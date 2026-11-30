@@ -123,7 +123,7 @@ chapter = 383
 <p>Lucy held his gaze. "Yes."</p>
 <p>He studied her for another second.</p>
 <p>"You’re young," he said. "How old are you?"</p>
-<p>"Twenty-five."</p>
+<p>"Twentyfive."</p>
 <p>That actually made Marlon’s eyes widen a little before they narrowed again.</p>
 <p>"At that age, for a woman to have made that kind of impression and gained real field experience..." he muttered. "You must’ve stood out."</p>
 <p>Lucy didn’t answer.</p>
@@ -165,7 +165,7 @@ chapter = 383
 <p>Then he blinked.</p>
 <p>"Wait," he said, pointing. "What about her? Ivy, right? Why is she standing there like she’s about to go on a field trip?"</p>
 <p>All eyes shifted toward Ivy.</p>
-<p>She was still standing there with her hands in the pockets of her white coat, looking so calm and detached that she really did seem completely out of place among the guns, vests, and last-minute tension.</p>
+<p>She was still standing there with her hands in the pockets of her white coat, looking so calm and detached that she really did seem completely out of place among the guns, vests, and lastminute tension.</p>
 <p>Christopher answered with a slightly awkward smile.</p>
 <p>"She looks like that, yeah. But don’t worry. She’s capable."</p>
 <p>That was one way to put it.</p>

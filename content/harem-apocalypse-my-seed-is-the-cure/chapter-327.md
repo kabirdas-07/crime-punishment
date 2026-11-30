@@ -5,7 +5,7 @@ weight = 327
 chapter = 327
 +++
 
-<p>Truthfully, Carmen was something else when it came to cooking. I don’t know where she’d learned it or how she’d kept the skill sharp through everything the world had thrown at her, but the woman had a gift. An honest-to-god gift. The kind that made you close your eyes after the first bite and just sit with it for a second. I’d eaten Rachel’s cooking more times than I could count, and Rachel was good, really good but sitting there at that table with a plate of food Carmen had put together from whatever scarce ingredients they had lying around, I had to admit it, even if just to myself. Carmen was better.</p>
+<p>Truthfully, Carmen was something else when it came to cooking. I don’t know where she’d learned it or how she’d kept the skill sharp through everything the world had thrown at her, but the woman had a gift. An honesttogod gift. The kind that made you close your eyes after the first bite and just sit with it for a second. I’d eaten Rachel’s cooking more times than I could count, and Rachel was good, really good but sitting there at that table with a plate of food Carmen had put together from whatever scarce ingredients they had lying around, I had to admit it, even if just to myself. Carmen was better.</p>
 <p>Then again, she had years on Rachel. Experience had a way of showing up in unexpected places.</p>
 <p>"You seem to like it, Ryan," Shannon said next to me, grinning. "My mom cooks amazing, right?"</p>
 <p>"Yeah." I nodded, swallowing another bite before I’d even finished appreciating the last one. "No wonder Maribel and Summer come here every day squatting just to eat her food."</p>
@@ -24,7 +24,7 @@ chapter = 327
 <p>"Gross," Shannon said, her expression twisting like she’d bitten into something sour.</p>
 <p>"Shannon, that’s rude!" Carmen frowned at her.</p>
 <p>"I mean it is gross though!" Shannon turned toward me, dragging me into it without warning. "Right, Ryan?!"</p>
-<p>I was mid-bite, barely paying attention, chewing on a piece of the fish that was too good to be distracted from. Without really thinking, I nodded. "Gross and embarrassing somehow..."</p>
+<p>I was midbite, barely paying attention, chewing on a piece of the fish that was too good to be distracted from. Without really thinking, I nodded. "Gross and embarrassing somehow..."</p>
 <p>The words left my mouth and landed like a dropped plate.</p>
 <p>Silence fell following that.</p>
 <p>DAmn.</p>
@@ -79,13 +79,13 @@ chapter = 327
 <p>I thought about Brad. About Kyle. About Billy.</p>
 <p>"At the very least," I said, keeping my voice even, "I can promise no one’s going to point a gun at you the second you walk in."</p>
 <p>Maribel’s eyes cut to me instantly. "You are such a petty man," she said, reading the jab for exactly what it was.</p>
-<p>"I’m just being honest," I replied with a straight face. "Anyway, just let me know before you come so I can give the others a heads-up."</p>
+<p>"I’m just being honest," I replied with a straight face. "Anyway, just let me know before you come so I can give the others a headsup."</p>
 <p>They nodded. Fair enough.</p>
 <p>After that, lunch wound down the way good meals do, slow and comfortable, nobody rushing. By the time I pushed my plate back, I was properly full for the first time in longer than I wanted to think about. I made sure to thank Carmen more than once, because honestly once didn’t feel like enough.</p>
 <p>"You can come eat with us any time, Ryan," she said warmly.</p>
 <p>"Yeah, any time!" Shannon echoed with full enthusiasm. "Please come, actually, wait, shouldn’t you just move in already? Maribel stuffed you into a abandoned store without even giving you a decent bed." She shot a pointed look across the table.</p>
 <p>"Why am I the villain here?!" Maribel’s voice jumped an octave.</p>
-<p>"I really do appreciate the offer but—" I glanced at Carmen half-expecting her to politely close it down, but she just sat there with that same soft smile, perfectly still, perfectly okay with it.</p>
+<p>"I really do appreciate the offer but—" I glanced at Carmen halfexpecting her to politely close it down, but she just sat there with that same soft smile, perfectly still, perfectly okay with it.</p>
 <p>Huh.</p>
 <p>Was she genuinely fine with that?</p>
 <p>"I’ll think about it," I said carefully.</p>

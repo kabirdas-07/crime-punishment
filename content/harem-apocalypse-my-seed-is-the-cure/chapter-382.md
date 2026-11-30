@@ -24,7 +24,7 @@ chapter = 382
 <p>Then I stopped.</p>
 <p>Martin was standing there, fully dressed for a fight, a firearm already in his hands.</p>
 <p>And he wasn’t alone.</p>
-<p>Theo was with him. Paul too. A couple others stood nearby as well, all armed, all looking serious enough that this clearly wasn’t a joke or some impulsive last-minute fantasy.</p>
+<p>Theo was with him. Paul too. A couple others stood nearby as well, all armed, all looking serious enough that this clearly wasn’t a joke or some impulsive lastminute fantasy.</p>
 <p>"Martin?" I called out, trying not to sound as startled as I felt.</p>
 <p>He smiled at me like nothing was wrong. "We’re going with you."</p>
 <p>I stared at him for a second.</p>
@@ -65,7 +65,7 @@ chapter = 382
 <p>And because right or not, it meant more people walking into gunfire tonight.</p>
 <p>"What about Linda?" I asked bringing his wife.</p>
 <p>Martin answered so fast it was obvious he had expected that question.</p>
-<p>"I already talked to her. She’s asleep. And I’ll be back by morning to give her a proper good-morning kiss."</p>
+<p>"I already talked to her. She’s asleep. And I’ll be back by morning to give her a proper goodmorning kiss."</p>
 <p>Despite everything, that nearly got a reaction out of me.</p>
 <p>Nearly.</p>
 <p>I opened my mouth again, not even sure what I was going to say anymore, but Christopher stepped up beside me and put a hand on my shoulder.</p>
@@ -115,13 +115,13 @@ chapter = 382
 <p>"That’s called dark humor," Sydney replied. "And all of you clearly need it with how tense and uptight you are."</p>
 <p>"We aren’t heading out on some school trip, tension is helpful more than you think," Lucy said dryly from behind us, speaking for the first time in a while.</p>
 <p>Sydney glanced back at her sighing deeply at her words. "Exactly. Which is why you should all loosen up a little. If you go into a fight stiff as hell, you’ll just get shot faster."</p>
-<p>Christopher snorted. "Who should we listen to? The former marina commander with actual experience of killing people around left and right in the field, or Sydney the dark-humor clown? Hard choice."</p>
+<p>Christopher snorted. "Who should we listen to? The former marina commander with actual experience of killing people around left and right in the field, or Sydney the darkhumor clown? Hard choice."</p>
 <p>That got a few more quiet laughs out of the group.</p>
 <p>Even I let one out.</p>
 <p>But then Lucy answered, and there was a sharper edge in her voice than before.</p>
 <p>"Who do you think I am?" She said annoyed at Christopher. "I don’t kill people for pleasure."</p>
 <p>The silence that followed dropped almost instantly.</p>
-<p>Christopher glanced at her, probably ready with another reply, but the second he met her eyes, he stopped. His mouth stayed half-open for a second like the retort had just died before reaching his tongue.</p>
+<p>Christopher glanced at her, probably ready with another reply, but the second he met her eyes, he stopped. His mouth stayed halfopen for a second like the retort had just died before reaching his tongue.</p>
 <p>The silence only stretched longer when Lucy looked back at him.</p>
 <p>Sydney leaned closer to me with a grin.</p>
 <p>"Love is in the air~"</p>

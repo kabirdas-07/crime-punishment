@@ -12,7 +12,7 @@ chapter = 305
 <p>Ivy stood over Christopher in the quiet way she had. Still and unhurried. Looking at him the way she looked at most things, like she was reading something written in a language everyone else had forgotten.</p>
 <p>She reached down and lifted the hem of his shirt.</p>
 <p>The wound was visible now under the dim lobby light, dark at the center, bleeding in the slow, steady way that meant it was real but hadn’t hit anything immediately catastrophic. She looked at it for a few seconds in silence. Then, without any preamble or warning, she pressed her index finger directly into the wound.</p>
-<p>Christopher’s whole body responded. He came half-awake in an instant, a raw, choked grunt tearing out of him, back arching slightly off the table before gravity pulled him back down. His hands reached for something to grab and found nothing. His face was sheened with sweat, pale as candle wax, and whatever consciousness he’d surfaced into was clearly not enjoying the trip.</p>
+<p>Christopher’s whole body responded. He came halfawake in an instant, a raw, choked grunt tearing out of him, back arching slightly off the table before gravity pulled him back down. His hands reached for something to grab and found nothing. His face was sheened with sweat, pale as candle wax, and whatever consciousness he’d surfaced into was clearly not enjoying the trip.</p>
 <p>Ivy didn’t stop. Didn’t speak. She kept her finger in place for a couple seconds.</p>
 <p>And then she withdrew it.</p>
 <p>Her finger came back out slowly, bloodied to the second knuckle, and wrapped around the tip of it, coiling with the slow movement of something organic being pulled away from where it didn’t belong, was a tendril of yellowish residue. Thin and faintly luminous.</p>
@@ -63,7 +63,7 @@ chapter = 305
 <p>Cindy looked at her.</p>
 <p>Rachel shook her head slowly.</p>
 <p>Cindy looked at the door. Then back at Rachel. Then down at Penny, and something settled into her expression, the understanding she hadn’t fully let herself think about until now.</p>
-<p>Penny had been a real person. Not a threat, not an obstacle, not a monster, a real woman who had been taken apart by someone with the power and the complete absence of conscience required to do it. She hadn’t had a choice in anything she’d done tonight. And Sydney had made the only decision available to her in the half-second she’d had to make it, and it had been the right call, and it had still ended a life.</p>
+<p>Penny had been a real person. Not a threat, not an obstacle, not a monster, a real woman who had been taken apart by someone with the power and the complete absence of conscience required to do it. She hadn’t had a choice in anything she’d done tonight. And Sydney had made the only decision available to her in the halfsecond she’d had to make it, and it had been the right call, and it had still ended a life.</p>
 <p>That was going to live somewhere inside Sydney for a long time.</p>
 <p>Killing someone for real, not in the abstract, not in the distance, not by accident or circumstance, but up close and purposefully and with your own hands was something neither Cindy nor Sydney had ever done before tonight. Cindy hadn’t still but Sydney just did.</p>
 <p>Sydney needed space and silence likely to cope with it for now alone.</p>

@@ -24,7 +24,7 @@ chapter = 238
 <p>A moment later she pulled the door open just wide enough for me to slip inside.</p>
 <p>Once I’d entered, she immediately closed it again behind me and replaced the chairs in their blocking position.</p>
 <p>I raised my flashlight, sweeping the beam across the store’s interior to get a sense of the space.</p>
-<p>Here, there was no natural light penetrating from outside—no windows or skylights to illuminate the darkness. We were operating in near-total blackness broken only by our flashlight beams.</p>
+<p>Here, there was no natural light penetrating from outside—no windows or skylights to illuminate the darkness. We were operating in neartotal blackness broken only by our flashlight beams.</p>
 <p>The store looked quite messy and disordered, but there were still numerous shoes displayed on shelves and in bins scattered around the retail space. Inventory that had never been sold or cleared out before the evacuation.</p>
 <p>The employees and customers had clearly all left in tremendous hurry when the outbreak reached this area, abandoning merchandise and personal belongings in their panic to escape.</p>
 <p>"Are you some kind of superhuman or something?"</p>
@@ -46,7 +46,7 @@ chapter = 238
 <p>"I’ve just become extremely used to fighting them," I said, glancing at her while trying to sound casual. "And honestly, it’s better to kill Infected whenever you can rather than leaving them to potentially threaten other survivors later. Wouldn’t you agree with that principle?"</p>
 <p>"Yeah... I mean, I didn’t intend my criticism quite like that," she said, her tone softening slightly. "Of course I’d rather see all of them permanently dead rather than shambling around threatening people. But aren’t you genuinely scared of getting bitten? You scolded me earlier for wearing exposed clothing that left me vulnerable, but that’s incredibly hypocritical when you throw yourself directly into their jaws like an absolute madman with no apparent concern for your own safety."</p>
 <p>"Did I really look like a madman?" I muttered.</p>
-<p>"You looked like a professional killer," she said seriously. "Someone who kills for a living and has done it so many times that human—or Infected—life has lost all meaning. And with that blood-covered axe in your hands and the completely emotionless expression on your face during combat, you honestly looked like a serial killer from a horror movie."</p>
+<p>"You looked like a professional killer," she said seriously. "Someone who kills for a living and has done it so many times that human—or Infected—life has lost all meaning. And with that bloodcovered axe in your hands and the completely emotionless expression on your face during combat, you honestly looked like a serial killer from a horror movie."</p>
 <p>"You’re definitely exaggerating now," I said immediately.</p>
 <p>Her lips curved slightly in what might have been amusement at my discomfort, but then she took out her own flashlight and began looking around the store’s merchandise displays thankfully choosing to not to pursue her interrogation.</p>
 <p>"What exactly are you looking for?" I asked.</p>
@@ -63,19 +63,19 @@ chapter = 238
 <p>"This whole situation feels kind of weird and suspicious," she said bluntly. "So just tell me honestly—what were you actually doing lurking near our barricade earlier? I can’t fully trust you yet, and that question keeps nagging at the back of my mind. I know you saved my life just now, and I appreciate that genuinely. But I was absolutely certain you were affiliated with Callighan and if you are secretly working with him, then obviously you’d try to kidnap me or force me back to face whatever he has planned."</p>
 <p>"Why would I bother kidnapping you if I was actually working with Callighan?" I asked, a bit puzzled. "If I was one of his men and you’d been caught spying near your community’s barricade like you think I was doing, wouldn’t I have just killed you immediately?"</p>
 <p>"Yeah, but I’m..." She started to explain, then trailed off abruptly. Her mouth had been forming words, clearly about to reveal something, but she closed it firmly in the end and left the statement incomplete.</p>
-<p>"You’re royalty or something?" I asked, half-joking but also genuinely curious about what would make Callighan’s people specifically interested in kidnapping her rather than simply eliminating her.</p>
+<p>"You’re royalty or something?" I asked, halfjoking but also genuinely curious about what would make Callighan’s people specifically interested in kidnapping her rather than simply eliminating her.</p>
 <p>Why would these murderers—people who hadn’t hesitated to shoot Clara suddenly exercise restraint and careful planning when it came to Summer?</p>
 <p>Summer just snorted and smiled at my sarcastic question, before turning back around to continue browsing the shoe inventory.</p>
 <p>She didn’t offer any actual explanation for her incomplete statement, and I decided not to push the issue. If she wanted to keep certain information private, that was her right.</p>
 <p>The next several minutes passed in relative silence as Summer searched for appropriate shoes among the scattered merchandise.</p>
-<p>I also looked around the store somewhat aimlessly, but I didn’t really need any footwear myself. I already had perfectly good boots, sturdy, well-fitted, and broken in enough to be comfortable during extended movement. They’d served me well through three months of apocalyptic conditions and still had plenty of life left in them.</p>
+<p>I also looked around the store somewhat aimlessly, but I didn’t really need any footwear myself. I already had perfectly good boots, sturdy, wellfitted, and broken in enough to be comfortable during extended movement. They’d served me well through three months of apocalyptic conditions and still had plenty of life left in them.</p>
 <p>And honestly, I didn’t want to burden myself with carrying multiple bags full of shoes either. I wasn’t here today for that.</p>
 <p>"Alright, I believe you," Summer said suddenly, breaking the silence as she finished filling several store shopping bags with selected pairs of shoes.</p>
 <p>"You do?" I asked.</p>
 <p>"I do believe you, yes," she confirmed, straightening up and meeting my gaze directly. "At least I’m convinced you’re not planning anything suspicious or hostile toward our community. Your story makes sense, and your actions don’t match what I’d expect from one of Callighan’s people."</p>
 <p>I hesitated for a moment, then decided honesty was probably the best approach given that she’d extended trust toward me.</p>
 <p>"We’re actually trying to establish a settlement here in Atlantic City," I admitted.</p>
-<p>Summer raised her gaze with obvious surprise at this revelation. Then her aqua-green eyes widened slightly.</p>
+<p>Summer raised her gaze with obvious surprise at this revelation. Then her aquagreen eyes widened slightly.</p>
 <p>"I see..." She said slowly, processing my words. "That explains why you were clearing Infected near our territorial boundary and examining the area so carefully."</p>
 <p>"I’d genuinely appreciate it if you’d keep quiet it," I said. "At least for now, just to avoid creating unnecessary quarrels or tensions with your people. I don’t know if Marlon or your other leaders are already suspicious about our intentions, but we are definitely planning to settle here permanently regardless of any objections. We were simply clearing the area around our chosen location to make it safe. We have no intention of bothering your community or encroaching on your established territory in any way."</p>
 <p>"Hm," she nodded slightly, continuing to fill a fourth shopping bag with additional shoes. "I suppose that arrangement seems perfectly fine then. I mean, Atlantic City doesn’t belong exclusively to the Boardwalk Community. This is a huge city with plenty of space for multiple survivor groups. Those who clear and secure a specific area have the legitimate rights to claim ownership of it, at least by the unspoken laws that govern this new world we’re living in."</p>

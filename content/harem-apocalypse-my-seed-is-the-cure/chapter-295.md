@@ -9,7 +9,7 @@ chapter = 295
 <p>He said and raised his gaze.</p>
 <p>"I’ll build the Screamer."</p>
 <p>Callighan’s expression didn’t change much. But something shifted at the corner of his mouth, the faintest suggestion of a smile, the kind that didn’t reach his eyes but meant he was satisfied.</p>
-<p>When Gaspar had wrung the information out of Zakthar about the three stones housed in the Tri-Core Matrix, Callighan had listened to all of it carefully and quietly, the way he did most things. The Fire Spitter had its uses, raw, destructive, obvious. The Frost Walker too. But neither of them had held his attention for long. It was the third one. The Screamer. That was the one he kept coming back to in the quiet hours when he was thinking through the shape of things.</p>
+<p>When Gaspar had wrung the information out of Zakthar about the three stones housed in the TriCore Matrix, Callighan had listened to all of it carefully and quietly, the way he did most things. The Fire Spitter had its uses, raw, destructive, obvious. The Frost Walker too. But neither of them had held his attention for long. It was the third one. The Screamer. That was the one he kept coming back to in the quiet hours when he was thinking through the shape of things.</p>
 <p>The ability to attract Infected. To command them. Through sound.</p>
 <p>The plan that had assembled itself in his mind after that was neither complicated nor gentle, which was generally how his best plans went. He would use the Screamer to push a wave of Infected directly into the Boardwalk Community, hundreds of them, flooding in through every gap and entrance at once, turning the whole place into controlled chaos in a matter of minutes. And in that chaos, in the panic and the noise and the scramble to survive, he would finally get to Marlon. Pull him out of the wreckage while everyone around him was too busy dying to stop it.</p>
 <p>Whatever weapons Marlon had managed to get his hands on through Zakthar, and Callighan knew about those too wouldn’t matter much when the dead were pouring in from every direction. There wasn’t a weapon made that could hold back that kind of tide.</p>
@@ -20,7 +20,7 @@ chapter = 295
 <p>Zakthar glanced at him. "You want to send Infected toward a specific location? Direct them, control the direction of the sound?"</p>
 <p>Callighan gave a single short nod.</p>
 <p>"Then I need copper wiring. Metal conductor strips. Radio transmitter units, at least two, preferably three. Something capable of broadcasting at range and at volume. Specific tools to put it together properly." He kept listing, ticking things off in his head. "Other materials depending on what’s available, but those are the core of it."</p>
-<p>Callighan’s gaze drifted briefly to the Tri-Core Matrix Box sitting against the wall. "I thought that thing was the delivery system for the stones. Why are you building something separate?"</p>
+<p>Callighan’s gaze drifted briefly to the TriCore Matrix Box sitting against the wall. "I thought that thing was the delivery system for the stones. Why are you building something separate?"</p>
 <p>Zakthar followed his look. A slight frown pulled at his features as his eyes moved across the box, studying it from across the room with the particular expression of someone finding something wrong with something they built.</p>
 <p>"The Fire Spitter stone is at about half capacity. The Frost Walker is nearly dead, close to empty. I could use the Nexon Battery to try and restore both, but that’s days of charging just on its own. And beyond that..." He trailed off, still looking at the Matrix, the frown deepening. "The Matrix Core itself has been compromised. The internal structure — something’s off with it." He paused. "It’s almost like someone got into it with some kind of purpose. Knew what they were doing when they tampered with maybe..."</p>
 <p>"Tampered with?" Callighan repeated, a slight edge coming into his voice.</p>
@@ -66,9 +66,9 @@ chapter = 295
 <p>Bold.</p>
 <p>Genuinely, surprisingly bold.</p>
 <p>"Go ahead," Callighan said.</p>
-<p>Ryan didn’t hesitate. "Mei, the black-haired girl Gaspar took. Where is she? How is she?"</p>
+<p>Ryan didn’t hesitate. "Mei, the blackhaired girl Gaspar took. Where is she? How is she?"</p>
 <p>Callighan turned it over for just a second and then the image surfaced cleanly.</p>
-<p>The American-Asian girl.</p>
+<p>The AmericanAsian girl.</p>
 <p>The brace and fierce one.</p>
 <p>"Mei, yes. She’s fine. She’s in my custody," he replied.</p>
 <p>"How fine," Ryan said, his eyes narrowing by a fraction, something pressing behind the words that he was clearly working hard to keep out of his voice.</p>

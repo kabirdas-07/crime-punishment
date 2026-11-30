@@ -5,14 +5,14 @@ weight = 99
 chapter = 99
 +++
 
-<p>"Stronger," I managed to rasp, voice half-choked with disbelief. "You really have become a musclehead, haven’t you?"</p>
+<p>"Stronger," I managed to rasp, voice halfchoked with disbelief. "You really have become a musclehead, haven’t you?"</p>
 <p>Sydney just winked, smug and glowing, and leaned closer again, her fingers wrapping possessively around my slick shaft as if she wasn’t even close to done.</p>
 <p>She stroked me like I belonged to her, steady and sure, her tongue darting out to lick away the last streaks of my release until there was nothing left. The sight of her savoring me like that made my grip tighten in her hair, dragging a groan from my chest. God, it felt too good, like she was draining the strength right out of me on purpose.</p>
-<p>When she finally stood, her grin was wide and self-satisfied. "Knew you’d like it. For a first time, I wasn’t too bad at it, right?"</p>
+<p>When she finally stood, her grin was wide and selfsatisfied. "Knew you’d like it. For a first time, I wasn’t too bad at it, right?"</p>
 <p>"You really are something..." I muttered, fumbling for my pants, trying to ground myself, but she only arched a brow as if I’d said something absurd.</p>
 <p>"What are you doing?" She asked, and before I could answer she hooked her thumbs in her waistband and shoved her pants down, boots kicked aside with careless force.</p>
-<p>"What?" I blurted, dumbfounded, my eyes dragging down her half-naked body, her bare feet pressing into the fake grass.</p>
-<p>"It can’t be over already," she said with that wild edge of defiance, stripping away her jacket so she stood in nothing but a t-shirt and panties. Her voice dropped lower, huskier. "I always wanted to have sex in a stadium like this."</p>
+<p>"What?" I blurted, dumbfounded, my eyes dragging down her halfnaked body, her bare feet pressing into the fake grass.</p>
+<p>"It can’t be over already," she said with that wild edge of defiance, stripping away her jacket so she stood in nothing but a tshirt and panties. Her voice dropped lower, huskier. "I always wanted to have sex in a stadium like this."</p>
 <p>My eyes darted across the empty field, scanning the shadows, straining my ears. No people, no Infected nearby—just the faintest distant groans that prickled the hairs on my neck. It was reckless, insane. And yet... when she dropped to the turf, spreading her legs for me with a smile that dared me to refuse, my blood roared hot.</p>
 <p>"Come on, Ryan," she purred, reclining back on her elbows, her thighs parting wider. "Fuck me and stabilize me."</p>
 <p>I swallowed hard, tugging my pants back down, kneeling between her legs as my hands slid over the smooth stretch of her thighs. Her skin was warm under my palms, a faint sheen of sweat clinging to her from running earlier. I kissed her skin slowly, savoring each taste, and her soft moans slipped free, rising in pitch as I worked higher.</p>
@@ -33,9 +33,9 @@ chapter = 99
 <p>"HaaaaAAANNN—haaa...god, I’m—ohhh fuuuck!"</p>
 <p>A hot rush exploded from her cunt, squirting across my mouth and cheeks in a shuddering spray. I drank her release greedily, tongue still teasing her clit as she cried out, her body thrashing against the turf. The flood coated my chin, dripped down my throat, and I swallowed every drop like I couldn’t get enough.</p>
 <p>Her moans turned into trembling whimpers, her grip on my hair loosening as her whole body sagged in exhaustion. She sighed long and shaky, a deep guttural release of pure pleasure, her chest heaving as she lay spread out and soaked in the middle of the deserted stadium, her pussy still twitching against my lips while I licked her clean.</p>
-<p>She squirted again, smaller this time, a final spasm wringing out of her with another shaky cry before she collapsed fully, boneless, eyes half-lidded as she stared up at the dark sky.</p>
+<p>She squirted again, smaller this time, a final spasm wringing out of her with another shaky cry before she collapsed fully, boneless, eyes halflidded as she stared up at the dark sky.</p>
 <p>Her sigh washed over me—content, spent, but still glowing with that wild fire in her eyes. And I knew she wasn’t nearly done.</p>
-<p>"This feels amazing..." She breathed, her chest rising and falling fast, skin gleaming with sweat. Her eyes half-closed, cheeks flushed, lips trembling with the kind of bliss that made me want to stay buried between her thighs forever.</p>
+<p>"This feels amazing..." She breathed, her chest rising and falling fast, skin gleaming with sweat. Her eyes halfclosed, cheeks flushed, lips trembling with the kind of bliss that made me want to stay buried between her thighs forever.</p>
 <p>I pulled back just enough to look at her, a smile tugging at my lips. "Yeah, I can only agree with that. But I’m not sure this is the best place to do it." My voice came out low, thick with lust, though even saying it felt hollow because every nerve in me already belonged to her.</p>
 <p>She tilted her head back, letting her hair fan out against the artificial turf, her grin small but certain. "I wanted to be alone this time. Not in that house, not with anyone else listening. Here, I can cry as much as I want." Her thighs rubbed together unconsciously, as if her body couldn’t stand being empty another second.</p>
 <p>"Infected may be attracted, though," I muttered, still glancing toward the distant walls, though my hand hadn’t left her thigh, hadn’t stopped stroking her slick folds.</p>
@@ -56,7 +56,7 @@ chapter = 99
 <p>I lost it then. With her walls spasming around me, I drove deep one final time, my body jerking as I spilled inside her, hot spurts flooding her quivering cunt. My groan was guttural, ripped from my chest, as wave after wave of pleasure tore through me.</p>
 <p>We collapsed together on the turf, her legs still wrapped around me, her chest pressed against mine, both of us panting, drenched in sweat and sex. The stadium was silent but for our ragged breaths, her pussy still fluttering weakly around my cock as if reluctant to let me go.</p>
 <p>She sighed, content and trembling, her voice soft against my ear. "That... was exactly what I wanted."</p>
-<p>"What? Having sex in a post-apocalyptic stadium?" I asked with a short laugh, shaking my head in disbelief. My voice echoed faintly in the vast emptiness around us as I slumped down beside her, still catching my breath, my body buzzing from the release. I pulled out and let myself fall back onto the cool artificial ground.</p>
+<p>"What? Having sex in a postapocalyptic stadium?" I asked with a short laugh, shaking my head in disbelief. My voice echoed faintly in the vast emptiness around us as I slumped down beside her, still catching my breath, my body buzzing from the release. I pulled out and let myself fall back onto the cool artificial ground.</p>
 <p>"Yeah," Sydney said with a tired laugh of her own, brushing a strand of damp hair from her face. Her shoulders rose and fell quickly, chest still heaving.</p>
 <p>I drew in a deep breath. My gaze lifted to the sky above—the wide, broken dome of the stadium ceiling where twilight shadows stretched across the structure. The clouds outside had begun to darken, eating away the last slivers of orange light. My smile faded as quickly as it had come, a weight pressing into my chest.</p>
 <p>"I... don’t even understand what kind of relationship we have anymore," I said quietly.</p>

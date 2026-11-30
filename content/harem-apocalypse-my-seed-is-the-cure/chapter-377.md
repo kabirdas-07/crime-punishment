@@ -5,7 +5,7 @@ weight = 377
 chapter = 377
 +++
 
-<p>The route to the terrace level was narrower than the lower mall floors, boxed in by shuttered storefronts and half-collapsed signs that made the light from my torch catch in broken angles. My footsteps sounded too loud. So did my breathing. Somewhere farther off, metal gave a faint creak that could’ve been the building settling or something moving where I couldn’t see it.</p>
+<p>The route to the terrace level was narrower than the lower mall floors, boxed in by shuttered storefronts and halfcollapsed signs that made the light from my torch catch in broken angles. My footsteps sounded too loud. So did my breathing. Somewhere farther off, metal gave a faint creak that could’ve been the building settling or something moving where I couldn’t see it.</p>
 <p>I tightened my grip on the axe and kept going.</p>
 <p>The higher I got, the worse that feeling became.</p>
 <p>It wasn’t pain exactly. More like my nerves pulling tight under my skin. The same reaction I got around Starakian tech, but sharper here, more focused, like I was finally closing in on the source instead of only catching the edge of it from a distance.</p>
@@ -17,7 +17,7 @@ chapter = 377
 <p>I stood still for a moment and let the metal door ease shut behind me with a faint creak.</p>
 <p>Then I looked out across the terrace.</p>
 <p>It was huge.</p>
-<p>The whole floor had clearly been made for entertainment before everything went to hell. There were little stands, half-covered booths, game areas, open spaces meant for families or crowds, and enough scattered junk to make it all look like some sad, gutted fairground. A place built to squeeze every last dollar out of bored customers and smiling kids.</p>
+<p>The whole floor had clearly been made for entertainment before everything went to hell. There were little stands, halfcovered booths, game areas, open spaces meant for families or crowds, and enough scattered junk to make it all look like some sad, gutted fairground. A place built to squeeze every last dollar out of bored customers and smiling kids.</p>
 <p>Now it was dead.</p>
 <p>No voices. No movement from anything human. No life anywhere.</p>
 <p>Just that presence.</p>
@@ -47,13 +47,13 @@ chapter = 377
 <p>It was a corpse.</p>
 <p>Not human.</p>
 <p>Starakian.</p>
-<p>Even half-rotted, there was no mistaking that white-grayish skintone. Male too, from the build of him. He’d been dead for a while, days at least, maybe longer. Blood had dried black-brown across the concrete around his chest, where something had torn or punched through him. The side of his body had already started sinking into rot.</p>
+<p>Even halfrotted, there was no mistaking that whitegrayish skintone. Male too, from the build of him. He’d been dead for a while, days at least, maybe longer. Blood had dried blackbrown across the concrete around his chest, where something had torn or punched through him. The side of his body had already started sinking into rot.</p>
 <p>Then the real source of the pain hit me.</p>
 <p>"Ugh—"</p>
 <p>The sound tore out of me before I could swallow it. My whole head seized so violently I stumbled back a step and clamped a hand to my temple.</p>
 <p>I looked up.</p>
 <p>There, bolted to the side of the ramp, was the thing doing it.</p>
-<p>It looked like some kind of antenna, but wrong, too sharp, too alien in the shape of it. Black metal. Twin uprights splitting upward in a kind of double-Y frame. It wasn’t large, but it didn’t need to be. I could feel the waves rolling off it even without seeing them, pounding into me in hard, vicious pulses.</p>
+<p>It looked like some kind of antenna, but wrong, too sharp, too alien in the shape of it. Black metal. Twin uprights splitting upward in a kind of doubleY frame. It wasn’t large, but it didn’t need to be. I could feel the waves rolling off it even without seeing them, pounding into me in hard, vicious pulses.</p>
 <p>And the second I focused on it, it got worse.</p>
 <p>Like it had felt me noticing it.</p>
 <p>Like it had recognized what I was.</p>
@@ -113,7 +113,7 @@ chapter = 377
 <p>I kept staring at the wound like it would explain itself if I looked long enough.</p>
 <p>Nothing came.</p>
 <p>Maybe I was overthinking it.</p>
-<p>Maybe the answer was simple and I just couldn’t see it because my head was still half-split open from that antenna. But right then, standing over a dead Starakian on a rooftop terrace with blood on my face and a dead alien weapon in my hand, confusion felt like the most honest reaction available.</p>
+<p>Maybe the answer was simple and I just couldn’t see it because my head was still halfsplit open from that antenna. But right then, standing over a dead Starakian on a rooftop terrace with blood on my face and a dead alien weapon in my hand, confusion felt like the most honest reaction available.</p>
 <p>I needed answers.</p>
 <p>Needed them badly.</p>
 <p>But no matter how I turned it around in my head, I couldn’t get a clean line through what had happened here. Too many gaps. Too many wrong details. Too many things that should have fit and didn’t.</p>

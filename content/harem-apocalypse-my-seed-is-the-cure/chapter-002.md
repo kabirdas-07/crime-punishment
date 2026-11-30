@@ -1,5 +1,5 @@
 +++
-title = "Chapter 2: Let’s Have Sex [2] [R-18 Contents!]"
+title = "Chapter 2: Let’s Have Sex [2] [R18 Contents!]"
 weight = 2
 [extra]
 chapter = 2
@@ -34,7 +34,7 @@ chapter = 2
 <p>I could smell her warm breath, feel the softness of her hair as it fell around us like a curtain, blocking out the harsh fluorescent light of the supply closet. For a moment, I almost forgot where we were, forgot about the bites on our arms, forgot about the chaos outside.</p>
 <p>Emily shifted her position, settling on her knees beside me as we continued to kiss. The cold ground beneath us was forgotten, the cramped space of the supply closet irrelevant. All that mattered was the warmth of her body pressed against mine, the gentle rhythm of her breathing, the way her lips moved against mine with increasing confidence.</p>
 <p>I reached out hesitantly, my hands finding her waist where her skirt sat. The fabric was soft beneath my fingers, but I found myself hesitating to go further, to touch her bare skin. This was all so new, so overwhelming. Part of me couldn’t believe this was really happening.</p>
-<p>The kiss remained largely one-sided, with Emily taking the lead. She was the one exploring, tasting, setting the pace. I felt clumsy and inexperienced in comparison, unsure of what to do with my hands or how to respond to her gentle movements.</p>
+<p>The kiss remained largely onesided, with Emily taking the lead. She was the one exploring, tasting, setting the pace. I felt clumsy and inexperienced in comparison, unsure of what to do with my hands or how to respond to her gentle movements.</p>
 <p>Fuck it, I thought suddenly. Man up, Ryan. This might be the only chance you ever get.</p>
 <p>I slid my hands up from her waist to her back, my palms spreading across the warm expanse of her bare skin. She was so soft, so perfectly smooth except for the thin line of her bra strap. Emily shivered slightly at my touch, a small intake of breath that made me freeze for a moment, but she didn’t pull away. Instead, she continued her slow kiss, encouraging me with the gentle pressure of her lips.</p>
 <p>Emboldened, I began to kiss her back properly, no longer content to be passive. My lips moved against hers with growing confidence, learning her rhythm, discovering what made her breath catch. It was awkward at first—I was clearly inexperienced compared to her—but she was patient, guiding me with subtle movements and soft sounds of approval.</p>
@@ -51,9 +51,9 @@ chapter = 2
 <p>The sudden absence of her warmth sent a shock up my arms. Her back had been under my hands, and now it wasn’t. What? No, no. It couldn’t be over. Not now, not after she’d let me get that close, let me taste her like that.</p>
 <p>But she didn’t leave. She didn’t speak.</p>
 <p>She kicked off one shoe, then the other, the quiet thumps barely audible over the roar of my heartbeat. Her hands slid under her skirt, fingers grazing her thighs, and I froze as I realized—she wasn’t stopping. She was preparing.</p>
-<p>She pulled her black tights down slowly, starting with her right leg. The elastic caught on her knee, then released. Her skin emerged, pale and smooth and soft-looking even in the low light, like fine cream poured over glass. She leaned her weight to one side to work it off her ankle, toes curling slightly. Then came the left—inch by inch, her bare skin unveiled itself like a forbidden portrait uncovered in secret.</p>
+<p>She pulled her black tights down slowly, starting with her right leg. The elastic caught on her knee, then released. Her skin emerged, pale and smooth and softlooking even in the low light, like fine cream poured over glass. She leaned her weight to one side to work it off her ankle, toes curling slightly. Then came the left—inch by inch, her bare skin unveiled itself like a forbidden portrait uncovered in secret.</p>
 <p>I swallowed, hard. I’d never known legs could do that to a man. I’d seen beauty before, seen fantasy walk past in heels, but this—Emily Johnson undressing three feet from me in a fucking supply closet—this was some cruel fever dream made of silk and satin and wet heat.</p>
-<p>Her toes were painted soft pink. I stared. Couldn’t help it. Even her feet were beautiful—dainty, but strong-looking, nails perfect, arches high and elegant. She’d always seemed so unreachable, high-heeled and perfect in staff meetings—but now she was barefoot, half-undressed, in this cramped forgotten space with me, and still untouchable even as she exposed herself.</p>
+<p>Her toes were painted soft pink. I stared. Couldn’t help it. Even her feet were beautiful—dainty, but stronglooking, nails perfect, arches high and elegant. She’d always seemed so unreachable, highheeled and perfect in staff meetings—but now she was barefoot, halfundressed, in this cramped forgotten space with me, and still untouchable even as she exposed herself.</p>
 <p>"How long are you going to stare at my feet?" She asked.</p>
 <p>I blinked. "Ah. Sorry." My voice cracked a little. I dragged my eyes up from her toes, face burning. She looked amused, like she’d regained control of the moment with just a single phrase. And maybe she had.</p>
 <p>There she was again—Emily Johnson. Then she lifted her arms, slowly, and brushed her hair all to one side, baring the curve of her neck and the top of her spine. She turned slightly, one hand reached behind her back.</p>

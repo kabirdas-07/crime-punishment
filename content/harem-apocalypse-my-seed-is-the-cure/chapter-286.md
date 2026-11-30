@@ -37,7 +37,7 @@ chapter = 286
 <p>"Haaahnn! Cumming... I’m cumming again—haaahnn!" She cried out, her pussy clamping down on me rhythmically as her orgasm crashed through her.</p>
 <p>"Does that feel good?" I asked with a knowing smile, continuing to thrust through her climax. Her pussy had become even more slippery with her release, making each stroke smoother, easier, more intense.</p>
 <p>"Y...Yesss! S...So good... haaan! P...Please Ryan... faster... haaahn!!"</p>
-<p>"If that’s what you’re asking for!" I grunted, my hands finding her hips and gripping firmly. I took complete control now and started thrusting much faster, much harder, chasing both our pleasures with single-minded determination.</p>
+<p>"If that’s what you’re asking for!" I grunted, my hands finding her hips and gripping firmly. I took complete control now and started thrusting much faster, much harder, chasing both our pleasures with singleminded determination.</p>
 <p>Pah! Pah! PAH! PAH!</p>
 <p>"Haaahnnn—god!" She screamed out, her blue eyes widening as the strong, rapid slapping of our connection intensified.</p>
 <p>I didn’t slow down. Instead, I maintained that fast, driving pace, fucking her with abandon.</p>

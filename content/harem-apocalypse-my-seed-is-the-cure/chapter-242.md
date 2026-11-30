@@ -15,7 +15,7 @@ chapter = 242
 <p>She was positioned directly in front of the Enhanced Hybrid Infected I’d killed using Time Freeze, just standing there motionlessly with her hands tucked inside her white coat’s pockets as she stared down at the massive corpse.</p>
 <p>"Ivy," I called out to her as I began walking in her direction.</p>
 <p>But she didn’t respond or even acknowledge my voice. She just continued standing there in that frozen posture, her gaze locked on the dead Enhanced Hybrid as if studying some fascinating specimen.</p>
-<p>"Please don’t tell me you’re actually thinking about dissecting it or conducting some kind of field autopsy?" I asked half-jokingly as I approached close enough for normal conversation.</p>
+<p>"Please don’t tell me you’re actually thinking about dissecting it or conducting some kind of field autopsy?" I asked halfjokingly as I approached close enough for normal conversation.</p>
 <p>I was feeling slightly guilty about yelling at her earlier, even though I genuinely couldn’t help the emotional outburst and she absolutely needed to hear the concerns I’d expressed. Her safety mattered, even if she didn’t seem to recognize or care about the risks she’d taken.</p>
 <p>"Why would I dissect it?" Ivy replied, finally glancing away from the corpse to look at me with apparent confusion about my question.</p>
 <p>"I mean, you’ve always been an intensely curious person who wants to understand how things work," I explained with a slight shrug. "So I just assumed you might be interested in examining the Enhanced Hybrid’s internal structure or trying to understand what makes them different from standard Infected. That seems like the kind of thing you’d want to investigate."</p>
@@ -26,7 +26,7 @@ chapter = 242
 <p>She stared at me without answering for a long, uncomfortable moment—her expression unreadable as always.</p>
 <p>Now I was feeling even more awkward for having asked such a personal question.</p>
 <p>"Does that matter to the current situation?" She finally said simply, then walked past me without offering any actual answer.</p>
-<p>I suppose that non-response was essentially a confirmation—a big yes to my question.</p>
+<p>I suppose that nonresponse was essentially a confirmation—a big yes to my question.</p>
 <p>"No, you’re right—it doesn’t matter at all," I agreed quickly, wanting to move past the uncomfortable topic. "Let’s just get back to the hotel and finish what we came here to do."</p>
 <p>We began walking together back toward the Whitesun Hotel, leaving the beach behind and transitioning back onto the Boardwalk proper.</p>
 <p>As we approached our settlement area, I noticed dark smoke billowing upward into the sky ahead—thick columns rising and dispersing in the afternoon breeze. The acrid smell of burning flesh reached us even from a distance, that distinctive horrible stench of consuming organic matter that was unfortunately becoming familiar.</p>
@@ -37,7 +37,7 @@ chapter = 242
 <p>Brad turned around and immediately glared at me with hostility, clearly not appreciating my tone or question.</p>
 <p>"You should have handled disposing of them yourself then," he retorted defensively. "We’re doing the hard displeasing work, so don’t complain about the methods."</p>
 <p>I doubt that is the hard work Brad.</p>
-<p>"Couldn’t you have at least piled up the Infected corpses somewhere else—maybe a few blocks away—before burning them?" I asked, gesturing at the massive fire. "We can smell this horrible stench from a mile away. We’re planning to bring entire families here, including some children. Do you really want them to see that pile of ashes and smell that unbearable burning-flesh odor right in front of what’s supposed to be their new home?"</p>
+<p>"Couldn’t you have at least piled up the Infected corpses somewhere else—maybe a few blocks away—before burning them?" I asked, gesturing at the massive fire. "We can smell this horrible stench from a mile away. We’re planning to bring entire families here, including some children. Do you really want them to see that pile of ashes and smell that unbearable burningflesh odor right in front of what’s supposed to be their new home?"</p>
 <p>The psychological impact alone would be traumatic for kids who were already dealing with apocalyptic horror.</p>
 <p>"Fuck off, Ryan," Billy snorted dismissively. "We’re actively working here doing necessary tasks. What the hell were you doing meanwhile? Playing doctor with the actual doctor?"</p>
 <p>He glanced pointedly at Ivy standing beside me.</p>
@@ -47,7 +47,7 @@ chapter = 242
 <p>"The viral pathogen is deeply integrated into the cellular structure of Infected tissue," she said. "Burning contaminated biomass at these relatively low temperatures will disperse microscopic ash particles, aerosolized tissue fragments, and potentially viable viral particles through the surrounding air. Inhaling significant concentrations of such contaminated particulates would not produce beneficial outcomes for human respiratory or immune systems. Will you accept personal responsibility if adverse health effects manifest in the community population as a result of this disposal method?"</p>
 <p>She directed the question toward Brad specifically, staring at him.</p>
 <p>Brad looked completely dumbfounded by Ivy’s explanation.</p>
-<p>"W...what?! There’s absolutely no way such things could actually happen!" He sputtered defensively. "That’s just... that’s ridiculous fear-mongering!"</p>
+<p>"W...what?! There’s absolutely no way such things could actually happen!" He sputtered defensively. "That’s just... that’s ridiculous fearmongering!"</p>
 <p>"And how exactly would you know about the viral transmission mechanisms with any certainty?" I asked him pointedly. "Do you maybe have specialized knowledge about how this particular virus works? Have you been conducting secret research?"</p>
 <p>Brad shut his mouth immediately, gritting his teeth at my mocking words.</p>
 <p>"Just do whatever you want," I said, too tired and frustrated to continue arguing with them.</p>
@@ -78,7 +78,7 @@ chapter = 242
 <p>But would she actually tell me if such a cure existed?</p>
 <p>No... probably not.</p>
 <p>I shook my head, dismissing the idea for now. Kunta had her own problems and priorities, and I couldn’t rely on enemy cooperation for something this critical.</p>
-<p>For the present, I needed to focus on the concrete problems directly in front of me rather than getting lost in speculation about long-term threats I couldn’t currently address.</p>
+<p>For the present, I needed to focus on the concrete problems directly in front of me rather than getting lost in speculation about longterm threats I couldn’t currently address.</p>
 <p>"You cannot save everyone."</p>
 <p>Ivy’s voice cut through my spiraling thoughts suddenly.</p>
 <p>"Hm?" I turned toward her, surprised.</p>

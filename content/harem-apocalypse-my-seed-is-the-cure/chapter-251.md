@@ -21,11 +21,11 @@ chapter = 251
 <p>So that could explain precisely why Kunta hadn’t received any news or contact from him during her extended unconsciousness and subsequent waiting period.</p>
 <p>Somehow, Callighan had managed to capture an actual Starakian and had been keeping him imprisoned here in this hotel.</p>
 <p>I genuinely didn’t know how to feel about this.</p>
-<p>How had regular humans even managed to capture a technologically-advanced alien? What methods had they used? What condition was Zakthar in now after months of imprisonment?</p>
+<p>How had regular humans even managed to capture a technologicallyadvanced alien? What methods had they used? What condition was Zakthar in now after months of imprisonment?</p>
 <p>So this was the real reason this particular location was so heavily guarded—multiple armed patrols, working electricity, constant vigilance. They weren’t just protecting boats and monitoring the Boardwalk. They were guarding an extraordinarily valuable alien prisoner.</p>
 <p>Did Callighan perhaps have plans to use Zakthar somehow? Extract information about Starakian technology or weaknesses? Use him as a bargaining chip in negotiations?</p>
 <p>Regardless, this revelation changed my assessment of what was happening here.</p>
-<p>The likelihood of Mei being held at this location had just dropped significantly. If this facility’s main purpose was securing Zakthar, they probably wouldn’t risk keeping other high-value prisoners here and potentially complicating the security situation.</p>
+<p>The likelihood of Mei being held at this location had just dropped significantly. If this facility’s main purpose was securing Zakthar, they probably wouldn’t risk keeping other highvalue prisoners here and potentially complicating the security situation.</p>
 <p>Leaning back against the door, I clenched my fists upset and a bit distraught.</p>
 <p>I had been a fool to hope Mei would be here obviously.</p>
 <p>But...</p>
@@ -70,11 +70,11 @@ chapter = 251
 <p>Those two guards had come from a door at the far end of the lobby—probably leading to another wing of the building’s complex layout.</p>
 <p>Slipping out from my concealment behind the reception desk, I moved quickly across the open lobby space and reached the door those guards had emerged from moments earlier.</p>
 <p>I grasped the handle and pulled it open, immediately stepping through—then felt my expression fall with disappointment at what I discovered.</p>
-<p>This was just a converted break room that Callighan’s people had apparently transformed into a casual resting and recreational space for off-duty guards.</p>
-<p>There was a battered table positioned in the center surrounded by mismatched chairs, its surface littered with scattered playing cards from an abandoned game, half-finished cigarettes still smoldering in makeshift ashtrays, empty water bottles, and various personal effects.</p>
+<p>This was just a converted break room that Callighan’s people had apparently transformed into a casual resting and recreational space for offduty guards.</p>
+<p>There was a battered table positioned in the center surrounded by mismatched chairs, its surface littered with scattered playing cards from an abandoned game, halffinished cigarettes still smoldering in makeshift ashtrays, empty water bottles, and various personal effects.</p>
 <p>Nothing remotely useful for my mission. Just another dead end.</p>
 <p>"What...."</p>
-<p>But then I felt something strange—a distinctive prickling sensation that I’d come to recognize as my Dullahan-enhanced awareness detecting something significant nearby.</p>
+<p>But then I felt something strange—a distinctive prickling sensation that I’d come to recognize as my Dullahanenhanced awareness detecting something significant nearby.</p>
 <p>It was like a subtle vibration resonating through my bones, a frequency just barely perceptible at the edge of consciousness that made my enhanced senses focus involuntarily.</p>
 <p>I turned slowly toward another door connected to this room—a door I hadn’t initially noticed because it was positioned awkwardly in the corner, partially obscured by a filing cabinet.</p>
 <p>I found myself walking toward it almost without conscious decision, as if drawn by that strange resonance, and pushed the door open to look inside the space beyond.</p>
@@ -83,16 +83,16 @@ chapter = 251
 <p>"This is..."</p>
 <p>Positioned precisely in the middle of the cramped space was a device I immediately recognized—a small white cube with distinctive alien geometric patterns etched across its surface.</p>
 <p>A Starakian Matrix Box. It definitely looked like one of their signature technologies, though smaller than the examples I’d encountered before.</p>
-<p>But this one had been heavily modified. Numerous wires and cables were connected to various points across its surface—some kind of jury-rigged integration with human electrical systems that looked both sophisticated and dangerously improvised.</p>
+<p>But this one had been heavily modified. Numerous wires and cables were connected to various points across its surface—some kind of juryrigged integration with human electrical systems that looked both sophisticated and dangerously improvised.</p>
 <p>Now that I was paying closer attention to the full setup...</p>
-<p>Looking down, I could see the bundled wires continuing across the floor, snaking along the baseboard, and even extending outward through a partially-open window—clearly connecting this device to something external, perhaps the power grid supplying electricity to this entire facility.</p>
-<p>The white cube was visibly active, emitting a faint humming sound and a barely-perceptible glow from its seams. And embedded in a socket on its front face was a yellow crystalline stone—an energy core of some kind.</p>
-<p>The stone was considerably smaller in comparison to the massive Tri-Core Matrix we’d discovered in Jackson Township, or even the dual-core device Kunta possessed. But despite its reduced size, the energy it was radiating felt incredibly potent and concentrated.</p>
+<p>Looking down, I could see the bundled wires continuing across the floor, snaking along the baseboard, and even extending outward through a partiallyopen window—clearly connecting this device to something external, perhaps the power grid supplying electricity to this entire facility.</p>
+<p>The white cube was visibly active, emitting a faint humming sound and a barelyperceptible glow from its seams. And embedded in a socket on its front face was a yellow crystalline stone—an energy core of some kind.</p>
+<p>The stone was considerably smaller in comparison to the massive TriCore Matrix we’d discovered in Jackson Township, or even the dualcore device Kunta possessed. But despite its reduced size, the energy it was radiating felt incredibly potent and concentrated.</p>
 <p>What exactly was this device doing?</p>
 <p>It was clearly active...</p>
 <p>I approached more closely, and the vibration I’d been sensing grew dramatically louder and more intense—resonating uncomfortably through my skull like the beginnings of a headache.</p>
 <p>Damn it.</p>
-<p>As always, Starakian technologies seemed to be designed as anti-Symbiote countermeasures. Even their utility devices that weren’t meant as weapons still produced effects that were profoundly uncomfortable or threatening to hosts like me.</p>
+<p>As always, Starakian technologies seemed to be designed as antiSymbiote countermeasures. Even their utility devices that weren’t meant as weapons still produced effects that were profoundly uncomfortable or threatening to hosts like me.</p>
 <p>Even this relatively unthreatening power supply or whatever it was felt vaguely hostile to my enhanced biology. I had to give it to them however, they had remarkably made a comeback against the Symbiotes who invaded them first...</p>
 <p>Regardless I needed to understand what it was doing. I couldn’t just ignore it.</p>
 <p>I reached out my hand toward the glowing cube carefully, intending to examine it more closely or perhaps disable it.</p>

@@ -60,7 +60,7 @@ chapter = 342
 <p>"After everything I’ve done for you, that’s the level of trust I’ve earned?" I asked.</p>
 <p>"Look, it was suspicious. You went off alone chasing after another woman instead of being with your girlfriend, excuse me for noticing," she said, rolling her eyes with impressive commitment.</p>
 <p>I glanced at her sideways. "Speaking of which, keep the fact that Cindy is my girlfriend between us, would you?"</p>
-<p>Maribel stopped mid-stride and turned to look at me like I’d just signed a confession. "So! You’re finally admitting it!"</p>
+<p>Maribel stopped midstride and turned to look at me like I’d just signed a confession. "So! You’re finally admitting it!"</p>
 <p>"Yes, alright, I’m admitting it. Happy?" I said, deciding resistance was pointless at this stage.</p>
 <p>"Very," she replied. "You’ve been so annoyingly vague about it every single time it came up. Never a straight answer, never anything clear."</p>
 <p>"Well, now you have your straight answer. Keep it to yourself."</p>

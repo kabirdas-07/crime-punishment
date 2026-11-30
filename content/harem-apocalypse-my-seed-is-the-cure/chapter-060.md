@@ -31,7 +31,7 @@ chapter = 60
 <p>The moment I said it, I saw something shift in Rachel’s expression. Her smile faltered, and she stared down at her plate, pushing a piece of potato around with her fork.</p>
 <p>"Was she, though?" The question was so quiet I almost didn’t hear it.</p>
 <p>I set my fork down and really looked at her. "What do you mean?"</p>
-<p>Rachel was quiet for a long moment, the only sounds around us the gentle conversation from inside the building and the ever-present, distant groaning that served as a constant reminder of the world beyond our walls.</p>
+<p>Rachel was quiet for a long moment, the only sounds around us the gentle conversation from inside the building and the everpresent, distant groaning that served as a constant reminder of the world beyond our walls.</p>
 <p>"Sometimes I wonder if I made things harder for her," she finally said. "If I tried too hard to be her parent instead of her sister."</p>
 <p>"Rachel..." I started, but she continued.</p>
 <p>"Our dad left when I was twelve and Rebecca was seven. Just... packed a bag one morning and walked out. No explanation, no goodbye. Mom was devastated." She paused to take a shaky breath. "She tried to hold it together, but she was working sixty hours a week just to keep us afloat. I had to grow up fast, you know? Make sure Rebecca got to school, help with homework, cook dinner, do laundry."</p>
@@ -40,7 +40,7 @@ chapter = 60
 <p>"And Rebecca resented it."</p>
 <p>"Resented him. Resented me for accepting his help." Rachel’s laugh was bitter. "She was ten, full of righteous anger about everything. She couldn’t understand why I didn’t just tell him to go to hell."</p>
 <p>"But you needed the money."</p>
-<p>"We needed everything. College tuition, rent, food. I wasworking part-time at a coffee shop. His guilt money was the difference between Rebecca entering Lexington Charter and both of us ending up on the street." She finally looked up at me. "But she never forgave me for it. Said I was just like Mom, letting him think he could buy his way back into our lives."</p>
+<p>"We needed everything. College tuition, rent, food. I wasworking parttime at a coffee shop. His guilt money was the difference between Rebecca entering Lexington Charter and both of us ending up on the street." She finally looked up at me. "But she never forgave me for it. Said I was just like Mom, letting him think he could buy his way back into our lives."</p>
 <p>The pain in her voice made me feel bitter as well. I’d seen the small tension between the sisters, but I hadn’t understood the depth of it.</p>
 <p>"That’s why she doesn’t like you hanging around with me," Rachel continued. "She thinks all men are like Dad—that they’ll charm their way in and then disappear when things get hard. And she thinks I’m too trusting, too willing to let people close."</p>
 <p>"And what do you think?"</p>
@@ -60,7 +60,7 @@ chapter = 60
 <p>The deep flush that spread across Rachel’s cheeks was visible even in the moonlight. She nodded slowly, and I caught the way her gaze flickered away before returning to mine. She was maybe remembering what had passed between us, the intimate necessity that my cure required.</p>
 <p>"What I mean is," I continued, laughing bitterly at my own words, "even though I cured you, from Rebecca’s perspective, seeing me hanging around so many women, maybe she instinctively feels that I’m some kind of trash."</p>
 <p>The thought of what Rebecca would think if she knew the full truth made my stomach twist. If she learned that I’d been intimate with her sister, with Emily, with Elena, with Sydney—she’d look at me like I was some kind of demon of lust. How could I possibly explain to a protective younger sister that I could cure women through sex? Even if I demonstrated my power to stop time, would she believe it wasn’t just an elaborate manipulation?</p>
-<p>I was honestly surprised that Elena had managed to believe it, even after witnessing my time-stopping ability firsthand. Maybe she’d been too desperate about the infection, too terrified of becoming a zombie to think clearly about whether I was lying. I couldn’t be sure of her motivations, but I was grateful she’d trusted me.</p>
+<p>I was honestly surprised that Elena had managed to believe it, even after witnessing my timestopping ability firsthand. Maybe she’d been too desperate about the infection, too terrified of becoming a zombie to think clearly about whether I was lying. I couldn’t be sure of her motivations, but I was grateful she’d trusted me.</p>
 <p>"But that’s wrong," Rachel said softly, shaking her head. "I... I’m just surprised. You really helped other women?" She paused, her voice taking on a different tone as she glanced at me meaningfully. "Was it before you met me, or... after?"</p>
 <p>If I said after, she would immediately start thinking about Sydney, Elena, Alisha, Cindy, or Daisy—women in our group whom she knew, whom she’d seen me interact with.</p>
 <p>I stayed silent for a long moment, completely caught off guard. Part of me wanted to tell her everything—about Elena’s infection but I couldn’t. Not without Elena’s consent.</p>

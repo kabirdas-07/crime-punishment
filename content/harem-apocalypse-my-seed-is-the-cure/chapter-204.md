@@ -42,11 +42,11 @@ chapter = 204
 <p>"Emily!!" I shouted into the maze of houses, my voice echoing off broken windows and crumbling facades.</p>
 <p>Why was she running from me?</p>
 <p>Didn’t she recognize who I was? Had the months changed me so drastically that I’d become unrecognizable? I knew my body had transformed significantly—the enhanced musculature, the changes in my features. But surely not so much that she wouldn’t know me.</p>
-<p>I followed her traces with single-minded focus, weaving between houses. The scent trail led me through narrow gaps and over obstacles, each turn bringing me closer until I found myself standing before a specific house that looked no different from its neighbors—same peeling paint, same boarded windows, same air of abandonment.</p>
+<p>I followed her traces with singleminded focus, weaving between houses. The scent trail led me through narrow gaps and over obstacles, each turn bringing me closer until I found myself standing before a specific house that looked no different from its neighbors—same peeling paint, same boarded windows, same air of abandonment.</p>
 <p>I stopped at the threshold, my senses screaming that she was inside.</p>
 <p>She had stopped moving. I could feel her presenceL</p>
 <p>I stepped through the doorway.</p>
-<p>"Emily, are you in here?" I called out, keeping my voice gentle and non-threatening.</p>
+<p>"Emily, are you in here?" I called out, keeping my voice gentle and nonthreatening.</p>
 <p>Silence answered me.</p>
 <p>"Emily," I tried again, my voice softer now as I approached the staircase.</p>
 <p>Each step up the wooden stairs produced a creak that rang out like a gunshot in the stillness as the wood groaned under my weight.</p>
@@ -81,7 +81,7 @@ chapter = 204
 <p>That same smug face from the gymnasium, now twisted with satisfaction.</p>
 <p>"Oh, who do we have here? Trying to assault a woman in broad daylight, aren’t you?" Liam’s voice dripped with mockery.</p>
 <p>"Emily!!"</p>
-<p>A third voice cut through, panicked and furious. Tommy burst past Liam, his eyes immediately finding the scene—me pinning Emily to the ground, her struggling beneath me. I watched his expression transform in real-time, confusion giving way to rage as his face flushed crimson. His hand moved immediately, drawing the handgun from his hip and leveling it at my head with shaking hands.</p>
+<p>A third voice cut through, panicked and furious. Tommy burst past Liam, his eyes immediately finding the scene—me pinning Emily to the ground, her struggling beneath me. I watched his expression transform in realtime, confusion giving way to rage as his face flushed crimson. His hand moved immediately, drawing the handgun from his hip and leveling it at my head with shaking hands.</p>
 <p>He pulled the trigger without hesitation.</p>
 <p>I had a split second—less than that, barely a fraction of thought—to react. I rolled hard to the side, releasing Emily because I had no other choice. The bullet that would have punched through my skull instead whistled past my ear, so close I felt the heat of its passage.</p>
 <p>"Ughh!" The groan was ripped from my throat as a second shot caught me in the arm, the impact spinning me partially around.</p>
@@ -106,5 +106,5 @@ chapter = 204
 <p>But I was faster—much faster. My enhanced speed carried me across the ground in a blur, eating up the distance between me and Maribel. She stood frozen in the middle of the street, her expression caught between confusion and alarm as she tried to process the explosion of violence that had erupted.</p>
 <p>"Ryan, what are you—" She started to ask, reaching toward me in concern or question.</p>
 <p>There was no time for explanations, no time for anything but action. I closed the final distance in a heartbeat, my arm wrapping around her waist in a grip that was probably too tight but couldn’t be helped. She gasped in surprise as I kicked off the ground with all my enhanced strength, my legs driving us both upward and forward in a powerful leap.</p>
-<p>"Ughh!" The grunt was torn from my throat as another bullet found its mark, this one punching into my side with white-hot agony.</p>
+<p>"Ughh!" The grunt was torn from my throat as another bullet found its mark, this one punching into my side with whitehot agony.</p>
 <p>The pain tried to buckle my legs, tried to send us both crashing to the ground, but I held on, pushed through it and ran off.</p>

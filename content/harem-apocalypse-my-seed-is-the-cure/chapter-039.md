@@ -16,20 +16,20 @@ chapter = 39
 <p>"What do we do?" Daisy muttered her face so pale it looked almost translucent. She stood huddled between Elena and Alisha.</p>
 <p>Elena’s eyes met mine across the room, and I could see fear yet trust there—the expectation that somehow, I would find a way out of this mess.</p>
 <p>My heart hammered against my ribs as I surveyed our options with growing desperation. The library occupied the entire third floor of the academic building, its ceilings and grand architecture normally a source of pride for our prestigious school. Now, those same features felt like the walls of a tomb.</p>
-<p>The main doors were obviously out of the question—even if we could somehow fight through the infected in the hallway, there were dozens more throughout the building. The windows offered a view of the courtyard below, but it was a three-story drop onto concrete, with more infected wandering the grounds like hungry vultures waiting for prey to fall from the sky.</p>
+<p>The main doors were obviously out of the question—even if we could somehow fight through the infected in the hallway, there were dozens more throughout the building. The windows offered a view of the courtyard below, but it was a threestory drop onto concrete, with more infected wandering the grounds like hungry vultures waiting for prey to fall from the sky.</p>
 <p>Are we going to die here? In the library of Lexington Charter Private High School?</p>
 <p>No. Absolutely not.</p>
 <p>I forced myself to think, to push past the paralyzing fear and focus on solutions. There had to be something—some option we hadn’t considered. My gaze drifted back to the tall windows, their ornate frames and thick glass designed to withstand decades of weather and the occasional baseball from the athletics field below.</p>
 <p>Wait. We didn’t need to go down. We needed to go up.</p>
 <p>I found myself rushing toward the largest of the grand windows, my footsteps echoing off the hardwood floors. I grabbed the nearest chair—a heavy wooden thing with the school crest carved into its back—and dragged it across the floor with a screech that made several students wince.</p>
-<p>"What might you be doing?" Liu Mei’s voice held its characteristic note of amused curiosity. She’d been sitting in one of the reading chair, apparently absorbed in a thick volume of classical literature even as chaos erupted around us. Her composure was almost weird—as if she found our life-or-death situation merely entertaining rather than terrifying.</p>
+<p>"What might you be doing?" Liu Mei’s voice held its characteristic note of amused curiosity. She’d been sitting in one of the reading chair, apparently absorbed in a thick volume of classical literature even as chaos erupted around us. Her composure was almost weird—as if she found our lifeordeath situation merely entertaining rather than terrifying.</p>
 <p>"You better move back," I said, hoisting the chair above my head and testing its weight. It was solid oak, heavy enough to do some serious damage.</p>
 <p>Liu Mei’s eyebrows rose slightly, but she didn’t question my demand. Instead, she gracefully closed her book, marked her place with a silk ribbon bookmark, and glided several steps away from the window with the fluid movements of someone trained in dance or martial arts.</p>
 <p>"Ryan?" Rachel called me confused. "What are you—"</p>
 <p>I was already in motion. Gripping the chair by its legs, I swung it with all my strength against the window.</p>
 <p>CRACK!</p>
 <p>The impact reverberated through my arms, sending vibrations up to my shoulders. A spider web of fractures appeared in the thick glass, but it held firm. The window was designed to be sturdy—possibly even reinforced—but it wasn’t unbreakable.</p>
-<p>Every pair of eyes in the library turned toward me, conversations dying mid-sentence as students tried to process what they were seeing.</p>
+<p>Every pair of eyes in the library turned toward me, conversations dying midsentence as students tried to process what they were seeing.</p>
 <p>"What is he doing?!" Someone screamed from across the room.</p>
 <p>"Has he gone completely insane?!" Another voice added, pitched high with hysteria.</p>
 <p>I ignored their cries and wound up for another swing. The chair felt lighter now, my body responding with the enhanced strength that had been growing within me since my awakening. The fractures in the glass spread like frozen lightning, beautiful and deadly.</p>
@@ -71,13 +71,13 @@ chapter = 39
 <p>Behind me, I could hear voices calling up from the library—Christopher organizing the makeshift rope, other students asking if I was okay, the continued sounds of the infected trying to break through our barricades.</p>
 <p>"Grrr!"</p>
 <p>The guttural snarl yanked me back to the present. My heart pounded in my ears, but my grip on the knife was steady—too steady, almost unnaturally so. I turned on my heel and rushed toward the Infected staggering toward me, its eyes wild and lifeless, its mouth agape with hunger.</p>
-<p>In one smooth motion, I ducked low, sidestepped its flailing arms, and drove the blade up into its throat before twisting free. It let out a rasping growl, but I didn’t stop—I moved behind it and slashed clean across its neck. Blood sprayed, hot and sharp-smelling, but I barely flinched. With a sickening crack , the creature’s head lolled, then detached and tumbled to the ground.</p>
+<p>In one smooth motion, I ducked low, sidestepped its flailing arms, and drove the blade up into its throat before twisting free. It let out a rasping growl, but I didn’t stop—I moved behind it and slashed clean across its neck. Blood sprayed, hot and sharpsmelling, but I barely flinched. With a sickening crack , the creature’s head lolled, then detached and tumbled to the ground.</p>
 <p>I stood over the twitching body, breathing heavily, staring at the blood dripping from my blade. My hands didn’t shake.</p>
 <p>"It’s like the first day all over again," I muttered under my breath, my eyes locked on my bloodied fingers. Something inside me had shifted. My body felt light, fluid—every move I made came without hesitation, as though I’d stepped into a state of pure instinct. I wasn’t thinking—I was acting, and that scared me more than the Infected ever could.</p>
 <p>It was like I awakened once again...</p>
 <p>I didn’t have long to dwell on it.</p>
 <p>"Hey!" Christopher’s voice echoed from below, snapping me out of the trance. "Heads up!"</p>
-<p>I looked down over the ledge just in time to catch the bundled-up ropes he tossed toward me. Three makeshift ropes, fashioned out of jackets and blazers, tied tightly with duct tape and what looked like strips of torn curtains. Smart. Just one rope wouldn’t have been quick enough. They’d thought it through.</p>
+<p>I looked down over the ledge just in time to catch the bundledup ropes he tossed toward me. Three makeshift ropes, fashioned out of jackets and blazers, tied tightly with duct tape and what looked like strips of torn curtains. Smart. Just one rope wouldn’t have been quick enough. They’d thought it through.</p>
 <p>I tested the ropes with a strong tug. The knots held. Good. I could feel the tension in the fabric and the way the tape gripped. It would hold, but still—I wasn’t trusting my life to it, not without testing it more.</p>
 <p>"You ready?" I called down.</p>
 <p>Christopher looked up at me, confused. "What? Me?"</p>

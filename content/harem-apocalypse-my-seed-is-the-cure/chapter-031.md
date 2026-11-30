@@ -79,10 +79,10 @@ chapter = 31
 <p>I let go of the knife and activated my time freeze ability.</p>
 <p>The world went completely still.</p>
 <p>Elena’s words died in her throat as she felt the wrongness wash over everything around us. The constant noise of the infected—their moans, their shuffling footsteps, their bodies bumping into obstacles—all of it vanished into absolute silence. The wind that had been blowing through the broken window stopped completely, leaving the air motionless and heavy.</p>
-<p>She turned her gaze back to the window and saw the knife hanging impossibly in mid-air, frozen in the exact moment I had released it, defying gravity and every law of physics she understood.</p>
+<p>She turned her gaze back to the window and saw the knife hanging impossibly in midair, frozen in the exact moment I had released it, defying gravity and every law of physics she understood.</p>
 <p>Her eyes widened in shock, and she took an instinctive step backward, but I held her hand firmly, anchoring her to reality.</p>
 <p>"Look," I said, pointing toward the crowd of infected below.</p>
-<p>Elena lowered her gaze and stared at the scene beneath us. Dozens of creatures stood like statues, caught mid-motion in whatever they had been doing when time stopped. One had been reaching upward, its arm extended toward our window. Another was caught mid-stumble, balanced impossibly on one foot. A third had its mouth open in what would have been a moan, but no sound emerged.</p>
+<p>Elena lowered her gaze and stared at the scene beneath us. Dozens of creatures stood like statues, caught midmotion in whatever they had been doing when time stopped. One had been reaching upward, its arm extended toward our window. Another was caught midstumble, balanced impossibly on one foot. A third had its mouth open in what would have been a moan, but no sound emerged.</p>
 <p>"W...what is happening..." She whispered, her voice small and awed in the supernatural silence.</p>
 <p>"I told you. I can freeze time for ten seconds," I explained, watching as she struggled to process what she was experiencing.</p>
 <p>Then the ten seconds elapsed, and time resumed its normal flow as I recovered the knife.</p>

@@ -33,9 +33,9 @@ chapter = 363
 <p>"Look who is back!"</p>
 <p>Legs wrapped around me, arms locked across my shoulders and I felt immediately her body pressed against my back.</p>
 <p>It worked. I caught her legs on instinct.</p>
-<p>Summer and Shannon both went slightly wide-eyed, they hadn’t seen this coming.</p>
+<p>Summer and Shannon both went slightly wideeyed, they hadn’t seen this coming.</p>
 <p>I didn’t need to turn around.</p>
-<p>"Sydney," I said, somewhere between a greeting and a long-suffering exhale.</p>
+<p>"Sydney," I said, somewhere between a greeting and a longsuffering exhale.</p>
 <p>"Hmm." Her chin dropped onto my shoulder and she went quiet for exactly one second. Then I felt her nose against my neck, actually sniffing there.</p>
 <p>"Something’s off," she said.</p>
 <p>"What are you doing?!" Cindy appeared from nowhere and grabbed Sydney by the back of her collar, hauling her off my shoulders with more force than was strictly necessary. "You weirdo."</p>
@@ -69,7 +69,7 @@ chapter = 363
 <p>Lucy went very still.</p>
 <p>I laid out the conversation with Tommy from beginning to end, all of it, the plan, the boat, the timing, the contact method, everything. When I finished the room was quiet again.</p>
 <p>Sydney opened her mouth.</p>
-<p>"Hold on, Tommy. Isn’t that the ex-boyfriend of your first lover?"</p>
+<p>"Hold on, Tommy. Isn’t that the exboyfriend of your first lover?"</p>
 <p>"That is your first question right now?" Summer stared at her speechless.</p>
 <p>Sorry, Summer but you will have to get used to it if anyone could ever actually.</p>
 <p>"I’m just establishing context! Aren’t any of you curious about—"</p>
@@ -77,7 +77,7 @@ chapter = 363
 <p>Sydney was about to continue but Rachel reached over without a word and covered Sydney’s mouth with her hand. Sydney’s eyes went wide, then accepting. She subsided.</p>
 <p>"Tommy is on our side," I said, steering past all of that. "I’m confident in that. He’ll get word to us when everything is in place and ready to move, all I have to do is be there to pick them up when the time comes."</p>
 <p>"That’s the part that isn’t simple though," Lucy said. "To reach Brigantine from the back you’d have to cross that lake. And that lake sits right up against the State Marina. Crossing it in a boat, day or night, you’d be completely exposed. Callighan’s people would see you coming before you were halfway across." She crossed her arms. "And if they spot you on that water, it’s over before it starts."</p>
-<p>She was right. The geography of it was the problem. The lake approach was the cleanest route to where Tommy would be waiting, and it was also the most watched, the most indefensible if things went wrong mid-crossing. There was no cover on open water.</p>
+<p>She was right. The geography of it was the problem. The lake approach was the cleanest route to where Tommy would be waiting, and it was also the most watched, the most indefensible if things went wrong midcrossing. There was no cover on open water.</p>
 <p>I looked at her. Then at the rest of them.</p>
 <p>"I know," I said. "Which is exactly why we need to secure the State Marina and the Golden Nugget Hotel first."</p>
 <p>That was then plan to begin with but now more than ever we needed to succeed it. Once we recovered the hotel and the state marina, everything will turn out to be easier.</p>

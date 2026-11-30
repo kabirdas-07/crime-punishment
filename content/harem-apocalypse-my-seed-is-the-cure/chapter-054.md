@@ -13,10 +13,10 @@ chapter = 54
 <p>"We should fall back..." I said, throwing to the trash my earlier heroic declaration about helping people in need.</p>
 <p>"Y...yeah, I completely agree," Elena nodded frantically, actually moving to hide behind me.</p>
 <p>"Yep, that thing looks absolutely terrifying," Christopher added.</p>
-<p>We began our tactical retreat, moving backward with careful steps while keeping our weapons ready. But our plan for an orderly withdrawal was shattered when the middle-aged man at the front of the fleeing group spotted us and pointed directly at our position.</p>
+<p>We began our tactical retreat, moving backward with careful steps while keeping our weapons ready. But our plan for an orderly withdrawal was shattered when the middleaged man at the front of the fleeing group spotted us and pointed directly at our position.</p>
 <p>"Over here!" He shouted to his companions. "There are people who can help us!"</p>
 <p>"Wait, you bastard!" Christopher’s voice cracked with panic. "Don’t bring that nightmare toward us!"</p>
-<p>"Then help us!" The young woman cried out, tears streaming down her dirt-stained face.</p>
+<p>"Then help us!" The young woman cried out, tears streaming down her dirtstained face.</p>
 <p>"Like hell we will!"</p>
 <p>The moment for measured retreat had passed. With the three survivors now running directly toward us—and the infected dog gaining ground behind them—we had no choice but to run.</p>
 <p>"Let’s get out of here! Rachel! Elena!" I called out, shaking off the momentary paralysis that had gripped our group.</p>
@@ -34,10 +34,10 @@ chapter = 54
 <p>The elderly man, despite his obvious exhaustion, managed to glare at us with impressive intensity. "Have some shame, you youngsters! I could be your grandfather!"</p>
 <p>"Even more reason to let natural selection take its course!" Christopher replied without missing a beat.</p>
 <p>"You little psychopath!"</p>
-<p>"Hey!" I turned my head to address the middle-aged man who seemed to be leading their group. "Can you stop following us? We’re trying not to die here!"</p>
+<p>"Hey!" I turned my head to address the middleaged man who seemed to be leading their group. "Can you stop following us? We’re trying not to die here!"</p>
 <p>"We’re running toward our shelter!" He shot back, his face red with exertion and indignation. "You’re the ones who should change direction!"</p>
 <p>"Well, fuck this entire situation!"</p>
-<p>"Why the hell is that thing so fast?!" Elena gasped out what we were all thinking, her enhanced physical capabilities apparently not extending to long-distance running while terrified.</p>
+<p>"Why the hell is that thing so fast?!" Elena gasped out what we were all thinking, her enhanced physical capabilities apparently not extending to longdistance running while terrified.</p>
 <p>"It’s infected, that’s why!" The young woman replied, as if that explained everything.</p>
 <p>"Thank you, Captain Obvious!" Elena snapped back sarcastically.</p>
 <p>"Can everyone stop arguing and focus on not dying?!" Rachel shouted, genuine worry coloring her voice as she glanced back at the elderly man who was clearly struggling to maintain pace. "That thing is gaining on us!"</p>
@@ -53,7 +53,7 @@ chapter = 54
 <p>"I...I can’t...anymore..."</p>
 <p>Joel’s words came out in ragged gasps. The old man’s weathered face had turned an alarming shade of gray, beads of sweat rolling down his forehead despite the chill. His legs trembled beneath him like autumn leaves in a harsh wind, and suddenly he stopped moving altogether, his body swaying dangerously close to collapse.</p>
 <p>The sight sent a jolt of panic through everyone watching.</p>
-<p>"Joel, get yourself together! Come on!" The stocky middle-aged man immediately ceased his own run. He grabbed Joel’s frail arm with both hands, his grip firm but gentle, trying to coax movement back into the elder’s frozen limbs. "Come on!!"</p>
+<p>"Joel, get yourself together! Come on!" The stocky middleaged man immediately ceased his own run. He grabbed Joel’s frail arm with both hands, his grip firm but gentle, trying to coax movement back into the elder’s frozen limbs. "Come on!!"</p>
 <p>But Joel shook his head slowly. With surprising strength for someone so exhausted, he pushed Martin away, his rheumy eyes filled with a resignation that cut through the chaos around them.</p>
 <p>"No, Martin. Clara, you should just save yourselves," he wheezed. The words seemed to physically pain him as much as speaking them. "Just tell my granddaughter... tell her that I love her. Tell her Grandpa fought until the end."</p>
 <p>"Tell her yourself!" Martin retorted. "We’re not leaving you behind."</p>
@@ -78,7 +78,7 @@ chapter = 54
 <p>The asphalt scraped against my back through my jacket, but that pain was nothing compared to the realization of just how strong that dog was. This thing was stronger than any infected I’d faced. Its muscles rippled under its diseased hide as it tried to wrench the crowbar from my grip and get to my exposed throat.</p>
 <p>"Ryan!" Rachel’s panicked scream rang.</p>
 <p>"Stay back Rachel!" I shouted before she could approach.</p>
-<p>The dog snarled and roared above me, its hot, rancid breath washing over my face. Strings of infected saliva dripped onto my cheek, burning slightly where it made contact. The creature’s weight pressed down on my chest. Only my awakened abilities were keeping those razor-sharp fangs from tearing out my jugular.</p>
+<p>The dog snarled and roared above me, its hot, rancid breath washing over my face. Strings of infected saliva dripped onto my cheek, burning slightly where it made contact. The creature’s weight pressed down on my chest. Only my awakened abilities were keeping those razorsharp fangs from tearing out my jugular.</p>
 <p>At least Rachel and the others don’t have to face this, I thought even as I fought for my life. Putting aside Christopher who would get overwhelmed by that dog, I wasn’t sure Rachel with enhanced strength at least for now, she could handle this dog because of the sheer aggressiveness of this dog.</p>
 <p>Gritting my teeth, with my left hand maintaining its death grip on the crowbar, I carefully reached across my body with my right hand toward the hand axe hanging from my belt. The dog’s movements made it difficult, but my enhanced dexterity allowed me to work the weapon free.</p>
 <p>In one fluid motion, I brought the axe around and buried it deep in the creature’s flank.</p>
@@ -99,4 +99,4 @@ chapter = 54
 <p>"Are you all from this town?" I asked.</p>
 <p>"Most of us, yeah," Martin nodded. "A lot of people panicked and fled when the outbreak hit, and others..." He gestured vaguely at the approaching infected. "Others weren’t so lucky. But those of us who remained decided to make a stand. The municipal office was the obvious choice—it’s built like a fortress."</p>
 <p>"Wait, Ryan! We don’t have time for this!" Rachel grabbed my arm, pointing at the growing crowd of infected stumbling toward us. I could count at least fifteen now, maybe more emerging around.</p>
-<p>"Right," I said, giving the blood-stained crowbar to Elena. "Let’s go then."</p>
+<p>"Right," I said, giving the bloodstained crowbar to Elena. "Let’s go then."</p>

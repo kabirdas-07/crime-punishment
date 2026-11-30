@@ -16,7 +16,7 @@ chapter = 249
 <p>Another Symbiote Host had appeared—someone named Gaspar, apparently allied with or working for the murderer Callighan. He’d attacked the supposedly safe group we’d positioned away from combat operations, killing one person from Margaret’s community with casual brutality, stealing the valuable Starakian Matrix device we’d recovered, and kidnapping Mei.</p>
 <p>All of it had happened during our absence, while we’d been focused elsewhere and believing everyone was secure.</p>
 <p>According to what Clara had explained, this Gaspar had apparently stumbled upon their position more or less randomly when he’d somehow sensed Wanda’s distinctive Starakian blood—detected her alien heritage through whatever enhanced perception Symbiotes possessed.</p>
-<p>He’d been preparing to take Wanda as his main target when Mei had intervened, managing to save Wanda by offering the Alien Matrix device as an alternative prize worth more than a single half-Starakian girl.</p>
+<p>He’d been preparing to take Wanda as his main target when Mei had intervened, managing to save Wanda by offering the Alien Matrix device as an alternative prize worth more than a single halfStarakian girl.</p>
 <p>A very clever decision, exactly the kind of quick thinking I’d expect from Mei’s sharp intelligence.</p>
 <p>But the situation had spiraled out of control when Rebecca had been threatened, and Mei had made the inexplicable choice to sacrifice herself—offering herself as a hostage in exchange for Rebecca’s safety.</p>
 <p>That decision seemed genuinely strange and out of character for Mei, who’d never shown particular fondness for Rebecca and had actually maintained a fairly hostile relationship with her. But the specific motivations didn’t matter right now.</p>
@@ -49,7 +49,7 @@ chapter = 249
 <p>They somehow had functional electricity here, either through generators or having restored grid power to this section.</p>
 <p>Damn it.</p>
 <p>The entire front approach to both the hotel and the marina facilities was illuminated by working streetlights and floodlights—eliminating the cover of darkness that I’d been counting on for infiltration.</p>
-<p>And even from my current position in the shadowed parking area, I could clearly see numerous armed guards making regular patrol rounds, all of them carrying military-grade rifles and assault weapons.</p>
+<p>And even from my current position in the shadowed parking area, I could clearly see numerous armed guards making regular patrol rounds, all of them carrying militarygrade rifles and assault weapons.</p>
 <p>There was absolutely no way I could slip through that perimeter easily or undetected.</p>
 <p>If even one of them caught sight of me and raised an alarm, it would be over. The entire compound would lock down, and if Mei was being held anywhere in this facility, they’d immediately move her to a more secure location or use her as a hostage shield.</p>
 <p>I crouched in the darkness, scanning the defensive setup carefully.</p>
@@ -57,7 +57,7 @@ chapter = 249
 <p>But it was genuinely difficult. These weren’t amateur survivors playing at security—they were conducting disciplined, professional rounds with overlapping fields of observation that eliminated obvious blind spots.</p>
 <p>The only realistic solution for slipping past that perimeter undetected would be activating Time Freeze—using my most powerful ability to freeze the guards in place while I moved through their positions.</p>
 <p>But deploying my best card just to gain entry to the hotel seemed recklessly premature and strategically foolish.</p>
-<p>I wanted to preserve that specifically in case I encountered Gaspar inside the facility. Fighting another experienced Symbiote Host without my time-manipulation advantage could easily prove fatal.</p>
+<p>I wanted to preserve that specifically in case I encountered Gaspar inside the facility. Fighting another experienced Symbiote Host without my timemanipulation advantage could easily prove fatal.</p>
 <p>"Damn it... How many people does Callighan actually have under his command?"</p>
 <p>Looking at the sheer number of armed guards patrolling around the entire hotel complex and marina facilities, I found myself genuinely wondering about the scale of his organization.</p>
 <p>Marlon’s Boardwalk Community numbered approximately two hundred survivors according to what we’d learned during our diplomatic visit.</p>
@@ -81,16 +81,16 @@ chapter = 249
 <p>I snapped my head around with my hand already moving toward my axe, and found myself staring at a widely grinning Christopher crouched in the shadows barely three feet away.</p>
 <p>"Chris?! What the fuck are you doing here?!" I managed to suppress my voice to an urgent whisper rather than shouting, quickly glancing around to make absolutely certain no guards had noticed the disturbance.</p>
 <p>Christopher was fully equipped—dressed in dark clothing suitable for stealth work, wearing a loaded backpack, with a rifle slung casually over his shoulder and a handgun gripped confidently in his right hand.</p>
-<p>"You were quite easy to track and follow, you know," he said with humor, apparently completely unbothered by the life-threatening situation. "But seriously—how the hell do these guys have working electricity? Do you think they’ve got their own Mark-equivalent genius somewhere in their group?"</p>
+<p>"You were quite easy to track and follow, you know," he said with humor, apparently completely unbothered by the lifethreatening situation. "But seriously—how the hell do these guys have working electricity? Do you think they’ve got their own Markequivalent genius somewhere in their group?"</p>
 <p>"Christopher, I’m asking seriously—what the hell are you doing here?" I repeated angry and concerned.</p>
-<p>"I’m here to help you, obviously," he replied simply, as if that should have been self-evident.</p>
+<p>"I’m here to help you, obviously," he replied simply, as if that should have been selfevident.</p>
 <p>"I explicitly told you and everyone else to stay behind at the hotel with the others," I said through gritted teeth. "It’s dangerous here. You’re going to get yourself killed following me into enemy territory."</p>
 <p>"Exactly the same thing applies to you, buddy," Christopher countered immediately. "I came here specifically to make sure you don’t do anything stupidly suicidal that would turn Rachel, Sydney, Elena, and Cindy into grieving widows. They don’t deserve that."</p>
 <p>I glared at him.</p>
 <p>But Christopher just smiled back at me with genuine warmth and concern.</p>
 <p>"If something happens to you—if you get yourself killed trying to play lone hero—did you ever actually think about how those girls would feel?" He asked quietly. "About what losing you would do to them?"</p>
 <p>My expression shifted involuntarily at his words, the anger draining away and being replaced by something more complicated.</p>
-<p>"Why do you think I actually came all the way out here?" Christopher continued seriously. "First, because you’re my best friend and have been since before this nightmare started. And second, because I absolutely will not let your dumb tragic-hero mindset get you killed and make my friends cry and suffer for the rest of their lives."</p>
+<p>"Why do you think I actually came all the way out here?" Christopher continued seriously. "First, because you’re my best friend and have been since before this nightmare started. And second, because I absolutely will not let your dumb tragichero mindset get you killed and make my friends cry and suffer for the rest of their lives."</p>
 <p>He reached into his pack and pulled out a pair of binoculars, immediately beginning to scan the hotel and marina facilities with professional competence.</p>
 <p>I fell completely silent at his words, looking away from his knowing gaze with a mixture of shame and gratitude.</p>
 <p>"I’m sorry..." I finally muttered. "You’re right. I wasn’t thinking about them—only about getting Mei back."</p>

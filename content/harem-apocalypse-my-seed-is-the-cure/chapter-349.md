@@ -22,7 +22,7 @@ chapter = 349
 <p>"Do you have a better idea? We came here to get Theo and the others out. That hasn’t changed." I looked at her.</p>
 <p>She opened her mouth and closed it.</p>
 <p>"Fine," she said.</p>
-<p>"Good." I shifted my grip on the hand axe and let Dullahan rise through my right armn, not held back, not measured. I let it come properly. The chain tattoos surfaced along my skin, winding up from the wrist, and wind began to curl and sizzle around my forearm, pulling tight, blade-edged and humming.</p>
+<p>"Good." I shifted my grip on the hand axe and let Dullahan rise through my right armn, not held back, not measured. I let it come properly. The chain tattoos surfaced along my skin, winding up from the wrist, and wind began to curl and sizzle around my forearm, pulling tight, bladeedged and humming.</p>
 <p>"What—" Maribel stared, eyes wide.</p>
 <p>"Stay to my left. Don’t get close to the right arm," I told her.</p>
 <p>She repositioned immediately without arguing, which I appreciated.</p>
@@ -33,7 +33,7 @@ chapter = 349
 <p>She wasn’t wrong. The wind blades were efficient but they weren’t clean, flesh and rotten matter spraying wide with each impact, the stench thickening with every body opened. You never quite got used to the smell, even when you told yourself you did. You just learned to breathe through it and keep moving.</p>
 <p>We reached the double doors. I planted my foot and kicked them open hard.</p>
 <p>And immediately I wished I hadn’t.</p>
-<p>The corridor stretched ahead of us, wide and low-ceilinged, dim emergency lighting painting everything a sickly amber. Infected dotted the length of it, some turning at the sound of the doors. And at the far end, maybe thirty meters away, stood Romero.</p>
+<p>The corridor stretched ahead of us, wide and lowceilinged, dim emergency lighting painting everything a sickly amber. Infected dotted the length of it, some turning at the sound of the doors. And at the far end, maybe thirty meters away, stood Romero.</p>
 <p>He wasn’t running. He wasn’t dealing with Infected. He was standing square, rifle already raised, already aimed. Like he’d heard us coming and decided to wait.</p>
 <p>Our eyes met for half a second.</p>
 <p>"Got you, fucker—" He fired.</p>
@@ -46,10 +46,10 @@ chapter = 349
 <p>Damn it!</p>
 <p>"Ryan, huh!" Romero’s voice boomed down the corridor, rough and almost gleeful. "You’re that fucker Callighan and Gaspar kept going on about!"</p>
 <p>A beat, then a short ugly laugh escaped his lips.</p>
-<p>"Perfect. I’m gonna end you right here and save everyone the headache of dealing with another freak like Gaspar!" He opened up again, rounds punching through the already-shredded doors in rapid succession.</p>
+<p>"Perfect. I’m gonna end you right here and save everyone the headache of dealing with another freak like Gaspar!" He opened up again, rounds punching through the alreadyshredded doors in rapid succession.</p>
 <p>We were already moving. I grabbed Maribel and pulled her back into the lobby, cutting away from the door frame as bullets tore through the space we’d just been standing in. We pushed back through the Infected, vaulting over the main counter and dropping down behind it, using the solid base as cover.</p>
 <p>"That bastard!" Maribel pressed her back against the counter, breathing hard. "He’s drawing every Infected in this building toward him, does he have a death wish?!"</p>
-<p>She had a point. Romero was making enough noise to wake everything in a three-floor radius. But that was his problem.</p>
+<p>She had a point. Romero was making enough noise to wake everything in a threefloor radius. But that was his problem.</p>
 <p>"I wasn’t exactly quiet either," I said, glancing back toward the doors. "He already knew someone was behind him."</p>
 <p>"He’s waiting for us to come through again so he can shoot us," Maribel said.</p>
 <p>"He won’t stay planted there forever." I reached down to my side and drew the Beretta I kept holstered for situations where the powers weren’t the right tool. I thumbed the magazine, ten rounds, maybe a little under.</p>
@@ -76,7 +76,7 @@ chapter = 349
 <p>Everything sharpened. My Dullahan senses were already running at their absolute ceiling, the world not quite slowing but becoming readable — trajectories, angles, the shape of incoming danger laid out in the space of a heartbeat.</p>
 <p>He wasn’t aiming at me.</p>
 <p>The angle was wrong for me. He’d shifted it, he was aiming at Maribel.</p>
-<p>My hand was already halfway to her wrist. I closed my fingers around it and yanked her hard into the wall just as the shot cracked past. The bullet crossed the space between us at a distance that I felt more than saw,, and then it found me instead. A white-hot line opened across my cheek, a chunk of flesh gone, blood welling up instantly along the graze.</p>
+<p>My hand was already halfway to her wrist. I closed my fingers around it and yanked her hard into the wall just as the shot cracked past. The bullet crossed the space between us at a distance that I felt more than saw,, and then it found me instead. A whitehot line opened across my cheek, a chunk of flesh gone, blood welling up instantly along the graze.</p>
 <p>I hit the wall beside Maribel, one hand still locked around her wrist, the other raising the Beretta toward the far end of the corridor.</p>
 <p>My cheek burned like someone had pressed a coal to it but I ignored it.</p>
 <p>I didn’t give him another second.</p>

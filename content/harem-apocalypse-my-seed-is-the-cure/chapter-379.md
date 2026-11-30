@@ -88,7 +88,7 @@ chapter = 379
 <p>I mean, she was clearly not someone joking to begin with.</p>
 <p>"It’s dangerous," I said. "Even if you can handle Infected and even if you know how to use a gun, that doesn’t change what you are. You’re a nurse. You’re one of the most important people we have. You staying alive matters more to everyone here than you taking part in a raid."</p>
 <p>I meant every word of that.</p>
-<p>Ivy wasn’t just another person who happened to be around. If one of us got torn up, shot, feverish, infected, half-dead, she was the one we needed standing, thinking clearly, and still breathing. People like her were rarer than good weapons.</p>
+<p>Ivy wasn’t just another person who happened to be around. If one of us got torn up, shot, feverish, infected, halfdead, she was the one we needed standing, thinking clearly, and still breathing. People like her were rarer than good weapons.</p>
 <p>But Ivy only looked at me and answered as if I’d said something obvious and not remotely convincing.</p>
 <p>"There will be injuries there," she said. "In that case, I’ll be more useful on site than sitting here."</p>
 <p>Sydney immediately pointed at her. "She’s got a huge point."</p>
@@ -138,7 +138,7 @@ chapter = 379
 <p>Everybody else looked between Ivy and me.</p>
 <p>Then between me and Ivy again.</p>
 <p>Sydney pinched the bridge of her nose like she had physically suffered enough.</p>
-<p>"Ryan Gray," she said in a tired voice, "from a thirteen-year-old teenage girl to a sexy nurse to an elderly woman, nobody ever escapes your grasp."</p>
+<p>"Ryan Gray," she said in a tired voice, "from a thirteenyearold teenage girl to a sexy nurse to an elderly woman, nobody ever escapes your grasp."</p>
 <p>Cindy burst out laughing at that.</p>
 <p>Christopher lost it too, laughing hard.</p>
 <p>I felt myself visibly wince.</p>

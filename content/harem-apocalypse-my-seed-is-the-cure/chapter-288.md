@@ -23,7 +23,7 @@ chapter = 288
 <p>Daisy set her broken pair down on the counter. She opened the new case. Lifted them out. Put them on.</p>
 <p>Once. A slow, adjusting blink.</p>
 <p>Then she went very still for a moment blinking again.</p>
-<p>Daisy turned and looked at me. Both lenses intact, clear-eyed, focused, nothing between her and the world for the first time in a long time.</p>
+<p>Daisy turned and looked at me. Both lenses intact, cleareyed, focused, nothing between her and the world for the first time in a long time.</p>
 <p>"Good," I said. "Now go through the rest and take a couple of backup pairs as well. Different frames, same prescription range. Glasses break, you know that better than anyone and we’re not going to find a setup like this again easily."</p>
 <p>Cindy and I stepped back to give her room, drifting toward the display cases along the far wall, the retail section, untouched frames still arranged in neat rows behind the glass, price tags still attached.</p>
 <p>I looked over just in time to see her drive the pommel of her knife into the glass case in a single clean strike. The panel caved inward with a muted crack, pieces falling cleanly.</p>

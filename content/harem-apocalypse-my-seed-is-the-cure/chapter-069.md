@@ -6,10 +6,10 @@ chapter = 69
 +++
 
 <p>The fluorescent lights of the Jackson Township Municipal office cast long shadows across the parking lot as we finally prepared to leave. It was well past eleven.</p>
-<p>I glanced over at Rebecca, who was leaning against Rachel’s car with her arms crossed, tapping her foot impatiently. Dark circles shadowed her eyes, and I could see the telltale signs of her reaching her limit. Being Rachel’s self-appointed guardian was exhausting work, especially when her sister’s natural kindness attracted every lonely soul in a fifty-mile radius.</p>
+<p>I glanced over at Rebecca, who was leaning against Rachel’s car with her arms crossed, tapping her foot impatiently. Dark circles shadowed her eyes, and I could see the telltale signs of her reaching her limit. Being Rachel’s selfappointed guardian was exhausting work, especially when her sister’s natural kindness attracted every lonely soul in a fiftymile radius.</p>
 <p>Rebecca caught me watching her and shot me a look that clearly said, "Finally." Despite her perpetual scowl, I’d come to understand that her protectiveness came from a place of genuine love. She was like a fierce little terrier, all bark and bite when it came to anyone who might take advantage of Rachel’s gentle nature. It was almost endearing, in a thoroughly irritating way...</p>
 <p>"Alright, let’s get moving before Rebecca combusts," Christopher called out, jingling his keys.</p>
-<p>We sorted ourselves into two cars. Rachel took Christopher, Cindy, and the still-grumbling Rebecca in a car, while I found myself in the passenger seat of Sydney’s car.</p>
+<p>We sorted ourselves into two cars. Rachel took Christopher, Cindy, and the stillgrumbling Rebecca in a car, while I found myself in the passenger seat of Sydney’s car.</p>
 <p>Sydney turned the key, and the engine purred to life. As we pulled out of the yard, I watched the municipal office grow smaller in the side mirror.</p>
 <p>"It was a nice day with them again, wasn’t it?" Sydney said. Her hands rested casually on the steering wheel, and I noticed she’d painted her nails black again.</p>
 <p>"Yeah," I agreed, settling back into my seat. The day had been good, surprisingly so. I wasn’t naturally social like Sydney—she had this effortless way of making everyone feel heard and valued. "I’m not usually good with crowds, but this felt... right."</p>
@@ -50,7 +50,7 @@ chapter = 69
 <p>"Choose the day," she said quietly.</p>
 <p>I nodded delighted.</p>
 <p>Minutes later, the familiar crunch of gravel under our tires announced our arrival home.</p>
-<p>Rebecca was out of Rachel’s car before it had fully stopped, her exhaustion evident in every heavy footstep as she trudged toward the front door. Her shoulders sagged with the weight of another day spent vigilantly protecting her sister from well-meaning but overwhelming strangers. She seemed upset for some reason. I watched as Rachel hurried after her, concern etched across her features.</p>
+<p>Rebecca was out of Rachel’s car before it had fully stopped, her exhaustion evident in every heavy footstep as she trudged toward the front door. Her shoulders sagged with the weight of another day spent vigilantly protecting her sister from wellmeaning but overwhelming strangers. She seemed upset for some reason. I watched as Rachel hurried after her, concern etched across her features.</p>
 <p>"Becca, wait—" Rachel called, but her sister was already disappearing through the front entrance, her bedroom door slamming shut moments later with a finality that echoed through the house.</p>
 <p>Rachel paused in the doorway, her hand resting against the frame. Even from across the yard, I could see the guilt written in her posture. She blamed herself for Rebecca’s exhaustion, I knew. Rachel’s compulsive need to help everyone, to cook extra meals for the elderly residents, to listen to every sob story and comfort every worried soul—it was beautiful and heartbreaking in equal measure.</p>
 <p>"She pushes herself too hard," Sydney murmured beside me, following my gaze. "Both of them do."</p>
@@ -78,7 +78,7 @@ chapter = 69
 <p>I closed my book, giving him my full attention.</p>
 <p>"How about a date?" I suggested, remembering my conversation with Sydney earlier. "Just the two of you, somewhere away from all this." I gestured vaguely at our cramped living situation.</p>
 <p>Christopher’s face fell. "A date? Ryan, we’re surrounded by infected. The last romantic spot in town is probably crawling with zombies by now."</p>
-<p>"So?" I shrugged, warming to the idea. "Kill them if they get too close. Show Cindy you can protect her. Women like that, right?" The words felt strange coming from my mouth—relationship advice based on zombie-slaying prowess wasn’t exactly covered in dating guides.</p>
+<p>"So?" I shrugged, warming to the idea. "Kill them if they get too close. Show Cindy you can protect her. Women like that, right?" The words felt strange coming from my mouth—relationship advice based on zombieslaying prowess wasn’t exactly covered in dating guides.</p>
 <p>Christopher’s eyes widened, then a slow grin spread across his face. "You know what? You’re right. I knew I could count on you, man!"</p>
 <p>I watched him flop back onto his bed, already lost in planning what was probably going to be the world’s most dangerous romantic outing. They were both so slow to act on their obvious feelings, probably because the world ending felt like a poor time to start a relationship. But maybe that was exactly why they should seize whatever happiness they could find.</p>
 <p>You never knew when it might be your last day, after all.</p>

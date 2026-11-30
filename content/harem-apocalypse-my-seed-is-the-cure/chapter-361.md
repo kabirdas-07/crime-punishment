@@ -23,12 +23,12 @@ chapter = 361
 <p>She didn’t know because she really didn’t.</p>
 <p>I reached down between us, my thumb finding her clit where it peeked out above her glistening folds.</p>
 <p>I pressed against it.</p>
-<p>"HAAAHnnnn—wh-what—haaahn!"</p>
-<p>Her reaction was strong. Her pussy clamped down on my cock in powerful rhythmic contractions as she came hard, her entire body arching, the sound she made far louder than anything she’d produced before. Her hands flew to her own mouth a half-second too late.</p>
+<p>"HAAAHnnnn—whwhat—haaahn!"</p>
+<p>Her reaction was strong. Her pussy clamped down on my cock in powerful rhythmic contractions as she came hard, her entire body arching, the sound she made far louder than anything she’d produced before. Her hands flew to her own mouth a halfsecond too late.</p>
 <p>Her face was completely flushed, her eyes snapping open, glazed and unfocused with pleasure, seeing something that wasn’t quite the ceiling above her.</p>
 <p>I used that timing and raised my pace immediately.</p>
 <p>"HAaahh! W—Wait... ahhnn! Haaah—ohh... god... haaann!"</p>
-<p>She gasped and moaned in rapid succession as I fucked her now with real intent, her pussy mid-orgasm around me, still clenching rhythmically, still pulsing, but so slippery now that each thrust went deeper with less resistance. I could feel my cock thickening further inside her, hitting maximum hardness as I drove deeper than I’d managed before.</p>
+<p>She gasped and moaned in rapid succession as I fucked her now with real intent, her pussy midorgasm around me, still clenching rhythmically, still pulsing, but so slippery now that each thrust went deeper with less resistance. I could feel my cock thickening further inside her, hitting maximum hardness as I drove deeper than I’d managed before.</p>
 <p>My arms wrapped around her knees, securing them, holding her open and angled perfectly as I watched my cock disappear inside her small entrance with each thrust, watched her delicate flesh stretch around my girth and close again as I withdrew.</p>
 <p>"HAaaahnn... haaah... hmmnff!!"</p>
 <p>Maribel’s attempts at quiet were completely gone. Whatever control she’d been maintaining had dissolved entirely somewhere in the last thirty seconds. Her hips had started moving with small upward rolls that met my downward thrusts, her body moving on pure instinct now, chasing the stimulation rather than enduring it.</p>
@@ -38,7 +38,7 @@ chapter = 361
 <p>I could feel her building again, feel it in the way her walls had started fluttering, feel it in how her sounds had changed pitch, feel it in how her movements beneath me had become less coordinated and more desperate.</p>
 <p>Her legs crossed behind my back and locked there, pulling me in, demanding depth she probably didn’t consciously realize she was asking for.</p>
 <p>I looked at her face.</p>
-<p>Her skin was glistening with sweat in the diffused light, cheeks burning deep beneath her tan, lips parted and wet. Her eyes were half-open, glassy, and they found my face despite everything, despite the arm that was no longer covering them, despite the fact that she’d been keeping her gaze anywhere but me for this entire encounter.</p>
+<p>Her skin was glistening with sweat in the diffused light, cheeks burning deep beneath her tan, lips parted and wet. Her eyes were halfopen, glassy, and they found my face despite everything, despite the arm that was no longer covering them, despite the fact that she’d been keeping her gaze anywhere but me for this entire encounter.</p>
 <p>She looked at me directly.</p>
 <p>I couldn’t help it.</p>
 <p>I leaned forward and let my lips brush against hers before moving to her jaw, her chin.</p>
@@ -48,7 +48,7 @@ chapter = 361
 <p>My voice came out strained and broken. The warning was barely coherent but she heard it.</p>
 <p>I gritted my teeth and pulled back enough to grip her hips firmly, repositioning slightly. Then I thrust forward with everything I had, driving as deep as physically possible until I felt the resistance of my tip pressing against the very end of her, against her cervix, against the entrance of her womb.</p>
 <p>"HAAA—HAAHNNN—OH GOD!!!!"</p>
-<p>Maribel’s eyes snapped completely open, wider than I’d seen them, and her head arched back as her entire body went rigid. Her hands tightened in my hair with extraordinary force, pressing my face against her chest, against her sweat-drenched tank top, her heartbeat hammering beneath it, as her orgasm detonated through her.</p>
+<p>Maribel’s eyes snapped completely open, wider than I’d seen them, and her head arched back as her entire body went rigid. Her hands tightened in my hair with extraordinary force, pressing my face against her chest, against her sweatdrenched tank top, her heartbeat hammering beneath it, as her orgasm detonated through her.</p>
 <p>I kept my face buried there against her chest and let go.</p>
 <p>My own release crashed through me with weeks of accumulated pressure behind it. My cock pulsed powerfully, once, twice, again and again, emptying deep inside her, ropes of cum shooting directly into the deepest part of her pussy, reaching places that had been untouched minutes ago.</p>
 <p>"Haa—aah..." Maribel breathed out in a long, shuddering exhale as she felt the heat of it filling her, felt the liquid warmth of my cum pouring into her womb in wave after pulsing wave.</p>
@@ -72,7 +72,7 @@ chapter = 361
 <p>I didn’t have any sexual experience before bonding with it, so I couldn’t compare. But I knew one thing for certain: the more I had sex, the stronger and more addictive the thrill became. Every time felt more intense than the last. My senses sharper. My hunger deeper.</p>
 <p>Or maybe the more control I gained over the Symbiote, the stronger my own instincts and emotions grew. Because how the hell was I this out of breath? Like I’d just run a marathon. Was this what would’ve happened if I hadn’t held back from fucking Maribel like a wild animal earlier? That thought was honestly a little terrifying...</p>
 <p>I turned slightly toward her.</p>
-<p>Maribel was still lying there breathing hard, legs spread obscenely wide, completely spent. The sight hit me like a punch to the gut. Her swollen, well-used pussy was on full display, puffy and glistening. A thick, creamy trail of my cum slowly leaked from her pink folds, mixed with her own juices, dripping down over her tight little asshole before sliding onto the dark carpet beneath her.</p>
+<p>Maribel was still lying there breathing hard, legs spread obscenely wide, completely spent. The sight hit me like a punch to the gut. Her swollen, wellused pussy was on full display, puffy and glistening. A thick, creamy trail of my cum slowly leaked from her pink folds, mixed with her own juices, dripping down over her tight little asshole before sliding onto the dark carpet beneath her.</p>
 <p>Fuck...</p>
 <p>I gulped hard, my spent cock twitching inside my pants, already trying to harden again at the sight of my seed leaking out of her. The urge to climb back on top of her and push every drop back inside with my cock was almost overwhelming.</p>
 <p>No. Fuck no!</p>

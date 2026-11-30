@@ -5,7 +5,7 @@ weight = 367
 chapter = 367
 +++
 
-<p>Williams staggered backward, one hand clamped over his injured arm while the other tried and failed to keep the blood from pouring through his fingers. It ran hot and fast, slicking his palm, dripping from his wrist, spotting the ground as he reeled away from Keith in a crooked half-step that almost turned into a fall.</p>
+<p>Williams staggered backward, one hand clamped over his injured arm while the other tried and failed to keep the blood from pouring through his fingers. It ran hot and fast, slicking his palm, dripping from his wrist, spotting the ground as he reeled away from Keith in a crooked halfstep that almost turned into a fall.</p>
 <p>The grin he’d been wearing vanished. What took its place looked worse.</p>
 <p>He fixed Callighan with a dark, ugly stare but he didn’t make another move. Not yet. Hard to indulge your temper when there was a gun aimed squarely at you.</p>
 <p>Mei rushed to Keith at once, dropping beside him so fast her knees hit the ground hard enough to sting. Her hands went to him without thinking, one hovering near his face, the other catching his shoulder as she looked him over in a panic. His face was a mess, blood smeared across his skin, his breathing rough, his whole body carrying the aftermath of what had just happened, and still she asked anyway.</p>
@@ -21,21 +21,21 @@ chapter = 367
 <p>He took a step forward.</p>
 <p>That was all he got.</p>
 <p>The sharp, distinct press of Callighan’s finger against the trigger stopped him cold. Williams saw it, heard it, understood it. His body locked before the second step ever landed.</p>
-<p>Then the sneer came back, meaner now, twisted by pain. "Right, ex-marine who got himself found with the Great Wolves, but what the fuck are you without the guns?"</p>
+<p>Then the sneer came back, meaner now, twisted by pain. "Right, exmarine who got himself found with the Great Wolves, but what the fuck are you without the guns?"</p>
 <p>He spat the words out like he wanted them to sting more than the bullet had.</p>
 <p>Callighan just looked at him.</p>
 <p>There was nothing loud in his face, nothing expressive, no outburst, no threat thrown back. That almost made it worse. He stared at Williams with the same hard, unreadable calm, then lowered the gun and tossed it onto the ground.</p>
 <p>The sound of it hitting dirt snapped through Mei.</p>
 <p>Still holding Keith’s head, she stared at him, tense all over. She couldn’t believe he was actually doing this here, now, after everything that had already happened. And worse than that, a colder thought pushed in right behind it.</p>
 <p>What if Williams won?</p>
-<p>She didn’t even want to follow that thought to the end. Not with Keith half-conscious beside her. Not with her own clothes torn. Not after what nearly had happened.</p>
+<p>She didn’t even want to follow that thought to the end. Not with Keith halfconscious beside her. Not with her own clothes torn. Not after what nearly had happened.</p>
 <p>"Right after shooting me. Quite easy work for you, Callighan," Williams said.</p>
 <p>His hand slipped away from his bleeding shoulder.</p>
 <p>Callighan said nothing.</p>
 <p>Instead, he moved his left arm behind his back and stood there waiting, eyes locked on Williams.</p>
 <p>Williams narrowed his eyes.</p>
 <p>Then he rushed Callighan.</p>
-<p>He was bigger by a clear margin, taller through the shoulders, heavier through the chest, built like the kind of bastard who had spent half his life winning by being willing to hurt people uglier than they expected. He charged with one arm half-useless at his side and the other swinging hard, not careful, not clean, just violent. The punch was aimed straight for Callighan’s head.</p>
+<p>He was bigger by a clear margin, taller through the shoulders, heavier through the chest, built like the kind of bastard who had spent half his life winning by being willing to hurt people uglier than they expected. He charged with one arm halfuseless at his side and the other swinging hard, not careful, not clean, just violent. The punch was aimed straight for Callighan’s head.</p>
 <p>Callighan moved a fraction to the side.</p>
 <p>The fist tore past his face close enough to stir the hair by his temple, and he answered at once, driving the heel of his hand into Williams’s injured shoulder.</p>
 <p>Williams hissed through his teeth and lurched, but pain only made him nastier. He threw a kick without warning, boot snapping toward Callighan’s knee. Callighan pulled his leg back just enough that the kick clipped instead of landed, then stepped in before Williams could reset and hammered an elbow into his ribs with his free arm.</p>
@@ -59,7 +59,7 @@ chapter = 367
 <p>His fist shot toward Callighan’s face. Callighan knocked it aside, stepped inside the reach of the next swing, and buried a hard punch under Williams’s ribs. Williams folded a little, more from surprise than damage, and Callighan used that split second. He hooked his foot behind Williams’s ankle and drove his shoulder into his chest. Williams stumbled, caught himself, and lashed out with a short brutal kick that scraped up Callighan’s thigh.</p>
 <p>Callighan answered with a punch to the nose.</p>
 <p>Cartilage crunched.</p>
-<p>Williams reeled, furious now, half-blind with blood and rage, and he charged one last time with a roar in his throat. He threw everything into it, one huge ugly rush, fist coming down, knee rising, body trying to overwhelm through sheer mass.</p>
+<p>Williams reeled, furious now, halfblind with blood and rage, and he charged one last time with a roar in his throat. He threw everything into it, one huge ugly rush, fist coming down, knee rising, body trying to overwhelm through sheer mass.</p>
 <p>Callighan waited until the last possible second.</p>
 <p>Then he stepped in and brought his knee up hard into Williams’s solar plexus.</p>
 <p>The hit landed deep.</p>
@@ -82,7 +82,7 @@ chapter = 367
 <p>He was just stronger.</p>
 <p>He stepped away from Williams without hurry, breathing hard but controlled, one side of his face bloodied, his clothes marked from the fight, his expression still stern in that way that made him harder to read than anybody else there.</p>
 <p>Then he turned and walked toward the gun he’d thrown down earlier.</p>
-<p>The weapon lay in the dirt a few feet away, half-dusted over from the struggle. Callighan bent, picked it up, and checked it in one smooth motion like his body already knew the sequence better than thought did. Then he pulled the hammer back.</p>
+<p>The weapon lay in the dirt a few feet away, halfdusted over from the struggle. Callighan bent, picked it up, and checked it in one smooth motion like his body already knew the sequence better than thought did. Then he pulled the hammer back.</p>
 <p>The click sounded small.</p>
 <p>It still cut through everything.</p>
 <p>He started walking back toward Williams.</p>

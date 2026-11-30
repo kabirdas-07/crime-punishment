@@ -15,7 +15,7 @@ chapter = 380
 <p>"Nothing that exciting," I said. "I’ve just been helping out where I can. Working, carrying things, fixing stuff, doing favors." I shrugged. "By now, pretty much everybody knows me. I think they trust me at least a little."</p>
 <p>That already sounded weird to say out loud.</p>
 <p>A week ago, I had still been the outsider hanging around their territory. Now I had people greeting me by name, handing me jobs without suspicion, and acting like I’d been part of the place longer than I really had.</p>
-<p>"Carmen was kind enough to let me sleep at her house," I went on. "Marlon’s still training me, or more accurately beating the hell out of me while I wear that anti-symbiote collar, and... yeah. That’s about it."</p>
+<p>"Carmen was kind enough to let me sleep at her house," I went on. "Marlon’s still training me, or more accurately beating the hell out of me while I wear that antisymbiote collar, and... yeah. That’s about it."</p>
 <p>Sydney’s head snapped up at once.</p>
 <p>"Wait a second," she said. "You sleep where?"</p>
 <p>I already knew that tone.</p>
@@ -50,7 +50,7 @@ chapter = 380
 <p>She said it with enough confidence that everybody actually looked at her again.</p>
 <p>"I’m telling you," she went on, "tonight’s going to go well. We’ll pull it off, and all of us are getting out alive."</p>
 <p>Christopher blinked at her like she had just spoken in another language. "That might be the first genuinely good thing you’ve ever said."</p>
-<p>Sydney put a hand to her chest. "And what about my unwavering support of the Chris-Lucy ship?"</p>
+<p>Sydney put a hand to her chest. "And what about my unwavering support of the ChrisLucy ship?"</p>
 <p>"Fuck you."</p>
 <p>Sydney grinned. "Knew it."</p>
 <p>Cindy let out a long sigh and looked between the two of them. "You really never stop, do you?"</p>
@@ -79,7 +79,7 @@ chapter = 380
 <p>"R...Really?!" she asked. "So you’re saving Zakthar?!"</p>
 <p>"Yeah, yeah," Sydney said immediately, dragging the whole thing in the worst direction possible as usual. "Soon enough you’ll be back in the warm embrace of your beloved boyfriend, Zakky."</p>
 <p>Kunta’s whole face turned bright red.</p>
-<p>"You—!" She pointed at Sydney like she wanted to throw something heavy at her. "He is not my boyfriend! H-He’s just a friend!"</p>
+<p>"You—!" She pointed at Sydney like she wanted to throw something heavy at her. "He is not my boyfriend! HHe’s just a friend!"</p>
 <p>"Yes, yes," Sydney said with a lazy smirk. "Your friend. We all understand."</p>
 <p>That only made Kunta look angrier and more embarrassed at the same time, which for some reason only encouraged Sydney more.</p>
 <p>I stepped in before she could keep at it for five more minutes.</p>
@@ -120,10 +120,10 @@ chapter = 380
 <p>Meanwhile, Kunta looked me up and down with open disbelief.</p>
 <p>"Liking him?" She said. "Seriously?"</p>
 <p>And the expression she made after that was like disgust.</p>
-<p>I looked back at her, then at the still-shut door Rebecca had just gone through, and honestly only one thought came to mind.</p>
+<p>I looked back at her, then at the stillshut door Rebecca had just gone through, and honestly only one thought came to mind.</p>
 <p>Yeah.</p>
 <p>Rebecca was an angel compared to this one.</p>
 <p>Anyway, I just came to ask Kunta if she could give us any help like that grenade like object she gave me which would work well against Symbiote Hosts but she said unfortunately, everything was in Zakthar’s hands and that they didn’t bring much of weapons to begin with, just the minimum as it wasn’t the purpose of their visit.</p>
-<p>Well, there was that Matrix Box in Kunta’s possession but Zakthar might be the only one who could make it work and use it. Its greatest ability being to create a dome of power and barrier around a specific area. Unfortunately it was an Anti-Symbiote dome so it would affect us as well inside it.</p>
+<p>Well, there was that Matrix Box in Kunta’s possession but Zakthar might be the only one who could make it work and use it. Its greatest ability being to create a dome of power and barrier around a specific area. Unfortunately it was an AntiSymbiote dome so it would affect us as well inside it.</p>
 <p>Hopefully Zakthar could correct or alter it a bit so we could make the dome surround the whole hotel or even better, the whole area we were currently living in.</p>
 <p>In which case we could prevent Zakthar from invading our place and I could be at peace knowing that Margaret’s community would be protected for a while, even during my absence.</p>

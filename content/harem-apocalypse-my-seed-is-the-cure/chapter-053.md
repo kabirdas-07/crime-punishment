@@ -15,7 +15,7 @@ chapter = 53
 <p>"Alright, let’s move out," I said, shouldering my own pack.</p>
 <p>We’d decided to take Sydney’s car for the expedition.</p>
 <p>Rachel slid behind the wheel with the confident movements of someone comfortable driving, while I claimed the passenger seat. Christopher and Elena settled into the back, before we pulled away from the house.</p>
-<p>The streets were eerily quiet as we began our journey, abandoned cars scattered like sleeping giants along the roadside. Some had their doors hanging open, dark stains on the seats telling stories we didn’t want to think about too closely. Others sat pristine and untouched, as if their owners had simply evaporated mid-commute.</p>
+<p>The streets were eerily quiet as we began our journey, abandoned cars scattered like sleeping giants along the roadside. Some had their doors hanging open, dark stains on the seats telling stories we didn’t want to think about too closely. Others sat pristine and untouched, as if their owners had simply evaporated midcommute.</p>
 <p>"Rrrgh..."</p>
 <p>Well silence expect for the Infected of course.</p>
 <p>"Do you have any idea where exactly you heard the sound?" I asked.</p>
@@ -77,7 +77,7 @@ chapter = 53
 <p>"Just get rid of that kitchen knife already," I added with a laugh. "Do you know how to use it?"</p>
 <p>Rachel nodded, her fingers finding the safety and checking the action with movements that suggested at least basic familiarity. "Yeah, my father taught me when I was younger. I’m not a marksman, but I can hit what I’m aiming at."</p>
 <p>"That’s all we need. Just watch our backs, okay?"</p>
-<p>I took point, moving toward the barricade with Elena covering our left flank and Christopher taking the right. Rachel brought up the rear, the handgun held in a proper two-handed grip that gave me confidence she actually knew what she was doing.</p>
+<p>I took point, moving toward the barricade with Elena covering our left flank and Christopher taking the right. Rachel brought up the rear, the handgun held in a proper twohanded grip that gave me confidence she actually knew what she was doing.</p>
 <p>Climbing over the car barricade was trickier than it looked. The metal was slick with morning dew, and some of the vehicles shifted slightly under our weight, groaning ominously as stress points adjusted to the new load. But we managed it without incident, dropping down into the town center beyond.</p>
 <p>The transformation was immediately striking. Where the outer areas had looked abandoned and chaotic, the town center showed clear signs of organized human activity. The streets were clear of debris, abandoned cars had been pushed to the sides, and several storefronts showed signs of recent habitation.</p>
 <p>"This is definitely more organized than anything we’ve seen before," I murmured, taking in the systematic approach to fortification and survival.</p>
@@ -93,7 +93,7 @@ chapter = 53
 <p>"Should we get a look?" Rachel asked, though her body language suggested she already knew the answer.</p>
 <p>"We have to," I said. "If someone’s in trouble, we can’t just ignore them."</p>
 <p>The decision made, we moved carefully in the direction of the sound, our weapons ready and our nerves on high alert. The narrow alleyway ahead seemed to swallow sound, creating an eerie echo chamber that made it difficult to pinpoint exactly where the disturbance was coming from.</p>
-<p>As we rounded a corner into a small plaza surrounded by shops, the source of the commotion became immediately apparent. Three people were running toward us with the desperate, stumbling gait of those who knew death was breathing down their necks. A middle-aged man in torn clothing led the group, followed by a young woman with blood on her shirt and an elderly person who was clearly struggling to keep pace.</p>
+<p>As we rounded a corner into a small plaza surrounded by shops, the source of the commotion became immediately apparent. Three people were running toward us with the desperate, stumbling gait of those who knew death was breathing down their necks. A middleaged man in torn clothing led the group, followed by a young woman with blood on her shirt and an elderly person who was clearly struggling to keep pace.</p>
 <p>But it wasn’t their appearance that made my blood run cold—it was what was chasing them.</p>
 <p>The dog that bounded after them might have once been someone’s beloved pet, possibly a German Shepherd or similar breed. Now it was something out of a nightmare. Its fur was matted with dried blood and other substances I didn’t want to identify. One eye was completely white, clouded over with infection, while the other burned with that terrible hunger I’d seen in human infected. Its lips were pulled back in a permanent snarl, revealing teeth that looked far too sharp, and its movements were wrong—too fast, too aggressive, like a predator that had been stripped of all restraint and mercy.</p>
 <p>"Shit."</p>

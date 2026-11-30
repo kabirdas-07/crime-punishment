@@ -21,11 +21,11 @@ chapter = 369
 <p>I forced my head up and glared at Marlon.</p>
 <p>He stood a few feet away, solid as a wall, looking down at me like none of that had been particularly impressive.</p>
 <p>"Daydreaming in the middle of training?" he said. "If this were military training, I’d have sent your ass out already."</p>
-<p>I sucked in a breath that hurt more than it should have. "Th... thank God I’m not here to be military or anything," I muttered, still half-grunting through it.</p>
+<p>I sucked in a breath that hurt more than it should have. "Th... thank God I’m not here to be military or anything," I muttered, still halfgrunting through it.</p>
 <p>Marlon didn’t go easy on me. He never did. But the worst part was, that kick shouldn’t have folded me like that.</p>
 <p>Not normally.</p>
 <p>Right now, though, I had that damn collar around my neck.</p>
-<p>The thing was built to strip a Symbiote Host of his powers, and it did the job way too well. With it on, I didn’t just feel human. Honestly, I felt worse than human. Weaker. Off-balance in my own skin. The symbiote wasn’t some piece of gear I wore and took off when I felt like it. It was part of me, wired too deep to separate cleanly, so when the collar shut it down, it felt like somebody had cut power to half my body and expected the rest to keep working like normal.</p>
+<p>The thing was built to strip a Symbiote Host of his powers, and it did the job way too well. With it on, I didn’t just feel human. Honestly, I felt worse than human. Weaker. Offbalance in my own skin. The symbiote wasn’t some piece of gear I wore and took off when I felt like it. It was part of me, wired too deep to separate cleanly, so when the collar shut it down, it felt like somebody had cut power to half my body and expected the rest to keep working like normal.</p>
 <p>My limbs felt heavier. My reflexes felt late. Even getting hit hurt differently.</p>
 <p>Still, that was the point.</p>
 <p>As much as I hated admitting it, training like this was the best way to get stronger without leaning on the symbiote every time things got bad. If I could still fight with the collar on, if I could still move, still think, still take a hit and keep going while half of what made me dangerous got stripped away, then maybe I wouldn’t end up helpless the next time somebody found a way to neutralize me.</p>
@@ -64,7 +64,7 @@ chapter = 369
 <p>"Still hit you."</p>
 <p>"Like a child throwing a brick at a truck."</p>
 <p>Then he slammed a low kick into the outside of my thigh.</p>
-<p>Pain shot up my leg so hard it almost folded me. I stumbled a half-step, and Marlon came right after it, because of course he did. He always pressed when he smelled a mistake. Right hand high, left feint low, shoulder turning for another body shot.</p>
+<p>Pain shot up my leg so hard it almost folded me. I stumbled a halfstep, and Marlon came right after it, because of course he did. He always pressed when he smelled a mistake. Right hand high, left feint low, shoulder turning for another body shot.</p>
 <p>This time I read it.</p>
 <p>I dropped my elbow to cover my ribs, took the impact on the forearm, and fired back with a vertical elbow the instant he closed the distance. It clipped him near the cheek. Not enough to do damage. Enough to stop his next line for a second.</p>
 <p>That second mattered.</p>
@@ -94,7 +94,7 @@ chapter = 369
 <p>"Fast learner," he said. "Still ugly, but less embarrassing."</p>
 <p>He threw a straight punch toward my throat.</p>
 <p>"Fuck off."</p>
-<p>I slapped it off line with my rear hand and pivoted into him, using the angle he’d spent the whole week beating into me. Don’t meet force head-on if you can cut across it. Don’t chase the strike. Kill the line. I brought my forearm across his bicep to jam the arm, then fired a short punch into the opening under his ribs.</p>
+<p>I slapped it off line with my rear hand and pivoted into him, using the angle he’d spent the whole week beating into me. Don’t meet force headon if you can cut across it. Don’t chase the strike. Kill the line. I brought my forearm across his bicep to jam the arm, then fired a short punch into the opening under his ribs.</p>
 <p>That one landed flush.</p>
 <p>Marlon took a sharp breath in through his nose.</p>
 <p>I didn’t stop. A week ago I would’ve admired the hit and gotten punched for my trouble. Now I knew better. I stepped through with my shoulder tight, kept my chin down, and sent another precise shot toward his jaw.</p>
@@ -107,7 +107,7 @@ chapter = 369
 <p>My arm gave out halfway.</p>
 <p>My palm slipped against the dirt, and I dropped back down hard with a grunt, catching myself badly enough that pain shot through my shoulder too.</p>
 <p>Marlon looked down at me like I’d personally offended him by failing to get up with more dignity.</p>
-<p>"Let’s end it there for today," he said. He lifted his eyes toward the horizon where the sun had started sinking low, throwing the yard into that orange-gold light that made everything look calmer than it actually was. "You’ve been going at this for hours."</p>
+<p>"Let’s end it there for today," he said. He lifted his eyes toward the horizon where the sun had started sinking low, throwing the yard into that orangegold light that made everything look calmer than it actually was. "You’ve been going at this for hours."</p>
 <p>Yeah.</p>
 <p>Hours.</p>
 <p>More than I’d meant to.</p>
@@ -137,7 +137,7 @@ chapter = 369
 <p>"No, I’m serious." She folded her arms loosely and leaned one shoulder back. "It’s been a long time since I’ve seen my father this invested in anything. He really likes you."</p>
 <p>That hit me in a way one of Marlon’s punches somehow hadn’t.</p>
 <p>I looked away first.</p>
-<p>"W-well..." I rubbed the towel over the back of my neck and shrugged, suddenly way more awkward than I had any reason to be. "He isn’t that bad."</p>
+<p>"Wwell..." I rubbed the towel over the back of my neck and shrugged, suddenly way more awkward than I had any reason to be. "He isn’t that bad."</p>
 <p>Summer giggled, which did nothing for my dignity.</p>
 <p>Then she turned and started walking a few steps ahead before glancing back at me over her shoulder. "Come on. We’re heading to the beach like always, right?"</p>
 <p>I followed a little slower, still wiping sweat from my face. "You know you don’t have to come with me every time."</p>

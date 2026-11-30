@@ -1,5 +1,5 @@
 +++
-title = "Chapter 64: Pharmacy Night With Rachel [2] [R-18 Contents!]"
+title = "Chapter 64: Pharmacy Night With Rachel [2] [R18 Contents!]"
 weight = 64
 [extra]
 chapter = 64
@@ -10,7 +10,7 @@ chapter = 64
 <p>Her breath came ragged, each inhale catching in her throat, each exhale a shaky gasp. She sagged back against the desk, arms barely holding her up as she shivered, her body slack and pliant in the aftershocks of release.</p>
 <p>I drew back a little, watching her, taking in every detail like a man starving. Her breasts rose and fell rapidly with each breath, the nipples flushed a deep red, glistening from where my tongue and lips had worked them raw. Faint marks dotted the pale skin of her chest and neck—proof of how badly I’d wanted her, how hard I’d kissed.</p>
 <p>Then my gaze dropped lower. Her panties were utterly ruined, the blue fabric soaked through and transparent, clinging to her mound so tightly the lines of her swollen folds showed through. Strands of wetness streaked the cloth, catching the light, and a hint of red pubic hair peeked at the edges. The sight carved itself into me, burned into memory.</p>
-<p>My cock throbbed mercilessly in my briefs, straining, demanding more. With a sharp breath, I stripped off my shirt, my skin heating instantly in the close air of the backroom. Rachel tilted her head, still recovering, watching me through half-lidded eyes, her face flushed as though fevered.</p>
+<p>My cock throbbed mercilessly in my briefs, straining, demanding more. With a sharp breath, I stripped off my shirt, my skin heating instantly in the close air of the backroom. Rachel tilted her head, still recovering, watching me through halflidded eyes, her face flushed as though fevered.</p>
 <p>I stepped forward, hooked my fingers into the waistband of her panties, and began tugging them down.</p>
 <p>"Hmmn—!" She whimpered as the damp cloth dragged across her oversensitive sex, making her hips twitch helplessly.</p>
 <p>The moment her pussy came into view, I froze, swallowing hard.</p>
@@ -32,7 +32,7 @@ chapter = 64
 <p>Her body jolted violently, thighs pressing against my head in a futile attempt to close, but I held her firm, tongue dragging slowly upward, savoring every taste of her creamy heat.</p>
 <p>"Haahhnn! Ry...Ryaaannn! W–wait...haaan! D...don’t lick theereeehhhnn!" Rachel’s cries broke apart, her thighs trembling around my head as I feasted on her cunt. Her back arched off the desk before collapsing flat again, the wood creaking faintly beneath her weight.</p>
 <p>Every time she pulsed and spilled, I chased it with my tongue, sucking hard at her folds, lapping hungrily as though trying to drink her dry. Her taste coated my lips, thick and intoxicating, and the sound of her wetness being slurped filled the tiny backroom shamelessly.</p>
-<p>"Uhhhhnnnn—haa, oohhh goddd, R...Ryan!" Her voice cracked, high-pitched and wrecked, her own hand sliding up to clutch her breast, fingers squeezing her nipple desperately as if she needed the anchor.</p>
+<p>"Uhhhhnnnn—haa, oohhh goddd, R...Ryan!" Her voice cracked, highpitched and wrecked, her own hand sliding up to clutch her breast, fingers squeezing her nipple desperately as if she needed the anchor.</p>
 <p>I smiled against her cunt, and then sealed my lips over her pink folds, sucking hard, drawing another broken wail from her.</p>
 <p>"Hhhhnnnnghh—!"</p>
 <p>Her thighs quivered, her ankles crossing behind my back for a second before slackening again. She came again in shudders, hips rolling weakly against my mouth, the gush of her orgasm spilling over my tongue.</p>
@@ -40,7 +40,7 @@ chapter = 64
 <p>Rachel lay slumped on the desk, her mouth parted, panting shallowly, every breath a desperate gasp. Her breasts rose and fell in rapid rhythm, nipples red and sensitive, saliva glistening where she had bitten her lower lip too hard.</p>
 <p>I couldn’t hold back anymore.</p>
 <p>I shoved down my pants and briefs, freeing my cock, which sprang out heavy and throbbing, aching with the need to sink into her heat.</p>
-<p>"Rachel," I said softly, leaning over her, brushing her hair away from her face. She looked at me through half-lidded eyes, still dazed, her skin flushed everywhere.</p>
+<p>"Rachel," I said softly, leaning over her, brushing her hair away from her face. She looked at me through halflidded eyes, still dazed, her skin flushed everywhere.</p>
 <p>I kissed her. My tongue slid across her lips, coaxing them open, and she answered weakly but willingly, her soft moan vibrating against my mouth.</p>
 <p>When I pulled back, her lips glistened again. "I’m going in, okay?"</p>
 <p>Her chest rose sharply, and with her cheeks burning, she gave me the faintest nod.</p>
@@ -54,7 +54,7 @@ chapter = 64
 <p>My own groan rumbled in my throat. "Nnnnghh—fuck..." Her cunt squeezed me so firmly it was almost unbearable, every inch claiming me as I slid deeper.</p>
 <p>I wanted to explode right then, to lose myself in her heat, but I forced the urge down. This couldn’t be over that quickly. I wanted to finish this with her, not just in her.</p>
 <p>My hips rocked back, my cock dragging along her slick walls, then pressed forward again in a slow, steady rhythm.</p>
-<p>"Ahhhhnn... nghhh—R-Ryan... ohhhnnn, this... hhhhnnn, this feels...!" Rachel’s voice faltered into whimpers, her hands clutching at the desk edge, knuckles pale. Her legs trembled against my shoulders, her hips shifting instinctively to meet mine.</p>
+<p>"Ahhhhnn... nghhh—RRyan... ohhhnnn, this... hhhhnnn, this feels...!" Rachel’s voice faltered into whimpers, her hands clutching at the desk edge, knuckles pale. Her legs trembled against my shoulders, her hips shifting instinctively to meet mine.</p>
 <p>Each thrust sank deeper, her pussy hugging me tight, pulling me in like it never wanted to let me go. The sound of our bodies meeting echoed wet and sharp in the small room, her juices coating me until each movement was smoother, hotter, slicker.</p>
 <p>Her flushed face turned away, teeth biting down on her lip to muffle her cries, but I leaned down, kissed her cheek, her ear, whispering against her skin, "Don’t hide it, Rachel... nobody can hear you except me here."</p>
 <p>Her restraint broke.</p>
@@ -64,7 +64,7 @@ chapter = 64
 <p>Her pussy clamped tight around me with every stroke, slick heat swallowing my cock whole, dragging me deeper with each thrust. The sound of our fucking filled the backroom, wet smacks and ragged breathing echoing off the shelves, shameless and raw.</p>
 <p>I set a rhythm—slow at first, letting her walls adjust to me, savoring every ripple of her heat. My hips pressed flush against hers, grinding, drawing a whimpering moan from her throat.</p>
 <p>"Hmn—hahhh... R...Ryan... it’s... it’s so much..." She gasped, her head tilting back, sweat beading on her temple.</p>
-<p>I groaned, my grip tightening on her thigh as I pulled back, then slammed forward again, harder this time, burying myself until my pelvis kissed hers. Her cunt squeezed in a vice-like spasm, and her cry filled the air.</p>
+<p>I groaned, my grip tightening on her thigh as I pulled back, then slammed forward again, harder this time, burying myself until my pelvis kissed hers. Her cunt squeezed in a vicelike spasm, and her cry filled the air.</p>
 <p>Time stretched.</p>
 <p>Five minutes in, she was writhing under me, hips rolling desperately in time with my thrusts. Her moans came louder, broken, no longer restrained, her arms wrapping around my shoulders as though clinging for balance while I drove into her.</p>
 <p>"Hhhhnnn—aaahhh! F...fuck... Ryan... it’s... haah!" she whimpered against my ear. Her breasts rubbed against my chest, slick with sweat, her nipples grazing my skin.</p>

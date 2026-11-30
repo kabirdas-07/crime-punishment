@@ -9,13 +9,13 @@ chapter = 240
 <p>Summer shrieked at the top of her lungs the instant I jumped through the shattered window frame with her cradled protectively in my arms.</p>
 <p>She immediately clung to my neck with desperate intensity, her arms wrapping around me so tightly I could feel her fingers digging into my shoulders and back. She pressed herself completely against my chest, determined not to let go under any circumstances.</p>
 <p>Within seconds, I landed on the sandy ground below, my knees bending smoothly to absorb the impact and distribute the force.</p>
-<p>No pain registered whatsoever. My enhanced legs handled the twelve-foot drop as effortlessly as stepping off a curb.</p>
-<p>As expected, that height was genuinely nothing for my Dullahan-physiology—barely more challenging than a normal stride.</p>
+<p>No pain registered whatsoever. My enhanced legs handled the twelvefoot drop as effortlessly as stepping off a curb.</p>
+<p>As expected, that height was genuinely nothing for my Dullahanphysiology—barely more challenging than a normal stride.</p>
 <p>Summer slowly opened her eyes—apparently she’d squeezed them shut during the brief fall—and looked around in shock at our surroundings, processing that we’d actually survived the jump completely unharmed.</p>
 <p>Then she looked directly at me as if staring at a madman.</p>
 <p>"A...Are you completely insane?!" She shouted.</p>
-<p>"Can you please stop screaming directly into my ears?" I said, my expression twisting slightly with discomfort. "I have extremely sensitive hearing, and you’re literally yelling at point-blank range while wrapped around my head."</p>
-<p>"Then next time don’t just grab me and pull me into life-threatening situations without any warning!" She shot back, her face flushing with embarrassment as I carefully lowered her feet back to solid ground.</p>
+<p>"Can you please stop screaming directly into my ears?" I said, my expression twisting slightly with discomfort. "I have extremely sensitive hearing, and you’re literally yelling at pointblank range while wrapped around my head."</p>
+<p>"Then next time don’t just grab me and pull me into lifethreatening situations without any warning!" She shot back, her face flushing with embarrassment as I carefully lowered her feet back to solid ground.</p>
 <p>"Let’s sincerely hope there isn’t a next time," I said, releasing her and immediately turning around to look back up through the shattered window we’d just exited.</p>
 <p>Are you actually kidding me right now...</p>
 <p>"Run!" I said sharply, pushing Summer’s shoulder to get her moving.</p>
@@ -29,7 +29,7 @@ chapter = 240
 <p>"Wait! What are you doing?!" Summer stopped after maybe twenty feet and looked back at me with shock. "Come on!"</p>
 <p>"Just run and get to safety! I’ll buy you time to escape!" I called back to her, not taking my eyes off the Enhanced Hybrid as it recovered from its landing.</p>
 <p>"Are you completely insane?! Why would you sacrifice yourself for someone you literally just met today?!" She shouted.</p>
-<p>She was definitely thinking I was about to pull off some kind of heroic sacrificial move—staying behind to fight an impossible battle so she could escape, dying nobly to save a near-stranger.</p>
+<p>She was definitely thinking I was about to pull off some kind of heroic sacrificial move—staying behind to fight an impossible battle so she could escape, dying nobly to save a nearstranger.</p>
 <p>Of course, I had absolutely no intention of sacrificing myself or dying here.</p>
 <p>I was going to eliminate this Enhanced Hybrid using Time Freeze, just like I’d done with others before. But having Summer safely away from the combat zone would be extremely helpful—both for her protection and to prevent her from witnessing the full extent of my abilities.</p>
 <p>The less she saw of what I could actually do, the better for maintaining security about Dullahan.</p>
@@ -38,7 +38,7 @@ chapter = 240
 <p>Finally. Now I could focus entirely on the threat without worrying about protecting her.</p>
 <p>I turned my full attention back to the Enhanced Hybrid, which had already recovered from its landing and was now charging directly at me with frightening speed.</p>
 <p>Shit, it was faster than I’d anticipated.</p>
-<p>I jumped backward to create distance, simultaneously reaching for my hand axe and shifting into a combat-ready stance.</p>
+<p>I jumped backward to create distance, simultaneously reaching for my hand axe and shifting into a combatready stance.</p>
 <p>"How many of you bastards are scattered around this city?" I asked, glaring at the creature.</p>
 <p>Obviously it didn’t answer—Enhanced Hybrids possessed greater intelligence than standard Infected, but they still couldn’t speak or engage in conversation.</p>
 <p>But its hateful glare only intensified in response to my question, the creature’s mutated features twisting with pure malevolence.</p>
@@ -46,7 +46,7 @@ chapter = 240
 <p>It punched forward with tremendous force and speed, its massive fist tearing through the air with enough velocity to create an audible whooshing sound.</p>
 <p>But I dodged the strike cleanly, my enhanced reflexes making the attack’s trajectory obvious despite its impressive speed.</p>
 <p>The moment I’d evaded, I immediately activated Time Freeze.</p>
-<p>The world around me slowed to a crawl—the Enhanced Hybrid’s extended arm frozen mid-motion.</p>
+<p>The world around me slowed to a crawl—the Enhanced Hybrid’s extended arm frozen midmotion.</p>
 <p>I moved quickly and efficiently, circling behind the frozen Enhanced Hybrid while it remained locked in its attacking posture.</p>
 <p>I delivered a devastating kick to the back of its legs, targeting the knee joints with enhanced strength. Even frozen in time, the physical force I applied would take effect the moment time resumed—the creature’s stance would collapse, sending it crashing forward onto the sand.</p>
 <p>Then I positioned myself with one foot pressed firmly against its back for leverage and stability, raised my hand axe high, and began swinging downward repeatedly into the back of its skull with brutal force.</p>
@@ -75,12 +75,12 @@ chapter = 240
 <p>Thankfully, Summer couldn’t watch and freeze in shock seeing that terrifying display, since she was completely focused on running for her life and wasn’t looking back to observe my actions.</p>
 <p>But five Hybrids remained ahead of me, still pursuing Summer.</p>
 <p>One of them was rapidly closing the distance—maybe only ten feet behind her now, with its arm already stretching out to grab her shoulder or hair.</p>
-<p>I gripped the handle of my hand axe with desperate intensity, making a split-second calculation.</p>
+<p>I gripped the handle of my hand axe with desperate intensity, making a splitsecond calculation.</p>
 <p>The Hybrid was roughly forty feet ahead of my current position, with Summer running slightly ahead of it but clearly about to be caught from behind within seconds.</p>
 <p>I took aim as carefully as I could while sprinting at full speed, then immediately hurled my hand axe with all the enhanced strength I could generate.</p>
 <p>The weapon spun through the air in a perfect trajectory—maintaining its rotational stability and speed as it closed the distance in less than a second.</p>
 <p>The axe blade connected directly with the pursuing Hybrid’s skull with devastating force, the impact shattering bone and driving deep into brain tissue.</p>
-<p>The creature stumbled immediately, its running collapsing into an uncontrolled tumble that sent it crashing face-first into the sand.</p>
+<p>The creature stumbled immediately, its running collapsing into an uncontrolled tumble that sent it crashing facefirst into the sand.</p>
 <p>I exhaled sharply in relief seeing the successful throw.</p>
 <p>It had been an extremely risky move—I’d been genuinely terrified of accidentally hitting Summer in the process, especially given that she was running unpredictably and I was throwing from significant distance while also moving at high speed.</p>
 <p>But I hadn’t wanted to take any chances with letting that Hybrid actually reach her.</p>
@@ -95,14 +95,14 @@ chapter = 240
 <p>That would have to be good enough for now.</p>
 <p>I focused my attention ahead on Summer, who had finally transitioned off the sandy beach and reached the solid ground of the Boardwalk proper.</p>
 <p>But she wasn’t heading in the right direction toward the barricades and safety of her community’s controlled territory. Instead, she’d veered off course and was running straight toward the blocks of commercial buildings that lined the Boardwalk—heading into the narrow streets and alleys between structures.</p>
-<p>It actually wasn’t a stupid choice given her circumstances. The remaining Hybrids were getting too dangerously close to her in the open space of the beach and boardwalk. By heading into the building-dense area, she was attempting to lose them in the urban maze—hoping to find a building to hide inside or use the confined spaces to slow down her pursuers.</p>
+<p>It actually wasn’t a stupid choice given her circumstances. The remaining Hybrids were getting too dangerously close to her in the open space of the beach and boardwalk. By heading into the buildingdense area, she was attempting to lose them in the urban maze—hoping to find a building to hide inside or use the confined spaces to slow down her pursuers.</p>
 <p>At that exact moment, however, someone appeared suddenly from one of the street intersections ahead of Summer’s position.</p>
 <p>My eyes widened in shock.</p>
 <p>Ivy was standing there casually in the middle of the street, hands tucked inside her distinctive white coat’s pockets, looking completely relaxed as if everything happening around her was perfectly normal and unremarkable.</p>
 <p>"Ivy?!!"</p>
 <p>What the hell was she doing here, wandering around alone in unsecured territory?!</p>
 <p>Ivy glanced in my direction briefly, then shifted her gaze to Summer who was running directly toward her position at full sprint.</p>
-<p>"What are you doing standing there?! Run—" Summer started shouting at Ivy, clearly trying to warn the apparently-oblivious woman about the deadly threats pursuing her.</p>
+<p>"What are you doing standing there?! Run—" Summer started shouting at Ivy, clearly trying to warn the apparentlyoblivious woman about the deadly threats pursuing her.</p>
 <p>But Ivy moved quickly.</p>
 <p>She caught Summer’s arm as the fleeing girl reached her position, then immediately dragged her sideways into the entrance of a nearby shop. The door slammed shut behind them both just as they cleared the threshold.</p>
 <p>The Hybrid Infected closest to their position didn’t slow or hesitate—it smashed directly against the glass door without any concern for the obstacle.</p>

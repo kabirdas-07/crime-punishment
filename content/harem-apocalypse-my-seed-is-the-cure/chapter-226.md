@@ -20,15 +20,15 @@ chapter = 226
 <p>He began walking forward to meet Wanda halfway.</p>
 <p>"Wait!" Mei moved quickly, positioning herself directly in front of Wanda and blocking her path. She turned her attention to Gaspar. "Why do you even want her specifically? What’s your objective here?"</p>
 <p>"Why would I need to explain my motivations to you?" Gaspar asked, genuinely seeming amused by the question.</p>
-<p>"What if we have something else to offer instead?" Mei asked, refusing to back down despite the clear danger. "Something more valuable than a half-Starakian girl who can barely control her own abilities?"</p>
+<p>"What if we have something else to offer instead?" Mei asked, refusing to back down despite the clear danger. "Something more valuable than a halfStarakian girl who can barely control her own abilities?"</p>
 <p>"I seriously doubt you have anything else that would interest me," Gaspar replied dismissively. "I came for that Starakian girl."</p>
-<p>"Half-Starakian," Mei corrected sharply, "and she doesn’t even have proper control over her powers yet. She’s essentially useless as any kind of weapon or tool. Moreover, all the Starakians already know about her existence and have been actively hunting her."</p>
+<p>"HalfStarakian," Mei corrected sharply, "and she doesn’t even have proper control over her powers yet. She’s essentially useless as any kind of weapon or tool. Moreover, all the Starakians already know about her existence and have been actively hunting her."</p>
 <p>She crossed her arms, her tone only rising with confidence. "And judging from your behavior and the way you talk about them, you hate the Starakians. You’d rather avoid drawing their attention at all costs, am I right?"</p>
 <p>Gaspar didn’t reply, but something shifted in his expression.</p>
-<p>Mei pressed her advantage. "Maybe you’re thinking you can use her for leverage or as some kind of asset. But if I were in your position, I’d seriously refrain from that plan. The Starakians burned down an entire town, an entire community of several dozens of people, just to try and capture her. And they’re probably already planning another large-scale attack to finish what they started."</p>
+<p>Mei pressed her advantage. "Maybe you’re thinking you can use her for leverage or as some kind of asset. But if I were in your position, I’d seriously refrain from that plan. The Starakians burned down an entire town, an entire community of several dozens of people, just to try and capture her. And they’re probably already planning another largescale attack to finish what they started."</p>
 <p>She gestured toward the long line of vehicles behind them. "Why do you think there are all these cars here? We’re refugees fleeing from a destroyed settlement. Jackson Township doesn’t exist anymore because of her."</p>
 <p>Mei paused, then added with scoff, "And as much as we’d love to just be rid of the problem she represents, unfortunately she has family here who care about her. So we’re stuck protecting her. But if you’re willing to take that burden off our hands? Good luck dealing with the Starakians when they inevitably come for her again. They might already be watching us right now from orbit or wherever."</p>
-<p>She gave Wanda a brief, apologetic glance before continuing. "And regarding the girl herself? Good luck getting anything useful out of her. She’s half-Starakian and almost completely useless in practical terms. Look at how weak and frail she appears. She can barely feed herself properly."</p>
+<p>She gave Wanda a brief, apologetic glance before continuing. "And regarding the girl herself? Good luck getting anything useful out of her. She’s halfStarakian and almost completely useless in practical terms. Look at how weak and frail she appears. She can barely feed herself properly."</p>
 <p>The words were harsh, very harsh, even from Mei but everybody knew what she was doing.</p>
 <p>At Mei’s assessment, Gaspar’s eyes shifted to look at Wanda more carefully, reconsidering his initial evaluation.</p>
 <p>Everyone had stopped speaking. The gunfire had ceased entirely. The entire camp watched in stunned, frightened silence as this negotiation played out.</p>
@@ -42,7 +42,7 @@ chapter = 226
 <p>"Where did you find this?" He asked, moving closer to examine it.</p>
 <p>"In the town where we’d been staying," Mei replied, keeping her voice neutral. "It was abandoned. We didn’t know what it was initially, but we’ve been carrying it with us."</p>
 <p>Gaspar’s lips widened into a genuinely delighted smile as his hands reached toward the device, fingers running over the three filled compartments. He traced the surface, like someone who understood exactly what they were looking at and recognized its value.</p>
-<p>"Well, well, what a wonderful gift you’ve managed to acquire," he said. "This is far more interesting than some half-breed girl who’ll just cause problems."</p>
+<p>"Well, well, what a wonderful gift you’ve managed to acquire," he said. "This is far more interesting than some halfbreed girl who’ll just cause problems."</p>
 <p>"Take it," Mei said, her gaze sharp and direct. "Take the device, but leave her alone. That’s the deal."</p>
 <p>Gaspar smirked, looking at Mei with something that might have been respect. "For that braveness and courage you’ve displayed, standing up to me when everyone else ran I’ll accept your offer. The device for the girl. Fair trade."</p>
 <p>He reached out his hand toward the Alien Box, preparing to claim his prize.</p>

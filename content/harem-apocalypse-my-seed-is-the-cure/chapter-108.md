@@ -9,7 +9,7 @@ chapter = 108
 <p>Cindy collapsed back against the sheets, her chest heaving, her breath nothing but shallow, broken pants.</p>
 <p>"Haa... haa... hm... aahhh..."</p>
 <p>Her voice cracked with each exhale, cheeks crimson, her whole body flushed from the peak I’d just pulled her through. Strands of blond hair stuck to her damp forehead, and her blue eyes shimmered with tears, dazed and glassy as they found me again.</p>
-<p>The sight was almost too much—I couldn’t hold back. I stripped my pants down in one impatient motion, kicking them aside. My cock throbbed hard, slick with pre-cum from the torture of holding myself back while feasting on her. Hearing her scream my name had stoked a fierce pride deep in my chest. She wanted me, at least I wanted to believe that.</p>
+<p>The sight was almost too much—I couldn’t hold back. I stripped my pants down in one impatient motion, kicking them aside. My cock throbbed hard, slick with precum from the torture of holding myself back while feasting on her. Hearing her scream my name had stoked a fierce pride deep in my chest. She wanted me, at least I wanted to believe that.</p>
 <p>I reached for her leg, intent on pulling her closer, but she startled, withdrawing slightly, her thighs pressing together as she tried to catch her breath.</p>
 <p>"W...wait, Ryan..." Her voice was fragile, weak from release, but still carrying a strange determination.</p>
 <p>I froze, watching her, a flicker of worry tightening my chest. "...You want to stop?"</p>
@@ -30,7 +30,7 @@ chapter = 108
 <p>She froze for a breath, eyes closing tight as if steeling herself, then slowly began to sink down.</p>
 <p>"Haaah—hnnnnnn!" Cindy’s moan spilled out helplessly, her voice cracking as her walls stretched around me. Her body clung tight, the wet heat swallowing me inch by inch. Her head dropped back, hair tumbling, mouth open in ecstasy.</p>
 <p>I groaned loudly, gripping her waist as the pleasure ripped through me, the sensation overwhelming. "C...Cindy—fuck..."</p>
-<p>Her pace was agonizingly slow, her inexperience clear in every hesitant movement, but it only made it better. Every inch deeper inside her drew another gasp, another high-pitched cry from her lips, her tightness squeezing me harder than I’d imagined.</p>
+<p>Her pace was agonizingly slow, her inexperience clear in every hesitant movement, but it only made it better. Every inch deeper inside her drew another gasp, another highpitched cry from her lips, her tightness squeezing me harder than I’d imagined.</p>
 <p>My hands dug into her waist, guiding her unconsciously as she lowered herself fully, until she was seated flush against me, her pussy swallowing every last bit of my cock.</p>
 <p>We both stilled, breathless, shocked at how good it felt.</p>
 <p>"Ry...Ryan..." She whimpered, voice thin and sweet, her body trembling as she adjusted to me inside her.</p>
@@ -54,7 +54,7 @@ chapter = 108
 <p>"Haaa—HAaaahh, ohhh god—!"</p>
 <p>I froze immediately, guilt pricking through my haze. "Shit—Cindy, I’m sorry, I didn’t mean—"</p>
 <p>She shook her head frantically, breath coming in ragged sobs as she gulped down air, saliva glistening on her lips.</p>
-<p>"I-it’s... f...fine..." She stuttered, blushing fiercely, her voice high and broken. "R...Ryan, just slowly... p..please..."</p>
+<p>"Iit’s... f...fine..." She stuttered, blushing fiercely, her voice high and broken. "R...Ryan, just slowly... p..please..."</p>
 <p>Her words trembled with both shock and longing, her body shivering as she clung to me.</p>
 <p>I nodded against her, jaw tight, forcing myself to move with restraint. My hips rose in slow thrusts to meet her downward motion, syncing with her uncertain rhythm. Each time she lowered herself, I pressed deeper, letting her body take me at her pace. The slick heat of her pussy wrapped me tighter with every stroke, squeezing in pulses that threatened to drag me over the edge far too soon.</p>
 <p>"Haaah—haaaaan..." Cindy’s moans grew louder, spilling out without shame now, her head falling back. The sound of her wetness slapping faintly against me only heightened the raw intimacy of it.</p>

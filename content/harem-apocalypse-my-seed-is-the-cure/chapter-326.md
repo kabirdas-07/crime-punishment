@@ -36,7 +36,7 @@ chapter = 326
 <p>She wasn’t wrong about the maturity, honestly. Shannon was bright and brave and had more emotional resilience than most adults twice her age. But Summer worked differently.</p>
 <p>"That said," I started, "it’s a little interesting that someone who sneaks out alone to abandoned malls is giving maturity lectures—hmm?"</p>
 <p>Summer moved fast.</p>
-<p>One second she was standing an arm’s length away. The next, her hand was flat across my mouth, her aqua green eyes, quite striking up close, that shade of green-blue that didn’t quite look real, locked on mine with a glare.</p>
+<p>One second she was standing an arm’s length away. The next, her hand was flat across my mouth, her aqua green eyes, quite striking up close, that shade of greenblue that didn’t quite look real, locked on mine with a glare.</p>
 <p>The message was clear enough without words.</p>
 <p>Nobody knows about that. Keep it there.</p>
 <p>I held very still.</p>
@@ -67,7 +67,7 @@ chapter = 326
 <p>"You have Marlon to thank for the fish," Carmen said, glancing down the table toward him with a smile. "He brought them in this morning. Already cleaned and cut, which, honestly, that saved me more time than I can tell you."</p>
 <p>Marlon made a sound that was somewhere between a dismissal and acknowledgment.</p>
 <p>"He cut the fish," Shannon said, from beside me.</p>
-<p>Her voice had gone very stern. I glanced at her. She was looking at Marlon with a focused, narrow-eyed expression.</p>
+<p>Her voice had gone very stern. I glanced at her. She was looking at Marlon with a focused, narroweyed expression.</p>
 <p>She really didn’t want Marlon to steal her mom.</p>
 <p>"He just cut the fish," she repeated again.</p>
 <p>"Shannon," Carmen called out with a warning.</p>

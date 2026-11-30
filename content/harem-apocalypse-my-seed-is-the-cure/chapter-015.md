@@ -1,11 +1,11 @@
 +++
-title = "Chapter 15: Curing Rachel [2] [R-18 Contents!]"
+title = "Chapter 15: Curing Rachel [2] [R18 Contents!]"
 weight = 15
 [extra]
 chapter = 15
 +++
 
-<p>Rachel lay there panting, eyes glazed, mouth open, her whole body buzzing with the aftermath of near-orgasm. Her pussy glistened, soaked, trembling.</p>
+<p>Rachel lay there panting, eyes glazed, mouth open, her whole body buzzing with the aftermath of nearorgasm. Her pussy glistened, soaked, trembling.</p>
 <p>Now she was ready.</p>
 <p>I let her legs unwrap from my face, gently pried her trembling thighs apart, and slowly raised myself from between them, my lips still wet with her taste. Her scent clung to my mouth, musky and sharp, intoxicating.</p>
 <p>I stood beside the bed, glancing down.</p>
@@ -31,7 +31,7 @@ chapter = 15
 <p>"Mnghh!!" Rachel cried into my palm, tears spilling down her cheeks. Her back arched against me, legs wrapping tightly around my waist without thought, gripping me like a lifeline, like she didn’t know what else to do.</p>
 <p>I paused there, completely sheathed inside her, feeling her walls constricting in agony around my length. Her body was trembling uncontrollably beneath me.</p>
 <p>Then I pulled my hand away slowly.</p>
-<p>"Haaah... aah... aah..." Rachel gasped, breath broken, eyes half-lidded and hazy. Her face was red, wet, sweat beading along her forehead. Her breasts rose and fell rapidly behind her bra.</p>
+<p>"Haaah... aah... aah..." Rachel gasped, breath broken, eyes halflidded and hazy. Her face was red, wet, sweat beading along her forehead. Her breasts rose and fell rapidly behind her bra.</p>
 <p>I stayed still, letting her body adjust, my cock twitching inside her. The pressure around me was unbearable—hot, wet, tight to the point of madness. Every second inside her like this was a fight not to cum on the spot randomly. I had to do it at once at perfect timing to reach deep inside her.</p>
 <p>"I’m going to start moving," I said, panting softly.</p>
 <p>She didn’t reply—still lost in the haze of the first time, her mind floating somewhere between pain and stunned disbelief.</p>
@@ -39,7 +39,7 @@ chapter = 15
 <p>I began to move.</p>
 <p>Slowly, carefully, I pulled back halfway, her pussy clinging to me every inch of the way, and saw blood glistening on my cock as I withdrew—her blood, staining both of us with the reality of what had just happened.</p>
 <p>Then I pushed forward again.</p>
-<p>"Ughhnn!" Rachel grunted, jerking as I re-entered. The pain hadn’t left—it only dulled slightly, washed over by the stretch of my cock inside her again.</p>
+<p>"Ughhnn!" Rachel grunted, jerking as I reentered. The pain hadn’t left—it only dulled slightly, washed over by the stretch of my cock inside her again.</p>
 <p>But now her body was starting to learn the rhythm.</p>
 <p>Her muscles twitched around me. Still resisting. Still shocked. But yielding.</p>
 <p>I pulled back again, just a little more this time. Her breath hitched. I slid in deeper again, slower, watching her face.</p>
@@ -77,16 +77,16 @@ chapter = 15
 <p>"I—I’m getting finished," I growled, barely able to hear my own voice over the pounding in my ears.</p>
 <p>Her eyes rolled back again, mouth wide beneath my hand, her moans sticky and wet against my palm. Her spit clung to my fingers as she trembled, her whole body convulsing under me. And I was still staring—staring at her bra, at those beautiful breasts I hadn’t touched yet. I hadn’t needed to for this to work, but fuck, I wanted them. I needed them now.</p>
 <p>My control was gone.</p>
-<p>"C-Can I take your bra off?" I asked hoarsely, my voice cracking. My honesty leaked out—my weakness.</p>
+<p>"CCan I take your bra off?" I asked hoarsely, my voice cracking. My honesty leaked out—my weakness.</p>
 <p>Rachel blinked, trying to focus, her lips parting—but before she could answer, I reached out, fingers gripping the edge of the bra and tearing it open, the clasps snapping with a harsh metallic sound.</p>
 <p>"Hmn!" She cried out, louder now as her breasts spilled free.</p>
-<p>And fuck. They were gorgeous. Full and heaving, D-cups flushed pink with heat, her nipples erect and begging for attention. I leaned down, lips locking around her left nipple as I thrust into her at the same time.</p>
+<p>And fuck. They were gorgeous. Full and heaving, Dcups flushed pink with heat, her nipples erect and begging for attention. I leaned down, lips locking around her left nipple as I thrust into her at the same time.</p>
 <p>Her body jerked. "UMhnnnn!!"</p>
 <p>And that was it.</p>
 <p>My orgasm hit me like a punch, a wave of heat and pressure bursting from my core as I buried myself as deep as I could inside her and came—thick ropes of cum jetting out of me like a pulse, shooting into her over and over again, the heat of it splashing her walls, filling her womb.</p>
 <p>My body arched, trembling with the force of it, my teeth grazing her nipple as I groaned into her chest.</p>
 <p>Rachel’s climax hit just seconds after. Her back arched like a drawn bow, her thighs locking around me, body shaking violently as her pussy clenched and milked every drop from me, squeezing, sucking, her walls fluttering in aftershocks that left us both gasping.</p>
-<p>When she collapsed back into the bed, she looked undone. Her mouth open, drooling onto the pillow, her eyes dazed and half-lidded, sweat glistening on her flushed cheeks. Her body twitched beneath me, nipples still stiff and glistening with spit, her chest rising and falling in desperate, erratic pants.</p>
+<p>When she collapsed back into the bed, she looked undone. Her mouth open, drooling onto the pillow, her eyes dazed and halflidded, sweat glistening on her flushed cheeks. Her body twitched beneath me, nipples still stiff and glistening with spit, her chest rising and falling in desperate, erratic pants.</p>
 <p>I pulled my hand from her mouth, and a long, broken moan slid free of her lips.</p>
 <p>My own breath caught. I looked down at her, then back at my cock, still twitching inside her, seed leaking out around it.</p>
 <p>My throat was dry. I swallowed hard, eyes still glued to the mess I’d made of her.</p>

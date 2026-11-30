@@ -15,7 +15,7 @@ chapter = 356
 <p>"I’m sorry," Maribel said quietly.</p>
 <p>I looked at her. "For what exactly?"</p>
 <p>"For pushing ahead when you said to wait. I made it worse." She said it simply, without making a performance of it.</p>
-<p>"It’s done," I said. "And I would have gone regardless, I need Theo and the others out and I need Callighan’s people to leave this building empty-handed. Neither of those things changes."</p>
+<p>"It’s done," I said. "And I would have gone regardless, I need Theo and the others out and I need Callighan’s people to leave this building emptyhanded. Neither of those things changes."</p>
 <p>She nodded slowly. Then, barely a beat later — "So when are we going?"</p>
 <p>I stared at her.</p>
 <p>"You came back around fast."</p>

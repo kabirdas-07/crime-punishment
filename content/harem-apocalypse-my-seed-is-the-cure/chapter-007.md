@@ -7,7 +7,7 @@ chapter = 7
 
 <p>"Run!" I shouted to Emily as I pressed the tattoo.</p>
 <p>The world froze.</p>
-<p>The teacher’s reaching hands stopped mid-grab, mere inches from my face. His grotesque expression was locked in place, filled with inhuman hunger. The other infected behind him were caught mid-lunge, their bodies twisted in unnatural positions as they prepared to attack.</p>
+<p>The teacher’s reaching hands stopped midgrab, mere inches from my face. His grotesque expression was locked in place, filled with inhuman hunger. The other infected behind him were caught midlunge, their bodies twisted in unnatural positions as they prepared to attack.</p>
 <p>The countdown began in my head: ten, nine, eight...</p>
 <p>"Oh God, oh God, oh God!" Emily’s voice was high with panic, but she was moving, scrambling down the right corridor to reach the emergency exit</p>
 <p>I pushed myself away from the frozen tableau of horror, my legs shaky with adrenaline. The silence was absolute and eerie—no moaning, no shuffling footsteps, no sounds of pursuit. Just Emily’s ragged breathing and my own thundering heartbeat.</p>
@@ -29,7 +29,7 @@ chapter = 7
 <p>Emily nodded her head, perhaps a bit too quickly. I could see the fear in her eyes, the way her hands trembled slightly at her sides. It was amazing how she was holding herself together. She had barely cried or shouted the entire time. She was mentally stronger than I had initially thought.</p>
 <p>I wanted to hug her, to comfort her in some way, but I held back. It felt like it would be overstepping boundaries. Maybe it sounded stupid, considering we had sex just hours before, but I didn’t want her to think I was taking advantage of the situation. She was someone else’s girlfriend, after all. I hadn’t seen Tommy Brooks die, so there was a chance he was still alive. And if he was, Emily would undoubtedly go back to him. I didn’t want to be the third wheel, and I didn’t want to get too involved with her, only to feel the bitterness of their reunion later. It was better to keep things as they were.</p>
 <p>The intimacy we had shared was a desperate act, a moment of connection in the face of death. It didn’t change the reality of our situation.</p>
-<p>We waited in silence for the ten-minute cooldown to pass, each lost in our own thoughts. When I thought we were both ready, I reached out my hand to Emily. She grasped it tightly, her fingers digging into my palm.</p>
+<p>We waited in silence for the tenminute cooldown to pass, each lost in our own thoughts. When I thought we were both ready, I reached out my hand to Emily. She grasped it tightly, her fingers digging into my palm.</p>
 <p>"Okay," I said, pushing the door open as quietly as possible.</p>
 <p>I could hear footsteps outside, but none of them seemed to be heading our way. The door leading out of the building was just two meters to our right.</p>
 <p>We moved cautiously, and when I reached the door, I lowered the knob and opened it slightly, peeking out from the narrow gap. Dozens of infected wandered around, their movements slow and erratic. I scanned the area, looking for the nearest car. There it was, not too far away. We could make it.</p>
@@ -54,8 +54,8 @@ chapter = 7
 <p>"Tommy knows how to drive a car as well, doesn’t he?" I said, remembering.</p>
 <p>"Yes, he does," Emily said, a soft chuckle escaping her lips.</p>
 <p>I felt a twinge of pain seeing her smile at the mention of Tommy, but I didn’t let it show on my face. As expected, I was miles away from being a guy as perfect as Tommy Brooks.</p>
-<p>I should just turn over a new leaf instead of thinking about Emily. We weren’t really in a situation to get lovey-dovey, after all and she would never get interested in someone like me.</p>
-<p>As the ten-minute countdown was about to end, I slowly peeked up through the window on the driver’s side, scanning the nearby cars. But when I raised my gaze, the first thing that caught my eye was the gymnasium—the basketball court. Beyond that, through the window, I saw someone inside. Someone alive.</p>
+<p>I should just turn over a new leaf instead of thinking about Emily. We weren’t really in a situation to get loveydovey, after all and she would never get interested in someone like me.</p>
+<p>As the tenminute countdown was about to end, I slowly peeked up through the window on the driver’s side, scanning the nearby cars. But when I raised my gaze, the first thing that caught my eye was the gymnasium—the basketball court. Beyond that, through the window, I saw someone inside. Someone alive.</p>
 <p>I quickly lowered myself down before any infected could spot me, but my shocked expression remained.</p>
 <p>"Are you okay?" Emily asked, worried.</p>
 <p>I nodded quickly and looked at her, my heart pounding in my chest. "I saw someone through the window of the gym hall."</p>

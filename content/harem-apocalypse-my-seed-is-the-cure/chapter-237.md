@@ -23,7 +23,7 @@ chapter = 237
 <p>She just shrugged dismissively at my objection and continued running toward the stairs.</p>
 <p>But I reacted instantly as my enhanced perception caught movement at the periphery of my vision—an Infected emerging from around the corner ahead, directly in her path.</p>
 <p>I lunged forward and grasped her arm, pulling her backward sharply just as the creature’s grasping hands swept through the space where her face had been a fraction of a second earlier.</p>
-<p>"Haa—what!" She gasped in shock, stumbling as I yanked her off-balance.</p>
+<p>"Haa—what!" She gasped in shock, stumbling as I yanked her offbalance.</p>
 <p>"Are you stupid? I explicitly told you not to run ahead!" I snapped, genuinely frustrated by her reckless behavior. "You nearly got yourself bitten because you weren’t paying attention to your surroundings!"</p>
 <p>"I... I was just caught off guard for a second," she said defensively. "I didn’t expect one to come from that direction..."</p>
 <p>"You were definitely caught off guard," I said, giving her a stern look. "Which is exactly why you need to stay behind me from now on and let me handle any threats. Get back there."</p>
@@ -37,7 +37,7 @@ chapter = 237
 <p>As she said that she held her arm which I grasped.</p>
 <p>"Maribel is probably just weaker than me," I replied, immediately regretting the words even as they left my mouth.</p>
 <p>That sounded incredibly arrogant and weird.</p>
-<p>But I genuinely preferred to keep my Symbiote-enhanced capabilities secret from the Boardwalk Community, at least for now. The fewer people who knew about Dullahan’s existence and what it granted me, the safer I’d be from both human and Starakian threats.</p>
+<p>But I genuinely preferred to keep my Symbioteenhanced capabilities secret from the Boardwalk Community, at least for now. The fewer people who knew about Dullahan’s existence and what it granted me, the safer I’d be from both human and Starakian threats.</p>
 <p>The girl gave me an extremely weird stare in response to my statement, her expression meaning maybe she thought I was either incredibly arrogant or possibly delusional.</p>
 <p>The look made me feel deeply awkward.</p>
 <p>"Just stay behind me," I said, trying to move past the uncomfortable moment by refocusing on practical matters. "And guide me toward this safe place of yours from back there. Tell me which direction to go."</p>
@@ -45,8 +45,8 @@ chapter = 237
 <p>That would prevent the complications I’d been trying to avoid in the first place.</p>
 <p>"Summer."</p>
 <p>I heard her voice from behind me, soft and somewhat hesitant.</p>
-<p>I turned my gaze toward the large floor-to-ceiling windows that lined this section of the hallway, revealing the intense summer weather blazing over Atlantic City. I could see the beach from this elevated vantage point, along with a clear view of the Boardwalk stretching in both directions. My enhanced vision could even make out small figures in the distance, people from the Boardwalk Community walking along their territory’s perimeter.</p>
-<p>"Yeah, we’re nearly reaching August now," I agreed. "It’s extremely hot outside, especially during midday. But that’s still not a good enough reason to wear such careless clothing in an Infected-infested environment."</p>
+<p>I turned my gaze toward the large floortoceiling windows that lined this section of the hallway, revealing the intense summer weather blazing over Atlantic City. I could see the beach from this elevated vantage point, along with a clear view of the Boardwalk stretching in both directions. My enhanced vision could even make out small figures in the distance, people from the Boardwalk Community walking along their territory’s perimeter.</p>
+<p>"Yeah, we’re nearly reaching August now," I agreed. "It’s extremely hot outside, especially during midday. But that’s still not a good enough reason to wear such careless clothing in an Infectedinfested environment."</p>
 <p>I glanced pointedly at her outfit again, the sleeveless shirt that left her arms completely vulnerable.</p>
 <p>Maybe I was being unnecessarily critical and prying into matters that weren’t my business. But I genuinely felt compelled to say something. Her choice of clothing was objectively careless and dangerous unless she was somehow immune to Infected bites like me and the others who carried Dullahan fragments, or unless she possessed absolute confidence in her combat capabilities.</p>
 <p>Maribel was wearing a tank top but from what I have seen how she fought with her lance, I couldn’t blame her.</p>
@@ -62,14 +62,14 @@ chapter = 237
 <p>She just looked away and started walking again, clearly done with this conversation.</p>
 <p>I quickly moved ahead of her to resume my protective position at the front, and together we continued advancing toward the staircase—though much more carefully this time, with both of us actually paying attention to our surroundings.</p>
 <p>"I’m not stupid," I heard her voice from behind me. "This isn’t the first time I’ve done this kind of supply run. I’ve went through this mall dozens of times since the outbreak started. Usually I’m not being actively chased by someone wielding an axe, so I can move silently and carefully through the Infected without drawing attention. I get in, gather what I need, and get out completely unscathed."</p>
-<p>"I understand that you’re experienced," I acknowledged. "But can’t you move just as carefully while wearing a jacket or long-sleeved shirt? Something that provides at least basic protection against bites?"</p>
+<p>"I understand that you’re experienced," I acknowledged. "But can’t you move just as carefully while wearing a jacket or longsleeved shirt? Something that provides at least basic protection against bites?"</p>
 <p>"It’s genuinely hot outside," she said simply, as if this single fact invalidated all concerns about safety. "Have you tried wearing multiple layers in this heat without air conditioning? You’d be drenched in sweat within minutes, which makes you slower and more likely to make noise. Light clothing keeps me mobile and quiet."</p>
-<p>I tried my absolute best not to respond to that logic, biting back the dozen counter-arguments that immediately sprang to mind.</p>
-<p>Being bitten once meant guaranteed death. Being slightly uncomfortable from heat meant temporary discomfort. The risk-benefit calculation seemed obvious to me, but apparently we had different priorities.</p>
+<p>I tried my absolute best not to respond to that logic, biting back the dozen counterarguments that immediately sprang to mind.</p>
+<p>Being bitten once meant guaranteed death. Being slightly uncomfortable from heat meant temporary discomfort. The riskbenefit calculation seemed obvious to me, but apparently we had different priorities.</p>
 <p>"I see..." I said neutrally, deciding not to push the issue further.</p>
 <p>"And besides, wearing heavier clothing would have gotten me caught when I was leaving," she added, her voice dropping slightly. "I need to be able to move quickly and quietly."</p>
 <p>So she was leaving the Boardwalk Community’s territory without anyone’s knowledge or permission, and apparently doing so in such a hurry that proper protective gear wasn’t feasible?</p>
-<p>That definitely sounded like a habit rather than a one-time emergency.</p>
+<p>That definitely sounded like a habit rather than a onetime emergency.</p>
 <p>"Clandestine departures, just like Shannon?" I said, unable to stop myself from drawing the comparison to that other girl who’d also seemed quite careless about leaving her community’s safety and throwing her mother into worried distress by sneaking past the barricades.</p>
 <p>"You met Shannon?" Summer asked, and I detected genuine surprise in her voice.</p>
 <p>"I did, along with her mother," I confirmed. "Her mother specifically told Shannon that she should try to be more like you—more responsible and careful. Which Shannon has clearly taken to heart, apparently, since she’s now also sneaking out on unauthorized solo missions."</p>
@@ -79,10 +79,10 @@ chapter = 237
 <p>"Sorry about that," I said.</p>
 <p>She was right, she was obviously been doing this successfully for a while now, and she was still alive which proves she had the hand on it. I shouldn’t keep questioning her methods.</p>
 <p>It was even hypocritical coming from me actually.</p>
-<p>Besides, she’d said herself that this wasn’t her first supply run, and she clearly had developed effective techniques for moving through Infected-filled areas. I’d even lost track of her briefly during our chase after all. No wonder she’d survived this long operating independently.</p>
+<p>Besides, she’d said herself that this wasn’t her first supply run, and she clearly had developed effective techniques for moving through Infectedfilled areas. I’d even lost track of her briefly during our chase after all. No wonder she’d survived this long operating independently.</p>
 <p>Soon we reached the base of the stairs after I’d taken care of the handful of Infected blocking our path, and together we climbed up to the third floor.</p>
 <p>The stairwell was blessedly clear of threats, giving us a brief respite from constant vigilance.</p>
-<p>"This way," Summer said once we emerged onto the third-floor landing, pointing her hand down the corridor ahead.</p>
+<p>"This way," Summer said once we emerged onto the thirdfloor landing, pointing her hand down the corridor ahead.</p>
 <p>We walked through yet another hallway lined with retail stores on either side.</p>
 <p>There were at least a dozen Infected scattered throughout the visible corridor ahead, shambling aimlessly between the storefronts or standing motionless in that unsettling way they sometimes did.</p>
 <p>"Which store?" I asked, stopping for a moment.</p>

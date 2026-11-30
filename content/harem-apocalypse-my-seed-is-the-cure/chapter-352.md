@@ -9,7 +9,7 @@ chapter = 352
 <p>I let out a quiet breath.</p>
 <p>"A little warning next time would be nice!" Maribel pulled her arm back, rubbing her wrist, voice pitched low but carrying every ounce of her irritation.</p>
 <p>"There was a Hybrid at the end of the corridor," I said. "I didn’t have time to write you a note."</p>
-<p>"I understand that, but you nearly yanked my arm out of the socket and I almost went face-first into the door frame," she snapped. "A single word would have done it."</p>
+<p>"I understand that, but you nearly yanked my arm out of the socket and I almost went facefirst into the door frame," she snapped. "A single word would have done it."</p>
 <p>"You don’t react to threats fast enough for a single word to help," I said. "Which is exactly why I wanted you to stay out of this building."</p>
 <p>She made a sound that was somewhere between a sigh and a growl. "Here we go again! Yeah we get it, you’re strong, yeah, you have powers, yeah, we are all very impressed but stop treating me like some fragile thing that needs to be carried out of every room."</p>
 <p>"It has nothing to do with that." I replied. "Surrounded by Infected, without powers, you are at a disadvantage, and you are weak. That is not an opinion, it’s just the reality of where we are standing right now."</p>
@@ -43,7 +43,7 @@ chapter = 352
 <p>Liam took a step forward, gun still trained, and opened his mouth to give instructions.</p>
 <p>He didn’t finish the sentence.</p>
 <p>I stopped time.</p>
-<p>The world locked, the air, the light, the dust caught mid-drift between the torch beam and the dark. Everything suspended in perfect, breathless stillness. Liam frozen mid-step, mouth still slightly open around a word that would never land.</p>
+<p>The world locked, the air, the light, the dust caught middrift between the torch beam and the dark. Everything suspended in perfect, breathless stillness. Liam frozen midstep, mouth still slightly open around a word that would never land.</p>
 <p>I moved.</p>
 <p>Liam first. I slipped the gun out of his hand clean, no resistance, then crossed to Crab and took his weapon as well before putting him down onto the floor in the same motion.</p>
 <p>Then I stepped back and let time go.</p>

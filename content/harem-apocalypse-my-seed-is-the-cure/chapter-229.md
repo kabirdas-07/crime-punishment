@@ -24,7 +24,7 @@ chapter = 229
 <p>By the time we reached the twelfth floor, I was feeling genuinely irritated by the situation.</p>
 <p>"Can we ever get a break from weird dangerous shit?" I muttered, my voice having more annoyance than fear. "We were supposed to just deal with ordinary Infected inside this building and get it over with. Simple, straightforward clearing operation. But apparently that’s too much to ask for."</p>
 <p>"I suppose not encountering anything particularly weird or dangerous during the past several days had actually been our break," Rachel said with a dry humor that didn’t quite mask her own tension. "We should have known it wouldn’t last."</p>
-<p>She had a point. Since leaving Jackson Township—or more accurately, since Elena’s and Alisha’s capture and loss—we’d experienced something resembling a peaceful period as we’d traveled. Sure, we’d dealt with Infected regularly, but just the standard shambling variety. No Enhanced types, no Hybrid mutations, no Starakian technology or alien threats. Just ordinary post-apocalyptic survival.</p>
+<p>She had a point. Since leaving Jackson Township—or more accurately, since Elena’s and Alisha’s capture and loss—we’d experienced something resembling a peaceful period as we’d traveled. Sure, we’d dealt with Infected regularly, but just the standard shambling variety. No Enhanced types, no Hybrid mutations, no Starakian technology or alien threats. Just ordinary postapocalyptic survival.</p>
 <p>But apparently that grace period had ended the moment we’d arrived in Atlantic City, which seemed to have its own concentrated collection of problems and dangers.</p>
 <p>"You can speak for yourself," I replied, remembering an encounter Rachel hadn’t witnessed. "I already ran into a Hybrid Infected yesterday, though Emily dealt with it before it could do serious damage..."</p>
 <p>"So she’s awakened abilities like the rest of us?" Rachel asked, genuine curiosity breaking through her wariness. "I’d been wondering about her status. You successfully transferred Dullahan to her?"</p>
@@ -37,7 +37,7 @@ chapter = 229
 <p>At that moment, I felt a sudden chill run down my spine—not a temperature change, but more like goosebumps raising across my skin as I sensed something like an energy wave emanating from somewhere above us.</p>
 <p>I immediately raised my gaze toward the ceiling.</p>
 <p>"Ryan..." Rachel called my name quietly, her voice tense as she looked upward as well.</p>
-<p>She’d felt it too. Whatever was generating that sensation, it was strong enough that both our Dullahan-enhanced senses were picking it up clearly.</p>
+<p>She’d felt it too. Whatever was generating that sensation, it was strong enough that both our Dullahanenhanced senses were picking it up clearly.</p>
 <p>"Yeah, it’s definitely on the floor directly above us..." I said.</p>
 <p>The thirteenth floor. Of course it would be the thirteenth floor. Even in the apocalypse, unlucky numbers apparently meant something.</p>
 <p>I gripped my hand axe harder and immediately headed for the stairwell access, with Rachel following carefully behind.</p>
@@ -49,7 +49,7 @@ chapter = 229
 <p>I was similarly prepared, ready to activate Time Freeze at the slightest indication of danger. The ability had saved my life multiple times, and I had a feeling I might need it again very soon.</p>
 <p>We walked slowly and through the corridor, our footsteps quiet against the dusty carpet.</p>
 <p>There was no need to check individual rooms as we progressed because we could both feel the source of that unsettling energy signature with increasing clarity. It was like following a beacon that grew stronger and more directional the closer we got.</p>
-<p>The uncomfortable needle-prickling sensation intensified until it felt like my entire body was covered in pins pressing just hard enough to be noticed without actually breaking skin.</p>
+<p>The uncomfortable needleprickling sensation intensified until it felt like my entire body was covered in pins pressing just hard enough to be noticed without actually breaking skin.</p>
 <p>I clenched my right fist unconsciously, and I felt the tattoo on my right forearm beginning to glow with that distinctive dark green luminescence.</p>
 <p>Finally, we reached the door.</p>
 <p>The source was definitely inside this room. No question, no ambiguity. Whatever had made that loud sound, whatever was generating this threatening energy signature, it was just beyond this door.</p>
@@ -68,8 +68,8 @@ chapter = 229
 <p>What?!</p>
 <p>Rachel’s barriers had stopped bullets, absorbed massive kinetic impacts, held back multiple Infected simultaneously. What the hell just happened?</p>
 <p>"Ughn!" Rachel grunted in pain as the metal appendage drew blood from her side, tearing through clothing and skin.</p>
-<p>She’d managed to dodge at the last possible instant, turning what would have been a serious blow through her vital organs into a painful but non-fatal wound along her ribs. Blood immediately began soaking through her shirt.</p>
-<p>But the mechanical dog wasn’t finished. It immediately retracted its extended leg and launched itself directly at Rachel’s now-vulnerable position, clearly intending to finish what it had started.</p>
+<p>She’d managed to dodge at the last possible instant, turning what would have been a serious blow through her vital organs into a painful but nonfatal wound along her ribs. Blood immediately began soaking through her shirt.</p>
+<p>But the mechanical dog wasn’t finished. It immediately retracted its extended leg and launched itself directly at Rachel’s nowvulnerable position, clearly intending to finish what it had started.</p>
 <p>I reacted quickly.</p>
 <p>My hand shot out and caught the creature’s mechanical tail as it sailed past me, my fingers closing around the segmented metal appendage with an iron grip.</p>
 <p>"You’re not going anywhere!" I snarled, planting my feet and using every ounce of my enhanced strength to arrest its forward momentum.</p>
@@ -83,9 +83,9 @@ chapter = 229
 <p>The collision left a visible dent in the plaster and structural supports.</p>
 <p>"Sonny!"</p>
 <p>The voice came from inside the room.</p>
-<p>I immediately whirled my head toward the wide-open doorway and felt my eyes widen in genuine shock at what I saw standing there.</p>
-<p>A girl or at least something that appeared roughly girl-shaped and approximately my ag —stood in the center of the hotel room. But she was absolutely and definitely not human.</p>
-<p>Her skin was a grayish-white color with an almost ethereal quality to it, like polished stone or marble that somehow seemed to emit a faint luminescence. Two curved horns protruded from the sides of her head, growing upward and backward through her short black hair.</p>
+<p>I immediately whirled my head toward the wideopen doorway and felt my eyes widen in genuine shock at what I saw standing there.</p>
+<p>A girl or at least something that appeared roughly girlshaped and approximately my ag —stood in the center of the hotel room. But she was absolutely and definitely not human.</p>
+<p>Her skin was a grayishwhite color with an almost ethereal quality to it, like polished stone or marble that somehow seemed to emit a faint luminescence. Two curved horns protruded from the sides of her head, growing upward and backward through her short black hair.</p>
 <p>Her eyes, large and very light brown fixed on me with obvious hostility.</p>
 <p>She bore resemblance to the White Lady so...</p>
 <p>Are you fucking kidding me right now?</p>

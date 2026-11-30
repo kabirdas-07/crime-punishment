@@ -7,20 +7,20 @@ chapter = 195
 
 <p>Then I saw him.</p>
 <p>A man stood with his back to us near a fountain that clearly no longer functioned, its basin empty and dry, its decorative sculptures stained with mineral deposits and weather damage. He was positioned at what looked like an improvised workbench—a flat section of stone that had probably once been decorative edging, now repurposed as a preparation.</p>
-<p>Even from behind, the man projected presence. Broad shoulders stretched the fabric of a faded work shirt, the kind of width that came from decades of physical labor rather than gym workouts. Thick, powerful arms moved with precision as he worked, manipulating something on the stone surface in front of him. His hair was gray—not the dull gray of age but the silvered steel-gray that some people’s dark hair turned into, still thick and cut military-short.</p>
-<p>He stood tall, probably six-two or six-three, his posture perfectly straight despite what must be at least fifty years of age. Everything about his bearing screamed military background even before factoring in what Molly had told me.</p>
+<p>Even from behind, the man projected presence. Broad shoulders stretched the fabric of a faded work shirt, the kind of width that came from decades of physical labor rather than gym workouts. Thick, powerful arms moved with precision as he worked, manipulating something on the stone surface in front of him. His hair was gray—not the dull gray of age but the silvered steelgray that some people’s dark hair turned into, still thick and cut militaryshort.</p>
+<p>He stood tall, probably sixtwo or sixthree, his posture perfectly straight despite what must be at least fifty years of age. Everything about his bearing screamed military background even before factoring in what Molly had told me.</p>
 <p>As we approached, the sound resolved into clarity: he was cleaning fish. A small pile of freshly caught specimens lay on one side of his makeshift table, and he was systematically gutting and filleting them with true expertise, the knife in his hand moving with the confidence of someone who’d performed this task thousands of times.</p>
 <p>"Marlon," Molly called out as we came within comfortable speaking distance. "I’ve brought him."</p>
 <p>The man—Marlon—completed the cut he was making with unhurried precision before setting down his knife and turning to face us.</p>
 <p>And for the first time, I got a clear look at the leader of Atlantic City’s Boardwalk community.</p>
-<p>His face looked like it had been carved out of weathered rock—hard planes, deep lines at the corners of his mouth and eyes, the kind of features that came from years of squinting into harsh light and not enough sleep. A rough beard darkened his jaw and cheeks, only a couple of days old but already thick, threaded with silver that matched the steel-gray stubble cut close along his scalp.</p>
-<p>Everything about him said former military. Not the weekend-warrior kind, but the real thing.</p>
+<p>His face looked like it had been carved out of weathered rock—hard planes, deep lines at the corners of his mouth and eyes, the kind of features that came from years of squinting into harsh light and not enough sleep. A rough beard darkened his jaw and cheeks, only a couple of days old but already thick, threaded with silver that matched the steelgray stubble cut close along his scalp.</p>
+<p>Everything about him said former military. Not the weekendwarrior kind, but the real thing.</p>
 <p>He held my eyes for a moment, then let his gaze travel down to my boots and back up again, measuring, weighing. After that silent inventory, he picked up a towel from beside the dead fountain and began wiping the fish blood from his hands, slow and thorough.</p>
 <p>"So you’re Ryan," he said as he worked, tone flat but not unfriendly.</p>
 <p>"I am," I answered.</p>
 <p>"Molly tells me you saved little Shannon," he went on, still watching me even as the towel moved between his fingers.</p>
 <p>His eyes were hard and direct, that higher‑officer stare designed to strip away bravado and see what was underneath. It was clearly not dramatics or ego; it was habit. The way people got when they’d spent too much time being responsible for lives and learning that mistakes cost blood.</p>
-<p>I guessed he was just wary—like everyone else here had been—but concentrated into something sharper. If he was the person holding this fragile, two-hundred‑plus‑soul community together, it would have been strange if he weren’t cautious to the point of paranoia.</p>
+<p>I guessed he was just wary—like everyone else here had been—but concentrated into something sharper. If he was the person holding this fragile, twohundred‑plus‑soul community together, it would have been strange if he weren’t cautious to the point of paranoia.</p>
 <p>"She told you right," I said.</p>
 <p>"Rico also tells me you were planning to join Callighan," he added, and at that, whatever faint warmth there had been in his gaze vanished. His eyes went cold.</p>
 <p>"I don’t recall saying I was going to join Callighan," I replied.</p>

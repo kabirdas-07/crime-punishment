@@ -1,5 +1,5 @@
 +++
-title = "Chapter 14: Curing Rachel [1] [R-18 Contents!]"
+title = "Chapter 14: Curing Rachel [1] [R18 Contents!]"
 weight = 14
 [extra]
 chapter = 14
@@ -14,7 +14,7 @@ chapter = 14
 <p>With a shared breath of relief, I straightened up, feeling the cold sweat slide down my spine beneath the loose fabric of my shirt.</p>
 <p>"Then let’s not waste time," I said, trying to keep my voice calm, clipped. "Your sister will be checking on us soon. Let’s end it before she comes back."</p>
 <p>But the truth writhed inside me like a living thing. I wasn’t just racing her return—I was racing the clock inside Rachel’s trembling body. The sickness already curled under her skin like smoke waiting to ignite. If I didn’t do this now, if she transformed before I—before we—</p>
-<p>"Get on the bed," I told her, stripping off my black T-shirt in one smooth motion. The cotton peeled away from my skin. I tossed it to the floor, quickly slid the knife I’d kept nearby under the edge of the dresser. There was no place for it now. Just us. My hand shook for a moment, but I forced my fingers steady, let the instinct to move take over thought.</p>
+<p>"Get on the bed," I told her, stripping off my black Tshirt in one smooth motion. The cotton peeled away from my skin. I tossed it to the floor, quickly slid the knife I’d kept nearby under the edge of the dresser. There was no place for it now. Just us. My hand shook for a moment, but I forced my fingers steady, let the instinct to move take over thought.</p>
 <p>Rachel obeyed, slow, halting. She climbed onto the bed like it wasn’t hers, like the mattress was unfamiliar territory, her eyes low, avoiding mine. She gripped her own arm tight, fingers white around the flesh, holding herself together with whatever threadbare control she had left.</p>
 <p>She wouldn’t even look at me.</p>
 <p>But we didn’t have the luxury of gentleness, not now.</p>
@@ -22,7 +22,7 @@ chapter = 14
 <p>She hesitated only a breath, then lifted them slowly.</p>
 <p>I stepped close, the heat of her presence already brushing against my skin. My fingers hooked the hem of her black pullover, lifting it, the fabric rising like smoke. Inch by inch her body revealed itself beneath my hands. Her stomach was pale and lean, smooth skin rising with each breath she held in, tense. Then, with one firm pull, the pullover slid over her head, baring her chest.</p>
 <p>I gulped.</p>
-<p>Her breasts, full and high, were restrained by a white bra that barely managed the job—soft flesh pushing against the fabric’s edge like a held breath. D-cup at least, maybe more. I found myself staring. My mouth felt dry. The flush crept up my neck before I forced myself to move again, tossing the shirt aside like it was something incriminating.</p>
+<p>Her breasts, full and high, were restrained by a white bra that barely managed the job—soft flesh pushing against the fabric’s edge like a held breath. Dcup at least, maybe more. I found myself staring. My mouth felt dry. The flush crept up my neck before I forced myself to move again, tossing the shirt aside like it was something incriminating.</p>
 <p>But then she moved—crossing her arms over her chest, shielding herself again, her eyes still downcast.</p>
 <p>This wasn’t going anywhere. Not like this. Not with her recoiling like I was a stranger.</p>
 <p>I couldn’t touch her unless she gave it. Not fully. Not without her wanting it—even if it was only out of necessity.</p>
@@ -70,7 +70,7 @@ chapter = 14
 <p>This wasn’t what I expected. Not at all. I clenched my fists at my sides, my cock still poised at her entrance but now pulsing with a mix of guilt and frustrated heat.</p>
 <p>If I forced myself in now, I’d tear her. I’d hurt her. And I couldn’t do that. Not to Rachel.</p>
 <p>I lowered myself slowly, moving away from her sex and down, wrapping my arms around her thighs. She stiffened, breath catching. Then I spread her legs just a little wider and lowered my head, pressing my face between them.</p>
-<p>"Hii!" She cried, voice startled, high-pitched with shock and disbelief.</p>
+<p>"Hii!" She cried, voice startled, highpitched with shock and disbelief.</p>
 <p>Her body jerked up from the mattress, and she lifted her head, wide eyes looking down at me with absolute confusion.</p>
 <p>"I have to get you relaxed or this will be painful," I murmured, my breath brushing her most sensitive places. "We can’t have sex like this, Rachel."</p>
 <p>More like I didn’t want to have sex like this hurting her more than necessary.</p>
@@ -94,5 +94,5 @@ chapter = 14
 <p>But I didn’t want her to come yet.</p>
 <p>Not without me inside her.</p>
 <p>I pulled back slowly, licking my lips, breath ragged.</p>
-<p>Rachel lay there panting, eyes glazed, mouth open, her whole body buzzing with the aftermath of near-orgasm. Her pussy glistened, soaked, trembling.</p>
+<p>Rachel lay there panting, eyes glazed, mouth open, her whole body buzzing with the aftermath of nearorgasm. Her pussy glistened, soaked, trembling.</p>
 <p>Now she was ready.</p>

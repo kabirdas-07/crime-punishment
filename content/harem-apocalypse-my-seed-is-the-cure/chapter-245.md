@@ -24,12 +24,12 @@ chapter = 245
 <p>Better to conserve strength, gather information, and wait for a genuine opportunity rather than acting on desperate impulse.</p>
 <p>"What an idiot," Mei muttered suddenly to herself, still staring at the flickering candle flame.</p>
 <p>She’d brought this situation on herself, hadn’t she? Made choices that led directly to this outcome?</p>
-<p>Since when had she become someone altruistic and self-sacrificing—someone who would risk her own life helping a person like Rebecca, with whom she’d never had a particularly good relationship to begin with?</p>
+<p>Since when had she become someone altruistic and selfsacrificing—someone who would risk her own life helping a person like Rebecca, with whom she’d never had a particularly good relationship to begin with?</p>
 <p>The entire decision had been objectively stupid and irrational from a pure survival perspective. Yet she’d made it without significant hesitation when the critical moment had arrived and action was required.</p>
 <p>Why had she done it?</p>
-<p>Maybe Ryan asking her this morning to watch over the others and keep them safe had played a significant role in her decision-making. His words had been on her mind when the situation developed.</p>
+<p>Maybe Ryan asking her this morning to watch over the others and keep them safe had played a significant role in her decisionmaking. His words had been on her mind when the situation developed.</p>
 <p>But there was also a part of her that had chosen this course of action independently—something deeper than just following instructions or fulfilling an obligation.</p>
-<p>She remembered Rebecca’s harsh words from their previous confrontation—the accusation that Mei had no one to call family, no one who actually loved or cared about her beyond surface-level social obligation.</p>
+<p>She remembered Rebecca’s harsh words from their previous confrontation—the accusation that Mei had no one to call family, no one who actually loved or cared about her beyond surfacelevel social obligation.</p>
 <p>However cruel and hurtful those words had been intended, they were also true. That was perhaps what had made them cut so deeply.</p>
 <p>Rebecca had a devoted older sister in Rachel—someone who would sacrifice anything for her, who loved her unconditionally despite her flaws and mistakes.</p>
 <p>Mei had absolutely no one like that. No family, no deep emotional connections, no person who would mourn her loss in any genuine way.</p>
@@ -42,7 +42,7 @@ chapter = 245
 <p>She’d chosen to gamble on Ryan’s risky plan to escape that place, recognizing he offered better odds of survival than the alternatives.</p>
 <p>Then she’d followed along to Jackson Township and somehow ended up living there among these people for weeks, becoming part of their community almost by accident.</p>
 <p>Yet throughout those three months of survival, she’d never gotten as genuinely close to the others as they’d become to each other. While Rachel and Sydney and Cindy had formed deep bonds, while Christopher had integrated seamlessly, Mei had remained somewhat separate—present but not fully connected.</p>
-<p>To be completely honest with herself, she wasn’t naturally a friendly, outgoing person who formed easy emotional attachments. She recognized that about herself and didn’t particularly regret it. She felt fine being the way she was—haughty, critical, self-contained, observant rather than participatory.</p>
+<p>To be completely honest with herself, she wasn’t naturally a friendly, outgoing person who formed easy emotional attachments. She recognized that about herself and didn’t particularly regret it. She felt fine being the way she was—haughty, critical, selfcontained, observant rather than participatory.</p>
 <p>And if other people didn’t particularly like her or found her cold and distant, that wasn’t really their fault. She gave them little reason to feel otherwise.</p>
 <p>Despite her general isolation, though, she did have people who watched over her in their own ways. Maybe even three people, actually.</p>
 <p>Ivy, who’d been the nurse at her high school before everything collapsed. They’d gotten along reasonably well specifically because neither of them had that outgoing, friendly personality that seemed to exhaust them both. Their mutual introversion had created a kind of understanding.</p>
@@ -54,7 +54,7 @@ chapter = 245
 <p>But gradually she’d become accustomed to it. And then, almost without noticing the transition, she’d actually become fond of that quality in him.</p>
 <p>The knowledge that someone actually cared enough to be annoying about her welfare had become... comforting, in a way she hadn’t expected.</p>
 <p>And Ryan was definitely the person with whom she felt most genuinely at ease, alongside Ivy.</p>
-<p>Because he simply didn’t care about whatever she said or how she acted—didn’t react in any negative or judgmental way toward her personality or mannerisms. She didn’t need to constantly second-guess herself around him, didn’t need to worry that she’d said something wrong or done something socially questionable that would damage their relationship.</p>
+<p>Because he simply didn’t care about whatever she said or how she acted—didn’t react in any negative or judgmental way toward her personality or mannerisms. She didn’t need to constantly secondguess herself around him, didn’t need to worry that she’d said something wrong or done something socially questionable that would damage their relationship.</p>
 <p>More importantly, he’d risked his life for her so many times already—more times than she could easily count. He’d shown a level of concern and worry for her wellbeing that absolutely no one else in her life had ever demonstrated, not even close.</p>
 <p>It wasn’t exactly the same as being loved in a romantic or familial sense. But the simple fact that someone genuinely cared about her welfare like that—prioritized her safety, remembered to check on her, noticed when something was wrong—felt undeniably good in a way she hadn’t experienced since her mother’s death.</p>
 <p>Something that reminded her distantly of what having a parent who actually cared had felt like, before that was taken away.</p>
@@ -64,14 +64,14 @@ chapter = 245
 <p>She wondered if he was worried about her fate. Or if he was perhaps already actively searching for her, refusing to accept her disappearance passively.</p>
 <p>Was she actually hoping he was looking for her? Did she want to be rescued, or was she content to handle this situation independently?</p>
 <p>Knowing Ryan as she did after three months of observation, she felt certain he was indeed looking for her right now. That was the one thing she could be confident about without any doubt.</p>
-<p>At that moment, the bedroom door suddenly opened with a prolonged creak, revealing a brown-haired young man who appeared maybe a year or two older than her—early twenties at most.</p>
+<p>At that moment, the bedroom door suddenly opened with a prolonged creak, revealing a brownhaired young man who appeared maybe a year or two older than her—early twenties at most.</p>
 <p>It was Liam, a Senior student from Ryan’s Highschool.</p>
 <p>"Enjoying the romantic darkness, beauty?" He asked with an obnoxious smirk, clearly trying to be provocative.</p>
 <p>Mei gave him a withering, disgusted look before turning her attention back to staring at the candle flame, dismissing his existence entirely.</p>
 <p>"Stand up," he ordered, his tone shifting to something more serious and threatening. "Callighan wants to see you now."</p>
 <p>"Then tell him to come here if he wants to speak with me so eagerly," Mei retorted, not moving from her position on the sofa.</p>
 <p>"Don’t make me actually touch you to force compliance," Liam said, his voice taking on a menacing edge as he gave her a sharp, dangerous look. "Because I won’t hold back or be gentle about it if you make that necessary."</p>
-<p>Mei gave him another look of profound disgust at the thinly-veiled threat, but she recognized the futility of resistance in this situation.</p>
+<p>Mei gave him another look of profound disgust at the thinlyveiled threat, but she recognized the futility of resistance in this situation.</p>
 <p>She stood up slowly and then she followed him out of the bedroom into the corridor beyond.</p>
 <p>As they walked through the upper floor hallway of what was clearly a large house, Mei observed her surroundings carefully, gathering whatever informations might prove useful.</p>
 <p>She noticed three other closed bedroom doors along this corridor—suggesting other prisoners or residents confined to specific rooms like she’d been.</p>

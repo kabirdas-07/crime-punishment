@@ -68,7 +68,7 @@ chapter = 335
 <p>Margaret was waiting just inside, standing with Martin, and the smile she had for us was the kind that reached her eyes without any effort. Warm and real as always..</p>
 <p>"Welcome," she said.</p>
 <p>Marlon stepped forward first, immediately spotting them. "You must be Margaret. Ryan has told me quite a lot about you. A trustworthy woman. Kind. Thoughtful. Someone worth following."</p>
-<p>Margaret’s smile softened at the edges, a little self-conscious. "That may be somewhat generous. I only hope that is how people see me. Though in that regard, Ryan sets a bar I’m not sure I can match." Her eyes drifted briefly to me, gently.</p>
+<p>Margaret’s smile softened at the edges, a little selfconscious. "That may be somewhat generous. I only hope that is how people see me. Though in that regard, Ryan sets a bar I’m not sure I can match." Her eyes drifted briefly to me, gently.</p>
 <p>"Don’t exaggerate," I said, moving up to join them.</p>
 <p>"I am Marlon," he continued, then turned and put his hand lightly on Summer’s shoulder, steering her gently forward. He gave the top of her head a fond pat. "And this is my daughter. Summer."</p>
 <p>Summer’s face went red so fast it was almost impressive. She smiled, kept the smile, held it together, but I could see the effort it was taking not to step sideways out from under his hand. She was resisting for the sake of appearances and it was costing her something.</p>

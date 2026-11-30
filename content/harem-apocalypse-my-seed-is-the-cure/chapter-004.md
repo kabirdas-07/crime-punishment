@@ -1,21 +1,21 @@
 +++
-title = "Chapter 4: Let’s Have Sex [4] [R-18 Contents!]"
+title = "Chapter 4: Let’s Have Sex [4] [R18 Contents!]"
 weight = 4
 [extra]
 chapter = 4
 +++
 
 <p>Emily’s virgin blood trickled slowly, dark and glistening, down the length of my cock. Some smeared across her inner thighs. Some splattered in bright drops onto the table and the floor below, tiny beads of red marking her first time.</p>
-<p>I looked down at Emily, chest still rising and falling with uneven gasps, my sweat beading and sliding down between my ribs. Her body was a masterpiece of ruin beneath me—glistening, flushed, trembling faintly with each shaky exhale. Her arm was thrown across her forehead, eyes half-lidded but glowing, lashes wet from unshed tears, her lips parted and damp. Her thighs were splayed open beneath me in a way that could only be called debauched, yet nothing about her expression looked ashamed.</p>
+<p>I looked down at Emily, chest still rising and falling with uneven gasps, my sweat beading and sliding down between my ribs. Her body was a masterpiece of ruin beneath me—glistening, flushed, trembling faintly with each shaky exhale. Her arm was thrown across her forehead, eyes halflidded but glowing, lashes wet from unshed tears, her lips parted and damp. Her thighs were splayed open beneath me in a way that could only be called debauched, yet nothing about her expression looked ashamed.</p>
 <p>"Ahh... aahh... nnhhh..." Her breath caught again and again, like each sound was drawn from the ghost of our climax. She was still twitching beneath me—still bare, still raw, still so goddamn beautiful it hurt to look.</p>
-<p>Her breasts were marked by me, the peaks swollen and sensitive, that perfect rose-gold hue of her nipples standing taut in the cooler air of the empty classroom. I’d kissed them, sucked and nibbled until she cried out, her back arching off the table like her body had wanted to climb into mine. Now those same peaks bore faint teeth marks and a sheen of my saliva that reflected the flickering light above.</p>
+<p>Her breasts were marked by me, the peaks swollen and sensitive, that perfect rosegold hue of her nipples standing taut in the cooler air of the empty classroom. I’d kissed them, sucked and nibbled until she cried out, her back arching off the table like her body had wanted to climb into mine. Now those same peaks bore faint teeth marks and a sheen of my saliva that reflected the flickering light above.</p>
 <p>My cock was still inside her. Deep. Buried in that tight, now thoroughly claimed pussy, and even though I’d just come, my body didn’t want to move. She pulsed around me with little spasms, aftershocks that clenched down so sweetly I could feel the need waking again.</p>
 <p>I couldn’t believe it—I’d fucked Emily Johnson. The idol of the class, the untouchable, the poised and perfect girl with smiles that made boys fumble. And I’d been the one to take her virginity.</p>
 <p>My fingers gently combed her hair away from her flushed face, and I finally whispered, "How are you feeling?"</p>
 <p>She winced as I slowly, carefully pulled my cock from her. "Nnnh—ah... it still stings," she admitted, her thighs giving a slight twitch.</p>
 <p>I continued pulling out, holding her hips steady, and as I slid free, a slow, thick mix of fluids followed—my cum, her wetness, and unmistakably, the delicate streak of red. Her blood. Her first time. It clung to my cock, then dribbled from her swollen, stretched opening in soft globs that ran between her thighs, down to the edge of the desk. It dripped over with a soft plip , leaving a trail that glistened on the wood and pooled on the linoleum below.</p>
 <p>I exhaled hard, swallowing thickly at the sight. Her pussy was still open, slightly parted, visibly throbbing, trembling with the ache of being taken for the first time. A pink, glistening bloom that looked utterly ravaged—and utterly exquisite.</p>
-<p>She turned her face toward me, cheeks flushed, lips curved up in a sleepy, blissed-out smile. "Good," she murmured softly, her voice hoarse and shaky. "Really... ah... good."</p>
+<p>She turned her face toward me, cheeks flushed, lips curved up in a sleepy, blissedout smile. "Good," she murmured softly, her voice hoarse and shaky. "Really... ah... good."</p>
 <p>I couldn’t help myself. I leaned down and kissed her—slow, full, warm—and she hummed into it, lips parting with a gentle mmmn~ . She tasted like breathless heat and the faint tang of sweat, and she kissed me back with a kind of need that hadn’t gone anywhere. Still hungry. Still greedy.</p>
 <p>When we parted, I stepped back to let her breathe. She blinked slowly at the ceiling. "How much time do we have left?"</p>
 <p>I checked the wall clock. "Maybe half an hour," I said.</p>
@@ -23,7 +23,7 @@ chapter = 4
 <p>"Do me again," she said.</p>
 <p>I blinked, stunned. "What?"</p>
 <p>Emily turned her head toward me, eyes heavy with that same fire that had pulled me under earlier. "I want to feel pleasure this time. Not just pain. Please."</p>
-<p>I hesitated, still half-hard but rapidly stiffening at the sight of her spreading her legs again, completely unashamed. "You just lost your virginity... it’ll still hurt."</p>
+<p>I hesitated, still halfhard but rapidly stiffening at the sight of her spreading her legs again, completely unashamed. "You just lost your virginity... it’ll still hurt."</p>
 <p>"But I’ll feel pleasure too," she whispered, then sucked in a sharp breath as her fingers pushed her folds apart. "I want more. I want you again. Ryan... fuck me."</p>
 <p>My control cracked like ice under a boot. She was lying there with her pussy still leaking, still red and glistening, inviting me in again like I was the only thing that could soothe that ache.</p>
 <p>I stepped forward without another word, hands reaching down to her hips as I leaned over her once more. My cock throbbed back to life, eager, rigid, already nudging the entrance slick with the aftermath of our first time.</p>

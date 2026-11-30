@@ -8,7 +8,7 @@ chapter = 38
 <p>Is this a dream?</p>
 <p>The question floated through my consciousness as I found myself standing in what appeared to be an infinite expanse of dark water. The lake stretched endlessly in every direction, its obsidian surface broken only by strange, ethereal lights that danced beneath the waves like trapped stars.</p>
 <p>I tried to move my arms, to feel the familiar weight of my own body, but there was nothing—just the vague sense of existing, of being present without truly being there. Yet when I willed myself to walk, my legs responded, carrying me forward across the liquid mirror with steps that made no sound.</p>
-<p>Minutes passed—or perhaps hours; time seemed meaningless in this place—before something made me freeze mid-step. My heart, if I still had one in this dreamscape, lurched against my ribs.</p>
+<p>Minutes passed—or perhaps hours; time seemed meaningless in this place—before something made me freeze midstep. My heart, if I still had one in this dreamscape, lurched against my ribs.</p>
 <p>There, perhaps fifty yards ahead, stood a solitary figure. The woman’s back was turned to me, her familiar silhouette clear even in this surreal landscape.</p>
 <p>"M... Mom?" The word escaped me as barely more than a whisper, my voice cracking with disbelief and desperate hope.</p>
 <p>At the sound of my voice, she began to move. Not turning around as I’d hoped, but walking away with slow steps that seemed to barely disturb the water’s surface.</p>
@@ -37,14 +37,14 @@ chapter = 38
 <p>"The virus you carry devours other pathogens entirely. It’s not a cure in the traditional sense, but rather a complete replacement—the stronger predator consuming the weaker prey. The women you believe you’ve saved now host a fragment of something far more powerful than the original infection."</p>
 <p>My legs felt weak. "W...what have I done?"</p>
 <p>"You have done what you were born to do," she said. "You are the host of Dullahan—an entity that will soon merge completely with your consciousness. In exchange for this union, you will inherit complete immunity to any form of infection, along with capabilities that extend far beyond mere resistance to disease."</p>
-<p>"Dullahan..." The name felt familiar somehow, like an echo from a half-remembered dream or a word glimpsed in a book read long ago. "I’ve heard that name before."</p>
+<p>"Dullahan..." The name felt familiar somehow, like an echo from a halfremembered dream or a word glimpsed in a book read long ago. "I’ve heard that name before."</p>
 <p>"Of course you have. It has been with you since your first breath, shaping you, preparing you for this moment."</p>
 <p>The most important question burst from my lips before I could stop it. "Are the women I... are Emily, Rachel, and Elena in danger?"</p>
 <p>The figure’s silence stretched between us like a taut wire, and I felt my heart hammering against my ribs.</p>
 <p>"Tell me!" I shouted. "Are they going to be okay?"</p>
-<p>"Dullahan is what mortals might call a hyper-aggressive virus," she began slowly, her words measured. "Your body has spent a lifetime learning to coexist with it, developing defenses and adaptations. But the women who have received fragments of Dullahan’s essence... their journey will be far more treacherous."</p>
+<p>"Dullahan is what mortals might call a hyperaggressive virus," she began slowly, her words measured. "Your body has spent a lifetime learning to coexist with it, developing defenses and adaptations. But the women who have received fragments of Dullahan’s essence... their journey will be far more treacherous."</p>
 <p>My mouth went dry. "What does that mean?"</p>
-<p>"The human brain, when overwhelmed by rapid cellular destruction and regeneration, can experience severe neurological episodes. These might manifest as vivid hallucinations, uncontrollable violent outbursts, complete memory loss, or a total dissolution of self-awareness. In extreme cases, this psychological fracturing can lead to self-harm or even death."</p>
+<p>"The human brain, when overwhelmed by rapid cellular destruction and regeneration, can experience severe neurological episodes. These might manifest as vivid hallucinations, uncontrollable violent outbursts, complete memory loss, or a total dissolution of selfawareness. In extreme cases, this psychological fracturing can lead to selfharm or even death."</p>
 <p>The lake around us seemed to grow darker as her words sank in.</p>
 <p>"No...no...it can’t be..."</p>
 <p>"But," the figure continued, and I looked up at her with desperate hope, "you can save them."</p>
@@ -65,7 +65,7 @@ chapter = 38
 <p>And worse, how do I convince them that the only way to survive now is... is to have sex with me. Repeatedly. Because that’s the only way to stop them from turning mad.</p>
 <p>This can’t be real.</p>
 <p>And Emily... I don’t even know where she is!</p>
-<p>My thoughts spiraled, but I forced myself to focus. I turned to the white-cloaked woman before me.</p>
+<p>My thoughts spiraled, but I forced myself to focus. I turned to the whitecloaked woman before me.</p>
 <p>"H...How long until the virus drives them mad?" I asked.</p>
 <p>"It could be days... or weeks. It varies from person to person," she said calmly, too calmly. "But make no mistake. It will happen. And the sooner you act, the better chance they have."</p>
 <p>I clenched my fists so hard my knuckles cracked.</p>

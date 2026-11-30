@@ -5,7 +5,7 @@ weight = 236
 chapter = 236
 +++
 
-<p>I didn’t waste another second on hesitation or second-guessing my decision.</p>
+<p>I didn’t waste another second on hesitation or secondguessing my decision.</p>
 <p>The nearest Infected was already close enough that I could see the decay spreading across its face, skin sloughing off in patches to reveal discolored tissue and bone beneath, milky eyes tracking my movements.</p>
 <p>I moved first.</p>
 <p>Pushing off with my leg, I launched myself forward in a explosive burst of speed that would have been impossible before bonding with Dullahan. The Symbiote’s power surged through my muscles, amplifying every movement and making my body respond with precision that felt almost supernatural.</p>
@@ -22,7 +22,7 @@ chapter = 236
 <p>The second Infected was already reaching for me, its fingers curled into claws that grasped at my jacket sleeve.</p>
 <p>I released my grip on the axe—leaving it lodged in the first creature’s collapsing skull—and instead grabbed the second Infected’s outstretched arm with both hands.</p>
 <p>Using its own forward momentum against it, I pivoted sharply and redirected the creature’s trajectory.</p>
-<p>The Infected flew past me and crashed directly into the wall with bone-cracking force. The impact was hard enough to shatter ribs and compress its chest cavity, and the creature slid down the wall leaving a smear of dark fluids.</p>
+<p>The Infected flew past me and crashed directly into the wall with bonecracking force. The impact was hard enough to shatter ribs and compress its chest cavity, and the creature slid down the wall leaving a smear of dark fluids.</p>
 <p>I spun back to the first Infected, the one I’d struck in the skull and planted my boot against its shoulder. One sharp kick freed my hand axe from where it had embedded, pulling the blade loose with a wet sucking sound.</p>
 <p>Four Infected down in perhaps ten seconds of continuous movement.</p>
 <p>But there were still at least eight more visible in the corridor, and I could hear additional moaning echoing from the darkened shops on either side. More of them were being drawn by the commotion.</p>
@@ -32,7 +32,7 @@ chapter = 236
 <p>When I was maybe fifteen feet away, the rightmost Infected suddenly lurched forward with unexpected speed.</p>
 <p>The creature moved faster than I’d anticipated, closing the distance in a stumbling rush that would have caught a normal human completely off guard.</p>
 <p>But my perception registered the acceleration immediately, giving me plenty of time to adjust.</p>
-<p>I dropped into a slide at the last possible moment—my momentum carrying me forward across the debris-littered floor while my lowered profile took me completely underneath the Infected’s grasping lunge.</p>
+<p>I dropped into a slide at the last possible moment—my momentum carrying me forward across the debrislittered floor while my lowered profile took me completely underneath the Infected’s grasping lunge.</p>
 <p>As I slid past beneath the creature, I swung my axe upward in a brutal arc that caught it across the back of both knees. The blade sheared through tendons and ligament savagely.</p>
 <p>The Infected’s legs gave out completely, dropping it to the ground behind me while I continued my slide toward the remaining two in the cluster.</p>
 <p>I came out of the slide in a rolling motion that brought me back to my feet with barely any loss of momentum, now positioned between the two remaining Infected in the original cluster.</p>
@@ -47,7 +47,7 @@ chapter = 236
 <p>The remaining Infected were spreading out now, instinctively trying to encircle me from multiple directions.</p>
 <p>Damn it.</p>
 <p>This was never ending.</p>
-<p>I shouldn’t forget that I was basically a walking Infected-Magnet. So obvious along the sound I made and Dullaha, they were attracted toward me.</p>
+<p>I shouldn’t forget that I was basically a walking InfectedMagnet. So obvious along the sound I made and Dullaha, they were attracted toward me.</p>
 <p>I counted at least five still standing in the immediate corridor, with movement visible in at least three of the darkened shop entrances suggesting additional threats waiting to emerge.</p>
 <p>I needed to break their attempted encirclement before it could fully form.</p>
 <p>I sprinted toward the nearest shop entrance on my right—where I’d seen movement in the shadows—and drew the Infected lurking there into the open.</p>
@@ -57,27 +57,27 @@ chapter = 236
 <p>However, I caught movement from deeper inside the store—a third Infected emerging from the shadows between toppled shelving units.</p>
 <p>This one moved differently than the others. Faster, another Hybrid.</p>
 <p>It rushed toward me, arms already swinging in a vicious attack.</p>
-<p>I reached out with my free hand and caught the creature by the throat mid-charge, stopping its momentum completely. In the same motion, I swung my hand axe in a brutal horizontal slash that split open its neck in a deep, gaping wound.</p>
-<p>Before it could recover or adapt, I used my grip on its throat to physically hurl the Hybrid over the store’s payment counter, sending it crashing into the space behind the desk with bone-jarring force.</p>
+<p>I reached out with my free hand and caught the creature by the throat midcharge, stopping its momentum completely. In the same motion, I swung my hand axe in a brutal horizontal slash that split open its neck in a deep, gaping wound.</p>
+<p>Before it could recover or adapt, I used my grip on its throat to physically hurl the Hybrid over the store’s payment counter, sending it crashing into the space behind the desk with bonejarring force.</p>
 <p>"Hyaa!!—OH GOD!"</p>
 <p>I snapped my head around at the sudden terrified scream, the voice belonging to the girl I’d been chasing.</p>
 <p>It was coming from below the payment desk, from the exact spot where I’d just thrown the wounded Hybrid Infected.</p>
 <p>She’d been hiding beneath the counter this entire time.</p>
 <p>Shit.</p>
-<p>I’d just thrown a partially-decapitated monster directly on top of her.</p>
+<p>I’d just thrown a partiallydecapitated monster directly on top of her.</p>
 <p>"Get off!!" She shouted, her voice filled with panic as she clearly struggled against the thrashing Infected in the confined space beneath the desk.</p>
 <p>I moved immediately, almost diving toward the counter.</p>
 <p>Leaning over and reaching below, I grasped the Hybrid Infected that was still very much alive despite the devastating neck wound I’d inflicted. The creature was weakened from blood loss and trauma, but still dangerous enough to kill an unarmed person in close quarters.</p>
 <p>My fingers closed around the scruff of its neck—grabbing a handful of deteriorated clothing and decayed flesh—and I hauled it bodily out from beneath the desk with one sharp pull.</p>
-<p>The moment it cleared the confined space, I drove my axe blade through its skull with a final, definitive strike. Only then did I throw the now-truly-dead corpse away from the counter, letting it crash into a nearby display rack.</p>
+<p>The moment it cleared the confined space, I drove my axe blade through its skull with a final, definitive strike. Only then did I throw the nowtrulydead corpse away from the counter, letting it crash into a nearby display rack.</p>
 <p>I should have made absolutely certain it was dead before throwing it. I knew I hadn’t killed all the Infected properly because I’d been rushing through the fight, prioritizing speed over thoroughness. But at least I’d found the girl finally, and hopefully she was unharmed.</p>
 <p>I reached beneath the desk again, this time finding her arm.</p>
 <p>"What—!" She started to protest as my hand closed around her wrist.</p>
 <p>I pulled strongly, probably too strongly, not properly calibrating my strength for the task—and hauled her easily up and over the payment counter. She landed awkwardly on top of the desk surface, sitting there with disheveled hair and wide, startled eyes.</p>
 <p>"Are you okay?" I asked immediately, my gaze traveling urgently across her exposed skin as I searched for any signs of bite marks or scratches.</p>
 <p>She was wearing a sleeveless shirt that left her arms completely bare, and the sight honestly made me wince internally.</p>
-<p>What was she thinking, dressing like that in an Infected-infested environment?</p>
-<p>I understood that it was summer and the heat could be oppressive, especially without air conditioning. But wearing light, short-sleeved clothing instead of protective long sleeves that could at least help prevent bites from Infected seemed like an unnecessary and dangerous risk.</p>
+<p>What was she thinking, dressing like that in an Infectedinfested environment?</p>
+<p>I understood that it was summer and the heat could be oppressive, especially without air conditioning. But wearing light, shortsleeved clothing instead of protective long sleeves that could at least help prevent bites from Infected seemed like an unnecessary and dangerous risk.</p>
 <p>Whatever. Not my business to criticize her wardrobe choices when I needed to confirm she hadn’t been injured.</p>
 <p>"Turn around for a second," I said, already reaching to grasp her shoulder and physically rotate her to check her back and neck.</p>
 <p>"D...Don’t touch me!" She flinched violently, slapping my hand away.</p>
@@ -85,7 +85,7 @@ chapter = 236
 <p>Nothing. No bites, no scratches, no breaks in the skin that would indicate infection exposure.</p>
 <p>She seemed physically fine, at least from what I could observe.</p>
 <p>What a relief, every damn time I was scared that I had to ’cure’ a woman I barely met and the awkward conversation I’d have to have with them...</p>
-<p>When I looked back at her face and met her glaring aqua-green eyes, I suddenly felt awkward about how invasive my examination had been.</p>
+<p>When I looked back at her face and met her glaring aquagreen eyes, I suddenly felt awkward about how invasive my examination had been.</p>
 <p>"I was just checking for bite marks," I explained defensively. "Making sure you weren’t infected...."</p>
 <p>"You could have just asked me instead of grabbing me!" She shot back.</p>
 <p>"Right... sorry," I said, recognizing that my approach had been unnecessarily forceful and probably terrifying from her perspective.</p>
@@ -110,8 +110,8 @@ chapter = 236
 <p>She had her mouth hanging open slightly, as if shocked by what I had done. Her gaze traveled from the beheaded Infected corpse back to my face, and I saw her fingers clenching more tightly on the desk’s edge.</p>
 <p>She still seemed extremely wary, and I couldn’t really blame her.</p>
 <p>Now that I thought about it, I’d essentially trapped her—making her sit on this desk while I loomed directly in front of her, blocking any easy escape route, covered in blood and holding a weapon. From her perspective, this probably looked deeply threatening regardless of my actual intentions.</p>
-<p>"I’m genuinely not here to hurt you, I promise," I said, trying to make my voice sound as non-threatening as possible. "Everything I’ve done has been to make sure you’re safe."</p>
-<p>"You chased after me through an Infected-filled mall while wielding a blood-covered axe and looking like a serial killer," she pointed out with a stare. "Your actions are not exactly screaming ’friendly neighborhood helper.’"</p>
+<p>"I’m genuinely not here to hurt you, I promise," I said, trying to make my voice sound as nonthreatening as possible. "Everything I’ve done has been to make sure you’re safe."</p>
+<p>"You chased after me through an Infectedfilled mall while wielding a bloodcovered axe and looking like a serial killer," she pointed out with a stare. "Your actions are not exactly screaming ’friendly neighborhood helper.’"</p>
 <p>"Well..."</p>
 <p>She had a point. That was hardly convincing behavior for someone claiming peaceful intentions.</p>
 <p>"Let’s get somewhere safer first," I suggested. "More Infected are definitely being drawn by all the noise we’ve made. Once we’re secure, I’ll explain everything properly and answer whatever questions you have."</p>

@@ -6,7 +6,7 @@ chapter = 370
 +++
 
 <p>Truthfully, Atlantic City really was beautiful.</p>
-<p>You could feel it most out there near the sea, with the weather staying mild even toward evening, the beach stretched wide, and the sky burning itself down into that soft blue-orange light that made everything look calmer than it really was. It was a different kind of city than New York. Back there, with Mom, it had always been buildings stacked on buildings, glass, concrete, traffic, noise filling every gap until you forgot what open space looked like. That had its own charm, sure. But this? This felt real in a way the rest never did.</p>
+<p>You could feel it most out there near the sea, with the weather staying mild even toward evening, the beach stretched wide, and the sky burning itself down into that soft blueorange light that made everything look calmer than it really was. It was a different kind of city than New York. Back there, with Mom, it had always been buildings stacked on buildings, glass, concrete, traffic, noise filling every gap until you forgot what open space looked like. That had its own charm, sure. But this? This felt real in a way the rest never did.</p>
 <p>If Elena and Alisha were here, if they hadn’t been taken away, if they were still with us, I probably would’ve stayed.</p>
 <p>Honestly, I know I would have.</p>
 <p>With everyone together, with the ocean right there, with nights like this and the kind of people you somehow got used to despite everything, I could’ve pictured it. Staying. Making something out of this place.</p>
@@ -79,7 +79,7 @@ chapter = 370
 <p>"You seem to have a lot of free time," I said. "Watching me get beat up by your dad, hanging around afterward, spending afternoons on the beach with me like this."</p>
 <p>She glanced at me. "Does that bother you?"</p>
 <p>"No, that’s not what I mean."</p>
-<p>"Because it’s not like there’s anything better to do around here," she went on, ignoring my half-answer with complete confidence.</p>
+<p>"Because it’s not like there’s anything better to do around here," she went on, ignoring my halfanswer with complete confidence.</p>
 <p>I hesitated.</p>
 <p>That wasn’t really the issue. The issue sat somewhere dumber, somewhere harder to explain without sounding like an idiot.</p>
 <p>"No, it doesn’t bother me," I said. "But... I don’t know. Maybe you shouldn’t spend too much time around me. People might get the wrong idea."</p>
@@ -111,7 +111,7 @@ chapter = 370
 <p>"No, I just—"</p>
 <p>"They try to hide it," she said, cutting over me. "Or they think they do. But I know what they want. I’m not stupid, and I’m not naive."</p>
 <p>There wasn’t even any vanity in the way she said it. Just blunt certainty.</p>
-<p>She pulled one knee up and loosely rested an arm on it while she looked at me with a half-amused expression.</p>
+<p>She pulled one knee up and loosely rested an arm on it while she looked at me with a halfamused expression.</p>
 <p>"With you, it’s different," she said. "You don’t care about that stuff."</p>
 <p>I opened my mouth, but she kept going before I could answer.</p>
 <p>"You already have a pretty girlfriend," she said. "And other women who seem very interested in you too. Even Shannon likes you. You’re pretty popular, aren’t you?"</p>

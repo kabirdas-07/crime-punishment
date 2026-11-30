@@ -7,7 +7,7 @@ chapter = 16
 
 <p>In the quiet aftermath of our sex, I pulled my cock out of Rachel’s cave. A soft grunt escaped her lips, but my attention was captured by leaking virgin blood of Rachel mingled with the remnants of our passion.</p>
 <p>Overwhelmed by a sudden of exhaustion, I made my way to the adjacent shower, seeking solace in the cascade of water. The cool stream washed over me, carrying away the sweat and fatigue that clung to my body. For five minutes, I stood there, lost in thought, the water serving as a temporary baptism, cleansing me of the immediate past.</p>
-<p>Emerging from the shower, I hastily dried myself with a nearby towel and dressed in my pants and T-shirt. As I turned to face the room, a nervous glance over my shoulder revealed Rachel, now awake and seemingly freed from the haze of lust that had previously enveloped her. Her gaze was fixed on the ceiling.</p>
+<p>Emerging from the shower, I hastily dried myself with a nearby towel and dressed in my pants and Tshirt. As I turned to face the room, a nervous glance over my shoulder revealed Rachel, now awake and seemingly freed from the haze of lust that had previously enveloped her. Her gaze was fixed on the ceiling.</p>
 <p>I felt a pang of guilt, a desire to apologize for what had happened. But the words caught in my throat, tangled in the web of secrecy that surrounded my ability to heal. Revealing the truth would require an explanation I wasn’t ready to give, a risk I wasn’t prepared to take. Emily had been an exception, a unique case that I still struggled to understand. But Rachel? The instinct to keep my ability as hidden and secret as possible was overwhelming, a gut feeling that had been with me since the dream that had first revealed my power.</p>
 <p>"Well, thank you for giving me your virginity, Rachel," I said playing again the bastard. "It would have been a shame for you to die a virgin. But a promise is a promise. I will take your sister to safety."</p>
 <p>With that, I gathered my belongings and exited the room, the door clicking shut behind me. Despite the lack of concrete evidence, I felt an inexplicable certainty that Rachel had been cured.</p>
@@ -39,12 +39,12 @@ chapter = 16
 <p>No, I thought, looking at her face as she moved about the room. She’s not that naive.</p>
 <p>"Maybe yes," Rachel’s voice cut through my thoughts. She had turned to face Rebecca, but her gaze cold, shifted toward me.</p>
 <p>Strange...</p>
-<p>Perhaps she didn’t believe I had directly intervened in her healing, which presented a double-edged sword. On one hand, it meant she wouldn’t discover my ability—a secret that could either make me invaluable or mark me as a target. On the other hand, it meant I had taken advantage of her vulnerability which labelled me clearly as a scumbag.</p>
+<p>Perhaps she didn’t believe I had directly intervened in her healing, which presented a doubleedged sword. On one hand, it meant she wouldn’t discover my ability—a secret that could either make me invaluable or mark me as a target. On the other hand, it meant I had taken advantage of her vulnerability which labelled me clearly as a scumbag.</p>
 <p>"It’s time to leave. Did you pack your bags?" Rachel asked.</p>
 <p>"Yes!" Rebecca’s response was immediate and enthusiastic. She had been crying tears of joy after learning her sister had nothing dangerous eventually.</p>
 <p>Rachel’s eyebrows rose with concern. "It looks quite heavy. Are you sure you can manage it, Rebecca?"</p>
 <p>"I can handle it," Rebecca insisted. "Besides, Ryan said he has a car waiting for us."</p>
-<p>"Right," Rachel nodded slowly, her gaze drifting to me once more. Then she reached for her own bag, a sleek black pack that looked military-grade, and slung it over her shoulders with ease.</p>
+<p>"Right," Rachel nodded slowly, her gaze drifting to me once more. Then she reached for her own bag, a sleek black pack that looked militarygrade, and slung it over her shoulders with ease.</p>
 <p>"Are you ready?" She then asked me.</p>
 <p>"I am," I replied, forcing what I hoped was a smile. I grabbed my own bag—lighter than theirs, packed with only the essentials I’d need for survival—and moved toward the door.</p>
 <p>I pressed my ear against the door, listening for any sounds of movement in the hallway beyond.</p>
@@ -61,8 +61,8 @@ chapter = 16
 <p>One of them—a woman in what had once been a business suit—began dragging herself up the stairs using only her arms. Her legs trailed uselessly behind her.</p>
 <p>Rebecca let out a sharp intake of breath and stumbled backward into her sister. "Oh God," she whispered.</p>
 <p>Rachel’s face had gone pale, but she maintained her composure. I could see her calculating our options. Fight or flee? The narrow stairwell offered little room for maneuvering, and the infected woman was already halfway up the steps.</p>
-<p>Without hesitation, I moved forward. The first infected—a middle-aged man with a torn throat—reached for my ankle with grasping fingers. I brought my knife down hard, the blade penetrating his skull with a wet crunch. He went still immediately.</p>
-<p>The second one, a teenager whose face was half-eaten away, tried to bite my leg as I stepped over the first body. My blade found its mark again, sliding between his eyes and into his brain.</p>
+<p>Without hesitation, I moved forward. The first infected—a middleaged man with a torn throat—reached for my ankle with grasping fingers. I brought my knife down hard, the blade penetrating his skull with a wet crunch. He went still immediately.</p>
+<p>The second one, a teenager whose face was halfeaten away, tried to bite my leg as I stepped over the first body. My blade found its mark again, sliding between his eyes and into his brain.</p>
 <p>The woman on the stairs had nearly reached us, her fingernails leaving bloody scratches on the concrete as she pulled herself forward. For a moment, I hesitated. Even transformed, she retained some semblance of her former humanity. But mercy was a luxury we couldn’t afford.</p>
 <p>I ended her suffering quickly.</p>
 <p>"How... how are you so calm about this?" Rebecca’s voice shook as she stared at the bodies, her face green with nausea.</p>
@@ -93,7 +93,7 @@ chapter = 16
 <p>Can’t believe it.</p>
 <p>The car was still there.</p>
 <p>"Is that...?" Rebecca started to ask, but I was already moving.</p>
-<p>I rushed toward the red car, my footsteps quickening to an almost-run. Once reaching it I pressed my face against the driver’s side window, peering through the slightly tinted glass.</p>
+<p>I rushed toward the red car, my footsteps quickening to an almostrun. Once reaching it I pressed my face against the driver’s side window, peering through the slightly tinted glass.</p>
 <p>Sydney was sleeping.</p>
 <p>And not just sleeping—she had reclined the driver’s seat all the way back into what looked like the most comfortable sleeping position imaginable. Her legs were propped up on the dashboard, crossed at the ankles. Her dark hair had fallen across her face, and she was breathing deeply and evenly, completely oblivious to our approach.</p>
 <p>A small smile tugged at the corner of my mouth despite everything. Thank the Gods she was a weirdo who didn’t seem to really take seriously the apocalypse going on around us.</p>

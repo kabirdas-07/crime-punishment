@@ -12,7 +12,7 @@ chapter = 21
 <p>"It’s more like a castle than a high school," I said, still staring in awe.</p>
 <p>I’d seen pictures of elite prep schools before, but seeing Lexington in person was something else entirely. The main building alone probably cost more than most people’s houses. Hell, it probably cost more than most people’s entire neighborhoods. This was where the children of senators, tech billionaires, and Hollywood royalty came to get their education—a world so far removed from my public school experience that it might as well have been on another planet.</p>
 <p>"Welcome to how the other half lives," Sydney said dryly, though I caught her glancing at the impressive architecture with something that might have been envy.</p>
-<p>But our awe was short-lived. As we drew closer, the true horror of our situation became clear.</p>
+<p>But our awe was shortlived. As we drew closer, the true horror of our situation became clear.</p>
 <p>The infected were everywhere.</p>
 <p>They stumbled across the pristine lawns, their designer uniforms torn and bloodstained. Some pressed against the windows of the main building, their faces smeared against the glass as they searched for prey inside. Others wandered aimlessly through the courtyard, their movements jerky and unnatural. Through the ornate iron gates, we could see more of them moving through the corridors, dark shapes shuffling past the windows.</p>
 <p>The silence in the van was deafening.</p>
@@ -26,12 +26,12 @@ chapter = 21
 <p>I found myself staring at the infected wandering the grounds, trying to process the scale of what had happened here. How many students had been at Lexington when the outbreak hit? Three hundred? Five hundred? And now they were all...</p>
 <p>"Maybe we should look around," Rachel said suddenly. "Maybe there are some still inside, waiting for help."</p>
 <p>I could hear the desperate hope in her voice, and despite everything, I found myself nodding. "Yeah, I spent a whole night locked in a storage closet at my school because the infected were inside. It’s not impossible that there are survivors here."</p>
-<p>Sydney turned to stare at us both like we’d lost our minds. "Are you kidding me? Even if there are survivors, what’s the plan? Are you going to save them? Do you expect their parents to swoop in with helicopters and rescue parties?" She gestured toward the infected-overrun campus. "Come on, be serious. If any students are still alive in there and no one has come to save them after two days, it means they’re not worth saving to anyone who matters."</p>
+<p>Sydney turned to stare at us both like we’d lost our minds. "Are you kidding me? Even if there are survivors, what’s the plan? Are you going to save them? Do you expect their parents to swoop in with helicopters and rescue parties?" She gestured toward the infectedoverrun campus. "Come on, be serious. If any students are still alive in there and no one has come to save them after two days, it means they’re not worth saving to anyone who matters."</p>
 <p>"That’s not true," Rachel said firmly. "The whole world is dealing with this virus. Everyone is occupied with their own survival. If we find students in there, I’m sure at least one parent will try to find them. These families have money, resources, connections—"</p>
 <p>"How can you be so sure about that?" Sydney interrupted, but even as she spoke, she was already putting the van in gear and beginning to circle the campus perimeter. Despite her harsh words, she wasn’t driving away.</p>
 <p>Rebecca reached out and grasped Rachel’s arm, her fingers trembling. "Sister... let’s just tell them."</p>
 <p>"Tell us what?" I asked, looking between the two sisters. Sydney also glanced back at us in the rearview mirror, her eyebrows raised.</p>
-<p>Rachel was quiet for a long moment, staring out at the infected-overrun school. When she finally spoke.</p>
+<p>Rachel was quiet for a long moment, staring out at the infectedoverrun school. When she finally spoke.</p>
 <p>"Our father knows Rebecca is at Lexington. If he finds out she’s in danger, he’ll definitely try to save her. Maybe he’s already sent people."</p>
 <p>So her father was a big shot? I should have expected at least that.</p>
 <p>"Wait," I said slowly. "Wouldn’t it have been better to just wait at your house? If your father is going to send a rescue team, wouldn’t they go there first?"</p>

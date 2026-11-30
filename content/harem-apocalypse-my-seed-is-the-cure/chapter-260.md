@@ -18,7 +18,7 @@ chapter = 260
 <p>"Are you even asking that?" I responded, slightly incredulous. "Rachel, I just came all over your face in record time. I think that answers your question pretty definitively."</p>
 <p>I quickly reached for my bag and extracted several tissues, handing them to her. She accepted them gratefully and began wiping her face and neck clean, though the thorough cleaning only seemed to make her skin look more radiant than before, the flush of exertion and arousal making her glow in the flashlight’s warm illumination.</p>
 <p>"It didn’t take very long though," Rachel pointed out.</p>
-<p>I looked down at my cock and had to acknowledge her point I was already hardening again. In fact, I hadn’t even gone fully limp after my release, maintaining that semi-erect state that promised quick recovery.</p>
+<p>I looked down at my cock and had to acknowledge her point I was already hardening again. In fact, I hadn’t even gone fully limp after my release, maintaining that semierect state that promised quick recovery.</p>
 <p>That was the kind of effect Rachel had on me.</p>
 <p>"I think I’m ready again," I said with a knowing smile, watching my cock swell to full hardness as if to prove my point.</p>
 <p>"Then let’s hurry up," Rachel said with sudden urgency, her hands moving to the waistband of her panties.</p>
@@ -54,7 +54,7 @@ chapter = 260
 <p>Pah! Pah! Pah!</p>
 <p>The sound of our bodies colliding filled the room, mixing with our heavy breathing and her increasingly loud moans.</p>
 <p>"Haaahn! Haaa~haaaa~Gooddd~~Ryaaan—hmm!"</p>
-<p>Rachel’s moans were continuous now, her usual attempts at restraint completely abandoned. Her breasts bounced beneath her thin shirt with each impact, the fabric clinging to her sweat-dampened skin.</p>
+<p>Rachel’s moans were continuous now, her usual attempts at restraint completely abandoned. Her breasts bounced beneath her thin shirt with each impact, the fabric clinging to her sweatdampened skin.</p>
 <p>I leaned forward, changing the angle slightly, and was rewarded with a sharp cry as I hit something particularly sensitive inside her.</p>
 <p>"There! Right there!" She gasped desperately.</p>
 <p>I maintained that angle, targeting that spot repeatedly while my hand slid between our bodies to find her clit. The moment my fingers made contact with that sensitive bundle, Rachel’s entire body jolted.</p>
@@ -98,13 +98,13 @@ chapter = 260
 <p>"Oh god! Oh fuck! Ryan! Right there! Don’t stop! Haaahn!"</p>
 <p>Rachel’s arms finally gave out completely. She collapsed forward onto her forearms, her face pressing into the pillow, her ass still raised high for me. The new angle made her even tighter, the squeeze around my cock almost unbearable in the best way.</p>
 <p>"Yes! I’m going to! I’m—RYAN!"</p>
-<p>Her second orgasm hit even harder than the first. Her entire body went rigid before shaking violently, her pussy clamping down on my cock with vice-like intensity. Fresh arousal flooded around my length, making everything even wetter, even more obscene.</p>
+<p>Her second orgasm hit even harder than the first. Her entire body went rigid before shaking violently, her pussy clamping down on my cock with vicelike intensity. Fresh arousal flooded around my length, making everything even wetter, even more obscene.</p>
 <p>"Fuck yes," I groaned, fucking her through it, my pace never faltering despite how tight she’d become.</p>
 <p>But I could feel my own release building rapidly now, pressure coiling at the base of my spine, in my heavy balls that slapped against her clit with each thrust.</p>
 <p>"Rachel... I’m close... where should I—"</p>
 <p>"Inside!" She gasped immediately, not even needing to think about it. "Inside me! Fill me up! Please!"</p>
 <p>For a moment I was speechless hearing Rachel speaking like that but it only turned me on more.</p>
-<p>Those desperate words combined with another powerful squeeze of her still-pulsing pussy finally pushed me over the edge.</p>
+<p>Those desperate words combined with another powerful squeeze of her stillpulsing pussy finally pushed me over the edge.</p>
 <p>"Fuck! Rachel!"</p>
 <p>I buried myself as deep as physically possible and held there as my orgasm exploded through me. My cock pulsed powerfully, emptying thick ropes of cum directly into her womb, marking her insides thoroughly with my release.</p>
 <p>"Yes! I can feel it! So hot! Haaahn!" Rachel moaned, her pussy milking every drop from me with rhythmic contractions.</p>

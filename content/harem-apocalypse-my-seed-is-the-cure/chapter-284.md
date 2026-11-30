@@ -17,11 +17,11 @@ chapter = 284
 <p>She really hated Callighan and his group didn’t she?</p>
 <p>I was thinking about it idly when she glanced back at us.</p>
 <p>"What about your group?" She asked. "You’re part of this city now too, in a manner of speaking. You should have thoughts on it."</p>
-<p>"In the future, once Callaghan’s dealt with both communities working together to clear and manage the full city makes sense," I said. "Pooled numbers, shared resources, divided zones. It’s more sustainable long-term than two separate groups doing parallel work."</p>
+<p>"In the future, once Callaghan’s dealt with both communities working together to clear and manage the full city makes sense," I said. "Pooled numbers, shared resources, divided zones. It’s more sustainable longterm than two separate groups doing parallel work."</p>
 <p>Maribel nodded, apparently satisfied with that. Then something in her expression shifted, a small pause, a slight narrowing, like she’d caught something in what I’d said and was holding it up to the light.</p>
 <p>"You said both communities," she said. "Why are you talking about it like you’re not included in that?"</p>
 <p>I didn’t answer immediately.</p>
-<p>Cindy picked it up. "It’s a little complicated. We didn’t come to Atlantic City as part of Margaret’s group originally. We crossed paths with them back in Jackson Township and things developed from there. But our group is separate, small. Ryan, me, Daisy, a few others." She kept her voice easy, matter-of-fact. "We sort of ended up here together rather than choosing it as a permanent destination."</p>
+<p>Cindy picked it up. "It’s a little complicated. We didn’t come to Atlantic City as part of Margaret’s group originally. We crossed paths with them back in Jackson Township and things developed from there. But our group is separate, small. Ryan, me, Daisy, a few others." She kept her voice easy, matteroffact. "We sort of ended up here together rather than choosing it as a permanent destination."</p>
 <p>Maribel looked between us, then at me directly. "Okay. But that doesn’t change the situation you’re in now, does it? You’re here. You’re invested. You’re building an alliance. That’s not the behaviour of people passing through."</p>
 <p>Cindy glanced at me sideways.</p>
 <p>"We’re not planning to stay in the city," she said. "Not permanently."</p>
@@ -63,9 +63,9 @@ chapter = 284
 <p>"Was just wondering how much further it was," I said, immediately.</p>
 <p>Shawn held the look for one more beat, then turned back to face forward. "We’re close. Right turn at the next corner and we’re on the street."</p>
 <p>We followed him around the corner and the street opened up in front of us.</p>
-<p>It was a quieter stretch than the main roads, narrower, more residential in character, the kind of block that existed in the middle distance between commercial and lived-in. The buildings were lower here, two and three storeys, with shopfronts occupying the ground floors. Most of them had been picked over to varying degrees, doors standing open, windows dark, shelves visible through the glass that ranged from completely stripped to partially ransacked depending on how obvious the contents had been to someone moving fast and grabbing what they could.</p>
+<p>It was a quieter stretch than the main roads, narrower, more residential in character, the kind of block that existed in the middle distance between commercial and livedin. The buildings were lower here, two and three storeys, with shopfronts occupying the ground floors. Most of them had been picked over to varying degrees, doors standing open, windows dark, shelves visible through the glass that ranged from completely stripped to partially ransacked depending on how obvious the contents had been to someone moving fast and grabbing what they could.</p>
 <p>Not all of them, though.</p>
-<p>Shawn stopped in front of a building roughly two-thirds of the way down the block. The signage above the door had faded but was still readable, a small pharmaceutical supply outlet, the kind that sat between a full pharmacy and a medical wholesaler, stocking things that the average person didn’t know to look for and therefore hadn’t thought to take. The door was intact. The lock had been broken at some point and roughly barricaded from the inside, which told you someone had been here and had made a decision to preserve rather than strip it.</p>
+<p>Shawn stopped in front of a building roughly twothirds of the way down the block. The signage above the door had faded but was still readable, a small pharmaceutical supply outlet, the kind that sat between a full pharmacy and a medical wholesaler, stocking things that the average person didn’t know to look for and therefore hadn’t thought to take. The door was intact. The lock had been broken at some point and roughly barricaded from the inside, which told you someone had been here and had made a decision to preserve rather than strip it.</p>
 <p>"This is yours?" Maribel asked.</p>
 <p>"Ours," Shawn said, producing a key from his jacket pocket and working it into the padlock that had been added to the outside of the door’s improvised seal. "We secured it in the first month. Rationed what’s inside, only pull from it when necessary. Most people don’t know what half the supplies in there are used for so it hasn’t attracted attention from outside." He pushed the door open. "I need to restock the clinic."</p>
 <p>He stepped inside without further ceremony.</p>
@@ -80,9 +80,9 @@ chapter = 284
 <p>"The optical center where exactly?" I asked.</p>
 <p>There was a pause and the sound of something being moved, a box dragged along a shelf. Then Shawn’s voice came back out, slightly muffled. "Next corner from here, the other direction. Back out and turn left instead. You’ll see it, it’s got the blue signage still up, half of it peeled but readable. It was a proper practice, had a qualified optometrist running out of the front, examination room in the back. They partnered with a central supply lab, so patients would come in, get their prescription assessed and certified, and the order would go off to the lab. Two weeks later the glasses came back to the center ready for collection."</p>
 <p>I looked at Daisy.</p>
-<p>"Which means there are pre-made glasses sitting in there right now," Cindy said, working through it with immediate interest. "Orders that came in, got fulfilled, and never got collected because the world stopped cooperating."</p>
+<p>"Which means there are premade glasses sitting in there right now," Cindy said, working through it with immediate interest. "Orders that came in, got fulfilled, and never got collected because the world stopped cooperating."</p>
 <p>"That’s the idea," Shawn called back. "Whether any of them match close enough for her prescription is the question, but there’ll be a significant volume of stock in there. More than enough to give you real options. The certificates are filed with the glasses, name of the patient, examining doctor’s credentials, full prescription details. Read the details carefully, compare them, don’t just grab the closest and assume."</p>
-<p>"Are there any risks going in there?" Maribel asked, having emerged from between two shelves with a clipboard she was apparently using to cross-reference something on the wall.</p>
+<p>"Are there any risks going in there?" Maribel asked, having emerged from between two shelves with a clipboard she was apparently using to crossreference something on the wall.</p>
 <p>"Cleared it about six weeks ago with the group I came with back then," Shawn said. "Nothing living inside as of then. But six weeks is six weeks, check before you commit."</p>
 <p>"Alright, I’ll take a quick look first and make sure everything’s safe," I said, turning to Cindy and Daisy with a reassuring glance. "If you two need anything, just check here—"</p>
 <p>But before I could finish, Cindy suddenly let out a sharp, pained gasp, her hands flying to her temples as if something had struck her from within.</p>
@@ -117,7 +117,7 @@ chapter = 284
 <p>"I...I think there’s nothing there...we heard it nothing," she said.</p>
 <p>Yeah, I mean from here at least?</p>
 <p>I followed in with Cindy.</p>
-<p>The interior had the preserved, slightly airless quality of a room nobody had moved through in weeks. The display cases along the walls still held their frames, rows of them, glasses arranged by category, price-point markers still attached, completely untouched. A small waiting area with three chairs.</p>
+<p>The interior had the preserved, slightly airless quality of a room nobody had moved through in weeks. The display cases along the walls still held their frames, rows of them, glasses arranged by category, pricepoint markers still attached, completely untouched. A small waiting area with three chairs.</p>
 <p>A frosted glass door at the back marked Examination Room.</p>
 <p>But before I could move, Cindy’s discomfort spiked again. I guided her to a sofa at the back, sitting beside her.</p>
 <p>"Tell me what’s happening," I whispered.</p>

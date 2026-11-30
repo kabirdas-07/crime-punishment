@@ -18,7 +18,7 @@ chapter = 253
 <p>Lucy’s glare intensified, her jaw setting as she looked at Christopher with open contempt. "You’re with Marlon, aren’t you? What’s the plan here—are you going to kill me now? Get your revenge?"</p>
 <p>"We’re not going to kill you the way your people are so used to doing," I replied as I looked down at her bound form. "We’re taking you as a hostage instead. You’re worth more to us alive."</p>
 <p>Lucy actually laughed at that—a harsh, bitter sound that held no real humor. "A hostage? For what possible purpose? Callighan wouldn’t care if I lived or died. I’m expendable to him, just like everyone else obeying him"</p>
-<p>"Maybe you’re still a precious enough hostage for our purposes," Christopher said with a knowing smirk pulling at his lips. "And Ryan here tells me you’re like a mini-boss under Callighan—one of his trusted lieutenants. That makes you valuable whether he admits it or not."</p>
+<p>"Maybe you’re still a precious enough hostage for our purposes," Christopher said with a knowing smirk pulling at his lips. "And Ryan here tells me you’re like a miniboss under Callighan—one of his trusted lieutenants. That makes you valuable whether he admits it or not."</p>
 <p>"I won’t tell you anything," Lucy said coldly. "You can torture me, threaten me, do whatever you think will break me. I won’t betray my position."</p>
 <p>"You won’t tell us anything willingly, that’s true," Christopher replied, and his smirk widened into something darker, more ominous. "But there are ways of extracting information that don’t require your cooperation."</p>
 <p>Lucy glared back at him.</p>
@@ -48,7 +48,7 @@ chapter = 253
 <p>I gave Christopher a pointed look, and he simply shrugged in response, completely unapologetic.</p>
 <p>Well, he seemed just as deeply affected and angered by Mei’s kidnapping as the rest of us were. His usual sarcastic detachment had given way to genuine hostility.</p>
 <p>"You won’t win against Callighan," Lucy finally said, her voice quieter now. "You’re all fools if you think you stand a chance. You’d be better off giving up now and surrendering before he gets you."</p>
-<p>"Who is Callighan supposed to be—Thanos?" Christopher scoffed dismissively. "Some kind of all-powerful supervillain we should just bow down to?"</p>
+<p>"Who is Callighan supposed to be—Thanos?" Christopher scoffed dismissively. "Some kind of allpowerful supervillain we should just bow down to?"</p>
 <p>"We don’t want to fight your people," I said too. "But your leader has taken someone extremely precious from our group, and we will do absolutely everything in our power to take her back safely."</p>
 <p>"Yeah, and we’re not with Marlon either, in case you were wondering," Christopher added, his tone hardening again. "We’re a completely separate group with our own agenda. And believe me when I say this—you really, really don’t want to make us angry. We’ve survived too much to be intimidated by someone like Callighan."</p>
 <p>I looked over at Christopher with an expression that was equal parts grimace and resignation.</p>
@@ -66,7 +66,7 @@ chapter = 253
 <p>While Christopher took responsibility for Lucy—making certain she wouldn’t attempt to run away or signal for help, I focused on clearing out the infected that had begun shambling too close to our proximity.</p>
 <p>"Not even a single soul from your group came looking for you to mount a rescue," Christopher sighed provokingly. "That’s incredibly sad when you think about it, Lucy. What does it say about your worth to them?"</p>
 <p>She remained silent at that particular jab, her mouth pressed into a thin.</p>
-<p>Christopher was right, though. None of the men stationed around the hotel seemed to have ventured out to hunt for us or look for Lucy. They were most likely confused about what exactly had transpired—at least until the man I’d knocked unconscious woke up and explained that an intruder had infiltrated their place. But even then, hunting through infected-infested territory at night would be extremely dangerous, bordering on suicidal.</p>
+<p>Christopher was right, though. None of the men stationed around the hotel seemed to have ventured out to hunt for us or look for Lucy. They were most likely confused about what exactly had transpired—at least until the man I’d knocked unconscious woke up and explained that an intruder had infiltrated their place. But even then, hunting through infectedinfested territory at night would be extremely dangerous, bordering on suicidal.</p>
 <p>Still, the fact that they’d apparently given up so easily on retrieving one of their own spoke volumes about the lack of genuine comradeship within Callighan’s group.</p>
 <p>When we finally reached the outer edges of our settlement area, we could already see several members of Margaret’s community hard at work on the barricade, their silhouettes moving in the darkness. They were attempting to better accommodate and secure the cars forming defenses.</p>
 <p>The fact that they were still working this late into the night was actually a nice sight. We desperately needed to make this place as secure as possible.</p>
@@ -94,7 +94,7 @@ chapter = 253
 <p>"We’ll get her back," I told Cindy.</p>
 <p>"Yes," she nodded with a small, hopeful but sad smile.</p>
 <p>"So what exactly are you planning to do with her?" Sydney asked, her eyes on Lucy. "Interrogation? Trade? Entertainment?"</p>
-<p>"I’m still wondering about that myself," Christopher said. "She’s absolutely hell-bent on not revealing anything to us about her twisted group and their plans. But we’ll see how long that particular resolve lasts once we really get started."</p>
+<p>"I’m still wondering about that myself," Christopher said. "She’s absolutely hellbent on not revealing anything to us about her twisted group and their plans. But we’ll see how long that particular resolve lasts once we really get started."</p>
 <p>"Just tie her up properly and securely, Christopher," I said. "We can’t have her escaping or causing problems."</p>
 <p>"Leave it to me," he grinned. "She won’t be going anywhere."</p>
 <p>"Sydney, just in case," I glanced meaningfully at Sydney, silently asking her to accompany Christopher and keep watch. That woman was still dangerous, and I didn’t trust her not to attempt something desperate.</p>

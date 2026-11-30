@@ -11,7 +11,7 @@ chapter = 387
 <p>"I don’t think down there is safer," I replied.</p>
 <p>"I do," she said. "Sweeping floors carefully is safer than running straight toward the place where the biggest problem might be waiting."</p>
 <p>I didn’t answer right away.</p>
-<p>The three of us kept moving upward, our steps quick but controlled, the stairwell walls catching the distant gunfire from outside and dulling it into a constant ugly rattle. Every few seconds a louder burst pushed through the concrete and made the sound feel closer than it probably was. The air in there was stale and warm compared to outside, with that closed-in smell of dust, damp paint, old smoke, and too many people having used the place for too long.</p>
+<p>The three of us kept moving upward, our steps quick but controlled, the stairwell walls catching the distant gunfire from outside and dulling it into a constant ugly rattle. Every few seconds a louder burst pushed through the concrete and made the sound feel closer than it probably was. The air in there was stale and warm compared to outside, with that closedin smell of dust, damp paint, old smoke, and too many people having used the place for too long.</p>
 <p>"You know you can’t hide much from me, right?" Sydney went on. "Chris probably figured it out too, but he didn’t argue. Which, honestly, very on brand for him. Good thing he’s your best friend and not your girlfriend, huh?"</p>
 <p>"That’s the point," I said. "He understands what I mean fast and doesn’t try to stop me."</p>
 <p>Sydney clicked her tongue softly.</p>
@@ -40,7 +40,7 @@ chapter = 387
 <p>Because she was right.</p>
 <p>I had thought about Lucy in terms of usefulness first. She knew the hotel, knew the possible holding areas, knew the best way to move through it without wasting time. That was the reason she was here with us. Simple as that.</p>
 <p>Or at least that was what I had told myself.</p>
-<p>"Don’t fret over it," Lucy said from ahead without turning around. Her voice stayed calm, matter-of-fact. "You prioritizing your friends over me is normal. I’d always prioritize my brother over all of you."</p>
+<p>"Don’t fret over it," Lucy said from ahead without turning around. Her voice stayed calm, matteroffact. "You prioritizing your friends over me is normal. I’d always prioritize my brother over all of you."</p>
 <p>Sydney’s head tilted immediately.</p>
 <p>"Even Chris?"</p>
 <p>I looked at her in disbelief.</p>
@@ -71,14 +71,14 @@ chapter = 387
 <p>"He’s too young for me."</p>
 <p>Lucy said it so suddenly that both Sydney and I looked at her.</p>
 <p>Her voice stayed flat, but not cold. More like she had heard enough of Sydney’s nonsense and decided to cut straight through it before it got worse.</p>
-<p>"Seventeen and twenty-five isn’t even that much," Sydney replied without missing a beat. "And he’ll be eighteen in less than a year."</p>
+<p>"Seventeen and twentyfive isn’t even that much," Sydney replied without missing a beat. "And he’ll be eighteen in less than a year."</p>
 <p>I glanced at Sydney, faintly amused despite myself.</p>
 <p>At that point I was pretty sure this had gone beyond her usual habit of annoying Christopher for sport. This felt more like she was doing some completely deranged version of helping him. A wingwoman, in the most aggressive and shameless way possible. Which, for Sydney, was probably the only way she knew how to do anything.</p>
 <p>Obviously she would rather die than admit that but that was just her own way of caring about Christopher.</p>
 <p>Lucy went quiet after that.</p>
 <p>I couldn’t tell if she had decided the whole conversation was stupid and beneath her, or if Sydney had actually managed to hit something real. Maybe she did feel something and was just stuck on the age. That would make sense.</p>
 <p>Christopher was seventeen, yeah, but he didn’t feel like it half the time. He carried himself older. Spoke older. Had that heavy, tired kind of maturity that came from seeing too much too early and getting used to it instead of breaking from it. Even in Margaret’s group, plenty of older women noticed him. I had seen that much. He was definitely popular, even if he acted like he didn’t care.</p>
-<p>"Goodness, don’t be so uptight about age," Sydney said suddenly. "Ryan is currently nurturing the love of a thirteen-year-old girl, just so you know."</p>
+<p>"Goodness, don’t be so uptight about age," Sydney said suddenly. "Ryan is currently nurturing the love of a thirteenyearold girl, just so you know."</p>
 <p>I turned my head so fast I nearly missed a step.</p>
 <p>I glared at her.</p>
 <p>"What the hell is wrong with you?"</p>

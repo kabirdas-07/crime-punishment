@@ -17,7 +17,7 @@ chapter = 272
 <p>"I noticed some faces when we came through the gate that weren’t exactly thrilled to see us," I said, thinking of Flinn specifically, the way his expression had moved when he’d registered who we were.</p>
 <p>"Everyone’s on edge," Molly said. "They don’t know you well enough to trust you, and the ones who are most scared are the ones who’ve been here the longest and remember what it was like before we got the barricades solid. The worry is that you’re connected to Callighan somehow. That you’re here to scout, or to build leverage, or to work some angle they can’t see yet."</p>
 <p>"We’re not," I said immediately.</p>
-<p>"I know you say that." She kept her voice easy, not dismissive but clear-eyed. "And I think you mean it. But saying it and proving it are two different things, and you can’t shortcut that process for people who’ve lost what they’ve lost." She glanced at me again. "If you asked the most skeptical people here whether they’d rather have your group as a neighbor or have nobody at all, they’d say nobody. Every time. Not because of anything specific you’ve done. Just because the calculation feels safer."</p>
+<p>"I know you say that." She kept her voice easy, not dismissive but cleareyed. "And I think you mean it. But saying it and proving it are two different things, and you can’t shortcut that process for people who’ve lost what they’ve lost." She glanced at me again. "If you asked the most skeptical people here whether they’d rather have your group as a neighbor or have nobody at all, they’d say nobody. Every time. Not because of anything specific you’ve done. Just because the calculation feels safer."</p>
 <p>"I understand that," I said quietly.</p>
 <p>And I did. It was the same calculation we’d been running on our side for months, every new face evaluated not on its own merits but against the backdrop of everything that had already gone wrong. Trust was a resource that got spent faster than it was earned in this world.</p>
 <p>"There was a lot of movement near your buildings yesterday," Molly said, shifting topic without making it feel like a shift. "Your people settling in fully, I’d imagine."</p>
@@ -34,7 +34,7 @@ chapter = 272
 <p>She glanced back over her shoulder at Cindy and Daisy, who were still absorbed in their own conversation a few steps behind, Cindy explaining something about one of the buildings with animated hands.</p>
 <p>"You two lovely girls don’t look like you’re here to cause trouble," Molly said to them, raising her voice slightly. "But I can’t say the same for a whole group I’ve barely met."</p>
 <p>"There are idiots in every group," Cindy replied without missing a beat, looking up from whatever she’d been pointing at. "I’d be shocked if yours didn’t have a few."</p>
-<p>Maribel made a sound that might have been an almost-laugh. "She’s not wrong."</p>
+<p>Maribel made a sound that might have been an almostlaugh. "She’s not wrong."</p>
 <p>She said it with enough weight behind it that it was clearly pointed at something specific, but she didn’t elaborate and nobody pushed her on it.</p>
 <p>It didn’t take long before the Brighton Park opened up ahead of us.</p>
 <p>I recognized it immediatel, the same open space, the same fountain at the center, the same quality of light that came through the gaps in the surrounding buildings and made the whole area feel slightly separate from the rest of the Boardwalk. Last time I’d been here the place had been fuller, more tense, people positioned at careful distances.</p>

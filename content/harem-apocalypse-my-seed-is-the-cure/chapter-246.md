@@ -9,12 +9,12 @@ chapter = 246
 <p>When he spoke those words, the man standing in the center of the room—Callighan himself—turned around slowly to face them.</p>
 <p>Mei looked at him directly, looking the person she’d heard so much about from Ryan’s descriptions and warnings.</p>
 <p>She wasn’t going to deny that she’d been genuinely curious to finally see this man that Ryan had spoken of with such concern—the murderer who’d apparently killed hundreds and was terrorizing survivors throughout Atlantic City.</p>
-<p>He was a tall man, probably in his mid-thirties based on his weathered features and bearing. He had a lean but clearly muscular figure—the build of someone who’d maintained military fitness standards and combat readiness rather than just casual strength.</p>
+<p>He was a tall man, probably in his midthirties based on his weathered features and bearing. He had a lean but clearly muscular figure—the build of someone who’d maintained military fitness standards and combat readiness rather than just casual strength.</p>
 <p>His dark brown hair was cut in a severe buzz cut, typical of military styling that prioritized function over appearance. And his eyes were equally dark brown—serious, cold, and intensely calculating as they assessed her with the focused attention of someone evaluating a potential threat or asset.</p>
 <p>A deep scar ran prominently down his left cheek, the old wound creating a stark line through his face.</p>
 <p>Looking at him objectively, Mei could clearly recognize that this wasn’t just some ordinary survivor who’d gotten lucky or stumbled into a leadership position. This was genuinely a dangerous, capable person.</p>
 <p>"Who are you?" Callighan asked directly.</p>
-<p>"Didn’t that man with the ridiculous crescent-moon hairstyle already tell you everything?" Mei replied sharply, crossing her arms and making absolutely no effort to hide her contempt toward him and this entire situation.</p>
+<p>"Didn’t that man with the ridiculous crescentmoon hairstyle already tell you everything?" Mei replied sharply, crossing her arms and making absolutely no effort to hide her contempt toward him and this entire situation.</p>
 <p>"No, he didn’t provide me with details about your identity," Callighan responded evenly, seemingly unbothered by her hostile tone. His hand moved to touch the Alien Matrix device sitting on the table beside him. "He merely informed me that you were part of a survivor group traveling to Atlantic City, and that you were in possession of this particular piece of technology."</p>
 <p>"Then ask him for more information instead of bothering me," Mei shrugged dismissively, absolutely not willing to cooperate voluntarily with her interrogation.</p>
 <p>"Mei is her name."</p>
@@ -24,7 +24,7 @@ chapter = 246
 <p>"Move away from me," Mei said coldly, pushing at his shoulder to create distance.</p>
 <p>But he didn’t budge at all, his enhanced strength making her attempt to move him completely futile. He just stood there looking even more amused by her obvious irritation.</p>
 <p>"Well, well—what do we have here?"</p>
-<p>Another man followed behind Gaspar into the room—the tallest and burliest person Mei had seen so far. He was a dark-skinned man with impressive musculature, his hair styled in neat cornrows braids, wearing only a white tank top that revealed his massive arms and the extensive tattoos covering them.</p>
+<p>Another man followed behind Gaspar into the room—the tallest and burliest person Mei had seen so far. He was a darkskinned man with impressive musculature, his hair styled in neat cornrows braids, wearing only a white tank top that revealed his massive arms and the extensive tattoos covering them.</p>
 <p>Just from a single look at his demeanor and the way he carried himself, Mei could immediately tell he was absolute trash.</p>
 <p>He was leering at her with an expression that made her skin crawl—his gaze traveling slowly across her body as if he was physically licking her with his eyes, making her feel profoundly uncomfortable and disgusted.</p>
 <p>Seeing how visibly disgusted and uncomfortable Mei appeared, the man seemed to become even more aroused and interested, clearly the type who enjoyed making women afraid.</p>
@@ -56,14 +56,14 @@ chapter = 246
 <p>Mei didn’t offer any response to that hollow apology.</p>
 <p>Instead, she found herself wondering how many other absolute freaks like Williams were part of Callighan’s group. It seemed obvious that he’d taken advantage of the outbreak’s chaos to escape from prison—because if he’d genuinely been serving time, she seriously doubted it was for something minor like robbery. For him to have accumulated five years meant serious charges. He should have been serving significantly longer, which strongly suggested he’d escaped rather than completed his sentence.</p>
 <p>"But don’t put all of us in the same category," Callaghan continued, lighting a cigarette and taking a long drag before exhaling smoke. "I also did time in prison, but as you can clearly see, I’m educated and civilized despite that background."</p>
-<p>Mei just gave him an absolutely cold, unimpressed stare in return, not dignifying that self-aggrandizing claim with any verbal response.</p>
+<p>Mei just gave him an absolutely cold, unimpressed stare in return, not dignifying that selfaggrandizing claim with any verbal response.</p>
 <p>"What exactly do you want from me?" She asked bluntly, cutting through whatever speech he was preparing.</p>
 <p>Callighan exhaled another stream of smoke thoughtfully.</p>
 <p>"Gaspar informed me that your group was in possession of this device," he said, gesturing toward the Alien Matrix on the ground. "Honestly, I’m not particularly interested in the technology itself—I have no idea what it does or how to use it. But I am extremely interested in your group and its capabilities. What can you tell me about them?"</p>
 <p>Mei remained completely silent, offering absolutely nothing.</p>
 <p>"He also mentioned that you were positioned in the middle of a road, just sitting there with vehicles parked," Callighan continued, apparently unbothered by her refusal to cooperate. "What was the reason for that? Were you waiting for someone? Perhaps other members of your group who were conducting operations elsewhere?"</p>
 <p>"They had way too many vehicles for the number of people present, boss," Gaspar interjected with a smile. "Multiple cars and a whole damn camping van. There were clearly people missing from the group I encountered. And that feisty redheaded girl specifically told me that ’Ryan will kill you’ when I was leaving. I didn’t see any Ryan among the people there, so yeah, there are definitely more members of their group doing something independently."</p>
-<p>Callighan’s sharp eyes immediately caught the subtle shift in Mei’s expression when Ryan’s name was mentioned—a micro-expression of concern or recognition that she couldn’t quite suppress.</p>
+<p>Callighan’s sharp eyes immediately caught the subtle shift in Mei’s expression when Ryan’s name was mentioned—a microexpression of concern or recognition that she couldn’t quite suppress.</p>
 <p>He approached her more closely, his calculating gaze locked on her face.</p>
 <p>"Do you know where this Ryan and the rest of your group are currently planning to establish themselves?" He asked, firing questions rapidly while watching for reactions. "Are they staying somewhere in Atlantic City? I suppose you may have encountered the survivor community settled along the Boardwalk—did the missing portion of your group go ahead to negotiate or meet with them? Are you planning some kind of alliance?"</p>
 <p>Mei continued maintaining absolute silence, her expression carefully neutral despite the increasingly specific questions.</p>

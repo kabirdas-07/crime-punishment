@@ -7,7 +7,7 @@ chapter = 312
 
 <p>I stepped out the front entrance of the Whitesun Hotel scanning the area out of habit before anything else.</p>
 <p>"Has anyone seen Sydney?"</p>
-<p>A few heads turned. The people nearest to me exchanged glances, a small ripple of I-don’t-knows passing between them, a couple of shrugs. Nobody had anything useful. I kept moving, working my way through the people who were up and active, asking as I went, one of the guys hauling supplies hadn’t seen her, the woman near the east corner wasn’t sure, and then finally someone mentioned they’d seen her heading off down the road a while back, carrying a shovel.</p>
+<p>A few heads turned. The people nearest to me exchanged glances, a small ripple of Idon’tknows passing between them, a couple of shrugs. Nobody had anything useful. I kept moving, working my way through the people who were up and active, asking as I went, one of the guys hauling supplies hadn’t seen her, the woman near the east corner wasn’t sure, and then finally someone mentioned they’d seen her heading off down the road a while back, carrying a shovel.</p>
 <p>That narrowed it down.</p>
 <p>I followed the direction he pointed and, after a moment, stopped trying to track her with my eyes and used something more reliable instead. Dullahan’s senses weren’t a tool I reached for casually, there was always something slightly unsettling about the way they stretched your perception outward, made the world feel like it had more edges than it should. But Sydney carried a piece of Dullahan the same as I did, and that created a thread between us that, if I paid attention to it carefully enough, I could follow. It wasn’t sharp or immediate, more like a pull in a specific direction, a compass needle made of something I didn’t have a good word for.</p>
 <p>I followed it.</p>
@@ -21,7 +21,7 @@ chapter = 312
 <p>I walked toward her.</p>
 <p>"Sydney."</p>
 <p>She paused for just a fraction of a second and then kept going.</p>
-<p>"I’m a bit busy, Ryan," she said. She didn’t look up from the ground. "Come back later. I’ll make it worth your while, we can have some nice post-burial sexual activities." The small smirk came through even in her voice, even now.</p>
+<p>"I’m a bit busy, Ryan," she said. She didn’t look up from the ground. "Come back later. I’ll make it worth your while, we can have some nice postburial sexual activities." The small smirk came through even in her voice, even now.</p>
 <p>I didn’t take the deflection.</p>
 <p>I crossed the remaining distance and came to stand directly behind her, close enough that the edge of the joke lost whatever cover it had. She kept digging, maybe faster now, or maybe that was me reading into it and I reached out and closed my hand around her arm.</p>
 <p>"Sydney."</p>
@@ -32,7 +32,7 @@ chapter = 312
 <p>It was bitter in a way that the others weren’t. Quiet in a way that didn’t suit her.</p>
 <p>"Are you," I said.</p>
 <p>It wasn’t really a question. She heard it the way it was meant.</p>
-<p>Her eyes moved to the white-wrapped figure behind her, the gaze staying there for a moment before she pulled it back.</p>
+<p>Her eyes moved to the whitewrapped figure behind her, the gaze staying there for a moment before she pulled it back.</p>
 <p>"It had to be done," she said.</p>
 <p>"It did," I said. "Christopher or her, there wasn’t a third option in that room. You made the only call you could."</p>
 <p>"She didn’t deserve it though," she said. "She was being controlled. Gaspar was pulling her strings and she couldn’t do anything about it. If we’d just had more time—" She stopped. Pressed her lips together briefly. "We could have gotten her free of him eventually. That was possible. She wasn’t gone, she was just trapped."</p>
@@ -50,7 +50,7 @@ chapter = 312
 <p>Then she shook her head. Slowly. Her lips were trembling, barely, just at the edges.</p>
 <p>"That’s the worst part," she said, her voice coming out quieter than before. "I don’t. I don’t regret it. If I was standing there again right now, Christopher down there and Penny standing in front of him," She exhaled through her nose, something shaking loose in the sound of it. "I’d do it again. Every time. Does that make me — " She laughed, and it was a hollow, painful thing, nothing like her real laugh. "They’re right about me, aren’t they? I look at everything like it’s a game. I make the calculation and I don’t feel it the way I should. That’s not—" Her voice broke fractionally. "That’s not how a normal person—"</p>
 <p>I closed the distance and kissed her.</p>
-<p>She didn’t reciprocate fiercely how she normally would. She just received it. Stood there in the middle of the yard with the shovel in the ground and the white-wrapped figure behind her and let it land, let herself be still for one small moment inside of it.</p>
+<p>She didn’t reciprocate fiercely how she normally would. She just received it. Stood there in the middle of the yard with the shovel in the ground and the whitewrapped figure behind her and let it land, let herself be still for one small moment inside of it.</p>
 <p>I stayed there, close, for a few seconds before I pulled back.</p>
 <p>A single tear ran down her left cheek.</p>
 <p>I brought both hands up and cupped her face gently, tilting it toward mine, making sure she couldn’t look away or deflect or retreat into whatever version of herself she defaulted to when things got too real. She let me. That alone said something, Sydney, who always had a next move, who always had something to say or somewhere to redirect the energy, just letting me hold her face and look at her.</p>

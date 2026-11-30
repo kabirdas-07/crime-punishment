@@ -11,7 +11,7 @@ chapter = 386
 <p>It wasn’t just scattered shots anymore. There were sustained bursts of automatic fire, shouted voices cutting across each other, and once a low concussive thump that shook a faint layer of dust from the stairwell ceiling above us. Marlon’s people were pushing hard from the front. That was the whole point, hit loud and fast from the main approach, pull Callighan’s numbers toward the noise, and give us the time we needed on the inside.</p>
 <p>It was working, for now.</p>
 <p>"Two," Cindy said quietly from behind me. "Coming down toward us. One landing up, moving fast. Left side of the stairs."</p>
-<p>Lucy was already stopping on the half-landing between floors, pressing her back to the wall beside the door and bringing her weapon up. I moved up beside her, Beretta raised, Christopher a step behind us both with his AK-47 angled low.</p>
+<p>Lucy was already stopping on the halflanding between floors, pressing her back to the wall beside the door and bringing her weapon up. I moved up beside her, Beretta raised, Christopher a step behind us both with his AK47 angled low.</p>
 <p>The door above banged open.</p>
 <p>Two of Callighan’s men came through at a jog, rifles held across their chests rather than raised, moving fast probbaly heading downstairs to help their comrades against Marlon. The first one saw us with about half a second to react.</p>
 <p>He didn’t get to use it.</p>

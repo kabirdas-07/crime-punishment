@@ -31,9 +31,9 @@ chapter = 26
 <p>"Ah..." She winced slightly as she shifted her weight. "It hurts quite a bit. I think I made it worse when I tried to pull away from that thing’s grip. The adrenaline probably kept me from feeling how badly I twisted it."</p>
 <p>That made sense. In the heat of the moment, with an infected’s fingers wrapped around her ankle like a vice, anyone would have yanked away without thinking about the consequences. The fact that she’d managed to stay upright at all was impressive.</p>
 <p>"Let me take a look, Alisha," Elena said, immediately dropping to one knee beside her sister.</p>
-<p>Alisha carefully rolled down her knee-high sock, revealing the injured ankle. The skin was already discolored with bruising, swollen but not grotesquely so. It looked painful but not catastrophic—the kind of injury that would heal with time and rest.</p>
+<p>Alisha carefully rolled down her kneehigh sock, revealing the injured ankle. The skin was already discolored with bruising, swollen but not grotesquely so. It looked painful but not catastrophic—the kind of injury that would heal with time and rest.</p>
 <p>Unfortunately, time and rest were luxuries we couldn’t afford.</p>
-<p>"You shouldn’t put too much weight on that foot," I advised, drawing on half-remembered first aid lessons. "If you push it too hard, you could turn a minor sprain into something much worse."</p>
+<p>"You shouldn’t put too much weight on that foot," I advised, drawing on halfremembered first aid lessons. "If you push it too hard, you could turn a minor sprain into something much worse."</p>
 <p>"W...what should we do then?" Elena asked, and I could hear the panic creeping back into her voice. A injured team member was a liability we could ill afford in our current situation.</p>
 <p>"We need to stabilize it," I said, thinking out loud. "Some kind of support to prevent any sudden movements that might injure it further. We should bandage it snugly—not tight enough to cut off circulation, but enough to give it some structure."</p>
 <p>It wasn’t exactly medical school advice, but it was the best I could offer under the circumstances.</p>
@@ -56,8 +56,8 @@ chapter = 26
 <p>"We had thought about it," Alisha began, her voice growing distant as if she were reliving a nightmare. "We had tried and we had failed. Some had been lost and the remaining of us were all terrified, and there seemed to be so many of them up there. Actually, that’s where it all started for us. The fourth floor. That’s where we lost..."</p>
 <p>She trailed off, unable to finish the sentence, but I could fill in the blanks. They’d lost close classmates there.</p>
 <p>Yeah, actually, their fear was completely understandable. What they managed to do – clearing the entire third floor – that’s actually incredible. Most people wouldn’t have made it past the first classroom.</p>
-<p>After discussing our options for a few more minutes, weighing the risks and trying to anticipate what we might encounter, we decided to rest. The adrenaline that had been keeping us going was starting to wear off, leaving behind bone-deep exhaustion and frayed nerves that felt like live wires.</p>
-<p>Twenty minutes. That’s what I gave us. Twenty minutes to let our breathing return to normal, to let the trembling in our hands subside, and to mentally prepare for what was likely going to be another life-or-death sprint to safety.</p>
+<p>After discussing our options for a few more minutes, weighing the risks and trying to anticipate what we might encounter, we decided to rest. The adrenaline that had been keeping us going was starting to wear off, leaving behind bonedeep exhaustion and frayed nerves that felt like live wires.</p>
+<p>Twenty minutes. That’s what I gave us. Twenty minutes to let our breathing return to normal, to let the trembling in our hands subside, and to mentally prepare for what was likely going to be another lifeordeath sprint to safety.</p>
 <p>When I felt ready—and without sounding arrogant, my readiness was probably the most crucial factor in our survival – I stood up and tested my grip on my weapon. The knife felt solid in my hand, though I could still feel a slight tremor in my fingers from the aftereffects of using my ability.</p>
 <p>"Alright," I said, my voice cutting through the quiet. "I go first. Alisha, you follow directly behind me, and Elena, you watch our backs." I looked at each of them in turn, making sure they understood.</p>
 <p>Both sisters nodded. They’d armed themselves with broken chair legs that they’d picked up earlier – not ideal weapons once again, but better than nothing.</p>
@@ -82,7 +82,7 @@ chapter = 26
 <p>"Y...Yeah! Just a minute!" Came the reply. "Guys, help me! Elena is alive!" The man’s voice carried through the door as he called to others inside.</p>
 <p>We could hear the sound of furniture being moved, the scraping and dragging of whatever makeshift barricade they’d constructed. Each second felt precious as the sounds from the corridor seemed to be getting closer.</p>
 <p>"Grr!"</p>
-<p>"Fuck," I muttered, spinning around to see three Infected bursting around the corner, as they homed in on us like heat-seeking missiles.</p>
+<p>"Fuck," I muttered, spinning around to see three Infected bursting around the corner, as they homed in on us like heatseeking missiles.</p>
 <p>"H...Hurry up!" Elena abandoned any attempt at keeping her voice down, desperation coloring every syllable.</p>
 <p>I stepped in front of the sisters. My head was still pounding from using the Time Freeze ability earlier, and the thought of having to use it again so soon made me feel nauseous. But I could see no other option – there was no way I could handle three of them with just physical strength and a knife.</p>
 <p>If we’d been near the stairs, I might have been able to push them down and use gravity as a weapon. But we were in the middle of a hallway with nowhere to run and limited room to maneuver.</p>
@@ -95,9 +95,9 @@ chapter = 26
 <p>"Sorry," I muttered to her as I stepped forward to meet the oncoming threat.</p>
 <p>The first Infected was faster than the other two, its coordination slightly better preserved. I swung the chair leg with everything I had, putting my full body weight behind the strike. The improvised club connected with a sickening crack, and the creature immediately stumbled and crashed to the ground, its legs giving out from the shock.</p>
 <p>Without pausing, I hurled the chair leg at the second Infected like a javelin. It struck the creature square in the forehead with enough force to split the skin and send blood spattering. The impact tilted its head backward violently, but to my dismay, it didn’t fall. It staggered but kept coming, now with blood streaming down its face.</p>
-<p>Now I was down to my knife and facing two still-mobile threats. The math wasn’t in my favor.</p>
+<p>Now I was down to my knife and facing two stillmobile threats. The math wasn’t in my favor.</p>
 <p>"Elena, I’m going to need your weapon—" I started to say, reaching behind me without taking my eyes off the approaching Infected.</p>
 <p>"Woah!"</p>
-<p>Before I could finish my sentence, I felt a strong hand grab my wrist and yank me backward with surprising force. The world spun as I was pulled through the now-open library door, my feet leaving the ground as I stumbled and fell.</p>
-<p>I managed to break my fall with my hands, but the momentum carried me forward until I found myself face-to-face with my rescuer, our faces only inches apart. I could smell her shampoo—somehow still carrying the scent of strawberries despite everything we had been through.</p>
+<p>Before I could finish my sentence, I felt a strong hand grab my wrist and yank me backward with surprising force. The world spun as I was pulled through the nowopen library door, my feet leaving the ground as I stumbled and fell.</p>
+<p>I managed to break my fall with my hands, but the momentum carried me forward until I found myself facetoface with my rescuer, our faces only inches apart. I could smell her shampoo—somehow still carrying the scent of strawberries despite everything we had been through.</p>
 <p>"Finally back on our side, Hero?" Sydney grinned at me.</p>

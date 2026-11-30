@@ -18,7 +18,7 @@ chapter = 337
 <p>He needed to die.</p>
 <p>"What’s with the hard face?"</p>
 <p>I turned around.</p>
-<p>Rachel was standing there on the landing, arms loosely crossed, a small smile tugging at the corner of her mouth like she’d caught me mid-spiral and found it at least a little amusing.</p>
+<p>Rachel was standing there on the landing, arms loosely crossed, a small smile tugging at the corner of her mouth like she’d caught me midspiral and found it at least a little amusing.</p>
 <p>"Rachel," I said, and just saying her name loosened something in my chest.</p>
 <p>She closed the distance and hugged me before I could say anything else. I hugged her back.</p>
 <p>"It’s only been a couple days but I really missed you," she said into my shoulder.</p>

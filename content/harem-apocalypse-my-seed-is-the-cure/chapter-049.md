@@ -1,5 +1,5 @@
 +++
-title = "Chapter 49: Eating Sydney [1] [R-18 Contents!]"
+title = "Chapter 49: Eating Sydney [1] [R18 Contents!]"
 weight = 49
 [extra]
 chapter = 49
@@ -28,7 +28,7 @@ chapter = 49
 <p>"I’ll tell you someday..." I replied evasively. I wasn’t ready to explain everything—especially about what had happened with Rachel and Elena. Those two clearly wouldn’t want everyone knowing about our intimate encounters, and honestly, I wasn’t sure how Sydney would react to learning about it.</p>
 <p>"So?" Sydney pressed, bringing us back to her original question. "Are you up for it?"</p>
 <p>"What, now?" I asked, dumbfounded by her timing.</p>
-<p>"Now is actually perfect," she said matter-of-factly. "It’s the middle of the night, everyone’s asleep, and we have the living room to ourselves."</p>
+<p>"Now is actually perfect," she said matteroffactly. "It’s the middle of the night, everyone’s asleep, and we have the living room to ourselves."</p>
 <p>"But Liu Mei and Miss Ivy are sleeping just a few meters away," I pointed out, gesturing toward the guest room. "They might hear us. Hell, they might already be awake because of the movie."</p>
 <p>Sydney considered this for a moment, then shrugged. "Who cares if they hear? Do you really think those two are the type to gossip or ask awkward questions about it?"</p>
 <p>She had a point. Liu Mei was hardly the chatty type, and Miss Ivy was far too proper as well.</p>
@@ -36,7 +36,7 @@ chapter = 49
 <p>"Then let’s stop wasting time," Sydney said suddenly, throwing off her blanket and moving with startling decisiveness.</p>
 <p>Before I could react, she was straddling me, her legs on either side of my hips as she settled onto my lap. The sudden contact made my breath catch in my throat.</p>
 <p>"S...Sydney?" I stammered, my hands hovering uncertainly in the air.</p>
-<p>She was wearing sleep shorts that reached mid-thigh, showing off her long, pale legs, and a black camisole that revealed her shoulders and the gentle curve of her collarbones. In the blue light of the television, she looked almost ethereal—beautiful and vulnerable and incredibly real all at once.</p>
+<p>She was wearing sleep shorts that reached midthigh, showing off her long, pale legs, and a black camisole that revealed her shoulders and the gentle curve of her collarbones. In the blue light of the television, she looked almost ethereal—beautiful and vulnerable and incredibly real all at once.</p>
 <p>She looked down at me with those striking blue eyes and placed her hands on my shoulders, her touch sending electricity through my entire body.</p>
 <p>I felt heat spreading through me as her weight pressed against me, her warmth seeping through the thin fabric of our clothes. My mouth went dry, and I swallowed hard before slowly reaching up to rest my hands on her waist.</p>
 <p>Even though she was acting confident and taking charge, I could see that Sydney was nervous too. Her cheeks were flushed, and there was a slight tremor in her hands where they rested on my shoulders.</p>
@@ -46,7 +46,7 @@ chapter = 49
 <p>"Yeah..." I nodded, my throat suddenly dry.</p>
 <p>It was strange—with Rachel and Elena, I’d felt more confident, more assertive. But with Sydney, everything felt different. More intimate, somehow. More genuine. With the others, there had been the excuse of the cure, the medical necessity that had driven our actions. But this... this was just about us, about desire and connection and the basic human need for closeness in a world that had become cold and terrifying.</p>
 <p>Just as I was gathering the courage to make a move, Sydney leaned down and pressed her lips to mine.</p>
-<p>My eyes widened in surprise, but after a moment of shock, I kissed her back, breathing in her familiar scent mixed with the lingering taste of potato chips on her lips. Somehow, even that small detail—the evidence of our shared late-night snack—made the moment more real, more perfectly imperfect.</p>
+<p>My eyes widened in surprise, but after a moment of shock, I kissed her back, breathing in her familiar scent mixed with the lingering taste of potato chips on her lips. Somehow, even that small detail—the evidence of our shared latenight snack—made the moment more real, more perfectly imperfect.</p>
 <p>Her kiss was tentative at first, unpracticed but eager. I could feel her inexperience in the way she moved her lips against mine, but there was also raw honesty in it that took my breath away.</p>
 <p>"Mmm..." Sydney made a soft sound against my mouth, her fingers tightening on my shoulders as I took the lead, deepening the kiss and showing her the rhythm that felt right.</p>
 <p>I wasn’t exactly an expert at this sort of thing, but I did what I knew——and what I felt.</p>
@@ -92,10 +92,10 @@ chapter = 49
 <p>She wasn’t wearing anything underneath.</p>
 <p>The soft mound of her breast filled my hand, and my fingers brushed over her hardened nipple almost by accident.</p>
 <p>"Haaaan~" Sydney gasped, her whole body trembling as the sound tore out of her throat.</p>
-<p>"Fuck, Sydney..." My self-control cracked. I wrapped my arm around her waist and gently shifted her down onto the couch cushions, my body hovering over hers. The world around us faded until there was only her beneath me, her warmth, her breath, her eyes.</p>
+<p>"Fuck, Sydney..." My selfcontrol cracked. I wrapped my arm around her waist and gently shifted her down onto the couch cushions, my body hovering over hers. The world around us faded until there was only her beneath me, her warmth, her breath, her eyes.</p>
 <p>But then, suddenly, she pressed her hand against my chest.</p>
 <p>"W... wait, Ryan," she whispered.</p>
 <p>My heart lurched. "You... you want to stop?" I asked carefully, though my body screamed at me not to. It would’ve been cruel to stop here, after everything, but if she needed me to, I would.</p>
-<p>But Sydney shook her head, her blush deepening. "N-no... not stop." Her voice dropped to a whisper, as if afraid of the walls hearing her secret. "Let’s go... down."</p>
+<p>But Sydney shook her head, her blush deepening. "Nno... not stop." Her voice dropped to a whisper, as if afraid of the walls hearing her secret. "Let’s go... down."</p>
 <p>I blinked. "Down?"</p>
 <p>She swallowed hard. "The basement. We’ll be alone there."</p>

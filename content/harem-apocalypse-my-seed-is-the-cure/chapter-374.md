@@ -43,7 +43,7 @@ chapter = 374
 <p>Summer looked at me again after a few steps.</p>
 <p>"Well," she said, voice lighter on purpose, "at least you ended up finding Cindy in the end. Your pretty girlfriend."</p>
 <p>She smiled a little as she said it.</p>
-<p>"That’s almost movie-like, you know. Finding your girlfriend in a post-apocalyptic world."</p>
+<p>"That’s almost movielike, you know. Finding your girlfriend in a postapocalyptic world."</p>
 <p>I let out a small breath that wasn’t really a laugh.</p>
 <p>"It’s not that romantic. Believe me."</p>
 <p>The words came out more awkwardly than I wanted.</p>
@@ -97,7 +97,7 @@ chapter = 374
 <p>"The mall’s right there."</p>
 <p>"Alright, but don’t rush like that," I said, lowering my voice as I followed. "Keep watching around you. Every direction."</p>
 <p>She glanced back at me while still walking. "I think spending time with my dad is making you turn into him."</p>
-<p>"I’m just being reasonably concerned like any sane person should be in a post-apocalyptic world full of wandering zombies," I said.</p>
+<p>"I’m just being reasonably concerned like any sane person should be in a postapocalyptic world full of wandering zombies," I said.</p>
 <p>Dry as hell, too.</p>
 <p>Summer rolled her eyes. "Sure. But the difference is, I’ve got a superman with me."</p>
 <p>That made me sigh.</p>

@@ -7,13 +7,13 @@ chapter = 62
 
 <p>"We have to take down whatever’s firing these things," I said.</p>
 <p>"T...take it down?" Rachel repeated. The shock in her tone was understandable—she’d seen what those fireballs could do, watched them melt through defenses like they were made of paper. The idea of actively hunting whatever was responsible seemed like madness.</p>
-<p>I turned to face her fully. "Yeah, otherwise it’s never going to stop. It’ll keep firing tomorrow, then the day after that, endlessly until this entire place is nothing but ashes and memories." I gestured at the molten hole in our southern barrier, still glowing cherry-red in the darkness. "Look around, Rachel. We can’t build defenses fast enough to keep up with that kind of firepower."</p>
-<p>Brad, who’d been listening from his position near the weapons cache, suddenly exploded into mocking laughter. "And how the hell do you plan to take that thing down, huh?" He stalked closer, his rifle slung carelessly over his shoulder, his face twisted with derision. "Whatever weapon these bastards are using is clearly well-protected! And in case you forgot, genius, there are a lot of infected between us and that weapon!" He snorted like he’d just delivered the punchline to a particularly clever joke.</p>
+<p>I turned to face her fully. "Yeah, otherwise it’s never going to stop. It’ll keep firing tomorrow, then the day after that, endlessly until this entire place is nothing but ashes and memories." I gestured at the molten hole in our southern barrier, still glowing cherryred in the darkness. "Look around, Rachel. We can’t build defenses fast enough to keep up with that kind of firepower."</p>
+<p>Brad, who’d been listening from his position near the weapons cache, suddenly exploded into mocking laughter. "And how the hell do you plan to take that thing down, huh?" He stalked closer, his rifle slung carelessly over his shoulder, his face twisted with derision. "Whatever weapon these bastards are using is clearly wellprotected! And in case you forgot, genius, there are a lot of infected between us and that weapon!" He snorted like he’d just delivered the punchline to a particularly clever joke.</p>
 <p>I felt my temper flare but kept my voice level. "Then what exactly are you planning to do?" I asked, turning to glare directly into his eyes. "Just wait here and watch as everyone and everything around you turns to ash? Maybe hope it gets bored and goes away?"</p>
 <p>Brad’s face flushed red, and for a moment I thought he might actually swing at me. His hands clenched into fists, and I could see the vein in his forehead throbbing with barely controlled anger. But when it came down to it, he had no answer. He could criticize my plan all he wanted, but he couldn’t offer a better alternative.</p>
 <p>The silence stretched between us until Martin’s voice cut through the tension. "Do you truly mean it, Ryan?" He asked.</p>
 <p>"Yeah," I nodded. "But you don’t have to follow me. I’ll scout ahead, get a look at whatever we’re dealing with, and see if there’s something I can do about it."</p>
-<p>The truth was, I didn’t want anyone to follow me. This would be a suicide mission for any of these ordinary people, no matter how brave or well-intentioned they might be. But I wasn’t ordinary—not anymore. The virus that had changed me.</p>
+<p>The truth was, I didn’t want anyone to follow me. This would be a suicide mission for any of these ordinary people, no matter how brave or wellintentioned they might be. But I wasn’t ordinary—not anymore. The virus that had changed me.</p>
 <p>Margaret stepped forward after. "Do you even know where they are? Whoever’s doing this could be positioned anywhere in the surrounding area."</p>
 <p>"I’ll figure it out," I said, not wanting to explain that I could already sense the general direction the attacks were coming from. My enhanced senses were picking up traces—heat signatures in the distance, the lingering scent of whatever propellant was being used, even the faint sound of something breathing that wasn’t quite human.</p>
 <p>"You’ll figure it out?" Brad scoffed. "This guy has really lost it. He’s going to get himself killed chasing shadows in the dark."</p>
@@ -59,7 +59,7 @@ chapter = 62
 <p>"What about the infected?" Rachel asked.</p>
 <p>"We avoid them if possible, go through them if necessary." I adjusted the axe on my belt, making sure it was secure but accessible. "The key is speed and surprise. Once we commit to this, there’s no backing down."</p>
 <p>We began our approach slowly.</p>
-<p>The infected guards remained statue-still as we crept along the edge of the parking lot, using abandoned cars and debris for cover.</p>
+<p>The infected guards remained statuestill as we crept along the edge of the parking lot, using abandoned cars and debris for cover.</p>
 <p>We’d made it perhaps halfway around the perimeter when everything went wrong.</p>
 <p>As if responding to some signal I couldn’t perceive, every infected head snapped toward us in perfect unison. The movement was so sudden and synchronized that it sent a chill ran down my spine.</p>
 <p>They began moving toward us immediately, not with the typical shambling gait of normal infected, but with purposeful, coordinated strides that ate up ground at an alarming rate.</p>
@@ -112,7 +112,7 @@ chapter = 62
 <p>Rachel was quiet for a long moment, processing everything that had happened. When she spoke again, her voice was small and uncertain. "Did you kill it? The creature?"</p>
 <p>I looked at the twisted remains of Martin’s shotgun, now little more than scrap metal after the explosion. "I think so. Direct hit to what I hope was its brain, followed by it exploding like a bomb. If that didn’t kill it, I’m not sure what would."</p>
 <p>"Do you think there are others like it?" The question I’d been dreading, but one that had to be asked.</p>
-<p>I sighed. "I’d be lying if I said no. That thing looked purpose-built, like it was designed specifically for fight or battle..."</p>
+<p>I sighed. "I’d be lying if I said no. That thing looked purposebuilt, like it was designed specifically for fight or battle..."</p>
 <p>"Our world is truly doomed then," Rachel whispered.</p>
 <p>I wanted to disagree, to offer some hope or reassurance, but the evidence was becoming harder to ignore. The coordinated infected, the living weapons, the systematic destruction of the municipal office—this wasn’t just a plague that had gotten out of hand. This was warfare, and we were losing.</p>
 <p>We sat in silence for several minutes, each lost in our own dark thoughts. Then I noticed Rachel beginning to fidget, her expression twisting with pain as she pressed her hands against her temples.</p>

@@ -26,7 +26,7 @@ chapter = 254
 <p>"I guess that’s actually not a bad idea when you put it that way," I muttered, genuinely considering the advantages despite my initial skepticism. .</p>
 <p>She was right, of course. We were living alongside Margaret’s community and working together cooperatively, but there would always be a certain degree of separation between the two groups. Having our own designated floor would give us privacy for discussions, planning, and activities that the broader community didn’t need to be involved in or aware of.</p>
 <p>"We’d have plenty of rooms available for ourselves as well," Cindy continued enthusiastically, warming to the topic. "Everyone could have their own space if they wanted it." She paused, then added with a playful smile, "And if having separate rooms somehow isn’t enough privacy, well... we could always share." She added shyly and a bit embarrassed.</p>
-<p>"Now that might be a very appealing idea," I replied, matching her playful tone before adding teasingly, "But don’t forget that we’re living in a hotel with sixty-plus people now. Our nighttime activities might be overheard by absolutely everyone in the building. Sound carries in unexpected ways."</p>
+<p>"Now that might be a very appealing idea," I replied, matching her playful tone before adding teasingly, "But don’t forget that we’re living in a hotel with sixtyplus people now. Our nighttime activities might be overheard by absolutely everyone in the building. Sound carries in unexpected ways."</p>
 <p>Cindy’s face flushed a deep crimson as I continued on her teasing.</p>
 <p>"The walls are thick, you dummy," she said, playfully swatting at my chest. "These are hotel rooms after all—they should be specifically designed to provide that kind of privacy to guests. And at worst, even if someone did hear something, they wouldn’t be able to identify whose voice it was."</p>
 <p>"Well, you do tend to get pretty loud at night, so I’m not entirely convinced about the anonymity factor," I said with a thoughtful expression.</p>
@@ -66,7 +66,7 @@ chapter = 254
 <p>"How about you all just share the same bedroom together, guys?" Cindy asked sweetly beside me.</p>
 <p>As expected, she was completely unable to hold herself back from commenting on the absurdity.</p>
 <p>The three men turned around in unison and glared at us with varying degrees of hostility and embarrassment.</p>
-<p>"’I honestly don’t trust anyone else besides you two guys!’" Cindy repeated in a pitch-perfect imitation of Kyle’s exaggerated earnest tone. "That was so incredibly touching and emotional. I’m genuinely moved." She grinned wickedly, clearly enjoying their discomfort.</p>
+<p>"’I honestly don’t trust anyone else besides you two guys!’" Cindy repeated in a pitchperfect imitation of Kyle’s exaggerated earnest tone. "That was so incredibly touching and emotional. I’m genuinely moved." She grinned wickedly, clearly enjoying their discomfort.</p>
 <p>Kyle’s face flushed bright crimson.</p>
 <p>"You wanna fight with us?" Billy stepped forward aggressively, his posture threatening as he glared at Cindy.</p>
 <p>"Nope, not particularly interested," Cindy replied breezily, completely unfazed by the implied threat. "But you should all consider yourselves extremely lucky it wasn’t Sydney or Christopher who overheard that very... intimate conversation just now. They would never, ever let you live it down for the rest of your natural lives. You’d be hearing about it until the day you died."</p>

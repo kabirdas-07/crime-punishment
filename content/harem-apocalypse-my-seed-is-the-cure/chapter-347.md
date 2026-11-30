@@ -52,7 +52,7 @@ chapter = 347
 <p>There was a beat, just a few seconds of nothing but footsteps and wind, before I spoke again.</p>
 <p>"You’re right," I said. "Without my Symbiote, I’d have been dead three months ago. Probably in my own high school hallway."</p>
 <p>Maribel slowed, then stopped. She turned to look at me.</p>
-<p>"I’ve always been weak. That’s not self-pity, it’s just fact. Strip away the Symbiote and what’s left is a guy with no power, no edge, no confidence, nothing that makes him useful in a fight. Just the same person I was before all of this started."</p>
+<p>"I’ve always been weak. That’s not selfpity, it’s just fact. Strip away the Symbiote and what’s left is a guy with no power, no edge, no confidence, nothing that makes him useful in a fight. Just the same person I was before all of this started."</p>
 <p>"W...wait, I never said—"</p>
 <p>She tried to cut in but I kept going.</p>
 <p>"Without Dullahan, I’m not sure I would’ve built what I have now either. The people around me, the connections." I paused, not saying the full thing out loud but thinking it clearly enough. Sydney, Rachel, Elena, Cindy, I couldn’t picture any of them ending up beside someone like the person I used to be. Quiet, hesitant, always half a second behind everyone else. And Christopher, there’s no version of events where someone like him becomes friends with someone like I was.</p>

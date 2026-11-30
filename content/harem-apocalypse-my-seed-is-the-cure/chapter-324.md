@@ -20,7 +20,7 @@ chapter = 324
 <p>She doesn’t need what?!</p>
 <p>I followed her in silence for a few steps, choosing not to argue. I had four girlfriends. Four. The last thing any reasonable version of me was doing was entertaining ideas about anyone else. If I’d said that out loud, though, Maribel would probably have stopped walking entirely and stared at me with a contemptuous look.</p>
 <p>So I kept it where it belonged, firmly to myself.</p>
-<p>"Besides," Maribel added after a moment, her tone shifting into something more matter-of-fact, "you’re too young for her anyway."</p>
+<p>"Besides," Maribel added after a moment, her tone shifting into something more matteroffact, "you’re too young for her anyway."</p>
 <p>"Probably," I agreed without much resistance.</p>
 <p>We walked a little further before I said, "She has a thing for Marlon, doesn’t she?"</p>
 <p>Maribel glanced at me sideways.</p>
@@ -51,7 +51,7 @@ chapter = 324
 <p>She kept moving.</p>
 <p>"How exactly do I come across?" I asked, catching up to her. "Like, from the outside. To people here. What does it look like?"</p>
 <p>Maribel glanced at me without breaking stride, something unreadable moving briefly across her face. "What do you mean?"</p>
-<p>"I mean—" I tried to figure out how to ask what I was actually asking. Sydney, Rachel, Cindy and I had never exactly made formal announcements about anything. We existed in our own orbit most of the time, close enough that we probably didn’t notice how it looked from the outside, far enough from the Boardwalk’s day-to-day that I hadn’t really stopped to think about what picture we painted for people who didn’t know us.</p>
+<p>"I mean—" I tried to figure out how to ask what I was actually asking. Sydney, Rachel, Cindy and I had never exactly made formal announcements about anything. We existed in our own orbit most of the time, close enough that we probably didn’t notice how it looked from the outside, far enough from the Boardwalk’s daytoday that I hadn’t really stopped to think about what picture we painted for people who didn’t know us.</p>
 <p>But we weren’t always careful. Sydney especially was not a person who prioritized careful.</p>
 <p>"What are you even asking?" Maribel’s eyes narrowed, suspicion sharpening her expression like she was trying to read between lines she couldn’t quite find.</p>
 <p>"Nothing," I said quickly, and started walking.</p>
@@ -78,7 +78,7 @@ chapter = 324
 <p>"I came to accompany him," Maribel said, tilting her head toward me. "I’m responsible for him while he’s here."</p>
 <p>Summer’s gaze shifted to me and stayed there for a moment, a brief, quiet beat of something I couldn’t fully read behind her eyes before it passed. "Oh. You must be Ryan."</p>
 <p>What a great actress.</p>
-<p>"I’ll just eat somewhere else," I said, already half-turning. "I don’t want to crowd the place—"</p>
+<p>"I’ll just eat somewhere else," I said, already halfturning. "I don’t want to crowd the place—"</p>
 <p>A hand closed around my arm.</p>
 <p>Shannon had appeared from somewhere inside, materialized without warning, and was now pulling me through the doorway with a cheerful smile.</p>
 <p>"Stop standing there and come in," she said.</p>

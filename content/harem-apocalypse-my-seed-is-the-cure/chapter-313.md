@@ -26,7 +26,7 @@ chapter = 313
 <p>"You should tell her that. To her face." Sydney’s eyes lit up mischievously. "I just want to see Mei’s reaction. I need it. For personal reasons."</p>
 <p>"Keep your twisted little thoughts exactly where they are," I said.</p>
 <p>She grinned, unrepentant, and then I looked at her more carefully and felt the concern move back in.</p>
-<p>"You know you could sit this one out," I said. "We’re not doing the exchange, it’s really just a check-in, making sure Mei’s in one piece. You don’t have to push yourself."</p>
+<p>"You know you could sit this one out," I said. "We’re not doing the exchange, it’s really just a checkin, making sure Mei’s in one piece. You don’t have to push yourself."</p>
 <p>The grin shifted into something more direct.</p>
 <p>"You just stood here and gave me an entire speech about how much I care about the people around me," she said, one eyebrow arching. "And now you’re telling me to stay home while you go check on Mei? You want to look me in the eye and tell me I shouldn’t be there for that?"</p>
 <p>I opened my mouth.</p>
@@ -52,7 +52,7 @@ chapter = 313
 <p>I thought about it for a second. Thought about the M16 question I’d just asked, thought about this morning, thought about most mornings if I was being completely honest with myself.</p>
 <p>"You’re my women," I said, looking ahead, keeping my voice serious. "Of course I worry. Of course I’m going to treat you well. That’s just how it is."</p>
 <p>The words landed and the silence came down all at once.</p>
-<p>I registered it a beat after it arrived, process, what I’d actually said, how plainly I’d said it, with zero calculation and zero lead-up. Just the plain fact of it, out in the open air, in the middle of the street.</p>
+<p>I registered it a beat after it arrived, process, what I’d actually said, how plainly I’d said it, with zero calculation and zero leadup. Just the plain fact of it, out in the open air, in the middle of the street.</p>
 <p>I felt the warmth hit the back of my neck.</p>
 <p>When I did glance sideways, just briefly, the evidence was everywhere. Cindy’s jaw had gone slightly tight, a flush rising along her cheekbones that she was manifestly not going to acknowledge. Rachel was also blushing.</p>
 <p>As for Sydney—</p>
@@ -76,5 +76,5 @@ chapter = 313
 <p>"Do either of you actually remember," Cindy asked, voice bone dry, "where we’re going and what we’re likely walking into?"</p>
 <p>"Obviously," Sydney said, without missing a beat. "Genocidal warlord, unhinged Symbiote Host who wants Ryan for who knows why. Terrible people doing terrible things." She paused. "I’m actually a little excited, if I’m being completely honest."</p>
 <p>All three of us turned to look at her, or in my case, turned my head as far as I could manage with her still on my back.</p>
-<p>We sighed in near-perfect unison.</p>
+<p>We sighed in nearperfect unison.</p>
 <p>Sydney grinned like she’d won something.</p>

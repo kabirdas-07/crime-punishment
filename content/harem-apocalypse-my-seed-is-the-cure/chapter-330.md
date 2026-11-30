@@ -20,7 +20,7 @@ chapter = 330
 <p>"He’s in a weakened state," Marlon said.</p>
 <p>Summer turned back to her father. "Weakened how?"</p>
 <p>"Look at his neck."</p>
-<p>She looked. The collar sat there against Ryan’s throat, dull and foreign-looking, clearly not something that belonged in this world, or at least not in any world she’d grown up in.</p>
+<p>She looked. The collar sat there against Ryan’s throat, dull and foreignlooking, clearly not something that belonged in this world, or at least not in any world she’d grown up in.</p>
 <p>"That’s a Starakian weapon I obtained from a Starakian," Marlon said explained. "Specifically designed to work against Symbiote Hosts. It suppresses them, weakens the bond, shuts down most of what they can draw on. Makes them considerably easier to fight. Or kill, depending on the intention."</p>
 <p>The silence that followed was occupied entirely by Summer’s expression cycling through several things at once.</p>
 <p>"Then why," she said, dumbfounded, "is he wearing it?"</p>
@@ -28,7 +28,7 @@ chapter = 330
 <p>Summer looked at Ryan on the ground. At the blood. At the way his hands were shaking. Then she looked back at her father.</p>
 <p>"You call that balance?" she said. "Father, it looks like he’s about to produce an internal organ onto the grass."</p>
 <p>"Because I pushed him hard," Marlon said, entirely without apology. "Which was the point. He doesn’t know how to fight, not properly. He’s been throwing his fists around like a boy in a schoolyard brawl and relying on brute force to close the gap. That’s not fighting." He said quite harshly, and Ryan, to his credit, didn’t argue it, even from the ground, even through what was clearly a significant amount of pain. He just shot Marlon a look that communicated several things, none of them polite condensed into a deep glare.</p>
-<p>"And what exactly did you expect from a high schooler?!" Summer turned on her father fully now, any remaining veneer of composure folding up and stepping aside. Her fist connected with Marlon’s side, not hard enough to mean anything physical, but hard enough to mean something. "You muscle-head dad! He is one year older than me, do you understand that? One year."</p>
+<p>"And what exactly did you expect from a high schooler?!" Summer turned on her father fully now, any remaining veneer of composure folding up and stepping aside. Her fist connected with Marlon’s side, not hard enough to mean anything physical, but hard enough to mean something. "You musclehead dad! He is one year older than me, do you understand that? One year."</p>
 <p>"One year older with a Symbiote bonded to him," Marlon replied, crossing his arms.</p>
 <p>"A Symbiote you just switched off," Summer shot back, "which means right now, for all practical purposes, you have been spending the last several hours beating up someone who is functionally just a regular teenager, which is exactly what I am, by the way, thank you very much!"</p>
 <p>"If you think this boy is a regular teenager, even in his current state, you’re mistaken." Marlon’s eyes moved to Ryan again, and something shifted in them. "Even with everything suppressed, even worn down to this, he’s still not ordinary. That much is plain."</p>
@@ -45,7 +45,7 @@ chapter = 330
 <p>Ryan just glared stronger at him.</p>
 <p>"F...fuck off, old man..." Ryan’s voice came out wrecked, barely held together, but the feeling behind it was perfectly intact.</p>
 <p>Marlon chuckled as if he had been praised and turned and walked away through the long grass without looking back.</p>
-<p>Summer watched him go for a moment, then turned and crouched down in front of Ryan. Up close it was somehow worse, the exhaustion written into every line of his face, the way his breathing was still working to catch up, the grass-stained knees, the blood drying at the corner of his mouth. The collar still sitting at his throat tightened closely to his chest that she wondered if it wasn’t choking him.</p>
+<p>Summer watched him go for a moment, then turned and crouched down in front of Ryan. Up close it was somehow worse, the exhaustion written into every line of his face, the way his breathing was still working to catch up, the grassstained knees, the blood drying at the corner of his mouth. The collar still sitting at his throat tightened closely to his chest that she wondered if it wasn’t choking him.</p>
 <p>"Are you okay?" She asked, really concerned.</p>
 <p>"Y...yeah, I’m fine," Ryan managed, nodding with what appeared to be significant effort.</p>
 <p>He shifted his weight, pressed both palms against the ground, and tried to push himself upright.</p>
@@ -58,7 +58,7 @@ chapter = 330
 <p>She was gone at a jog before he could respond.</p>
 <p>Not that he was going anywhere.</p>
 <p>Ryan let his eyes close and his cheek settle against the cool grass with the full cooperation of a body that had completely stopped negotiating. The ground was solid and still and that was enough right now.</p>
-<p>Marlon hadn’t gone easy. That was perhaps the understatement of the afternoon. What it had been, stripped of any framing, was a one-sided beating delivered by him.</p>
+<p>Marlon hadn’t gone easy. That was perhaps the understatement of the afternoon. What it had been, stripped of any framing, was a onesided beating delivered by him.</p>
 <p>It annoyed Ryan. Of course it annoyed him, some part of him was always going to bristle at being taken apart that thoroughly, at being made to feel that small and that outmatched. That part was loud right now, sitting somewhere behind his sternum, making itself known.</p>
 <p>But underneath the annoyance was something else.</p>
 <p>He knew Marlon wasn’t doing this out of cruelty. Or, not entirely out of cruelty, he amended privately, because the man clearly wasn’t suffering through the experience. But the point of it was real. The lesson was real.</p>

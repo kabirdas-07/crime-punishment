@@ -17,7 +17,7 @@ chapter = 68
 <p>Martin nodded thoughtfully. "Maybe. But that’s a conversation for people smarter than me. I’m just trying to keep this place secure enough that we can have those conversations at all."</p>
 <p>By the time we’d finished with the disposal and made our way back to the compound, the afternoon sun was beginning to cast longer shadows across the courtyard. The work day wasn’t over yet, but the most physically demanding tasks were behind us.</p>
 <p>As I walked through the main entrance of the Municipal Office, I was surprised to find Jasmine waiting for me near the entrance area. She was leaning against the wall with studied casualness, but there was something in her expression that suggested she’d been watching for my return.</p>
-<p>he had shoulder-length chestnut hair that somehow always looked perfectly styled despite their limited grooming supplies, and the kind of effortless prettiness that probably would have made her popular on any college campus.</p>
+<p>he had shoulderlength chestnut hair that somehow always looked perfectly styled despite their limited grooming supplies, and the kind of effortless prettiness that probably would have made her popular on any college campus.</p>
 <p>More relevantly for current purposes, she was also Jason’s unofficial girlfriend, from everyone’s perspectives.</p>
 <p>"You’re always working hard, Ryan," she said with a smile that seemed slightly nervous.</p>
 <p>I returned the smile, wiping sweat from my forehead with the back of my hand. "Well, someone has to. It’s not like Brad’s going to volunteer for the heavy lifting."</p>
@@ -38,10 +38,10 @@ chapter = 68
 <p>"I’ll talk to you later, Ryan," she said over her shoulder, emphasizing the words in a way that made it clear she intended to continue whatever conversation Jason had interrupted.</p>
 <p>I watched her go, then raised an eyebrow at Jason. His explanation felt a bit convenient, and Jasmine’s reaction suggested she hadn’t been expecting any family meeting.</p>
 <p>Whatever.</p>
-<p>I found Cindy and Christopher in one of the side rooms that had been converted into a communications center. They were huddled around the short-wave radio, along with Mark and a couple of other Jackson Township residents who had some technical expertise.</p>
+<p>I found Cindy and Christopher in one of the side rooms that had been converted into a communications center. They were huddled around the shortwave radio, along with Mark and a couple of other Jackson Township residents who had some technical expertise.</p>
 <p>"How’s it working?" I asked, looking at the radio setup that now included several additional components and a much more impressive antenna array.</p>
 <p>Cindy looked up from where she’d been adjusting dials and monitoring frequencies. "Much better, actually. Mark taught me a lot about signal propagation and antenna design. We’ve been able to extend our range considerably, and the signal quality is much clearer than what we were getting before."</p>
-<p>Mark, who was sitting nearby with his ever-present cigarette, nodded approvingly. "She’s got good instincts for this kind of work. Give her a few more sessions and she’ll be able to operate this equipment better than most military radio operators."</p>
+<p>Mark, who was sitting nearby with his everpresent cigarette, nodded approvingly. "She’s got good instincts for this kind of work. Give her a few more sessions and she’ll be able to operate this equipment better than most military radio operators."</p>
 <p>"Any luck picking up other survivors?" I asked.</p>
 <p>"A few automated distress signals," Christopher replied. "But nothing that seems recent, and nothing we can definitively trace to active survivors. Mostly just emergency broadcast loops that have been running on battery power since the early days."</p>
 <p>It was disappointing but not surprising. If there were large, organized survivor communities out there, they’d probably be maintaining radio silence to avoid attracting unwanted attention. The infected might not be able to track radio signals, but other human groups with hostile intentions certainly could.</p>
@@ -52,7 +52,7 @@ chapter = 68
 <p>"Who said anything about going to Washington?" Christopher asked with a grin. "I’m pretty comfortable in our current house, thanks very much. Right, Ryan?"</p>
 <p>"Yeah," I agreed. "We’ve got a good thing going where we are."</p>
 <p>Though even as I said it, I wondered if that would remain true indefinitely. Our current arrangement was working well enough, but it was still fragile in many ways....</p>
-<p>But those were concerns for another day. For now, we had stability, security, and the luxury of worrying about long-term planning rather than immediate survival. In the current world, that qualified as a major victory.</p>
+<p>But those were concerns for another day. For now, we had stability, security, and the luxury of worrying about longterm planning rather than immediate survival. In the current world, that qualified as a major victory.</p>
 <p>"What do we have here? A threesome?"</p>
 <p>The crudely suggestive comment could only have come from one person. Sydney had appeared from behind with her characteristic lack of subtlety, grinning at the sight of Christopher, Cindy, and me clustered around the radio equipment.</p>
 <p>"Sydney, for God’s sake..." Cindy said, rolling her eyes with the weary patience of someone who’d grown accustomed to her friend’s provocative sense of humor.</p>
@@ -82,15 +82,15 @@ chapter = 68
 <p>I scoffed, adjusting my hold on her legs. "You’re way overestimating me."</p>
 <p>She leaned back just enough to meet my eyes, her smirk sharp. "Am I? Or are you just that blind?" She tilted her head, studying me like I was a puzzle she’d already solved. "I mean, come on. You’re not the same scrawny, irredeemable virgin from high school anymore, Ryan. Hell, you’ve even had sex with me."</p>
 <p>My face burned. "Sydney—"</p>
-<p>"Oh, relax," She laughed, but her voice carried—way too loud. A few passing interns did a double-take.</p>
+<p>"Oh, relax," She laughed, but her voice carried—way too loud. A few passing interns did a doubletake.</p>
 <p>I hissed, glancing around. "Can you not shout that everywhere?"</p>
-<p>She gasped, mock-offended, but her eyes sparkled with amusement. "What? You don’t want Rachel to know?"</p>
+<p>She gasped, mockoffended, but her eyes sparkled with amusement. "What? You don’t want Rachel to know?"</p>
 <p>My steps faltered. "Wh...what?"</p>
 <p>Sydney sighed dramatically, her chin digging into my shoulder as she sulked. "Ugh, why are we even hiding it? It’s not like it’s some big scandal."</p>
-<p>I opened my mouth. Closed it. My brain short-circuited.</p>
+<p>I opened my mouth. Closed it. My brain shortcircuited.</p>
 <p>We had never talked about it—not really. After that night, it was like we’d silently agreed to pretend it never happened, to let it fade into the background noise of our friendship. But now, here she was, dragging it into the light like it was nothing.</p>
 <p>Before I could stammer out a response, she wriggled free from my grip and dropped to the ground in front of me, her boots hitting the pavement with a thud. She turned, her fingers curling into the fabric of my shirt just long enough to yank me to a stop. Her grin was all teeth, playful but edged with something else—something that made my pulse stutter.</p>
 <p>"Wanna have sex again, Ryan?"</p>
-<p>I froze mid-step, my brain screeching to a halt. "S..Sydney?"</p>
+<p>I froze midstep, my brain screeching to a halt. "S..Sydney?"</p>
 <p>She didn’t wait for an answer. Instead, she reached up and—slap—her palm connected with my ass with enough force to make me jump. "What a firm pair you’ve got," she purred, her laugh echoing around as she sauntered away, leaving me standing there like an idiot.</p>
 <p>This girl was something I am yet to have understand but I am stem somewhat in love with her.</p>

@@ -17,7 +17,7 @@ chapter = 281
 <p>And that had been fine, for a while. Ryan reading beside her wasn’t the worst thing in the world, as long as he was actually reading and not starting conversations. She’d gotten used to his presence the way you got used to background noise, not exactly welcoming it, but no longer actively fighting it either. It had happened gradually, without her permission, the way most things involving Ryan seemed to.</p>
 <p>What she hadn’t expected was the silence.</p>
 <p>Not the comfortable, occupied kind, the other kind. She’d caught it at the edge of her awareness and tried to ignore it, but it persisted, and eventually she’d lowered her book just enough to look at him.</p>
-<p>Ryan was flat on his back, book resting open-faced on his chest, completely forgotten. His gray eyes were fixed on the ceiling with the distant, unfocused look of someone whose brain was somewhere else entirely.</p>
+<p>Ryan was flat on his back, book resting openfaced on his chest, completely forgotten. His gray eyes were fixed on the ceiling with the distant, unfocused look of someone whose brain was somewhere else entirely.</p>
 <p>She watched him for a moment.</p>
 <p>"If you have something better to do," she said, "the door is right there."</p>
 <p>"Why are you always trying to get rid of me?" Ryan asked sighing.</p>
@@ -39,7 +39,7 @@ chapter = 281
 <p>"No one," she said, simply and without hesitation.</p>
 <p>Another pause. Longer this time. She could feel him working toward something, circling around whatever the actual point was, and she was trying to decide if she was curious enough to wait for it or just annoyed enough to cut it off.</p>
 <p>He shifted again. Closer this time, not intrusively, but measurably closer, enough that she was suddenly aware of the reduced space between them. She pulled her knees up without thinking about it, creating distance.</p>
-<p>"Imagine," Ryan started, his voice careful in a way it wasn’t usually, "that you were close to someone. Not together, not officially but something like that. Something in the territory of that." His gray eyes were on her, steady and serious in a way that landed differently than his usual scattered, half-present looks. "And imagine that person had to go. Not because they wanted to but because it was safer. For them and for everyone. They’d be fine, somewhere else, just not here." He paused. "Would you accept that? Because at least they were safe? Or would you—"</p>
+<p>"Imagine," Ryan started, his voice careful in a way it wasn’t usually, "that you were close to someone. Not together, not officially but something like that. Something in the territory of that." His gray eyes were on her, steady and serious in a way that landed differently than his usual scattered, halfpresent looks. "And imagine that person had to go. Not because they wanted to but because it was safer. For them and for everyone. They’d be fine, somewhere else, just not here." He paused. "Would you accept that? Because at least they were safe? Or would you—"</p>
 <p>"What are you actually asking me?" Mei asked, watching him.</p>
 <p>She already had a sense of it. The question wasn’t abstract. Ryan didn’t really do abstract, when he got quiet and careful like this, it was because something real was sitting underneath the words and he was trying to approach it sideways.</p>
 <p>"Mei," he said, just her name, and the directness of it caught her off guard. His eyes hadn’t moved from hers. "Would you miss them? Imagine in my case, would you miss me? And if yes, would just leave it at that or try to stop me from leaving if my wish was to stay with you? As expected you would try to stop me leaving right?"</p>
@@ -100,7 +100,7 @@ chapter = 281
 <p>The silence stretched.</p>
 <p>Mei immediately recognized she’d pressed on something real and felt the familiar instinct kick in. She looked away and said nothing else.</p>
 <p>Gaspar was still for a moment longer. Then he stood, smoothly and without apparent emotion, and let out a low sound that might have been a laugh.</p>
-<p>"You are a genuinely interesting girl," he said, moving around the chair toward the door. He paused just before reaching it, half-turning back, and when he leaned in and dropped his voice.</p>
+<p>"You are a genuinely interesting girl," he said, moving around the chair toward the door. He paused just before reaching it, halfturning back, and when he leaned in and dropped his voice.</p>
 <p>"Williams is going to love you," he said quietly. "He has a thing for girls like you, the ones with fire in them. Says they’re the best kind." He paused. "He’ll enjoy breaking it out of you. Piece by piece, night by night." Another pause, shorter. "They always scream for him. Every single one."</p>
 <p>Mei kept her eyes forward. She didn’t move. She controlled her breathing and she didn’t move, and she kept her face absolutely level, and she was very aware of the slight involuntary stiffening that moved through her body despite all of that.</p>
 <p>Gaspar felt it too.</p>
@@ -110,7 +110,7 @@ chapter = 281
 <p>Gaspar glanced back as he passed her in the corridor.</p>
 <p>"Don’t worry, Doctor," he said, loud enough to carry back into the room, back to Mei. "We haven’t fucked her yet. But when we’re done, there’ll be plenty for you to treat. We’ll call you in when she needs putting back together." He laughed at his own words and moved away.</p>
 <p>The woman stood in the doorway for a moment. Then she stepped inside.</p>
-<p>Her gaze went to Mei, noticing the rigid posture, the controlled expression, the white-knuckled grip on the blanket and she let out a quiet breath that held a lot of things in it.</p>
+<p>Her gaze went to Mei, noticing the rigid posture, the controlled expression, the whiteknuckled grip on the blanket and she let out a quiet breath that held a lot of things in it.</p>
 <p>"Are you alright?" She asked.</p>
 <p>Mei didn’t answer.</p>
 <p>"My name is Pamela," the woman said, moving carefully. "I’m a doctor. I’m not going to pretend that means much to you right now given the context, but I want you to know—"</p>

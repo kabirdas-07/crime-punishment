@@ -34,7 +34,7 @@ chapter = 75
 <p>I examined my palm, noting the minor burn that marked where the flames had touched my skin. The injury was superficial, but the implications were staggering. The stone wasn’t just responding to my blood—it was somehow channeling power, allowing me to manifest abilities that should have been impossible.</p>
 <p>Was the stone sentient in some way?</p>
 <p>The sound of footsteps approaching from behind made me flinch, and I quickly turned to see who had discovered me.</p>
-<p>Miss Ivy emerged from the house, her presence as imposing as ever despite her casual attire. She wore simple dark pants and a cream-colored blouse, her dirty blonde hair braided to one side in a style that somehow managed to look both practical and elegant. Her hazel eyes fixed on me with that same unreadable intensity she always carried, as if she could see through facades and pretenses to the truth beneath.</p>
+<p>Miss Ivy emerged from the house, her presence as imposing as ever despite her casual attire. She wore simple dark pants and a creamcolored blouse, her dirty blonde hair braided to one side in a style that somehow managed to look both practical and elegant. Her hazel eyes fixed on me with that same unreadable intensity she always carried, as if she could see through facades and pretenses to the truth beneath.</p>
 <p>An uncomfortable silence stretched between us as she approached, her gaze methodical and assessing. When she reached me, her attention immediately shifted to my hands, taking in the minor burn on my palm and the fresh cut on my finger.</p>
 <p>Without a word, she grasped my wrist with surprising gentleness, turning my hand to examine the injuries more closely. Her touch was clinical but not unkind, the hands of someone accustomed to treating wounds and assessing damage.</p>
 <p>"I cut myself on the plants," I blurted out, feeling compelled to offer some explanation for the obvious inconsistencies in my injuries.</p>
@@ -47,7 +47,7 @@ chapter = 75
 <p>Before following her inside, however, I glanced down at the stone lying on the scorched patch of earth. An idea occurred to me—another test of the connection I’d discovered.</p>
 <p>Looking around to make sure Miss Ivy had gone inside and no one else was watching, I extended my hand toward the stone and whispered, "Come."</p>
 <p>The stone immediately lifted from the ground and flew through the air to land in my palm with perfect precision, as if drawn by an invisible thread.</p>
-<p>"Holy shit," I breathed, staring at the innocuous-looking crystal that had just demonstrated impossible powers.</p>
+<p>"Holy shit," I breathed, staring at the innocuouslooking crystal that had just demonstrated impossible powers.</p>
 <p>I quickly slipped it back into my pocket. This changed everything. The stone wasn’t just a curiosity or a trophy from a defeated enemy—it was a weapon.</p>
 <p>I need a few more test however to see what it was capable of. Until then I will keep it. It really can be useful.</p>
 <p>Anyway.</p>
@@ -61,7 +61,7 @@ chapter = 75
 <p>"This might sting a bit more," she warned quietly before wrapping the palm carefully with sterile bandages, securing them with medical tape that she cut to precise lengths.</p>
 <p>Next, she turned her attention to the cut on my finger, cleaning it with an antiseptic that did indeed sting more than the ointment. But her movements remained steady and sure, and I found myself relaxing despite the minor discomfort.</p>
 <p>I stayed perfectly still as I watched her work, using the opportunity to really observe her for perhaps the first time since we’d been living together. Miss Ivy had always maintained a certain distance from the group, helpful but reserved, professional even in our informal household arrangement.</p>
-<p>She was in her mid-twenties, I guessed, though there was something timeless about her features that made it difficult to pin down her exact age. Without makeup or flashy clothing, her natural beauty was striking in its simplicity. Her dirty blonde hair caught the light streaming through the windows, and her hazel eyes held depths that suggested intelligence and experience far beyond her years.</p>
+<p>She was in her midtwenties, I guessed, though there was something timeless about her features that made it difficult to pin down her exact age. Without makeup or flashy clothing, her natural beauty was striking in its simplicity. Her dirty blonde hair caught the light streaming through the windows, and her hazel eyes held depths that suggested intelligence and experience far beyond her years.</p>
 <p>There was a calmness about her that I found deeply appealing—not the forced cheerfulness that some people adopted to cope with trauma, but genuine serenity. Even her breathing seemed measured and controlled, as if she’d learned to regulate even the most basic functions to maintain her center.</p>
 <p>"Miss Ivy," I began, then paused as she glanced up at me with a slight raise of her eyebrow. "May I ask you a question?"</p>
 <p>"You don’t need to call me ’Miss,’" she replied, returning her attention to my finger as she applied a smaller bandage. "I’m not a nurse anymore, and you aren’t my patient in any official capacity."</p>

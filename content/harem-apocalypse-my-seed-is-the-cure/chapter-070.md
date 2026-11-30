@@ -1,5 +1,5 @@
 +++
-title = "Chapter 70: Stabilizing Elena [1] [R-18 Contents!]"
+title = "Chapter 70: Stabilizing Elena [1] [R18 Contents!]"
 weight = 70
 [extra]
 chapter = 70
@@ -21,13 +21,13 @@ chapter = 70
 <p>The room had been transformed. Dozens of candles flickered along the rough stone walls, filling the space with a soft, golden glow that danced against the shadows. I had set the candles down earlier, but it was Elena who had lit them. Their faint smell of melted wax and smoke hung in the cool underground air.</p>
 <p>On the hard concrete floor lay a thick bedsheet. I had dragged it down myself, but Elena had spread it neatly, smoothing out the wrinkles as though preparing a place of rest... or surrender.</p>
 <p>And then there was her.</p>
-<p>Elena stood waiting, her back straight but her shoulders stiff, every inch of her body betraying her nervousness. She wore light blue knee-length shorts and a plain white T-shirt—simple, casual clothes, but on her they looked almost delicate. Her hands were clutched against her chest, her knuckles pale from the pressure. Her face was a mixture of emotions: fear, embarrassment, and something else she probably couldn’t name herself.</p>
+<p>Elena stood waiting, her back straight but her shoulders stiff, every inch of her body betraying her nervousness. She wore light blue kneelength shorts and a plain white Tshirt—simple, casual clothes, but on her they looked almost delicate. Her hands were clutched against her chest, her knuckles pale from the pressure. Her face was a mixture of emotions: fear, embarrassment, and something else she probably couldn’t name herself.</p>
 <p>I swallowed hard.</p>
 <p>"Do you... want some more time first?" I asked gently. "We don’t have to rush. We could talk, or—"</p>
 <p>She shook her head quickly, cutting me off. "Le... let’s just get it over with," she whispered, her voice trembling but determined.</p>
 <p>I nodded slowly. "Right."</p>
 <p>Stepping onto the sheet, I pulled my shirt over my head. My chest felt bare not from the cold but from the weight of her eyes on me.</p>
-<p>Elena’s face flushed pink. Her hands fumbled at the hem of her T-shirt, hesitating, then with a shaky breath she lifted it over her head. She was left in a pale blue bra that matched her shorts.</p>
+<p>Elena’s face flushed pink. Her hands fumbled at the hem of her Tshirt, hesitating, then with a shaky breath she lifted it over her head. She was left in a pale blue bra that matched her shorts.</p>
 <p>"You don’t have to," I said softly, seeing the nerves in her every movement.</p>
 <p>She bit her lip, shaking her head. "No... it’ll get sweaty. And it’ll smell. Alya will notice."</p>
 <p>"I see," I murmured, pretending not to stare, though my eyes betrayed me by flicking down to her chest before I forced them away.</p>

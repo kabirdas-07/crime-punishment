@@ -27,7 +27,7 @@ chapter = 122
 <p>She lay there with her cheeks still flushed, lips parted, bra glimmering red against her pale skin. Nervousness quivered in her eyes, but her body betrayed her with its openness.</p>
 <p>I climbed over her, pressing my mouth to hers again, gentler this time, kissing until she hummed sweetly. "Hmm~"</p>
 <p>"I’m taking off your pants, Rachel," I murmured.</p>
-<p>Her breath shivered against me. "Haa... o-okay..."</p>
+<p>Her breath shivered against me. "Haa... ookay..."</p>
 <p>I slid back, watching as her trembling fingers hooked into the waistband of her drenched jeans. She tugged them down her hips, peeling them away from her skin until red panties and thick, pale thighs were revealed. She faltered, her hands shaky, and I took over, pulling the wet denim down over her knees, her calves, her ankles, until she lay bare from the waist down. Her feet curled, dragging across the sheets, legs parting ever so slightly in invitation.</p>
 <p>I settled between them, hands gliding slowly up her cool skin, from ankles to thighs, savoring every inch. My lips trailed after my palms, pressing kisses to her knees, her thighs, tasting the droplets of water still clinging there.</p>
 <p>"Hhhmm~" Rachel whimpered, her voice thin and needy, each sound slipping from her lips.</p>
@@ -42,15 +42,15 @@ chapter = 122
 <p>My tongue worked in slow strokes at first, savoring her wetness, letting the tip curl around the delicate edges of her lips. I pressed a kiss against the mound of her pussy, then licked again, slower this time, tracing her slit over and over until she shook.</p>
 <p>"Hnn~ Ryan... it feels... too much..." She whispered, voice trembling, her hands clutching the sheets above her head.</p>
 <p>Her legs squeezed tighter around me as I teased higher, finding the small, stiff bud of her clit peeking from its hood. I brushed it with the flat of my tongue, so lightly she barely knew if she imagined it, and her whole body shuddered.</p>
-<p>"Ahhh—hahhh~! N-not there..." She gasped, hips twitching, but the sound of her plea only spurred me on.</p>
+<p>"Ahhh—hahhh~! Nnot there..." She gasped, hips twitching, but the sound of her plea only spurred me on.</p>
 <p>I circled her clit, teasing it in delicate motions, then flicked across it with the tip of my tongue. Every touch sent sparks shooting through her; her thighs squeezed at my head, not pushing me away but clinging desperately as if she didn’t know how else to handle the pleasure.</p>
 <p>"Ahhh—mmmhh! R...Ryan... please... it’s too much... haaa~" Her voice cracked into breathless whimpers, her chest heaving, her breasts straining against the red cups of her bra as she writhed.</p>
 <p>I stayed steady, calm, not smirking, not rushing—only drinking in her reactions, letting her gasps and moans guide me. My tongue traced patterns across her clit, sometimes circling, sometimes pressing flat, sometimes drawing slow lines down to her entrance and back up again. Every variation pulled new sounds from her lips.</p>
 <p>"Mmmhh—haaaa~! Hhhhnnn~ Haaahnnn~~!"</p>
-<p>Her face was beet-red, eyes squeezed shut, her lower lip caught between her teeth as if biting down could stop the trembling of her body. She looked undone, overwhelmed, her thighs flexing around my head while her hands clutched tighter at the sheets.</p>
+<p>Her face was beetred, eyes squeezed shut, her lower lip caught between her teeth as if biting down could stop the trembling of her body. She looked undone, overwhelmed, her thighs flexing around my head while her hands clutched tighter at the sheets.</p>
 <p>Then her voice broke through, breathless. "S...stop... Ryan... please... I can’t... I...I feel like... like I’m gonna... ahhhh—!"</p>
 <p>Her words dissolved into a desperate moan as I sealed my lips around her clit, sucking firmly, my tongue flicking over the sensitive nub.</p>
-<p>"R...Ryan! N-no, wait—hahhh~! I-it’s coming, I’m... I’m... ahhhhnnnnnn~~~!"</p>
+<p>"R...Ryan! Nno, wait—hahhh~! Iit’s coming, I’m... I’m... ahhhhnnnnnn~~~!"</p>
 <p>Her hips shot up violently, her entire body jolting as if struck by lightning. A hot gush burst from her, splattering across my mouth, my cheeks, drenching me as she screamed out a raw, unrestrained moan.</p>
 <p>"AAAHHHHNNNNNN~~~!"</p>
 <p>The sound echoed in the room, her thighs locking around my head while wave after wave poured from her. My face was soaked, the taste of her flooding my tongue, and still I held her, still I licked her gently through it until her body shuddered and finally slumped back into the mattress.</p>

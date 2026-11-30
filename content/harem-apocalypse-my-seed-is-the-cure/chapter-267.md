@@ -102,8 +102,8 @@ chapter = 267
 <p>"Ryan! We’re ready—let’s go!"</p>
 <p>Cindy’s voice came from the staircase, and I turned to find her descending with Daisy a step behind her.</p>
 <p>My expression warped seeing them.</p>
-<p>They were both wearing knee-length skirts—light fabric, summer cut showing their legs—with simple tops that had no business being described as practical apocalypse clothing. Cindy carried the whole thing with the complete ease of someone who had made a decision and fully committed to it, her hair loose and her expression already pre-loaded with a response to whatever I was about to say.</p>
-<p>Daisy, by contrast, was a different story. She was blushing before she’d even reached the bottom of the stairs, one hand pinching the edge of her skirt and pulling it slightly downward as if another inch of fabric might appear through effort, her legs crossed slightly at the ankle as she stood there. The self-consciousness made the whole thing more endearing than it probably should have. She still had the broken glasses perched on her nose, one lens cracked clean across the middle, which completed the picture in a way that was absurd and somehow perfect.</p>
+<p>They were both wearing kneelength skirts—light fabric, summer cut showing their legs—with simple tops that had no business being described as practical apocalypse clothing. Cindy carried the whole thing with the complete ease of someone who had made a decision and fully committed to it, her hair loose and her expression already preloaded with a response to whatever I was about to say.</p>
+<p>Daisy, by contrast, was a different story. She was blushing before she’d even reached the bottom of the stairs, one hand pinching the edge of her skirt and pulling it slightly downward as if another inch of fabric might appear through effort, her legs crossed slightly at the ankle as she stood there. The selfconsciousness made the whole thing more endearing than it probably should have. She still had the broken glasses perched on her nose, one lens cracked clean across the middle, which completed the picture in a way that was absurd and somehow perfect.</p>
 <p>"Are you two going to the Boardwalk or to an amusement park?" I asked.</p>
 <p>"Hilarious," Cindy said. "It’s summer, Ryan. August. The sun outside is genuinely aggressive and we are walking a few streets to have a conversation—we are not gearing up for a raid." She crossed her arms. "We are allowed to wear something that isn’t tactical."</p>
 <p>She had a point. Objectively she had a point. I just wasn’t entirely sure the Boardwalk crowd was the right audience for it.</p>
@@ -112,6 +112,6 @@ chapter = 267
 <p>"You’re already acting like somebody’s father," Linda said from behind me, cheerfully unhelpful.</p>
 <p>"Right?!" Cindy pointed at her with immediate vindication. "Thank you, Linda." She crossed toward her with a bright smile. "Can I get a water bottle?"</p>
 <p>"Catch," Linda said, and tossed one.</p>
-<p>Cindy caught it one-handed without breaking stride.</p>
+<p>Cindy caught it onehanded without breaking stride.</p>
 <p>I stood there for a moment looking at the three of them—Daisy still quietly wrestling with the hem of her skirt, Cindy already halfway to the door, Linda watching me with an expression of settled amusement.</p>
 <p>"Fine," I sighed. "Let’s go."</p>

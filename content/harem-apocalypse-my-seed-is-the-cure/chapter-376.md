@@ -47,13 +47,13 @@ chapter = 376
 <p>Summer lowered her bags near the back wall, then tipped her torch slightly to one side.</p>
 <p>"There’s even a door here," she said.</p>
 <p>I turned sharply.</p>
-<p>In the dark, with all the shelves and boxes, neither of us had paid attention to it at first. It sat half-hidden in the wall behind a stand of plastic decorations. A plain door. Probably a staff room.</p>
+<p>In the dark, with all the shelves and boxes, neither of us had paid attention to it at first. It sat halfhidden in the wall behind a stand of plastic decorations. A plain door. Probably a staff room.</p>
 <p>"Wait—"</p>
 <p>I was too late.</p>
 <p>She had already reached for the handle and pulled it open.</p>
 <p>The infected came out so fast it looked like it had been pressed against the other side waiting for a body to throw itself at.</p>
 <p>I dropped the bags in my hands without thinking.</p>
-<p>My arm shot out on instinct, fingers locking around Summer’s wrist, and I yanked her toward me hard. Harder than I meant to, maybe, but there wasn’t time to be gentle. She stumbled straight into me, caught completely off guard, and in that messy half-second where she lost her footing and tried to brace herself against my chest, her mouth hit mine.</p>
+<p>My arm shot out on instinct, fingers locking around Summer’s wrist, and I yanked her toward me hard. Harder than I meant to, maybe, but there wasn’t time to be gentle. She stumbled straight into me, caught completely off guard, and in that messy halfsecond where she lost her footing and tried to brace herself against my chest, her mouth hit mine.</p>
 <p>It wasn’t even a kiss.</p>
 <p>Just a clumsy, accidental press of lips from bad balance and worse timing.</p>
 <p>Still, it happened.</p>
@@ -68,7 +68,7 @@ chapter = 376
 <p>I stepped forward at once, raised my torch, and swept the beam through the staff room. Small space. Shelves. Boxes. Folded cartons. A chair tipped over in the corner. No movement. No second infected hiding behind the door. No one else left inside.</p>
 <p>Good.</p>
 <p>I backed out and turned around immediately.</p>
-<p>Summer was still where I had put her, one hand half-lifted near her chest, more startled than hurt. Her face was flushed now, whether from the scare or from what had just happened, I didn’t even want to untangle.</p>
+<p>Summer was still where I had put her, one hand halflifted near her chest, more startled than hurt. Her face was flushed now, whether from the scare or from what had just happened, I didn’t even want to untangle.</p>
 <p>I looked over her fast from head to toe.</p>
 <p>Arms. Neck. Hands. Clothes.</p>
 <p>No bite.</p>
@@ -76,8 +76,8 @@ chapter = 376
 <p>Even so, I stepped closer and checked again, because at that point I knew I was being paranoid and I didn’t care. After Maribel a few days ago, after everything else, the last thing I needed was another woman getting bitten in front of me and adding one more disaster to the pile.</p>
 <p>"You okay?" I asked.</p>
 <p>The words came out rougher than I meant them to.</p>
-<p>Summer blinked once, still processing everything, then looked down at the dead infected in the doorway and back at me. I stayed there in front of her with the torch in one hand and the axe hanging dark in the other, still scanning her for any sign I might have missed while my heart pounded way too hard for a damn staff-room jump scare.</p>
-<p>She was still looking at me in that dazed, thrown-off way, but it was obvious by now that the shock on her face had less to do with the Infected in the staff room and a lot more to do with what had just happened between us.</p>
+<p>Summer blinked once, still processing everything, then looked down at the dead infected in the doorway and back at me. I stayed there in front of her with the torch in one hand and the axe hanging dark in the other, still scanning her for any sign I might have missed while my heart pounded way too hard for a damn staffroom jump scare.</p>
+<p>She was still looking at me in that dazed, thrownoff way, but it was obvious by now that the shock on her face had less to do with the Infected in the staff room and a lot more to do with what had just happened between us.</p>
 <p>So, naturally, I made it worse by speaking.</p>
 <p>"Sorry," I said, awkward enough to hear it myself. "I pulled you hard, but... that was an accident."</p>
 <p>Summer looked away at once.</p>

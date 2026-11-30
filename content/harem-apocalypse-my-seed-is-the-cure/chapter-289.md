@@ -6,7 +6,7 @@ chapter = 289
 +++
 
 <p>I kept walking.</p>
-<p>Whatever it was, it hadn’t shown itself yet, and stopping in the middle of an open street while carrying medical supplies and two people who weren’t combat-capable was not the response the situation called for. You keep moving. You assess while you move. You don’t give whatever’s out there the gift of a stationary target.</p>
+<p>Whatever it was, it hadn’t shown itself yet, and stopping in the middle of an open street while carrying medical supplies and two people who weren’t combatcapable was not the response the situation called for. You keep moving. You assess while you move. You don’t give whatever’s out there the gift of a stationary target.</p>
 <p>But the feeling didn’t leave.</p>
 <p>It had started as a chill, that moves down the spine from the inside rather than the outside. My Symbiote had reacted to something before my conscious mind had caught up to it, which meant whatever was out there was significant enough to register on a frequency most people didn’t have access to. The fact that Cindy had felt it too, with her brand new radar, told me that I didn’t just imagine it.</p>
 <p>Something was out there.</p>
@@ -65,7 +65,7 @@ chapter = 289
 <p>I counted the intervals between impacts, tracking the approach.</p>
 <p>Then the footsteps stopped.</p>
 <p>The absence of them was louder than the sound had been.</p>
-<p>I pulled my gaze left and up simultaneously, reading the sudden silence as the pause before a committed movement, the held-breath moment before a thing committed to its—</p>
+<p>I pulled my gaze left and up simultaneously, reading the sudden silence as the pause before a committed movement, the heldbreath moment before a thing committed to its—</p>
 <p>Third floor window. Left building. Something in the frame, crouched in the space where the glass had been, and then not crouched but launching.</p>
 <p>Pure instinct took over.</p>
 <p>I drove both palms into Shawn’s back and Daisy’s shoulder simultaneously, sending them stumbling forward with more force than was polite, and in the same motion grabbed Cindy’s arm and threw myself backward, pulling her with me, the two of us clearing the space in a single arcing jump.</p>

@@ -31,7 +31,7 @@ chapter = 225
 <p>"I said exactly what I meant," Rebecca retorted, crossing her arms. "At least even though I’m physically weak and inexperienced, I’m actively trying to learn how to fight. I practice with my knife every day, I watch how the others engage Infected, I’m preparing myself to be useful when it matters. But you? You don’t seem to care about any of that. You spend your days reading stupid books that won’t help anyone survive. You’re never actually on the field when fighting happens, are you? Always safely in the rear."</p>
 <p>"Um... Rebecca?" Daisy’s tentative voice interrupted as she approached from the side, clearly having arrived at exactly the wrong moment to witness this confrontation. Her eyes were wide behind her broken glasses, darting nervously between Rebecca and Mei.</p>
 <p>Rebecca barely acknowledged Daisy’s presence, keeping her focus fixed on Mei and waiting for a response.</p>
-<p>"Everyone has their own weaknesses and limitations," Mei replied calmly. "Not everyone is suited for direct combat, and recognizing that isn’t cowardice—it’s self-awareness."</p>
+<p>"Everyone has their own weaknesses and limitations," Mei replied calmly. "Not everyone is suited for direct combat, and recognizing that isn’t cowardice—it’s selfawareness."</p>
 <p>"So you’ve just chosen to stay in the back like a coward indefinitely?" Rebecca pressed, not satisfied with that answer. She let a derisive snort escape. "Hide behind everyone else whenever any threat arises? Even Miss Ivy, who’s a nurse and arguably more valuable alive than dead in combat, offered to accompany Ryan’s group into danger. But you won’t even stand and watch from a safe distance?"</p>
 <p>"You certainly have a lot to say about my choices," Mei observed, a hint of amusement creeping into her voice. "But you aren’t actually doing anything substantially better yourself, are you? All you do most days is complain about various things and pick fights with people. Quite the valuable contribution you’re providing to the group’s wellbeing and morale."</p>
 <p>"I complain because I genuinely care about this group and feel concerned about its direction and decisions," Rebecca shot back, completely unbothered by Mei’s implication. "I pay attention to what’s happening, I think about potential problems, I voice concerns that others might be too polite to mention. But I guess that level of engagement doesn’t matter to someone as selfish as yourself, someone who has no one around to call friend or family, no one who actually cares whether you live or—"</p>
@@ -50,8 +50,8 @@ chapter = 225
 <p>Mei stopped abruptly in her tracks.</p>
 <p>She raised her gaze upward.</p>
 <p>Atop the camping van, their camping van, sat a figure that definitely had not been there moments ago.</p>
-<p>A man in his mid-twenties lounged casually on the van’s roof as if he owned it, one leg dangling over the edge while the other was drawn up with his arm resting on his knee. He had dark brown skin and distinctive spiky blond hair styled in a crescent-shaped punk mohawk that ran down the center of his head like a ridge. .</p>
-<p>He wore a denim sleeveless vest over a plain white t-shirt, his muscular arms bare and displaying several faded tattoos that Rebecca couldn’t make out clearly from this angle. Combat boots and worn jeans completed the outfit.</p>
+<p>A man in his midtwenties lounged casually on the van’s roof as if he owned it, one leg dangling over the edge while the other was drawn up with his arm resting on his knee. He had dark brown skin and distinctive spiky blond hair styled in a crescentshaped punk mohawk that ran down the center of his head like a ridge. .</p>
+<p>He wore a denim sleeveless vest over a plain white tshirt, his muscular arms bare and displaying several faded tattoos that Rebecca couldn’t make out clearly from this angle. Combat boots and worn jeans completed the outfit.</p>
 <p>He sat with a wide smile on his face, his dark brown eyes gleaming with amusement as they swept over the three young women standing below him.</p>
 <p>"Who are you?" Mei asked, her eyes narrowing as she looked at the intruder perched atop their vehicle.</p>
 <p>She felt her heartbeat quickening for reasons she couldn’t entirely explain.</p>
@@ -93,7 +93,7 @@ chapter = 225
 <p>"HYAAA!!"</p>
 <p>Panic erupted instantly. People screamed and scrambled backward, trying to put as much distance as possible between themselves and this monster wearing human skin.</p>
 <p>The remaining fighters with firearms opened fire in a desperate, uncoordinated volley—multiple weapons discharging simultaneously in a thunderous barrage aimed at Gaspar.</p>
-<p>But that yellow tendril appeared again, multiplying and spreading like roots or branches. Multiple appendages manifested and moved with impossible speed, intercepting bullets in mid-flight. The projectiles embedded harmlessly in the yellowish biomass, stopped completely before they could reach Gaspar’s actual body.</p>
+<p>But that yellow tendril appeared again, multiplying and spreading like roots or branches. Multiple appendages manifested and moved with impossible speed, intercepting bullets in midflight. The projectiles embedded harmlessly in the yellowish biomass, stopped completely before they could reach Gaspar’s actual body.</p>
 <p>"What the fuck is that thing?!!" One of the shooters shouted, his voice cracking with terror as his mind refused to accept what his eyes were showing him.</p>
 <p>The people firing were completely dumbfounded, their understanding of reality crumbling as they continued pumping rounds into something that simply absorbed the damage without effect.</p>
 <p>"Take her away!" Mei shouted toward Daisy, her gaze snapping to where Wanda still stood. "Get her out of here!"</p>

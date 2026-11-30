@@ -6,7 +6,7 @@ chapter = 97
 +++
 
 <p>When I reached the house, I stopped the motorbike and let the engine tick quietly in the evening air. The sun was hanging low, painting everything in that amber light that made even our ramshackle neighborhood look almost beautiful. Six pm on the dot—three hours past Rachel’s new curfew. I could already see her silhouette in the doorway, arms crossed, waiting.</p>
-<p>Fuel was becoming more precious than gold these days. Twenty-three liters left in our communal supply, and every trip I took on the Honda was eating into reserves we’d need for the generator when winter hit. I should really start using one of the bicycles from now on, even though it would mean longer trips and sore legs. The motorcycle was faster, more comfortable, and could carry more weight, but comfort was a luxury we couldn’t afford much longer.</p>
+<p>Fuel was becoming more precious than gold these days. Twentythree liters left in our communal supply, and every trip I took on the Honda was eating into reserves we’d need for the generator when winter hit. I should really start using one of the bicycles from now on, even though it would mean longer trips and sore legs. The motorcycle was faster, more comfortable, and could carry more weight, but comfort was a luxury we couldn’t afford much longer.</p>
 <p>After carefully parking the motorbike on the porch, I shouldered my heavy backpack and grabbed the plastic bag full of additional supplies. When I raised my gaze, Rachel was standing there exactly as I’d expected—arms crossed, wearing that stern expression that somehow made her look more like a disappointed teacher than a survivor of the apocalypse.</p>
 <p>"Rachel. Good evening," I said, trying to inject some warmth into my voice despite my fatigue.</p>
 <p>"Good evening, Ryan." Her tone was carefully controlled, but I could hear the edge underneath. "I told you to be back by three from now on."</p>
@@ -15,7 +15,7 @@ chapter = 97
 <p>Of course Rebecca would say something like that. Even Liu Mei had been warming up to me lately, but Rebecca remained consistently suspicious of my motives. It was exhausting, honestly.</p>
 <p>"That’s not true," I said, climbing the small steps with my heavy load.</p>
 <p>Rachel moved to help me with the bag, but I shook my head. "It’s fine. I’ll take everything to the kitchen first."</p>
-<p>I pushed through the screen door, immediately hit by the warm, lived-in smell of the house—lentils cooking, wood smoke from the fireplace, and that indefinable scent of people making do with what they had. It was comforting in a way that always surprised me.</p>
+<p>I pushed through the screen door, immediately hit by the warm, livedin smell of the house—lentils cooking, wood smoke from the fireplace, and that indefinable scent of people making do with what they had. It was comforting in a way that always surprised me.</p>
 <p>Entering the living room, I saw Daisy sitting on the sofa with Alisha, the two of them talking quietly about something while Ivy sat in the armchair reading a book by candlelight. Electricity was an extremely rare resource now, so reading actual books had become the primary form of entertainment during the long evenings. When I entered, all three lifted their gazes toward me.</p>
 <p>"Oh, Ryan..." Daisy called, turning toward me with a mixture of relief and curiosity.</p>
 <p>"Good evening," I replied to them before heading straight to the kitchen to start unpacking everything I’d brought back from my scavenging run.</p>
@@ -28,7 +28,7 @@ chapter = 97
 <p>I set down a jar of honey and turned to face her. The golden light from the candle on the windowsill caught in her hair, and for a moment I was struck by how normal this felt...</p>
 <p>"Actually, forget about dinner for me tonight," I said. "Don’t make any portion for me. I’m tired and not really hungry."</p>
 <p>There was an unusual silence that settled between us, and I knew exactly what Rachel was thinking. She was worried about me, about the way I’d been pulling away from the group, spending more and more time on solo runs.</p>
-<p>I glanced at her as she grasped my hand mid-motion, stopping me as I reached for a kitchen utensil to put away.</p>
+<p>I glanced at her as she grasped my hand midmotion, stopping me as I reached for a kitchen utensil to put away.</p>
 <p>"Is there a problem, Ryan?" She asked, her voice gentle but insistent.</p>
 <p>I looked back at her, taking in the genuine concern in her eyes. "Problem? What kind of problem?"</p>
 <p>"From everyone’s perspective, it looks like you have a problem," she said, shaking her head slightly. "Like something’s bothering you that you’re not talking about."</p>
@@ -36,7 +36,7 @@ chapter = 97
 <p>Her expression relaxed slightly. "They’ll hear you out, Ryan. Margaret and Martin—they trust you, you know?"</p>
 <p>"Yeah, but even they must have limits," I replied, putting away a set of kitchen knives I’d found. "There’s only so much crazy a person can accept before they start questioning your judgment entirely."</p>
 <p>Rachel was quiet for a moment, then asked, "Have you talked to Christopher about it?"</p>
-<p>The question made me pause, my hand stopping mid-motion as I reached for a bottle of olive oil. Christopher. Even hearing his name was like picking at a scab that wouldn’t heal properly.</p>
+<p>The question made me pause, my hand stopping midmotion as I reached for a bottle of olive oil. Christopher. Even hearing his name was like picking at a scab that wouldn’t heal properly.</p>
 <p>"I haven’t had the chance to see him," I replied after a moment, my voice carefully neutral.</p>
 <p>"You go to the Municipal Office often enough, don’t you? You must have seen him at least once during those visits?" Rachel pressed.</p>
 <p>"Not really." I focused intently on arranging spice containers. "He has his own responsibilities to deal with, and I have mine. Our paths just don’t cross that often."</p>
@@ -68,16 +68,16 @@ chapter = 97
 <p>"I’ll bring her back," I promised, swinging my leg over the bike. "Try not to worry too much. She’s probably just lost track of time."</p>
 <p>Though even as I said it, I suspected Sydney’s absence was more complicated than simple time mismanagement. She’d been restless lately, ever since she’d made that insane decision to intentionally infect herself to awaken the Dullahan virus inside her.</p>
 <p>I knew she was a crazy girl but clearly after she got purposefully get bitten by an Infected just too awaken a super power, I lost all hope to understand her.</p>
-<p>The ride to the stadium took about twenty-five minutes on the bike, my legs working steadily as I navigated the empty streets. The city felt different at this time of day—not quite night but no longer day, caught in that liminal space where shadows stretched long and every sound seemed amplified.</p>
+<p>The ride to the stadium took about twentyfive minutes on the bike, my legs working steadily as I navigated the empty streets. The city felt different at this time of day—not quite night but no longer day, caught in that liminal space where shadows stretched long and every sound seemed amplified.</p>
 <p>I’d been making this particular trip more often lately, ever since Sydney had started her "training sessions." The old high school stadium had become her preferred testing ground for the abilities that were slowly manifesting as a result of her intentional infection. It was isolated enough to avoid attracting attention, but close enough to reach quickly if something went wrong.</p>
 <p>The thought of what she’d done still made me want to shake her until her teeth rattled. One week ago, she deliberately let an Infected bite on her arm.</p>
 <p>The Dullahan virus was dormant in her system since that night. But she awakened it by forcing the Dullahan Virus awake by getting herself bitten.</p>
 <p>Now she was different. Faster, stronger, with reflexes that seemed almost supernatural. But she was also more reckless, more willing to push boundaries that should probably be left alone. Hence these solo training sessions that had everyone worried.</p>
 <p>The stadium loomed ahead, dark against the darkening sky. The old floodlights that had once illuminated Friday night football games had been dark for months now, leaving the structure as just another abandoned monument to the world that used to be.</p>
-<p>I hid the bike behind the ticket booth and approached the main entrance on foot. The chain-link gates had been left open—probably by Sydney when she’d arrived. I slipped through and made my way down the concrete tunnel that led from the entrance to the field level.</p>
+<p>I hid the bike behind the ticket booth and approached the main entrance on foot. The chainlink gates had been left open—probably by Sydney when she’d arrived. I slipped through and made my way down the concrete tunnel that led from the entrance to the field level.</p>
 <p>As I walked, I could hear something unusual—a rhythmic whooshing sound, like wind being displaced at high speed. Then silence. Then the sound again, coming from the direction of the field.</p>
 <p>When I emerged from the tunnel onto the synthetic turf, the scene that greeted me was both impressive and deeply concerning. The field was mostly empty in the gathering darkness, illuminated only by the pale light of the rising moon. But there was movement—a blur of motion that was almost too fast to track with the naked eye.</p>
-<p>A flash of blue streaked from one end zone to the other, covering the hundred-yard distance in what seemed like less than two seconds. The blur moved in complex patterns around the field—figure eights, spirals, sudden stops and starts that should have been physically impossible.</p>
+<p>A flash of blue streaked from one end zone to the other, covering the hundredyard distance in what seemed like less than two seconds. The blur moved in complex patterns around the field—figure eights, spirals, sudden stops and starts that should have been physically impossible.</p>
 <p>It was Sydney, and she was moving faster than any human being had a right to move.</p>
 <p>I stood at the edge of the field, watching this display with a mixture of awe and exasperation. Part of me was genuinely impressed by what she’d achieved—the virus had clearly granted her abilities that were beyond anything we’d seen before. But another part of me was annoyed by her recklessness, her willingness to push these new limits without proper safety measures or supervision.</p>
 <p>The blur suddenly stopped in the center of the field, and Sydney’s form became visible as she came to a halt. Even from fifty yards away, I could see that she was breathing hard but not exhausted—the kind of controlled exertion of someone who was testing their limits rather than exceeding them.</p>

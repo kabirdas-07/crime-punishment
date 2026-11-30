@@ -43,7 +43,7 @@ chapter = 91
 <p>The suggestion caught me off guard, but it felt like a lifeline—a way to reclaim some shred of normalcy from the wreckage. I nodded slowly, sensing her need for this small act of reconnection.</p>
 <p>Cindy took a deep breath, composing herself. "I’m Cinderella Johnson."</p>
 <p>"Cinderella?" I repeated, surprise cutting through the fog of my emotions.</p>
-<p>She nodded, a faint, self-deprecating smile touching her lips. "As embarrassing as it is, my mom thought it was a perfect fit for me. People started calling me Cindy because it was shorter and less... fairy-tale-ish. I was always embarrassed by the full name."</p>
+<p>She nodded, a faint, selfdeprecating smile touching her lips. "As embarrassing as it is, my mom thought it was a perfect fit for me. People started calling me Cindy because it was shorter and less... fairytaleish. I was always embarrassed by the full name."</p>
 <p>"It’s a nice name," I said honestly, managing a small smile of my own. "Original, sure, but it suits you."</p>
 <p>And it did. With her bright blonde hair falling in soft waves around her face, those clear blue eyes that held such quiet strength, and the subtle beauty mark beneath her pink lips, she carried a beautiful grace that made the name feel fitting rather than absurd.</p>
 <p>"I think you know already, but I’m Ryan Gray. I was at Abraham Lincoln High School in New York City."</p>
@@ -56,7 +56,7 @@ chapter = 91
 <p>She trailed off, and I saw tears welling in her eyes again. "S...sorry... I just..."</p>
 <p>The dam broke then, tears spilling down her cheeks as the full weight of everything crashed over her—the bite, the infection, the desperate act we’d just performed, the lost future with Christopher. It all poured out in quiet sobs that shook her frame.</p>
 <p>I stood and crossed the space between us slowly, sitting beside her on the bench. Without thinking, I took her hand in mine, squeezing gently—not as a lover, but as a friend offering what little comfort I could. Right now, the intimacy we’d shared felt distant, irrelevant. I just wanted to be there for her, to let her know she wasn’t alone in this nightmare.</p>
-<p>Cindy leaned into my shoulder, accepting the gesture as her tears soaked into my shirt. She cried for what felt like an eternity, releasing the pent-up fear and grief that had been building since the moment those infected teeth sank into her flesh.</p>
+<p>Cindy leaned into my shoulder, accepting the gesture as her tears soaked into my shirt. She cried for what felt like an eternity, releasing the pentup fear and grief that had been building since the moment those infected teeth sank into her flesh.</p>
 <p>Eventually, her sobs quieted, and she pulled back slightly, wiping her eyes with the back of her free hand. "Ha... you’re really good at this comforting thing. Now I understand why Sydney’s always hovering around you."</p>
 <p>I managed a weak chuckle. "She only hovers to tease me and get a reaction. It’s her favorite sport."</p>
 <p>Cindy giggled softly. "True..."</p>

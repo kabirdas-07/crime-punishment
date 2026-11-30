@@ -7,7 +7,7 @@ chapter = 277
 
 <p>"So," I said, letting a small smile settle on my face as I looked across the table at Marlon. "Now that you understand the full picture, do you see why I told you that with me involved, your chances of actually taking Callighan down go from possible to probable?"</p>
 <p>Marlon stared me for a long moment. Then he chuckled.</p>
-<p>"If you are anything close to what that yellow-tentacled monster is," he said, "then yes. I see it."</p>
+<p>"If you are anything close to what that yellowtentacled monster is," he said, "then yes. I see it."</p>
 <p>"I can’t actually summon yellow tentacles, to be clear," I said. "And I’ll be honest with you, Gaspar is probably a stronger Host than I am right now. He’s had longer time with his Symbiote, and whatever he’s been doing with that time, it wasn’t nothing." I paused. "But I’m what you’ve best. And I intend to make it count."</p>
 <p>"If you’re confident enough to sit here and say that after everything you just described," Marlon said, "I’ll take it at face value."</p>
 <p>I leaned forward, folding my hands on the table.</p>
@@ -48,7 +48,7 @@ chapter = 277
 <p>"He was yesterday."</p>
 <p>"And you want us to attack the Golden Nugget to free him," Rico said from behind, working through it with a slightly disbelieving look. "That’s the opening move."</p>
 <p>"There are multiple reasons for the Golden Nugget being the first target," I said, shifting into the cleaner version of the argument now. "Freeing Zakthar is one of themn and it’s not a small one, because a grateful and very capable Starakian who owes us is exactly the kind of asset that changes what we’re able to do going forward. But strategically, the hotel is also our best first move if we want to open up a clean line of approach to the Absecon Inlet and Brigantine on the other side. That’s where Callighan actually is. That’s where his main operation runs. We can’t reach it effectively without first clearing what’s between us and it."</p>
-<p>Marlon was quiet for a moment, turning it over. "You’re not wrong about the strategic value. That positioning makes sense. But the Golden Nugget won’t be a soft target, it’ll be well-fortified, and more importantly, it’s currently being managed by someone who knows exactly what she’s doing."</p>
+<p>Marlon was quiet for a moment, turning it over. "You’re not wrong about the strategic value. That positioning makes sense. But the Golden Nugget won’t be a soft target, it’ll be wellfortified, and more importantly, it’s currently being managed by someone who knows exactly what she’s doing."</p>
 <p>"Lucy," I said.</p>
 <p>He looked at me. "You know that woman?"</p>
 <p>"I did more than that." I kept my voice even. "She’s in our custody. We took her yesterday."</p>

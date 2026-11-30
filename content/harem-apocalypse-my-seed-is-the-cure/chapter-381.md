@@ -42,8 +42,8 @@ chapter = 381
 <p>"I know," I said, pulling on the shirt and adjusting it. "But I need speed more than anything tonight. Speed and freedom to move. A bag slows me down. Makes my silhouette bigger too."</p>
 <p>Christopher nodded slowly, like he hated that I had a point but couldn’t really argue with it.</p>
 <p>"Fair enough," he said. Then he gave me a sideways look. "So what’s the plan? Get in, grab Zakthar, and disappear as quietly as possible?"</p>
-<p>"Honestly?" I picked up the axe and tested the weight in my hand. "That would be the best-case scenario."</p>
-<p>He snorted. "Best-case scenario sounds nice. I don’t trust it."</p>
+<p>"Honestly?" I picked up the axe and tested the weight in my hand. "That would be the bestcase scenario."</p>
+<p>He snorted. "Bestcase scenario sounds nice. I don’t trust it."</p>
 <p>"Neither do I."</p>
 <p>That was the problem.</p>
 <p>In theory, the hotel raid had a clear shape. Marlon’s people would push hard from the front and sides, hit fast enough to break Callighan’s outer guard, then force the rest inward before they could organize. In that chaos, I wanted to get eyes on Zakthar, get him out if I could, and use the confusion to my advantage.</p>
@@ -73,7 +73,7 @@ chapter = 381
 <p>"You got this," he said, nodding once.</p>
 <p>We finished preparing after that.</p>
 <p>There wasn’t much left to do except check our weapons again.</p>
-<p>I took my Beretta, while Christopher, being fully human and with no Symbiote to rely on, had to carry more. He had a handgun, spare ammunition, and an AK-47 slung ready for the worst of it.</p>
+<p>I took my Beretta, while Christopher, being fully human and with no Symbiote to rely on, had to carry more. He had a handgun, spare ammunition, and an AK47 slung ready for the worst of it.</p>
 <p>Even now, seeing him hold that rifle still felt strange in a way I couldn’t fully describe.</p>
 <p>But that was just the world now.</p>
 <p>Christopher looked down at the gun in his hands for a moment and exhaled slowly.</p>

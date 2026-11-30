@@ -12,12 +12,12 @@ chapter = 309
 <p>The others were hovering just enough to make their concern obvious, which Christopher was tolerating with approximately zero grace.</p>
 <p>"You’re all treating me like I lost a limb," he said, not for the first time by the sound of it, staring up at the ceiling with the expression of a man being smothered by kindness. He exhaled. "I’m fine."</p>
 <p>"Thankfully," I said, pulling a chair over and sitting down, giving him a look that I hoped communicated both relief and a reasonable amount of irritation. "And let’s try to keep it that way."</p>
-<p>"Come on." He shifted slightly, wincing just enough to undercut the casual delivery. "Sydney was struggling with her, you saw and fight Penny when she was fully gone. Someone had to step in. And we still need Lucy in one piece to get Mei back, so." He spread his hands as if the math was self-evident. "What was I supposed to do, watch?"</p>
+<p>"Come on." He shifted slightly, wincing just enough to undercut the casual delivery. "Sydney was struggling with her, you saw and fight Penny when she was fully gone. Someone had to step in. And we still need Lucy in one piece to get Mei back, so." He spread his hands as if the math was selfevident. "What was I supposed to do, watch?"</p>
 <p>I leaned back in the chair, tipping it onto its rear legs, and looked at the wall.</p>
 <p>"It’s my fault," I said.</p>
 <p>Christopher closed his eyes briefly. "Here we go."</p>
 <p>"I’m not saying it to be dramatic about it."</p>
-<p>"No, you never do, that’s what makes it worse," he replied, opening his eyes and looking at me tired. "The real suffering here would be listening to you take personal credit for every bad thing that happens within a fifty-meter radius. It’s exhausting."</p>
+<p>"No, you never do, that’s what makes it worse," he replied, opening his eyes and looking at me tired. "The real suffering here would be listening to you take personal credit for every bad thing that happens within a fiftymeter radius. It’s exhausting."</p>
 <p>"I’m being serious," I said. "I spent time alone with Penny, hours, just the two of us and she didn’t go for me. She was calm. Controlled. So I convinced myself she was stable enough, that whatever was happening inside her was manageable. That was the assumption I made." I shook my head. "I should have known better. I should have considered that she might be stable with me because someone was keeping her that way. That she could be triggered from a distance, pointed at a target like a weapon. I didn’t think it through far enough."</p>
 <p>"You had no idea she could be controlled like that," Christopher said. "None of us did. That’s not a failure of observation, that’s just not having information you couldn’t have had."</p>
 <p>"I should have predicted the possibility."</p>
@@ -39,7 +39,7 @@ chapter = 309
 <p>Christopher watched me for another moment.</p>
 <p>"So what are you thinking?" he asked.</p>
 <p>"About what?"</p>
-<p>"About Lucy." He gave me the wry half-smile, the one that meant he already had a guess and was checking it against the real answer. "Because I know you. And you’re not the kind of person who sends someone back into a threat without a second thought just because the math happens to work out in your favor. Not even for Mei."</p>
+<p>"About Lucy." He gave me the wry halfsmile, the one that meant he already had a guess and was checking it against the real answer. "Because I know you. And you’re not the kind of person who sends someone back into a threat without a second thought just because the math happens to work out in your favor. Not even for Mei."</p>
 <p>I was quiet.</p>
 <p>"I’m probably the worst kind of leader," I said after a moment.</p>
 <p>"Ryan—"</p>

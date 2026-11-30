@@ -24,7 +24,7 @@ chapter = 270
 <p>"They...talk behind Ryan’s back?" Daisy blinked.</p>
 <p>"They hate him," Cindy said plainly.</p>
 <p>I processed that for a second.</p>
-<p>I mean....I wasn’t completely oblivious. I’d picked up on the hostility from Brad especially, the low-level antagonism that seemed to turn up whenever I was in the same space as him. But hate was a strong word. Hate implied something sustained and real.</p>
+<p>I mean....I wasn’t completely oblivious. I’d picked up on the hostility from Brad especially, the lowlevel antagonism that seemed to turn up whenever I was in the same space as him. But hate was a strong word. Hate implied something sustained and real.</p>
 <p>"Hate me?" I said. "What did I actually do to them?"</p>
 <p>I tried to think back through every interaction. I’d spoken sharply a few times but there were reasons every time, and in most cases they’d started it. Brad especially had been pushing from practically the first day we met, like he’d made a decision about me before I’d opened my mouth.</p>
 <p>"It’s not complicated," Cindy said, with the tone of someone explaining something to a person who should already understand it. "You’re tall. You’re very good looking. And Rachel who Brad has been completely obsessed with since Jackson Township doesn’t give him the time of day and spends most of her time around you." She looked at me. "That’s it. That’s the whole reason."</p>
@@ -55,7 +55,7 @@ chapter = 270
 <p>I knew that kind of effort. Not the same circumstances, but the same internal cost. I’d been significantly less outgoing than I let on these days — back before everything changed, social situations had been their own specific kind of exhausting that I’d never fully explained to anyone.</p>
 <p>"I get it," I said, smiling. "And if there’s anything I can do to help with that, just ask. Seriously."</p>
 <p>She blinked. Something settled in her expression, relieved, maybe just very happy.</p>
-<p>"I’ll be the one helping with that," Cindy’s voice cut in sharply from my right, and her hand closed around my arm, pulling me sideways by a firm half-step.</p>
+<p>"I’ll be the one helping with that," Cindy’s voice cut in sharply from my right, and her hand closed around my arm, pulling me sideways by a firm halfstep.</p>
 <p>She gave me a look that had a full sentence in it without needing any words.</p>
 <p>"What?" I asked.</p>
 <p>"Are you doing that on purpose?" Cindy asked, keeping her voice low enough that it wouldn’t carry forward to Daisy.</p>
@@ -82,7 +82,7 @@ chapter = 270
 <p>"Alright, stop now," I said quickly.</p>
 <p>Daisy was still somewhere in her own world a few steps ahead, which was a mercy. Maribel was further forward, moving at a steady pace, apparently absorbed in whatever was directly in front of her.</p>
 <p>"Where are you taking us, actually?" Cindy called ahead to Maribel, her voice switching back to easy and light without any transition. "While we wait for Marlon."</p>
-<p>Maribel half-turned, gesturing ahead without slowing down. "The beach. You can wait there. It’s comfortable enough and Marlon will come find you when he’s ready."</p>
+<p>Maribel halfturned, gesturing ahead without slowing down. "The beach. You can wait there. It’s comfortable enough and Marlon will come find you when he’s ready."</p>
 <p>I looked past her toward the Boardwalk’s edge. Beyond the wooden walkway, the sand stretched out in a long clean strip, and I could already see a handful of people down there — some lying flat on towels, some sitting close to the waterline with their feet toward the waves. The Atlantic glittered hard under the August sun.</p>
 <p>With the heat doing what it was doing today, I couldn’t blame them in the slightest.</p>
 <p>"Perfect," Cindy said immediately, and without any warning grabbed Daisy’s wrist.</p>
@@ -95,7 +95,7 @@ chapter = 270
 <p>I turned.</p>
 <p>Maribel had slowed and was walking beside me now, eyes forward, hands in her pockets.</p>
 <p>"Is she your girlfriend?" She asked.</p>
-<p>My expression froze mid-whatever it had been doing.</p>
+<p>My expression froze midwhatever it had been doing.</p>
 <p>I looked left, then right, dumbly thinking maybe she wasn’t asking me.</p>
 <p>"I’m asking you," Maribel said, glancing sideways at me and rolling her eyes. "Obviously."</p>
 <p>"What makes you think that?" I asked.</p>

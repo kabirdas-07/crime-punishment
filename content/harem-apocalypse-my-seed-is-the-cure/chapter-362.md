@@ -39,9 +39,9 @@ chapter = 362
 <p>I looked up from the empty row I’d been checking.</p>
 <p>Maribel was standing near the far end of the left section, holding something up in the beam of her torchlight. Small enough to fit in her palm. From across the hall it looked like a watch, a smartwatch maybe, the kind that had been everywhere before the world stopped caring about step counts and notification alerts.</p>
 <p>I crossed the hall toward her.</p>
-<p>Up close it was clearly something else entirely. White, not the off-white of aged plastic but a clean, particular white that didn’t exist in anything manufactured on this planet, a color that seemed to come from the material itself rather than sitting on top of it. The surface was smooth and seamless in the way Starakian objects always were, no visible seams or joins, like it had been grown rather than assembled. A screen where a watch face should have been, pale and blank. I pressed my thumb against it. Nothing happened.</p>
+<p>Up close it was clearly something else entirely. White, not the offwhite of aged plastic but a clean, particular white that didn’t exist in anything manufactured on this planet, a color that seemed to come from the material itself rather than sitting on top of it. The surface was smooth and seamless in the way Starakian objects always were, no visible seams or joins, like it had been grown rather than assembled. A screen where a watch face should have been, pale and blank. I pressed my thumb against it. Nothing happened.</p>
 <p>"Is it Starakian?" Maribel asked, watching me turn it over in my hands.</p>
-<p>"Yeah," I said. The material confirmed it before anything else did, the weight of it, the texture at the fingertips, the quiet sense that whatever it was made of had no equivalent in anything human-manufactured. "You’re right, it is."</p>
+<p>"Yeah," I said. The material confirmed it before anything else did, the weight of it, the texture at the fingertips, the quiet sense that whatever it was made of had no equivalent in anything humanmanufactured. "You’re right, it is."</p>
 <p>"It doesn’t seem to work though," she said. "Dead battery or something?"</p>
 <p>"Possibly." I turned it over one more time. The Starakians ran everything through Nexon energy, it was the foundation of all their technology, the thing that made it function at a level so far beyond conventional power sources that the two weren’t really comparable. If this had been sitting here untouched for weeks, whatever charge it carried might have simply depleted. "Kunta would know what it is. She’d probably know how to get it running again too."</p>
 <p>"That Starakian, the one you’re keeping? I haven’t seen her around," she said.</p>
@@ -51,7 +51,7 @@ chapter = 362
 <p>She considered that for a moment, then turned toward the door without further comment. "We need to go. We’ve been in here too long already."</p>
 <p>She was right. I picked up my hand axe, followed her to the door, and pulled the steel rod free from the handles as she pushed through.</p>
 <p>The corridor outside was manageable. I moved up beside her and dealt with the Infected as they appeared, clearing the path quickly, and we made our way toward the stairs Paul had pointed out on his way out. I kept half my attention on the building around us and the other half on Maribel.</p>
-<p>She was moving fast. Keeping herself forward-facing, conversations clipped to the minimum. I understood it completely. I didn’t push against it.</p>
+<p>She was moving fast. Keeping herself forwardfacing, conversations clipped to the minimum. I understood it completely. I didn’t push against it.</p>
 <p>But I had something to tell her and telling her later would be worse than telling her now. I knew that. I’d been carrying it since we’d left the hall and every step I waited made the words harder to find.</p>
 <p>We came out of the theatre into the open air. It was afternoon and the sun was burning. Maribel was already several paces ahead, moving at pace.</p>
 <p>"Maribel."</p>

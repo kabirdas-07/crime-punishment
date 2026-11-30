@@ -21,7 +21,7 @@ chapter = 259
 <p>The sincerity in my words made Rachel’s breath catch slightly.</p>
 <p>I began to drop my pants, ready to join her on the bed. Rachel had already removed her jeans and was now wearing only her panties below, revealing her long, beautiful legs that seemed to go on forever. The simple cotton underwear somehow looked incredibly sexy on her athletic frame.</p>
 <p>"Wait!"</p>
-<p>I was already moving to climb onto the bed when Rachel’s hand shot out, stopping me mid-motion.</p>
+<p>I was already moving to climb onto the bed when Rachel’s hand shot out, stopping me midmotion.</p>
 <p>I looked at her with obvious disappointment and confusion.</p>
 <p>"You don’t want to anymore?" I asked, trying to keep the dejection out of my voice.</p>
 <p>I wouldn’t force her obviously—consent was paramount—but my body and mind were both already fully committed to this!</p>
@@ -41,7 +41,7 @@ chapter = 259
 <p>"Then it’s fine," Rachel said with more confidence, her blush deepening. "You’ve given me so much pleasure already... so I want to do this for you in return. I want to make you feel good too."</p>
 <p>Before I could respond, she reached toward my briefs with trembling but determined hands and pulled them down in one swift motion.</p>
 <p>My cock sprang free immediately, already fully erect and straining toward her as if it had a mind of its own.</p>
-<p>Looking at Rachel staring wide-eyed at my exposed length, I spoke gently.</p>
+<p>Looking at Rachel staring wideeyed at my exposed length, I spoke gently.</p>
 <p>"Do you know how to do it?" I asked carefully.</p>
 <p>It was obviously her first time attempting this, so I wanted to make sure she felt comfortable.</p>
 <p>"I know the basics," Rachel nodded, her eyes never leaving my cock. "I’m not a child, Ryan."</p>
@@ -56,7 +56,7 @@ chapter = 259
 <p>"Is this... normal?" She asked softly.</p>
 <p>"Very normal," I assured her with a gentle smile. "It means you’re doing everything right. It’s my body’s way of preparing for... well, for more."</p>
 <p>Rachel nodded, processing this information. Then, with visible determination, she leaned forward slightly.</p>
-<p>Her tongue emerged, barely clearing her teeth and she licked. One small, uncertain stripe across the head, catching the bead of pre-cum directly.</p>
+<p>Her tongue emerged, barely clearing her teeth and she licked. One small, uncertain stripe across the head, catching the bead of precum directly.</p>
 <p>"Fuck—"</p>
 <p>The sound tore out of me before I could stop it. Rachel pulled back an inch, eyes darting up, startled more by my reaction than anything she’d done. I opened my mouth to tell her she didn’t have to, that there was no obligation here —</p>
 <p>She looked back down and licked again.</p>
@@ -64,14 +64,14 @@ chapter = 259
 <p>My hand found her hair, fingers spreading through the soft red strands, feeling the silky texture against my palm.</p>
 <p>Rachel looked up when she felt my touch, her eyes finding mine over the length of me. She was still flushed beautifully, cheeks pink with arousal and nervousness, still clearly figuring out what she was doing, but completely unashamed of either the act or her inexperience.</p>
 <p>"You really don’t have to—" I started to say, wanting to give her one more out.</p>
-<p>"I know," she said against the head of my cock, her words warm and half-muffled by proximity, breath ghosting across my sensitive flesh. And before she even finished speaking, she opened her mouth and took me inside.</p>
+<p>"I know," she said against the head of my cock, her words warm and halfmuffled by proximity, breath ghosting across my sensitive flesh. And before she even finished speaking, she opened her mouth and took me inside.</p>
 <p>"Hmm~"</p>
 <p>The wet seal of her lips closing around me made me draw a sharp breath. The warmth spread through me, hitting somewhere behind my sternum and radiating outward.</p>
 <p>Rachel held still for a moment, her jaw working slightly to accommodate the stretch, saliva beginning to gather and ease what would otherwise be uncomfortable friction. I could feel her adjusting, preparing herself.</p>
 <p>Then she began to move.</p>
 <p>Small bobs at first, and cautiously. Her lips slid down maybe an inch before drawing back, the suction inconsistent at this stage releasing and rebuilding as she tried to find the right rhythm. A soft "slhck" escaped from the corner of her mouth on the upstroke, a wet sound she clearly didn’t realize she was making. Her hand gripped the base of my shaft tightly, knuckles turning pale from the pressure.</p>
 <p>"Hmphh~~hmmmf~~hmmm~~"</p>
-<p>Her breathing came through her nose in shallow, measured bursts. Beneath those sounds, I could hear the small adjustments she was making, the learning happening in real-time as she tried to figure out what worked, what felt good, what she could handle.</p>
+<p>Her breathing came through her nose in shallow, measured bursts. Beneath those sounds, I could hear the small adjustments she was making, the learning happening in realtime as she tried to figure out what worked, what felt good, what she could handle.</p>
 <p>"Rachel..." Her name came out rough and strained from my lips. "Keep going... that feels—"</p>
 <p>She pushed a fraction deeper than she’d intended, perhaps emboldened by my encouragement.</p>
 <p>"Hmppff!"</p>

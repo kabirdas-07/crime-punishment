@@ -27,7 +27,7 @@ chapter = 346
 <p>Shannon sulked, pulling her arms tighter across her chest, but she didn’t argue.</p>
 <p>Summer didn’t say the rest of what she was thinking, that she wasn’t entirely immune to understanding the appeal, in the abstract, the way any girl her age might briefly entertain the idea of someone like Ryan. But she’d gotten over that kind of thinking around age ten, and she had no interest in watching Shannon get her heart quietly broken by someone who was almost certainly already tangled up with Cindy, at minimum, and who looked at Shannon the same way he looked at a younger sibling he was responsible for keeping safe.</p>
 <p>That last part was the part Shannon needed to hear.</p>
-<p>"He is surrounded by quite eye-catching and capable women who are already in his life," Summer said carefully. "You understand that, right? You’ve seen it."</p>
+<p>"He is surrounded by quite eyecatching and capable women who are already in his life," Summer said carefully. "You understand that, right? You’ve seen it."</p>
 <p>"I know," Shannon muttered, her expression going somewhere between sulky and deflated. "Beautiful women everywhere around him."</p>
 <p>"Which means he is very likely already—"</p>
 <p>"I don’t care," Shannon cut in, lifting her chin. "As long as I win eventually, the rest of it doesn’t matter."</p>
@@ -86,6 +86,6 @@ chapter = 346
 <p>"Oh, wait Maribel!" Sydney’s expression shifted immediately into recognition, lighting up in the way it did when something clicked into place for her. "Wait, you mean the woman with the short temper, the nice cleavage, the amazing caramel skin that even Ryan would desire to eat her up—"</p>
 <p>"Could you describe her normally!" Cindy interrupted her.</p>
 <p>"I’m being complimentary." Sydney said, spreading her hands.</p>
-<p>Shannon had her hand pressed over her mouth, shoulders shaking with laughter she was only barely keeping contained. The whole back-and-forth was clearly the most entertaining thing she’d witnessed all day, and she wasn’t trying very hard to hide it.</p>
+<p>Shannon had her hand pressed over her mouth, shoulders shaking with laughter she was only barely keeping contained. The whole backandforth was clearly the most entertaining thing she’d witnessed all day, and she wasn’t trying very hard to hide it.</p>
 <p>Summer just exhaled slowly and crossed her arms.</p>
 <p>She found herself wondering how Ryan, quiet, serious, and awkward with the too much enegitical and clingy people like Shannon, could handle someone like Sydney.</p>

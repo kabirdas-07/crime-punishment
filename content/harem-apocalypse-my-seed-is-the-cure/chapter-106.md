@@ -53,7 +53,7 @@ chapter = 106
 <p>I turned back to face her. She was looking directly at me now, her dark eyes reflecting the candlelight.</p>
 <p>"Thank you," she said. The words were short and curt, delivered in her characteristic style, but they were clearly full of meaning that went far beyond simple politeness.</p>
 <p>I smiled at her. "You’re welcome, Mei."</p>
-<p>Back in my own room, I closed the door and began the process of assessing the damage from my fight with the electrical infected. I pulled off my t-shirt and examined myself in the small mirror that hung on the back of my door.</p>
+<p>Back in my own room, I closed the door and began the process of assessing the damage from my fight with the electrical infected. I pulled off my tshirt and examined myself in the small mirror that hung on the back of my door.</p>
 <p>The injuries were worse than I’d let on to the others. Dark bruises covered my ribs where I’d been thrown into the car, and there were several burn marks on my arms and chest from the electrical discharges. The Dullahan virus was already working to heal the damage, but it would take time, and some of the deeper injuries would leave marks for days.</p>
 <p>I was probing a particularly painful spot on my ribs when my door suddenly burst open without warning.</p>
 <p>"Ryan, I knew it! I—oh!"</p>

@@ -7,17 +7,17 @@ chapter = 27
 
 <p>"Finally back on our side, Hero?" Sydney grinned at me.</p>
 <p>"Oh, Sydney, you’re alive," I muttered. The words came out rougher than I’d intended, betraying just how worried I’d actually been about their her fate.</p>
-<p>"Of course I am," Sydney scoffed. "My dying day has already been chosen, and it’s not today, and certainly not by the hands of some brain-dead walking corpses."</p>
+<p>"Of course I am," Sydney scoffed. "My dying day has already been chosen, and it’s not today, and certainly not by the hands of some braindead walking corpses."</p>
 <p>I couldn’t help but smile. "Somehow I missed your very weird sense of humor and ridiculously high opinion of yourself," I replied, feeling some of the tension finally leaving my shoulders.</p>
 <p>Sydney smirked. "I missed you too, Ryan."</p>
 <p>Before I could process what was happening, she suddenly grasped the front of my shirt with both hands, pulling me closer. The intensity in her eyes caught me completely off guard.</p>
-<p>"W-Wait," I stammered, my cheeks immediately flushing red as I watched her eyes flutter closed and her face move closer to mine.</p>
-<p>Almost instinctively, I found myself closing my eyes as well, my pulse quickening with anticipation and nervousness. But instead of the soft warmth of lips I was half-expecting, half-dreading, I felt the gentle pressure of a single finger against my mouth.</p>
+<p>"WWait," I stammered, my cheeks immediately flushing red as I watched her eyes flutter closed and her face move closer to mine.</p>
+<p>Almost instinctively, I found myself closing my eyes as well, my pulse quickening with anticipation and nervousness. But instead of the soft warmth of lips I was halfexpecting, halfdreading, I felt the gentle pressure of a single finger against my mouth.</p>
 <p>When I opened my eyes, Sydney was grinning at me with that mischievous expression I knew all too well – the one that usually meant I’d fallen for one of her elaborate pranks.</p>
 <p>I should have seen it coming from a mile away.</p>
 <p>"You’re annoying," I grumbled. My face was still burning with embarrassment, and I was acutely aware of how many people might have witnessed that little display.</p>
 <p>"Did you want that kiss that much?" Sydney asked, batting her eyelashes with exaggerated innocence, though her grin was anything but innocent.</p>
-<p>In the old world, I might have stammered and deflected. But something about surviving multiple near-death experiences had apparently given me a bit more courage.</p>
+<p>In the old world, I might have stammered and deflected. But something about surviving multiple neardeath experiences had apparently given me a bit more courage.</p>
 <p>"If I said yes, would you have given it to me?" I asked back.</p>
 <p>Sydney’s eyebrows shot up, and for once, she looked genuinely taken aback. "Wow, looks like our Hero grew some backbone during that short absence," she said, and I could hear the impressed tone in her voice. "I have to admit, that’s kind of attractive."</p>
 <p>"Stop calling me Hero already," I protested, though the complaint had become almost automatic at this point.</p>
@@ -41,7 +41,7 @@ chapter = 27
 <p>"Catch him."</p>
 <p>Before I could react, I felt strong hands grab both of my arms, restraining me with surprising force.</p>
 <p>"What the hell?" I demanded, struggling against the grip as I looked up to see who had given the order.</p>
-<p>Standing before me was a blonde-haired young man who looked like he’d stepped out of a prep school catalog. Everything about him screamed privilege – from his perfectly styled hair that somehow remained immaculate despite the apocalypse, to his expensive-looking clothes that were far too clean for someone who’d been surviving in a zombie-infested school. His cold blue eyes looked down at me with the kind of disdain usually reserved for something unpleasant on the bottom of one’s shoe.</p>
+<p>Standing before me was a blondehaired young man who looked like he’d stepped out of a prep school catalog. Everything about him screamed privilege – from his perfectly styled hair that somehow remained immaculate despite the apocalypse, to his expensivelooking clothes that were far too clean for someone who’d been surviving in a zombieinfested school. His cold blue eyes looked down at me with the kind of disdain usually reserved for something unpleasant on the bottom of one’s shoe.</p>
 <p>"We have to make sure you aren’t infected," he said.</p>
 <p>"He’s not infected, Tobias," Alisha spoke up stepping forward for me.</p>
 <p>Tobias turned his cold gaze on her, and I could see Elena bristling at his dismissive expression. "Both of you will also need to be checked," he said.</p>
@@ -56,7 +56,7 @@ chapter = 27
 <p>When the humiliating inspection was finally over, I pulled my shirt back on and rejoined the main group. The library was larger than I’d expected, with high ceilings and rows of bookshelves that created natural divisions in the space. It would have been a peaceful place in normal times – the kind of quiet sanctuary where students came to study or escape the social pressures of high school life.</p>
 <p>Now it served as a fortress against the walking dead.</p>
 <p>Looking around at the assembled survivors, I could see there were indeed a lot of students from Lexington Charter. The Lexington students had a different aura about them – there was something in their posture and the way they carried themselves that spoke of privilege and private school refinement. But underneath that polished exterior, I could see the same fear and nervousness that gripped everyone thrown into this zombie apocalypse. Terror was a great equalizer, it seemed.</p>
-<p>Money and breeding didn’t mean much when flesh-eating monsters were trying to break down your door.</p>
+<p>Money and breeding didn’t mean much when flesheating monsters were trying to break down your door.</p>
 <p>Alisha and Elena had integrated themselves with one part of the group, speaking in low, intense voices about something that looked important. Probably sharing information about the layout of the building or the number of infected they’d encountered.</p>
 <p>Sydney, Rachel, and Rebecca had formed their own small cluster a bit away from the main Lexington group, but there was someone else with them – a figure I didn’t recognize who was sitting with his head in his hands, shoulders shaking like a leaf in a storm.</p>
 <p>I made my way over to join them.</p>
@@ -67,13 +67,13 @@ chapter = 27
 <p>"Are you guys alright?" I asked again, making sure to look each of them in the eye. After everything I had been through, I’d learned not to take anyone’s wellbeing for granted.</p>
 <p>"We are," Sydney nodded. "It was touch and go for a bit, but we managed to get inside the library before any of those things could catch us." She glanced toward the barricaded door, where we could still occasionally hear the dull thuds of infected bodies pressing against the barriers.</p>
 <p>"That’s good," I said, feeling a small measure of relief. "But now what do we do? We can’t stay here forever."</p>
-<p>We were here for a reason – to look for communication devices from Lexington Charter. It was a private school for the elite, the kind of place where wealthy parents sent their children expecting the very best of everything. Surely a place like that would have some kind of high-tech equipment that could reach the outside world?</p>
+<p>We were here for a reason – to look for communication devices from Lexington Charter. It was a private school for the elite, the kind of place where wealthy parents sent their children expecting the very best of everything. Surely a place like that would have some kind of hightech equipment that could reach the outside world?</p>
 <p>"We need to check the administration building if we want any hope of contacting someone," Rebecca said. "That’s where all the serious communication equipment would be housed."</p>
 <p>"Where is that exactly?" I asked, moving closer to get a better sense of our options.</p>
 <p>"Right there," Rebecca said, pointing through one of the library’s tall windows toward a smaller, more compact building across the courtyard. The structure looked official and important, with clean lines and newer construction that suggested it had been built or renovated recently.</p>
 <p>But as my gaze followed her pointing finger, it inevitably dropped to ground level. The courtyard between the buildings was crawling with infected – dozens of them wandering aimlessly, their shambling forms creating a deadly obstacle course that would be impossible to navigate on foot.</p>
 <p>"There’s no way we can get outside and cross that yard to reach the building," Sydney said, crossing her arms as she studied the scene below.</p>
-<p>She was absolutely right. Even with my Time Freeze ability, the sheer number of infected down there made a ground-level approach suicide. Ten seconds of stopped time wouldn’t be nearly enough to cross that distance and deal with that many threats.</p>
+<p>She was absolutely right. Even with my Time Freeze ability, the sheer number of infected down there made a groundlevel approach suicide. Ten seconds of stopped time wouldn’t be nearly enough to cross that distance and deal with that many threats.</p>
 <p>"That’s exactly why I was thinking we might have to go by the roof," Rebecca said, pointing upward through the window. "Look up there."</p>
 <p>Following her gesture, I could see that the two buildings were indeed close to each other at roof level. There was a gap between them, but it wasn’t impossibly wide. Still, it would require a running jump across empty air with certain death waiting below if anyone missed.</p>
 <p>"The rooftop approach might actually be our safest option," Rebecca continued, her voice growing more confident as she explained her reasoning. "Plus, the director’s office is on the highest floor, so we’d save time by starting from the top and working our way down if needed."</p>
@@ -94,7 +94,7 @@ chapter = 27
 <p>Her words made me pause. Was that really how I appeared to others? I supposed from an outside perspective, my actions might seem reckless or suicidal. But I had advantages they didn’t know about – my Time Freeze ability gave me options that others simply didn’t have.</p>
 <p>"You want to volunteer to go check out that building first, don’t you?" Sydney asked, seeing right through me.</p>
 <p>She was absolutely right. I had been planning to offer to scout ahead, confident in my abilities and unwilling to ask others to take risks I wouldn’t take myself.</p>
-<p>Sydney sighed deeply, a sound filled with resignation and worry. "Of course you do. I should have seen that coming from a mile away." She shook her head. "Look, if you’re determined to do this suicidal mission, at least let’s talk it over with the group first. You can’t go alone – that’s non-negotiable."</p>
+<p>Sydney sighed deeply, a sound filled with resignation and worry. "Of course you do. I should have seen that coming from a mile away." She shook her head. "Look, if you’re determined to do this suicidal mission, at least let’s talk it over with the group first. You can’t go alone – that’s nonnegotiable."</p>
 <p>I nodded. She was right that I couldn’t handle this completely on my own, no matter what abilities I might have.</p>
 <p>Together, Sydney and I made our way over to where the Lexington Charter students were gathered in intense discussion. As we approached, I could see they were deep in some kind of debate. The tension in the group was obvious even from a distance.</p>
 <p>I wasn’t sure what the appropriate way to interrupt them was, so I turned toward Alisha, who was sitting quietly apart from the main group. Unlike her sister Elena, who seemed to be in the thick of whatever argument was taking place, Alisha appeared lost in her own thoughts.</p>
@@ -102,7 +102,7 @@ chapter = 27
 <p>The moment I spoke her name, Alisha turned toward me, and somehow that simple action seemed to capture the attention of everyone else in the vicinity as well. The conversations died down as curious eyes turned our way. Was it really that surprising that I was addressing her directly?</p>
 <p>"Yes?" Alisha asked, rising carefully to her feet despite her injured ankle.</p>
 <p>"We’ve been discussing an idea," I began. "We want to get inside the director’s office in the administration building and use his communication equipment. I understand he has something capable of reaching networks far beyond what normal equipment could manage, and some means to contact emergency services?"</p>
-<p>Alisha nodded slowly, her expression growing thoughtful. "Yes, that’s correct. Lexington Charter was actually a military school during the Cold War – it was used as a testing and training facility. The director does indeed have specialized equipment, including short-wave radios that I’ve seen myself. Besides that, he maintains connections with military personnel, so I assume he has reliable means to contact people in positions of authority."</p>
+<p>Alisha nodded slowly, her expression growing thoughtful. "Yes, that’s correct. Lexington Charter was actually a military school during the Cold War – it was used as a testing and training facility. The director does indeed have specialized equipment, including shortwave radios that I’ve seen myself. Besides that, he maintains connections with military personnel, so I assume he has reliable means to contact people in positions of authority."</p>
 <p>Well just by seeing the status of students he had, I guess he had to have every means to help them in case the worst happens.</p>
 <p>Alisha paused, looking at my face carefully as if trying to gauge whether I understood the full implications of what I was suggesting. "But..."</p>
 <p>I met her gaze directly, wanting her to see that I was completely serious about this. "I’m planning on getting inside that building to contact anyone who might be able to help us get out of this situation."</p>

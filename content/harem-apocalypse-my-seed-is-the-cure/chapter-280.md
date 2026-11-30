@@ -30,7 +30,7 @@ chapter = 280
 <p>"Maribel," Cindy called suddenly.</p>
 <p>"What," Maribel said, not turning around.</p>
 <p>"Flinn has a massive crush on you."</p>
-<p>Maribel stopped walking for just a half-step, then continued, her head turning slightly. "What?"</p>
+<p>Maribel stopped walking for just a halfstep, then continued, her head turning slightly. "What?"</p>
 <p>"I’m quite confident about this," Cindy said pleasantly. "He was looking at you the way people look at things they’re worried about losing. And the moment you mentioned going outside with—" she gestured at me, "—another man, his entire face changed."</p>
 <p>"That’s... no," Maribel said. "He’s just protective. He’s like that with the whole group."</p>
 <p>"He is not like that with the whole group," Cindy said. "He is like that with you, he didn’t care much about Shawn. There’s a difference and it’s quite visible once you’re looking for it."</p>
@@ -43,12 +43,12 @@ chapter = 280
 <p>"I’d rather spend my time thinking about how to get Callighan out of this city," she replied, dry as ever.</p>
 <p>"And when Callighan is gone?" Shawn asked.</p>
 <p>"Then the next problem."</p>
-<p>Shawn made a sound of good-natured despair. "You’ll die having solved every problem except your own loneliness, and there won’t be anyone at your bedside to hold your hand. Is that the plan?"</p>
+<p>Shawn made a sound of goodnatured despair. "You’ll die having solved every problem except your own loneliness, and there won’t be anyone at your bedside to hold your hand. Is that the plan?"</p>
 <p>"Worry about yourself, old man!" She snapped at him.</p>
 <p>"I’m fine," he said simply.</p>
 <p>"Are you though?" Cindy asked. "Has anyone ever Doctor Shawn, have you been in love? Properly?"</p>
 <p>"Once," he said. "Secondary school. She was remarkable. She chose someone taller."</p>
-<p>The matter-of-fact delivery of that sentence was somehow the saddest part.</p>
+<p>The matteroffact delivery of that sentence was somehow the saddest part.</p>
 <p>"And since then?" Cindy asked. "Nothing? Not even one date?"</p>
 <p>"She was my true love," Shawn said, seriously.</p>
 <p>"Your true love is probably currently wandering down a side street somewhere with half her stomach missing," I said. "At some point you have to move on from that."</p>
@@ -59,10 +59,10 @@ chapter = 280
 <p>That stopped the conversation cleanly.</p>
 <p>"Really," Maribel said, and now she was the one who turned, looking at him with genuine curiosity. "Who? Carmen?"</p>
 <p>"Carmen?" Shawn repeated, as if the suggestion was faintly absurd. "Half the unattached men in this community are already lining up in that direction. I prefer not to join a queue."</p>
-<p>"Well, she is gorgeous," Maribel said, more reflectively than anything. "And kind with it, which is rarer. Though I think even if she wanted to move on she’d find it difficult. Her ex-husband, even if their marriage had run its course, losing him in the outbreak, the way things ended with no real closure, that kind of grief doesn’t go on a schedule."</p>
+<p>"Well, she is gorgeous," Maribel said, more reflectively than anything. "And kind with it, which is rarer. Though I think even if she wanted to move on she’d find it difficult. Her exhusband, even if their marriage had run its course, losing him in the outbreak, the way things ended with no real closure, that kind of grief doesn’t go on a schedule."</p>
 <p>"No," Shawn agreed, more quietly. "It doesn’t."</p>
 <p>The street ahead curved slightly and he paused at the corner, checking the way forward before gesturing us on. Old instinct or new habit, after a few months of this world, the distinction between the two had mostly dissolved.</p>
-<p>I reached back toward Cindy without looking and she was already digging through her bag, pulling out the water bottle and passing it forward. I mumbled a thanks, uncapped it, and took a long sip as we walked, half-listening to the conversation and half-running my eyes across the street ahead out of habit. Clear so far. A distant shuffle somewhere behind a parked car two blocks down that resolved itself into a lone straggler moving away from us, no threat, no urgency. Just the ordinary background noise of a city that had stopped being ordinary about three months ago.</p>
+<p>I reached back toward Cindy without looking and she was already digging through her bag, pulling out the water bottle and passing it forward. I mumbled a thanks, uncapped it, and took a long sip as we walked, halflistening to the conversation and halfrunning my eyes across the street ahead out of habit. Clear so far. A distant shuffle somewhere behind a parked car two blocks down that resolved itself into a lone straggler moving away from us, no threat, no urgency. Just the ordinary background noise of a city that had stopped being ordinary about three months ago.</p>
 <p>"So," Cindy said, picking the thread back up. "If not Carmen though I don’t know who it is, then who?"</p>
 <p>I was genuinely a little curious too, though I kept that off my face. Probably someone from the community I hadn’t met yet. Someone I’d have no frame of reference for. I raised the bottle for another sip.</p>
 <p>Shawn smiled to himself.</p>
@@ -71,7 +71,7 @@ chapter = 280
 <p>"Pfff—"</p>
 <p>It came out in a single, undignified spray, directly onto the back of Shawn’s head and the collar of his jacket, and there was absolutely nothing I could do about it because it had already happened.</p>
 <p>The man stopped walking.</p>
-<p>Cindy made a sound beside me that was half-gasp, half-laugh, quickly smothered behind her hand. Daisy had both hands pressed over her mouth, eyes wide.</p>
+<p>Cindy made a sound beside me that was halfgasp, halflaugh, quickly smothered behind her hand. Daisy had both hands pressed over her mouth, eyes wide.</p>
 <p>Shawn turned around slowly, in the manner of a man exercising significant restraint. He reached into his jacket pocket, produced a cloth, and began wiping the back of his neck with the careful, deliberate movements of someone deciding how to feel about what had just occurred.</p>
 <p>"I’m...sorry about that," I managed, wiping my own mouth with the back of my hand.</p>
 <p>"Is it truly that shocking," Shawn said groaning.</p>

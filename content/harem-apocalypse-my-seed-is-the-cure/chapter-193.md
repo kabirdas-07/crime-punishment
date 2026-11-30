@@ -16,9 +16,9 @@ chapter = 193
 <p>The colors were wrong. Some weapons fired rays of deep purple that left afterimages burned into my retinas. Others unleashed cascades of sickly green that made the air itself seem to rot. Still others produced brilliant white lances that carved through matter like it was nothing more substantial than fog.</p>
 <p>And the combatants themselves...</p>
 <p>I recognized Frost Walkers immediately—dozens of them, maybe hundreds, scattered across the battlefield like terrible statues brought to murderous life. But these weren’t the Frost Walkers I’d encountered before. These were bigger, easily twice the size, their crystalline bodies more elaborate and varied in structure. Some had four limbs, others six or eight. Some moved on legs, others seemed to float or glide.</p>
-<p>Fire Spitters too, or things that resembled Fire Spitters in the same way a flamethrower resembles a campfire. These were massive—building-sized organisms that launched torrents of flame so intense the air around them ignited spontaneously. Their shapes varied wildly: some quadrupedal, some serpentine, some that defied description entirely because my brain refused to properly process their geometry.</p>
+<p>Fire Spitters too, or things that resembled Fire Spitters in the same way a flamethrower resembles a campfire. These were massive—buildingsized organisms that launched torrents of flame so intense the air around them ignited spontaneously. Their shapes varied wildly: some quadrupedal, some serpentine, some that defied description entirely because my brain refused to properly process their geometry.</p>
 <p>But those weren’t the only infected variants present.</p>
-<p>I saw things that might have been Screamers but warped beyond recognition—covered in bony protrusions like organic loudspeakers, their mouths splitting impossibly wide to release sonic blasts that shattered stone and metal alike. I saw shambling masses that might have started as human but had been transformed into walking biological weapons platforms, their bodies bristling with organic cannons and blade-like appendages.</p>
+<p>I saw things that might have been Screamers but warped beyond recognition—covered in bony protrusions like organic loudspeakers, their mouths splitting impossibly wide to release sonic blasts that shattered stone and metal alike. I saw shambling masses that might have started as human but had been transformed into walking biological weapons platforms, their bodies bristling with organic cannons and bladelike appendages.</p>
 <p>Around and between them, scattered across the churned landscape, lay technological debris that spoke to civilizations far more advanced than anything Earth had achieved. Vehicles overturned and burning with flames that produced no smoke. Weapons the size of cars lying broken and sparking with energies that arced between fragments. Structures that might have been buildings or might have been machines—the distinction seemed meaningless here—reduced to twisted frameworks and melted alloys.</p>
 <p>All of it designed to destroy. All of it optimized to kill.</p>
 <p>But kill what? Kill who?</p>
@@ -73,7 +73,7 @@ chapter = 193
 <p>I stepped through the doorway and pulled the door closed behind me with a soft click, leaving Clara to her recovery.</p>
 <p>Now I just needed to find Molly and ask about getting Clara some food. Shouldn’t be too difficult—</p>
 <p>"Oh, you’re the one who came in last night?"</p>
-<p>A voice to my right made me turn. Two men were approaching down the hallway, neither of whom I’d seen before. Both looked to be in their late twenties, with the lean builds of people who’d survived months of apocalypse. One had close-cropped hair and a scar running through his left eyebrow. The other wore his dark hair longer, pulled back in a small ponytail.</p>
+<p>A voice to my right made me turn. Two men were approaching down the hallway, neither of whom I’d seen before. Both looked to be in their late twenties, with the lean builds of people who’d survived months of apocalypse. One had closecropped hair and a scar running through his left eyebrow. The other wore his dark hair longer, pulled back in a small ponytail.</p>
 <p>"Yeah, that’s me," I replied simply, turning to face them but not moving toward them.</p>
 <p>"Hey? Is that how you thank people who gave you shelter?" The scarred one asked, his tone shifting toward offense or irritation. "You can’t even have a proper conversation or even give small thanks?"</p>
 <p>I was immediately tired of this interaction.</p>
@@ -93,7 +93,7 @@ chapter = 193
 <p>"Enough," Molly cut him off with a single word.</p>
 <p>She looked at me then and gave a small nod—half apology, half solidarity.</p>
 <p>I returned the nod and moved to join her, keeping my back to the two men as I passed them.</p>
-<p>"Sorry about that," Molly said quietly once we’d put some distance between ourselves and the confrontation, descending the ornate staircase side by side. "Every community has its own collection of hot-blooded idiots who need to prove something, right?"</p>
+<p>"Sorry about that," Molly said quietly once we’d put some distance between ourselves and the confrontation, descending the ornate staircase side by side. "Every community has its own collection of hotblooded idiots who need to prove something, right?"</p>
 <p>Her smile carried meaning beyond the surface words—she was clearly drawing a parallel to Brad, Kyle, and Billy from our group.</p>
 <p>"Yeah..." I agreed simply.</p>
 <p>"Anyway," Molly continued as we reached the ground floor and she steered us toward a different corridor, "Marlon wanted to see you this morning. I’m taking you to meet with him now."</p>

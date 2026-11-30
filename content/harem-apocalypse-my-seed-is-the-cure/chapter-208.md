@@ -12,7 +12,7 @@ chapter = 208
 <p>"For what, two hours?" Rico asked, his voice dripping with skepticism.</p>
 <p>"Two hours?" I repeated, genuinely startled by the number.</p>
 <p>Had we really been gone that long? I’d known we’d spent some time tracking that Infected and then dealing Emily and the others. Then again, that nap I’d taken in the office building must have lasted far longer than the few minutes I’d assumed. Time had a way of slipping away when you were unconscious.</p>
-<p>"It was a Hybrid Infected, Rico," Maribel said, an edge creeping into her voice. She glanced sideways at me before continuing. "And he seemed hell-bent on making absolutely sure it stayed dead."</p>
+<p>"It was a Hybrid Infected, Rico," Maribel said, an edge creeping into her voice. She glanced sideways at me before continuing. "And he seemed hellbent on making absolutely sure it stayed dead."</p>
 <p>"So you killed it then?" Marlon asked directly.</p>
 <p>"What do you think?" Maribel shot back, crossing her arms in a mirror of Molly’s stance. "We wouldn’t be standing here otherwise, would we?"</p>
 <p>Rico wasn’t letting it go that easily. He gestured between us with one hand, his expression openly doubtful. "Really? You two went out there without any firearms. So tell me—how exactly did you manage to kill a Hybrid with nothing but your wooden lance, Maribel?"</p>
@@ -41,7 +41,7 @@ chapter = 208
 <p>"It hurts, so if you could just let me get it checked out by that doctor, I promise I’ll be leaving with Clara right after," I said.</p>
 <p>Marlon looked at me for a long moment before finally nodding. "Go ahead."</p>
 <p>But just as I thought we were done, he turned toward Maribel before she could follow me. "Not you, Maribel. I want the full story of what happened out there."</p>
-<p>"Full story?" Maribel scoffed, clearly irritated by the continued interrogation. "There’s nothing story-worthy about it. I already told you everything. We encountered the Hybrid Infected, we dealt with it, we happened to run into Callighan’s men, we managed to escape, and he caught a couple bullets in the process. That’s it."</p>
+<p>"Full story?" Maribel scoffed, clearly irritated by the continued interrogation. "There’s nothing storyworthy about it. I already told you everything. We encountered the Hybrid Infected, we dealt with it, we happened to run into Callighan’s men, we managed to escape, and he caught a couple bullets in the process. That’s it."</p>
 <p>"And you came away completely unscathed?" Rico’s question was pointed. "How many of them were there? What were they doing in that area? Were they scouting for something specific?"</p>
 <p>"They were just looking around," I said quickly, speaking up before Maribel could answer.</p>
 <p>I absolutely didn’t want anyone learning about Emily yet. The situation was far too complicated to explain, especially with this many people listening. How would I even begin to describe what had happened—that my former classmate was now somehow working with Callighan, wearing strange metal restraints, and beyond that...</p>
@@ -65,21 +65,21 @@ chapter = 208
 <p>"Maribel’s handiwork," I said.</p>
 <p>"Figures," Shawn said with a snort, gesturing toward the examination bed. "She’s only good at swinging weapons around to kill Infected and catch fish. Medical care is definitely not in her skill set."</p>
 <p>"She does those things very well though," I said, moving to sit on the bed as instructed. "Can’t expect everyone to be good at everything."</p>
-<p>I expected some sarcastic comeback, but none came. When I looked up at him, Shawn had frozen mid-reach for his instruments, his eyes locked on my exposed wound with a deepening frown.</p>
+<p>I expected some sarcastic comeback, but none came. When I looked up at him, Shawn had frozen midreach for his instruments, his eyes locked on my exposed wound with a deepening frown.</p>
 <p>"Something wrong?" I asked.</p>
 <p>"Yes, actually," he said slowly, leaning closer to examine the injury. "Your wound is showing significant signs of recovery already. The tissue regeneration is... unusual. When exactly did you say you got shot?"</p>
 <p>"A couple hours ago," I answered quickly, then tried to redirect. "Can you just remove the bullet? It’s starting to ache more."</p>
 <p>The lie about increased pain was transparent, but I needed him to move on before he started asking questions I couldn’t answer without revealing too much. My enhanced healing was already working overtime—not enough to be superhuman by most standards, but definitely faster than normal human recovery. To a trained medical professional like Shawn, the accelerated healing would absolutely look strange.</p>
 <p>He stared me for a long moment, his eyes searching my face for something. I kept my expression neutral, hoping he’d let it go.</p>
 <p>Finally, mercifully, he seemed to decide not to press the issue. "Alright," he said, reaching for his tools. "Let’s get this done."</p>
-<p>The next several minutes were spent in relative silence as Shawn worked. He carefully removed the soiled bandages, cleaned the area around the wound, extracted the bullet with steady hands and precise movements, then thoroughly cleaned and re-dressed the injury with proper medical-grade supplies.</p>
+<p>The next several minutes were spent in relative silence as Shawn worked. He carefully removed the soiled bandages, cleaned the area around the wound, extracted the bullet with steady hands and precise movements, then thoroughly cleaned and redressed the injury with proper medicalgrade supplies.</p>
 <p>"Done," he said, tying off the final bandage with a neat knot.</p>
 <p>"Thanks," I said, standing up and testing the mobility of my arm. It felt much better already—cleaner, properly treated.</p>
 <p>"You already checked on Clara, right?" I asked, remembering my other concern.</p>
 <p>"Yes, earlier," Shawn confirmed, organizing the used instruments for sterilization. "She should be fine, but don’t try to move her around too much today. She needs rest more than anything else right now."</p>
 <p>"I won’t push her," I assured him, already heading toward the door. "Thanks again."</p>
 <p>I left the place and made my way directly to the hotel where I’d left Clara. The sooner we could leave the Boardwalk, the better.</p>
-<p>When I reached the room on the first floor, I noticed the door was already half-open. A brief spike of concern shot through me until I heard familiar voices drifting out from inside.</p>
+<p>When I reached the room on the first floor, I noticed the door was already halfopen. A brief spike of concern shot through me until I heard familiar voices drifting out from inside.</p>
 <p>I pushed the door open fully and stepped inside. Clara was still in the bed where I’d left her, but now she was sitting up and actively eating—specifically, she was eating from the same meal portions that had been prepared for me. Carmen and Shannon were both present, sitting in chairs they’d pulled up beside the bed.</p>
 <p>"Oh, Ryan! You’re back," Shannon said brightly the moment she spotted me. "Is everything okay? Did something happen out there?"</p>
 <p>"Everything’s fine," I assured her. "We just happened to encounter a Hybrid Infected, but we dealt with it."</p>

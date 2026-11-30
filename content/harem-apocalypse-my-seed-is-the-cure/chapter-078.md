@@ -5,7 +5,7 @@ weight = 78
 chapter = 78
 +++
 
-<p>The headache hit me like a sledgehammer the moment I stepped back into the house. I pressed my palm against my forehead, trying to ease the pounding that seemed to sync with my heartbeat. The alien visions were still flashing behind my eyelids—those impossible cities, the wars fought with reality-bending weapons, and most disturbing of all, that vast intelligence that had evaluated me like I was some kind of specimen.</p>
+<p>The headache hit me like a sledgehammer the moment I stepped back into the house. I pressed my palm against my forehead, trying to ease the pounding that seemed to sync with my heartbeat. The alien visions were still flashing behind my eyelids—those impossible cities, the wars fought with realitybending weapons, and most disturbing of all, that vast intelligence that had evaluated me like I was some kind of specimen.</p>
 <p>"Ryan, you look like hell," Sydney said, her voice cutting through the fog of pain as she guided me toward the living room couch. "Sit down before you collapse."</p>
 <p>I dropped into the cushions gratefully, every muscle in my body feeling like it had been wrung out and left to dry. The red stone in my pocket had cooled somewhat, but I could still feel it there, humming faintly with residual energy. Whatever connection it had to that device was real, powerful, and absolutely terrifying.</p>
 <p>The others had followed us inside, forming a loose semicircle around the couch. Christopher and Cindy stood near the doorway, their faces etched with concern. Daisy had positioned herself as far from me as possible while still remaining in the room, her usual nervousness amplified into something approaching panic. Liu Mei had taken her customary position by the window, observing everything with those unnerving red eyes.</p>
@@ -67,7 +67,7 @@ chapter = 78
 <p>"What do you mean?" Sydney asked, her hand still holding mine despite everything.</p>
 <p>"The attacks on the Municipal Office," I said slowly. "They didn’t start because I was there. They started before we ever arrived. The first attacks happened days before we showed up."</p>
 <p>Rebecca’s expression shifted slightly, confusion replacing some of the anger. "Then why...?"</p>
-<p>"Because I suspect there’s someone else," I said. "Someone like me, but carrying a different virus. Maybe a higher-tier one. The aliens were systematically attacking that place, targeting specific locations. I think whoever they were looking for was probably in the municipal office."</p>
+<p>"Because I suspect there’s someone else," I said. "Someone like me, but carrying a different virus. Maybe a highertier one. The aliens were systematically attacking that place, targeting specific locations. I think whoever they were looking for was probably in the municipal office."</p>
 <p>The room fell silent as everyone processed this information.</p>
 <p>"You think there are others?" Christopher asked quietly. "Other people born with these... viruses?"</p>
 <p>I nodded. "I think the Dullahan virus isn’t the only one. I think there are others scattered around the world, people who were chosen as hosts when they were babies. The aliens see us as threats, so they’re trying to eliminate us."</p>
@@ -97,7 +97,7 @@ chapter = 78
 <p>"That’s all you have to say?" Sydney raised a brow. "Delightfully complicated?"</p>
 <p>Liu Mei tilted her head, considering the question. "What would you prefer I say? That I’m shocked? Horrified? Devastated by this revelation?" She waved a dismissive hand. "I suspected something of this nature from the beginning. Abraham Lincoln has never behaved like an ordinary teenage boy. His combat effectiveness, his strategic thinking, his uncanny ability to sense danger before it arrives... it was obvious that something had fundamentally altered him."</p>
 <p>"So you’re just... okay with this?" Daisy asked from her corner, her voice small and frightened.</p>
-<p>"I’m practical," Liu Mei replied. "The nature of our circumstances doesn’t change based on their origin. We’re still surrounded by hostile entities. We still need food, shelter, and security. Whether those hostile entities are the result of a natural plague or an alien invasion is ultimately irrelevant to our day-to-day survival."</p>
+<p>"I’m practical," Liu Mei replied. "The nature of our circumstances doesn’t change based on their origin. We’re still surrounded by hostile entities. We still need food, shelter, and security. Whether those hostile entities are the result of a natural plague or an alien invasion is ultimately irrelevant to our daytoday survival."</p>
 <p>She moved toward her room then, pausing to glance back at us.</p>
 <p>"Though I will say this," she added. "If we’re truly caught in the middle of an interstellar conflict, then our previous assumptions about the scope and duration of this crisis may need to be... revised."</p>
 <p>With that characteristically cryptic comment, she disappeared upstairs, leaving the rest of us to stare after her.</p>
@@ -120,7 +120,7 @@ chapter = 78
 <p>"We’re stronger together," Elena said quietly, her voice steady despite the tremor I could detect underneath. "That’s been true since the beginning, and it’s still true now."</p>
 <p>Even Daisy, pale and frightened as she was, managed to speak up from her corner. "You... you saved us all so many times. I don’t want you to leave either, Ryan..."</p>
 <p>The only one who remained silent was Alisha. She stood near the staircase, her blue eyes unreadable as she watched the exchange.</p>
-<p>"See?" Sydney said, gesturing around the room. "Nobody wants you to leave. We’re family, Ryan. Weird, dysfunctional, alien-virus-infected family maybe, but still family."</p>
+<p>"See?" Sydney said, gesturing around the room. "Nobody wants you to leave. We’re family, Ryan. Weird, dysfunctional, alienvirusinfected family maybe, but still family."</p>
 <p>"Thank you," I managed, my voice rougher than I intended. "All of you. I know I don’t deserve—"</p>
 <p>"Stop," Christopher interrupted. "Just stop with the guilt spiral. We’ve all made mistakes, we’ve all kept secrets. The important thing is that we’re dealing with it now."</p>
 <p>"Speaking of dealing with it," Cindy said, turning to face Rachel and Elena with a mischievous expression that immediately put me on alert. "I have to say, I’m a little hurt that you two knew about this the whole time and didn’t think to share with the rest of the class."</p>

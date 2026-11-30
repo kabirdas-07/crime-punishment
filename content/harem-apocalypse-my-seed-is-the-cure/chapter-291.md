@@ -27,7 +27,7 @@ chapter = 291
 <p>"Humanoid, mostly," Clara added, tilting her head. "The skin’s different, and the horns, but everything else is—"</p>
 <p>"I can hear you," Kunta said.</p>
 <p>"I know," Clara chuckled.</p>
-<p>Kunta looked at the ceiling and grumbled. "That gray-eyed man told me this was a secret. That I was to stay quiet, stay here, stay out of sight." She brought her eyes back down across the room. "And yet. Every day more people."</p>
+<p>Kunta looked at the ceiling and grumbled. "That grayeyed man told me this was a secret. That I was to stay quiet, stay here, stay out of sight." She brought her eyes back down across the room. "And yet. Every day more people."</p>
 <p>"These three run things downstairs," Rachel said, calm, reasonable. "They’re responsible for everyone sleeping below this floor. What happens up here is their concern whether we tell them about it or not—we’d just be leaving them to figure it out without the context."</p>
 <p>"It concerns everyone in the city," Kunta said. "That doesn’t mean I need to be on display."</p>
 <p>"Nobody’s displaying you."</p>

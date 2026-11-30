@@ -23,7 +23,7 @@ chapter = 307
 <p>"Nobody is sleeping with me, you little idiot!"</p>
 <p>Maribel appeared like she’d materialized from thin air, stepping in from behind Shannon with zero hesitation and pulling a sharp tug on Shannon’s flaxen hair before anyone could really track how it happened.</p>
 <p>Shannon yelped and then dissolved into laughter, craning her neck to look at Maribel with pure delight, entirely unbothered.</p>
-<p>Footsteps approached from further back, I glanced up and saw Marlon and Molly coming toward us, mid-conversation, though they were already clocking the scene with varying degrees of amusement.</p>
+<p>Footsteps approached from further back, I glanced up and saw Marlon and Molly coming toward us, midconversation, though they were already clocking the scene with varying degrees of amusement.</p>
 <p>"You might want to consider locking her somewhere, Carmen," Maribel said flatly, pointing at Shannon like she was filing a formal complaint.</p>
 <p>"I have been thinking about it," Carmen replied, shooting her daughter a look that landed somewhere between fond and deeply exasperated.</p>
 <p>Shannon grinned, wholly untroubled. "You wouldn’t do it, Mom. And even if you tried, Ryan would come get me out, wouldn’t you?" She looked up at me with a wide smile.</p>
@@ -41,14 +41,14 @@ chapter = 307
 <p>"What did you expect?" Marlon said from beside her, coming to stand with his arms loosely crossed. He looked at Shannon with the flat, unimpressed expression of someone who had clearly dealt with her before, though the sternness stopped cleanly at the eyes, which gave nothing like sternness away.</p>
 <p>Shannon turned toward him.</p>
 <p>There was a beat of pause and then she walked straight at him, stick clicking against the ground, covering the distance. She stopped just in front of him and looked straight up.</p>
-<p>It was something to watch. Marlon was a big man. He had the kind of build that made most spaces feel slightly smaller and made most people recalibrate slightly when he walked into a room. Shannon, by contrast, was slight and short-statured, her head barely clearing his chest. She looked, in that moment, like something you’d find painted on a warning sign.</p>
+<p>It was something to watch. Marlon was a big man. He had the kind of build that made most spaces feel slightly smaller and made most people recalibrate slightly when he walked into a room. Shannon, by contrast, was slight and shortstatured, her head barely clearing his chest. She looked, in that moment, like something you’d find painted on a warning sign.</p>
 <p>Then she balled up her free hand and punched him in the stomach. Not hard enough to do anything except make the point she intended to make.</p>
 <p>"You’re not getting my mom."</p>
 <p>The silence that followed was quite defeating and jaw dropped.</p>
 <p>I’m pretty sure mine dropped a little too, which I wasn’t proud of.</p>
 <p>Where did that even come from?</p>
 <p>"S... Shannon!!" Carmen’s face went full crimson, the color rushing up her neck and into her cheeks like someone had turned a dial. She closed the distance to her daughter in two quick steps and grabbed her by the shoulders, already steering her away. "I am so sorry... she’s just... Gods, Shannon, what is wrong with you?!"</p>
-<p>She could barely get a coherent sentence out, and she definitely couldn’t look Marlon in the eye. She was throwing apologies out in pieces, half-finished, like she was trying to collect herself and speak at the same time and failing at both.</p>
+<p>She could barely get a coherent sentence out, and she definitely couldn’t look Marlon in the eye. She was throwing apologies out in pieces, halffinished, like she was trying to collect herself and speak at the same time and failing at both.</p>
 <p>"He’s not good for you, Mom!" Shannon, for her part, was completely unmoved by the embarrassment she’d caused. She twisted in her mother’s grip with the stubborn flexibility of someone who had been wriggled out of worse. "He has a weird obsession with Summer!"</p>
 <p>"He is being an attentive father for his daughter, you idiot!" Carmen shot back in a furious hiss, trying to keep her voice low and failing.</p>
 <p>"Then why did he say he won’t ever let Summer get married?" Shannon asked, very reasonably, in the tone of someone who believed they had just won the argument.</p>
@@ -78,7 +78,7 @@ chapter = 307
 <p>Marlon’s was the sharpest.</p>
 <p>"Is this the first time you two have actually spoken to each other?" Maribel asked.</p>
 <p>And there it was.</p>
-<p>I felt the misstep land before I could do anything about it. We’d just gotten comfortable with each other mid-conversation, and neither of us had thought to course-correct before someone noticed. The truth was we had been together at the pier’s shopping mall but nobody here knew that, and this probably wasn’t the moment to bring it up.</p>
+<p>I felt the misstep land before I could do anything about it. We’d just gotten comfortable with each other midconversation, and neither of us had thought to coursecorrect before someone noticed. The truth was we had been together at the pier’s shopping mall but nobody here knew that, and this probably wasn’t the moment to bring it up.</p>
 <p>Summer had clearly clocked the same thing at the same second.</p>
 <p>"I...well. He saved Shannon," she said, recovering with reasonable speed. "What’s strange about talking casually with someone who did that?"</p>
 <p>"That was a bit too casual," Marlon said coldly.</p>

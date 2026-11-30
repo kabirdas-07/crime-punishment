@@ -18,7 +18,7 @@ chapter = 350
 <p>We’d cleared Romero’s line of sight around the corner, which was something. But the corridor wasn’t empty. Infected were closing in from both directions, drawn by the noise, by the Symbiote, by whatever it is that pulls them toward the living.</p>
 <p>Left was out of the question. Romero was somewhere back that way, probably already recovering his composure and looking for a new angle. Going left meant walking into his sights again.</p>
 <p>Right it was.</p>
-<p>I scanned the far end of the wall and caught it, a mounted board, dust-covered but readable. Hall 1 and 2, with a faded arrow pointing right.</p>
+<p>I scanned the far end of the wall and caught it, a mounted board, dustcovered but readable. Hall 1 and 2, with a faded arrow pointing right.</p>
 <p>I stepped in front of Maribel, planted my feet, and let the wind blades coil tighter around my right arm until I could feel them pulling at the air. I drew my shoulder back and punched forward.</p>
 <p>The impact rang out like a small detonation, a sharp, concussive crack that compressed the air in the corridor and released it all at once. The gust hit the clustered Infected ahead like a wall, lifting them off their feet and driving them hard into the back wall. They didn’t get up.</p>
 <p>"Here, move!"</p>
@@ -75,7 +75,7 @@ chapter = 350
 <p>Theo and Paul moved instinctively toward him. Romero’s men were faster, hands locking around both of them from behind, hauling them back, holding them still.</p>
 <p>Romero stopped in front of Josh and looked at him smiling.</p>
 <p>"You’re scared," he said pleasantly.</p>
-<p>"I-If you’re using us as leverage, bringing us into a building like this is, it’s stupid, it’s a waste, you’ll lose your own men before—"</p>
+<p>"IIf you’re using us as leverage, bringing us into a building like this is, it’s stupid, it’s a waste, you’ll lose your own men before—"</p>
 <p>"Yeah, yeah." Romero cut him off softly, almost gently, like he was tired of a conversation he’d already finished having in his own head. He pressed the muzzle of his gun lightly against Josh’s chest. "I hear you. But honestly? We’ve got enough hostages already."</p>
 <p>Josh’s breath caught.</p>
 <p>Romero’s smile spread slowly.</p>
@@ -88,7 +88,7 @@ chapter = 350
 <p>Josh’s screams came through the walls muffled and horrifying sending chills ran down everyone. It went on for a few seconds. Then it didn’t.</p>
 <p>Theo and Paul had gone completely still, their faces drained of colors. Whatever fight had been left in them had drained out of their faces entirely, replaced by something blank and hollow.</p>
 <p>Romero straightened up, rolled his shoulders, and turned back to face the group.</p>
-<p>"Right. Nobody else speaks unless I ask them to. We find the battery, we get out, and whoever puts down that gray-eyed son of a bitch gets a reward worth having. Are we clear?"</p>
+<p>"Right. Nobody else speaks unless I ask them to. We find the battery, we get out, and whoever puts down that grayeyed son of a bitch gets a reward worth having. Are we clear?"</p>
 <p>Silence fell followed by nods. Nobody met his eyes.</p>
 <p>"Good. Move out."</p>
 <p>The group fell into motion. Boots on carpet, weapons up, pushing deeper into the dark.</p>

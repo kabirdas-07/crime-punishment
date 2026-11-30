@@ -16,18 +16,18 @@ chapter = 304
 <p>He felt the last fiber of the rope give way, grabbed the broken chair leg, and wrenched Lucy upward out of the wreckage in one motion.</p>
 <p>"My wrists are still—"</p>
 <p>"No time," he said, putting a hand between her shoulder blades and pushing. "Move. Go."</p>
-<p>Lucy didn’t argue. She broke into a run, arms still half-bound, heading for the door.</p>
+<p>Lucy didn’t argue. She broke into a run, arms still halfbound, heading for the door.</p>
 <p>"Sydney!" Christopher’s voice cracked across the room.</p>
 <p>Lucy turned instinctively at the shout and immediately wished she hadn’t. Sydney was struggling, one wrist caught in a coil of yellow, her face tight with the effort of pulling free.</p>
 <p>BANG!</p>
-<p>The gunshot split the room. Christopher had put a round through Penny’s leg without hesitation, without wind-up, without a single moment of deliberation. Penny dropped to one knee with a sound that wasn’t quite a cry, more like a mechanical interruption and Sydney tore her wrist free in the half-second of disruption it bought, throwing herself back toward the wall.</p>
+<p>The gunshot split the room. Christopher had put a round through Penny’s leg without hesitation, without windup, without a single moment of deliberation. Penny dropped to one knee with a sound that wasn’t quite a cry, more like a mechanical interruption and Sydney tore her wrist free in the halfsecond of disruption it bought, throwing herself back toward the wall.</p>
 <p>Christopher swung toward Lucy.</p>
 <p>"Why are you still here?!"</p>
 <p>Lucy broke from her momentary stupor and ran.</p>
 <p>She made it three steps before the air in front of her changed.</p>
-<p>Penny cleared the distance between them in a single jump, a distance that no person with a bullet in their leg should have been able to cover and landed directly in Lucy’s path with a heavy crack against the floor. Lucy veered hard right, twisting away, but the tentacle was already moving. It caught her square across the side and the force of it was like being hit by something solid and heavy moving at speed. She left the ground, hit the floor rolling, and came to a stop face-down with the wind knocked clean out of her.</p>
+<p>Penny cleared the distance between them in a single jump, a distance that no person with a bullet in their leg should have been able to cover and landed directly in Lucy’s path with a heavy crack against the floor. Lucy veered hard right, twisting away, but the tentacle was already moving. It caught her square across the side and the force of it was like being hit by something solid and heavy moving at speed. She left the ground, hit the floor rolling, and came to a stop facedown with the wind knocked clean out of her.</p>
 <p>She tried to push up. Her arms buckled.</p>
-<p>Penny was on top of her before she could try again, straddling her, one hand pressing down between her shoulder blades, the weight of her enough to pin Lucy flat against the floor. Lucy’s wrists were still half-bound and her arms had nothing to push from and she was completely, helplessly, terrifyingly still.</p>
+<p>Penny was on top of her before she could try again, straddling her, one hand pressing down between her shoulder blades, the weight of her enough to pin Lucy flat against the floor. Lucy’s wrists were still halfbound and her arms had nothing to push from and she was completely, helplessly, terrifyingly still.</p>
 <p>The tentacle rose.</p>
 <p>She saw it in her peripheral vision, yellow and terrifying and aimed directly at her head. She knew what it was. She knew what came next. She closed her eyes and pulled in a breath that might have been the last one and felt her whole body brace for something that she’d always known, in the back of her mind, was coming for her eventually.</p>
 <p>Blue light.</p>
@@ -51,7 +51,7 @@ chapter = 304
 <p>Penny went rigid.</p>
 <p>The yellow drained from her eyes the way color leaves something dying, all at once and completely, replaced by the return of whoever she actually was underneath all of it. Her eyes found Lucy’s face in the last moment of the fall, wide and full of shock and something raw and real that Gaspar’s influence had been sitting on top of this whole time. Blood came to her lips, thin and dark, running down her chin.</p>
 <p>She fell forward revealing Sydney gasping behind.</p>
-<p>Lucy caught her or tried to, her still-bound hands making it graceless and they went down together, Penny’s face coming to rest inches from hers, close enough that Lucy could feel the shallow, irregular pull of her breathing.</p>
+<p>Lucy caught her or tried to, her stillbound hands making it graceless and they went down together, Penny’s face coming to rest inches from hers, close enough that Lucy could feel the shallow, irregular pull of her breathing.</p>
 <p>Penny’s mouth moved.</p>
 <p>What came out wasn’t her voice. It had her throat behind it, her lips forming the shapes, but the sound itself was wrong, flattened and hollow, and distorted.</p>
 <p>"I will kill your brother," it said, "if you come back."</p>
@@ -70,7 +70,7 @@ chapter = 304
 <p>"I can see that!" Sydney snapped, not at Lucy exactly, just at the situation, at herself, at the two seconds she’d wasted not looking where she should have been looking.</p>
 <p>"What happened—"</p>
 <p>Rebecca appeared in the doorway.</p>
-<p>She’d come to check. She’d heard the sounds from down the hall, the crashes, the gunshot, the silence that followed that was somehow worse than the noise and she’d run. Now she stood in the frame looking at the room with the wide, rapid eye-movement of someone trying to take in too many bad things at once. Penny on the floor. The cracked wall. The blood.</p>
+<p>She’d come to check. She’d heard the sounds from down the hall, the crashes, the gunshot, the silence that followed that was somehow worse than the noise and she’d run. Now she stood in the frame looking at the room with the wide, rapid eyemovement of someone trying to take in too many bad things at once. Penny on the floor. The cracked wall. The blood.</p>
 <p>Christopher on the ground.</p>
 <p>"Rebecca!" Sydney’s voice rang loud right after seeing her. "Go get Ivy! Right now!"</p>
 <p>Rebecca was already gone before the last word landed.</p>
@@ -81,7 +81,7 @@ chapter = 304
 <p>Several minutes passed that felt considerably longer. Then Ivy appeared in the doorway.. Her eyes swept the room once, calmly. They passed over Penny’s still form on the floor, noted it, moved on. When they landed on Christopher her brows drew together by a single degree which, from Ivy, was the equivalent of visible concern.</p>
 <p>"Get him out of here," she said, already turning to clear the path behind her.</p>
 <p>Sydney didn’t need to be told twice. She got him on his feet and held him moving away.</p>
-<p>Lucy had gotten to her feet and was hovering at the edge of the room, hands still half-bound, looking between Christopher and Ivy and the door with the expression of someone who desperately wants to do something useful.</p>
+<p>Lucy had gotten to her feet and was hovering at the edge of the room, hands still halfbound, looking between Christopher and Ivy and the door with the expression of someone who desperately wants to do something useful.</p>
 <p>Sydney caught her eye as she moved toward the door.</p>
 <p>"You stay," she said.</p>
 <p>Lucy didn’t argue.</p>

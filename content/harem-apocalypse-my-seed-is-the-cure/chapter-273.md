@@ -10,7 +10,7 @@ chapter = 273
 <p>Everyone went quiet.</p>
 <p>Cindy was the first one to find her voice, and even then it came out smaller than usual.</p>
 <p>"Ryan?" She looked at me like she was checking whether I’d been replaced with someone else. Not angry, just genuinely thrown, trying to reconcile what she knew about me with what had just come out of my mouth.</p>
-<p>She knew me well enough to know I didn’t pick fights for the sake of it. I didn’t posture, I didn’t chest-thump, I didn’t do the male performance of standing somewhere looking dangerous and waiting for someone to challenge it. That had never been me.</p>
+<p>She knew me well enough to know I didn’t pick fights for the sake of it. I didn’t posture, I didn’t chestthump, I didn’t do the male performance of standing somewhere looking dangerous and waiting for someone to challenge it. That had never been me.</p>
 <p>But this wasn’t that.</p>
 <p>I could feel the place, the way Marlon was looking at me, the way Rico was looking at me, the way every person in this park had made their quiet calculation the moment I walked in and arrived at the same answer. Seventeen. Teenager. Young, probably lucky to still be alive, probably propped up by older people around him who did the actual work.</p>
 <p>I could explain it. I could talk for twenty minutes about what we’d survived and what we’d done and what we were capable of, and by the end of it Marlon would nod politely and still look at me the same way, like just a special kid with an interesting story.</p>
@@ -51,7 +51,7 @@ chapter = 273
 <p>I looked at Maribel last.</p>
 <p>She was standing with her arms crossed and a grimace on her face that managed to communicate several things at once, skepticism about the situation, annoyance at Rico specifically, and a general reluctance to admit she was anything other than neutral about how this went.</p>
 <p>"Don’t worry," I said. "I’ll go easy on him."</p>
-<p>"Who said anything about worrying," she said. Then, after a beat, more quietly: "Just give that muscle-headed idiot something to think about."</p>
+<p>"Who said anything about worrying," she said. Then, after a beat, more quietly: "Just give that muscleheaded idiot something to think about."</p>
 <p>"Maribel," Molly said.</p>
 <p>"What? I’ve been listening to him interrupt and dismiss people for the last ten minutes. I’m just being honest. He is too noisy for nothing," she shrugged.</p>
 <p>"You little girl," Rico glared at her as well to which she just shrugged.</p>
@@ -63,7 +63,7 @@ chapter = 273
 <p>Rico came in without any preamble.</p>
 <p>No circling, no posturing, he closed the distance fast and threw the first punch. Straight right, direct line to my jaw, his full bodyweight driving behind it.</p>
 <p>I slipped left.</p>
-<p>The fist passed my ear close enough that I heard it cut the air. I was already moving back to neutral before Rico had finished the follow-through.</p>
+<p>The fist passed my ear close enough that I heard it cut the air. I was already moving back to neutral before Rico had finished the followthrough.</p>
 <p>He reset instantly, good footwork, no wasted motion and came back with a left hook that had real snap in it, tight arc, aimed at the side of my head.</p>
 <p>I ducked under it and stepped back.</p>
 <p>He drove a knee up toward my midsection immediately after, filling the space I’d moved into, reading my retreat before I’d finished it. I had to pivot hard to let it pass, and it clipped the outside of my hip as it went through, not enough to matter, but enough to confirm he wasn’t throwing blind.</p>
@@ -76,10 +76,10 @@ chapter = 273
 <p>A short silence. Just feet on the ground and the ambient sounds of the park.</p>
 <p>Someone in the watching group shifted. I caught Molly from the corner of my eye, her arms crossed, the skepticism on her face doing something slightly different now.</p>
 <p>Rico’s jaw tightened.</p>
-<p>He pushed forward again, faster this time, less patient, a combination that was clearly practiced: jab to pull my guard, cross to follow, then an immediate elbow driving toward my temple to catch me in the movement between defense and recovery. It was the smartest thing he’d thrown. The elbow was meant for the half-second window when most people were still exposed from slipping the previous punch.</p>
+<p>He pushed forward again, faster this time, less patient, a combination that was clearly practiced: jab to pull my guard, cross to follow, then an immediate elbow driving toward my temple to catch me in the movement between defense and recovery. It was the smartest thing he’d thrown. The elbow was meant for the halfsecond window when most people were still exposed from slipping the previous punch.</p>
 <p>I slipped the cross, felt the elbow coming, and pulled back just enough that it grazed past my hairline instead of connecting.</p>
 <p>"What the...!" Rico made a sharp sound shocked.</p>
-<p>He came back in with a rush this time, trying to smother the space between us, take away my room to move. A clinch, a tie-up, get his weight on top of me, use what the size difference genuinely gave him rather than chasing a clean knockout against someone who kept not being where he aimed.</p>
+<p>He came back in with a rush this time, trying to smother the space between us, take away my room to move. A clinch, a tieup, get his weight on top of me, use what the size difference genuinely gave him rather than chasing a clean knockout against someone who kept not being where he aimed.</p>
 <p>He got a hand on my collar.</p>
 <p>I let him however.</p>
 <p>His right hand came up to follow in a short punch to the ribs, trying to dig in now that he had me contained, and the moment it moved I caught his wrist.</p>
@@ -104,7 +104,7 @@ chapter = 273
 <p>Rico’s jaw locked. He crossed his arms over his face immediately, bracing, every muscle in his body going rigid—</p>
 <p>Nothing came.</p>
 <p>The impact he’d tensed his whole body for didn’t arrive.</p>
-<p>After a stretched-out second he cracked his arms open and looked up.</p>
+<p>After a stretchedout second he cracked his arms open and looked up.</p>
 <p>My fist was hanging in the air directly above him, knuckles stopped less than an inch from where his forearms had been, close enough that he could feel the proximity of it like heat.</p>
 <p>I held it there and let him look at it.</p>
 <p>"I hope you aren’t hurt, Rico," I said pleasantly.</p>

@@ -99,7 +99,7 @@ chapter = 389
 <p>I drew my right arm back, feeling the wind blades rise harder around it, whipping tight along my forearm and fist until the air itself screamed around the motion.</p>
 <p>Then I punched forward.</p>
 <p>BOOOOM!!</p>
-<p>The blast tore across the room and hit both Hybrids head-on.</p>
+<p>The blast tore across the room and hit both Hybrids headon.</p>
 <p>The impact shredded into their skin in dozens of fast cuts, ripping lines through flesh and sending both of them skidding backward across the floor and smashed debris, their bodies carving through overturned furniture.</p>
 <p>"Sydney, take him out," I shouted at once. "Lucy, go with her. Help her!"</p>
 <p>Sydney stared at me like I had lost my mind.</p>
@@ -111,7 +111,7 @@ chapter = 389
 <p>Its strike slammed into the center of my chest and sent me skidding backward across the polished floor hard enough to rattle my teeth. I barely kept my footing for two dragging steps before my heel caught broken wood and I crashed into the side of a table, knocking it sideways.</p>
 <p>I raised my head fast, shocked.</p>
 <p>The smarter one, the lean Hybrid, the one leading the other, had hidden behind the larger one at the exact right moment. My blast had torn mostly into the big bastard while the other used him as cover and slipped through what should have been a killing strike.</p>
-<p>The large Hybrid turned away from me and looked straight toward Sydney. Its ruined arm was already shredded and hanging badly from the last attack, but it didn’t matter. It still moved with purpose, its attention fixed on Zakthar sprawled half-conscious near her and Lucy.</p>
+<p>The large Hybrid turned away from me and looked straight toward Sydney. Its ruined arm was already shredded and hanging badly from the last attack, but it didn’t matter. It still moved with purpose, its attention fixed on Zakthar sprawled halfconscious near her and Lucy.</p>
 <p>"Run!" I shouted, louder now. "RUN!"</p>
 <p>"Come on!" Lucy barked, grabbing Sydney by the arm and hauling her with her. "You heard him!"</p>
 <p>Sydney ground her teeth hard enough for me to see the strain in her face. She bent, grabbed Zakthar as ordered, and forced him up with Lucy helping shift his weight. Before she turned, she looked back at me once, biting her lip hard, anger and fear both there.</p>
@@ -120,7 +120,7 @@ chapter = 389
 <p>The large Hybrid moved after them immediately.</p>
 <p>I moved first.</p>
 <p>"Don’t ignore me!" I roared, rushing it.</p>
-<p>I drove forward and punched out again, throwing a cutting gust of wind blades straight toward its head. The blast tore through the air fast enough to shred the carpet in front of it, but the creature just raised its thick, half-lacerated arm and took the worst of it there. Flesh opened deeper. Blood sprayed across the clean floor and nearby wall.</p>
+<p>I drove forward and punched out again, throwing a cutting gust of wind blades straight toward its head. The blast tore through the air fast enough to shred the carpet in front of it, but the creature just raised its thick, halflacerated arm and took the worst of it there. Flesh opened deeper. Blood sprayed across the clean floor and nearby wall.</p>
 <p>It still kept moving.</p>
 <p>Damn it.</p>
 <p>I didn’t press closer.</p>

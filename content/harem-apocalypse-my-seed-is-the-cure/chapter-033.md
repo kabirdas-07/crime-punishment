@@ -1,26 +1,26 @@
 +++
-title = "Chapter 33: Curing Elena [2] [R-18 Contents!]"
+title = "Chapter 33: Curing Elena [2] [R18 Contents!]"
 weight = 33
 [extra]
 chapter = 33
 +++
 
-<p>Elena drew a sharp breath and then, with a soft, half-defeated noise, she let herself fall back onto the table with a dull thud , arms splaying slightly as if she’d collapsed under the weight of her embarrassment. "D...do it quick..." She mumbled, face turned to the side, neck flushed all the way down to the collarbone.</p>
+<p>Elena drew a sharp breath and then, with a soft, halfdefeated noise, she let herself fall back onto the table with a dull thud , arms splaying slightly as if she’d collapsed under the weight of her embarrassment. "D...do it quick..." She mumbled, face turned to the side, neck flushed all the way down to the collarbone.</p>
 <p>I didn’t hesitate. That was all I needed.</p>
 <p>Leaning in, I began to lick her again. My tongue ran slow, teasing circles over her entrance, tasting her, drawing out every hint of moisture I could. Her skin was hot, soft, and dampening with every stroke.</p>
 <p>" Sluuurp... sluuurp... "</p>
-<p>"H-haah... n-no..." Elena whimpered, her hands gripping the edge of the table now, knuckles white, trying to ground herself. Her voice was weak, breathless, and her legs twitched around me—but still, she didn’t stop me.</p>
+<p>"Hhaah... nno..." Elena whimpered, her hands gripping the edge of the table now, knuckles white, trying to ground herself. Her voice was weak, breathless, and her legs twitched around me—but still, she didn’t stop me.</p>
 <p>She couldn’t. Her body was already giving in.</p>
-<p>I pressed on, knowing I had to prepare her. My tongue moved in slow motions around her folds, tasting the delicate skin, letting my lips brush her with soft, open-mouthed kisses. Every breath she let out was ragged, every moan caught halfway in her throat as if she didn’t know whether to swallow it or cry it out.</p>
+<p>I pressed on, knowing I had to prepare her. My tongue moved in slow motions around her folds, tasting the delicate skin, letting my lips brush her with soft, openmouthed kisses. Every breath she let out was ragged, every moan caught halfway in her throat as if she didn’t know whether to swallow it or cry it out.</p>
 <p>" Sluuurp... "</p>
-<p>"Haa... i-it feels... weird... haaa..." She breathed, her voice husky now, the pitch of it shifting—no longer pure embarrassment, but a raw edge of pleasure threaded into it. Her hips shifted instinctively, lifting slightly off the table, following the movement of my mouth.</p>
+<p>"Haa... iit feels... weird... haaa..." She breathed, her voice husky now, the pitch of it shifting—no longer pure embarrassment, but a raw edge of pleasure threaded into it. Her hips shifted instinctively, lifting slightly off the table, following the movement of my mouth.</p>
 <p>I focused on her, my tongue working slow and sure, tracing the delicate line of her slit, pausing just before her clit each time, teasing her, letting her body ache for more. I didn’t know if what I was doing was skilled—this wasn’t about technique. It was about her , making her wet, making her ready, without hurting her.</p>
 <p>" Sluuurp... sluuurp... "</p>
 <p>Her pussy was getting slicker with each pass of my tongue, her body yielding beneath me, trembling and sensitive. The taste of her filled my mouth, sweet and sharp, intoxicating. I couldn’t deny it anymore—my cock was painfully hard, pressing against my pants, straining.</p>
 <p>Still, I focused. I flicked my tongue higher now, seeking her clit. When I found it—a small, delicate nub hidden beneath her slick folds—I paused for a moment, then gave it a light flick with the very tip of my tongue.</p>
 <p>"Hnnn... haaahn...!" Elena cried out, her back arching, hips jolting in response. Her legs clamped lightly around my shoulders for a moment, thighs trembling violently.</p>
 <p>I didn’t stop. I circled my tongue around her clit now, flicking it, pressing softly, then hardening the pressure. Her moans spilled out, no longer muffled, no longer restrained. She was panting now, her breath coming in hot, broken gasps.</p>
-<p>"Haaa...! Mmn... s-stop... I can’t... ahhh..." Her fingers clawed at the edge of the table, her body tense, writhing in time with the rhythm of my mouth.</p>
+<p>"Haaa...! Mmn... sstop... I can’t... ahhh..." Her fingers clawed at the edge of the table, her body tense, writhing in time with the rhythm of my mouth.</p>
 <p>Then it hit.</p>
 <p>Her hips bucked sharply and a soft, sharp cry escaped her lips—pure, helpless pleasure.</p>
 <p>"Haaahh—!" She cried out, her whole body tightening, muscles clenching around the wave crashing through her. Her pussy pulsed against my mouth, a fresh burst of wetness slicking my tongue. Her thighs squeezed tight, then trembled and fell open again, limp.</p>
@@ -36,7 +36,7 @@ chapter = 33
 <p>She tasted too good.</p>
 <p>I looked down, breathing heavier now, and there it was: my cock, throbbing and straining against the fabric of my pants, a dark, soaked patch forming where precum leaked freely from the tip. The need was burning now, sharp and insistent. I reached down, unbuckled my belt with quick fingers, and lowered my pants.</p>
 <p>My cock sprang free, rigid and flushed red, veins prominent along the shaft, the head already glistening. The cool air hit it like a shock, but all I could focus on was Elena—her slickness, her scent, her heat.</p>
-<p>"Elena," I called softly, stepping closer, but her eyes were fluttering, half-shut, her chest rising and falling in short, uneven breaths. She wasn’t fully aware, floating somewhere in the haze of overstimulation.</p>
+<p>"Elena," I called softly, stepping closer, but her eyes were fluttering, halfshut, her chest rising and falling in short, uneven breaths. She wasn’t fully aware, floating somewhere in the haze of overstimulation.</p>
 <p>I reached into my bag for the bottle of water, uncapped it quickly, and splashed a small stream onto her face.</p>
 <p>She gasped sharply, blinking fast as the cold droplets brought her back. Her eyes locked with mine—still hazy, but clearer now—and then immediately turned away, her cheeks flaring scarlet again.</p>
 <p>"Elena," I said again, "I’m going in."</p>
@@ -48,7 +48,7 @@ chapter = 33
 <p>"Are you ready?" I asked. "Try to stay quiet—the Infected might hear us."</p>
 <p>She gave a tight nod, eyes clamped shut, lips trembling.</p>
 <p>I didn’t hesitate any longer. I pressed forward, my cock pushing past her entrance.</p>
-<p>"Ha... AANGHHHnhh!!" Elena cried out, her voice raw, breaking into a pained grunt as her pussy stretched tight around me. Her eyes flew wide open, glistening with pain, her face flushing crimson as she clenched hard around my cock. Veins stood out on her neck, her fingers white-knuckled on the table.</p>
+<p>"Ha... AANGHHHnhh!!" Elena cried out, her voice raw, breaking into a pained grunt as her pussy stretched tight around me. Her eyes flew wide open, glistening with pain, her face flushing crimson as she clenched hard around my cock. Veins stood out on her neck, her fingers whiteknuckled on the table.</p>
 <p>Her body was too tight, squeezing me strongly. She was a virgin—this was her first time—and every inch I pushed in was met with resistance, her walls clenching painfully.</p>
 <p>"I know, I know," I said, halting as I reached the barrier of her virginity, her hymen stretched thin.</p>
 <p>But I had to finish it.</p>
@@ -62,7 +62,7 @@ chapter = 33
 <p>Her eyes widened through her tears, lips parting in silent shock as she understood. She stared at me, stunned, then bit her lower lip and nodded, just once, her whole body shaking.</p>
 <p>"Try to keep quiet again," I said, voice tight. I couldn’t waste time.</p>
 <p>I reached down, lifting her legs carefully, placing them over my shoulders. Her shoes, her socks—everything still on—dangled loosely beyond me, her thighs trembling against my chest.</p>
-<p>"E-eh?" Elena whispered, confused, but I steadied her, positioning her legs comfortably.</p>
+<p>"Eeh?" Elena whispered, confused, but I steadied her, positioning her legs comfortably.</p>
 <p>"It’ll hurt less like this," I said, aligning myself again, her pussy still tight around me, her walls gripping every inch.</p>
 <p>She didn’t speak, just nodded faintly and covered her face again, trying to muffle her voice.</p>
 <p>"Alright," I breathed, gripping her hips. I pulled back slowly, feeling her tightness drag along my shaft, then eased back in, more carefully this time, her slickness helping now.</p>

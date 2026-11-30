@@ -47,7 +47,7 @@ chapter = 107
 <p>Cindy’s face burned crimson, but she didn’t close her legs. She lay trembling, watching my every move, biting her lip as though afraid she might make too much noise.</p>
 <p>My palms pressed against the softness of her inner thighs, spreading them apart just a little wider. The warmth of her skin pulsed under my hands, and I felt her quiver in response, a sharp little gasp breaking from her throat.</p>
 <p>"Haaa—R...Ryan..." she breathed, barely audible.</p>
-<p>I smiled faintly despite myself, eyes flicking up to hers, then down again to the prize she offered so vulnerably. My finger brushed her folds delicately, feather-light, sliding along the slick seam without penetrating. The reaction was immediate: her hips jerked upward, breath catching in a stuttering moan.</p>
+<p>I smiled faintly despite myself, eyes flicking up to hers, then down again to the prize she offered so vulnerably. My finger brushed her folds delicately, featherlight, sliding along the slick seam without penetrating. The reaction was immediate: her hips jerked upward, breath catching in a stuttering moan.</p>
 <p>"Nnnhhh! Aahh—!"</p>
 <p>I continued, unhurried, tracing lazy circles, stroking upward and down, teasing the sensitive nub without committing. Each touch wrung another sound from her lips, every gasp sharper than the last, her thighs twitching helplessly as if trying to close, then opening wider, craving more.</p>
 <p>Her pussy was already wet enough that my fingertip glided easily, glistening under the dim light. I lifted it once, showing her the sheen, before lowering again to press just a little firmer, enough to make her back arch off the bed.</p>

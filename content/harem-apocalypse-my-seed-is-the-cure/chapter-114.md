@@ -71,7 +71,7 @@ chapter = 114
 <p>"Sydney."</p>
 <p>"What is it, Ryan? Don’t you want your little brother to calm down?" Her smirk widened as her hand gave the gentlest press.</p>
 <p>"It’ll calm down soon enough if you just leave him alone," I managed through clenched teeth.</p>
-<p>"Really?" She whispered, leaning close until her breath brushed hot against my ear. "But I don’t want to leave him alone." Her lips brushed my cheek, feather-light, before she kissed it fully, letting the softness linger.</p>
+<p>"Really?" She whispered, leaning close until her breath brushed hot against my ear. "But I don’t want to leave him alone." Her lips brushed my cheek, featherlight, before she kissed it fully, letting the softness linger.</p>
 <p>A shiver ran the length of my spine, and before I realized what I was doing, my arms tightened around her waist, pulling her further into my lap. Her pants rode up as she perched on me, her thighs hugging my hips.</p>
 <p>"Let’s see how he’s doing," she purred, slipping her fingers into my waistband.</p>
 <p>My breath came out as her hand glided past the fabric, down over my pubis, until finally her soft fingers wrapped around my cock.</p>

@@ -6,7 +6,7 @@ chapter = 265
 +++
 
 <p>After finishing the conversation with Mark, I brought him inside and began leading him up through the hotel floors toward the top.</p>
-<p>The most efficient path forward was a direct introduction. Mark and Kunta speaking to each other without an intermediary translating between them—his engineering instincts meeting her knowledge of Starakian systems directly—would accomplish more in an hour than I could facilitate in a day of careful back-and-forth.</p>
+<p>The most efficient path forward was a direct introduction. Mark and Kunta speaking to each other without an intermediary translating between them—his engineering instincts meeting her knowledge of Starakian systems directly—would accomplish more in an hour than I could facilitate in a day of careful backandforth.</p>
 <p>"Storing an alien in the same building where sixty people are sleeping and eating and trying to rebuild their lives," Mark said as we climbed. "What an inspired choice, brat. Some civilians in the community will need just that excuse to ask for Margaret’s head."</p>
 <p>"You can just say Brad, Billy and Kyle instead of ’civilians,’ Mark—we both know who you’re actually referring to," I said. "And besides, nobody else knows she’s up here. I intend to keep it that way. She didn’t exactly give me a choice about her staying—her own people want her dead for defecting, and throwing her back out into the street would have solved nothing."</p>
 <p>"Does she know?" Mark asked, his tone dropping slightly as we passed another landing. "That you’re the one they’re actually looking for? The true Host?"</p>

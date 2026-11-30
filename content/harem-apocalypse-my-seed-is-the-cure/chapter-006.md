@@ -17,11 +17,11 @@ chapter = 6
 <p>Emily leaned forward, her brow furrowing. "But there must be some drawbacks, right? I mean, nothing this powerful comes without a cost."</p>
 <p>I held up my left hand. "Yeah, look. It’s not as dark as it was before."</p>
 <p>The tattoo, which had been a deep, almost black color when I’d first discovered it, now appeared faded and grey. The sand within the hourglass design seemed to shimmer weakly, like the last embers of a dying fire.</p>
-<p>We both stared at it in silence, watching and waiting. I counted the seconds in my head: fifty-eight, fifty-nine, sixty... The change was gradual at first, then more pronounced as the grey began to deepen, the lines becoming more defined until finally the tattoo returned to its original black state.</p>
+<p>We both stared at it in silence, watching and waiting. I counted the seconds in my head: fiftyeight, fiftynine, sixty... The change was gradual at first, then more pronounced as the grey began to deepen, the lines becoming more defined until finally the tattoo returned to its original black state.</p>
 <p>"Ten minutes," I said, noting the time. "Ten minutes of cooldown before I can use it again."</p>
 <p>Emily’s eyes lit up and she scooted closer to me on the floor. "Can you stop time with me as well? I mean, will I be frozen too, or...?"</p>
 <p>"Give me your hand," I said, extending my own toward her.</p>
-<p>Her fingers were ice-cold when they touched mine, and I could feel the slight tremor running through them—whether from cold or fear, I couldn’t tell. With my free hand, I reached for a red pen that had fallen from one of the supply boxes earlier, its plastic surface scuffed from being dropped.</p>
+<p>Her fingers were icecold when they touched mine, and I could feel the slight tremor running through them—whether from cold or fear, I couldn’t tell. With my free hand, I reached for a red pen that had fallen from one of the supply boxes earlier, its plastic surface scuffed from being dropped.</p>
 <p>"Watch this," I said, holding the pen up high above our heads.</p>
 <p>I released it and immediately pressed my thumb against the hourglass tattoo. The familiar sensation washed over me—like the world suddenly holding its breath. Colors became more vivid, sounds disappeared entirely, and that pen hung suspended in midair as if caught in invisible amber.</p>
 <p>The countdown began in my mind: ten, nine, eight...</p>
@@ -63,8 +63,8 @@ chapter = 6
 <p>"Alright," I said, stepping back but keeping my hands on her shoulders. "Let’s see if we can find anything useful in here before we make our move."</p>
 <p>We began systematically searching through the storage room, though our options were limited. Most of the supplies were cleaning products and office materials—nothing that would help us survive in a world overrun by the infected.</p>
 <p>Emily rummaged through a box of miscellaneous items near the back wall while I checked the shelves. "There’s not much here that we can actually carry," she said, frustration creeping into her voice. "No bags, no backpacks, just these flimsy plastic ones that would tear the moment we put any weight in them."</p>
-<p>I was examining a toolbox when my fingers closed around something promising. "Found something," I said, pulling out a heavy-duty box cutter. The blade was sharp and the handle was solid—not much as weapons went, but better than nothing. I retracted the blade and slipped it into my pocket.</p>
-<p>"Ryan, look at this!" Emily let out. She was holding up a heavy-duty flashlight, the kind maintenance workers used. She pressed the button and a strong beam of white light cut through the gloom of the storage room. "It still works, and it feels like the batteries are almost full."</p>
+<p>I was examining a toolbox when my fingers closed around something promising. "Found something," I said, pulling out a heavyduty box cutter. The blade was sharp and the handle was solid—not much as weapons went, but better than nothing. I retracted the blade and slipped it into my pocket.</p>
+<p>"Ryan, look at this!" Emily let out. She was holding up a heavyduty flashlight, the kind maintenance workers used. She pressed the button and a strong beam of white light cut through the gloom of the storage room. "It still works, and it feels like the batteries are almost full."</p>
 <p>"That could be useful," I said. Who knows if electricity won’t disappear in few days. "That could save our lives out there."</p>
 <p>Emily tested the flashlight’s focus, adjusting the beam from wide to narrow. "Should I keep it on, or save the batteries?"</p>
 <p>"Save them for now," I decided. "We’ll need them more once we’re in the hallways."</p>
@@ -78,7 +78,7 @@ chapter = 6
 <p>The first room we’d encounter would be a classroom. From there, we could work our way toward one of the main exits. It wasn’t going to be easy, but it was a plan.</p>
 <p>"Stay close to me," I whispered to Emily. "And whatever happens, don’t let go of my hand."</p>
 <p>She nodded.</p>
-<p>I began to open the door, moving slowly to minimize any sound. The hinges, thankfully, were well-oiled and didn’t creak. As the gap widened, I held my breath and listened.</p>
+<p>I began to open the door, moving slowly to minimize any sound. The hinges, thankfully, were welloiled and didn’t creak. As the gap widened, I held my breath and listened.</p>
 <p>That’s when I heard it.</p>
 <p>"Grraaauuhhh..."</p>
 <p>The low, guttural moan of one of the infected, and it was close. Too close. My blood turned to ice as I realized the sound was coming from directly in front of our door, maybe only a few feet away.</p>
@@ -98,13 +98,13 @@ chapter = 6
 <p>"Anything useful?" Emily whispered, her lips so close to my ear that I could feel the warmth of her breath.</p>
 <p>I shook my head and gestured for us to keep moving. We had to keep our priorities straight: escape first, everything else second.</p>
 <p>We continued down the corridor, staying close to the wall. The infected ahead of us seemed absorbed in their aimless wandering, occasionally letting out low moans that echoed off the concrete walls. One of them—wearing the remnants of a school security uniform—kept walking into a wall, backing up, then walking into it again, trapped in some kind of mindless loop.</p>
-<p>Finally, we reached a T-intersection. To our left, the corridor continued toward what I remembered was the old gymnasium and eventually the main stairwell. To our right, a shorter hallway led to an emergency exit that opened directly into the school’s parking lot.</p>
+<p>Finally, we reached a Tintersection. To our left, the corridor continued toward what I remembered was the old gymnasium and eventually the main stairwell. To our right, a shorter hallway led to an emergency exit that opened directly into the school’s parking lot.</p>
 <p>I paused at the corner, thinking. The parking lot. If we could find a car—any car—with keys still in it, we could drive out of this nightmare. Teachers sometimes left their cars unlocked, and in the chaos of the initial outbreak, someone might have abandoned their vehicle in their panic to escape.</p>
 <p>It was risky, but it could also be our ticket to freedom.</p>
 <p>I squeezed Emily’s hand three times—our signal that I had an idea. She squeezed back twice in acknowledgment, waiting for me to make the call.</p>
 <p>The plan was forming in my mind: go straight ahead, avoid the two infected by staying in the shadows, and make it to that emergency exit. Once we were in the parking lot, we’d have open space to maneuver and hopefully fewer infected to deal with than the maze of hallways inside the building.</p>
 <p>But first, I needed to check if we could use the right corridor as a backup route or hiding spot if things went wrong.</p>
-<p>I carefully leaned around the corner to peer down the right-hand hallway, making sure to move slowly and stay low.</p>
+<p>I carefully leaned around the corner to peer down the righthand hallway, making sure to move slowly and stay low.</p>
 <p>That’s when everything went to hell.</p>
 <p>My shoulder bumped into something solid and warm. Something that definitely shouldn’t have been there.</p>
 <p>A leg. A human leg.</p>

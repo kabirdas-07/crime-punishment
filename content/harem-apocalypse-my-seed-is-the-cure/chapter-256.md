@@ -6,10 +6,10 @@ chapter = 256
 +++
 
 <p>I waited in the dim amber light of the room, leaning against the far wall with my arms crossed while Kunta settled back onto the floor beside Sonny, her fingers moving over the mechanical dog’s plating. The tools around her had dimmed slightly, their glow settling into a steady pulse rather than the frantic flickering from before.</p>
-<p>Kunta glanced up at me once, then away, then up again. Her grayish-white skin had taken on a faint, warm flush that I wouldn’t have noticed if I hadn’t been paying attention. She seemed to be working up to something, her mouth opening slightly before closing again twice.</p>
+<p>Kunta glanced up at me once, then away, then up again. Her grayishwhite skin had taken on a faint, warm flush that I wouldn’t have noticed if I hadn’t been paying attention. She seemed to be working up to something, her mouth opening slightly before closing again twice.</p>
 <p>"Was she your wife?" She finally asked. "The one who kissed you before leaving."</p>
 <p>"It’s complicated," I replied ambiguously.</p>
-<p>Kunta gave me an openly dissatisfied look—the expression of someone who had expected at least a complete sentence in response and received a bureaucratic non-answer instead.</p>
+<p>Kunta gave me an openly dissatisfied look—the expression of someone who had expected at least a complete sentence in response and received a bureaucratic nonanswer instead.</p>
 <p>I almost smiled at it.</p>
 <p>"What about this Zakthar?" I asked, turning the conversation neatly before she could press further. "Is he your boyfriend?"</p>
 <p>"W—What?! No, he absolutely is not!" Kunta practically launched herself upright, her eyes wide with indignation, her voice jumping a full octave as she denied it with every ounce of energy she had. The flush in her grayish skin deepened into something definitely crimson, spreading from her cheeks all the way to the tips of her ears. Sonny’s mechanical head tilted sideways at the sudden movement, blue eyes blinking.</p>
@@ -46,7 +46,7 @@ chapter = 256
 <p>Here’s the expanded and enhanced ending of your Chapter:</p>
 <p>***</p>
 <p>Did he genuinely believe that preserving a fraction of the population absolved his people of the rest? That keeping a thousand alive while billions died in fear and confusion and agony somehow placed the Starakians on a different moral plane than the very creatures they claimed to be fighting?</p>
-<p>Kunta fell completely silent at my words, offering nothing in return. No defense, no counter-argument, no carefully constructed justification. Just silence.</p>
+<p>Kunta fell completely silent at my words, offering nothing in return. No defense, no counterargument, no carefully constructed justification. Just silence.</p>
 <p>"I don’t know enough about the Symbiotes to make a full comparison," I continued, keeping my voice level and measured rather than letting the anger beneath it take over. "But look at yourselves honestly. You aren’t different from them. The only meaningful distinction I can say is that the Symbiotes come at us directly, they’re at least honest about what they are. Your people attack from a distance, release a biological weapon, and watch entire civilizations collapse from the safety of orbit without ever having to look your victims in the eye. If anything, that’s worse."</p>
 <p>She didn’t respond to that either. She just lowered her face slowly, her silver hair falling forward to curtain her expression from view.</p>
 <p>Sonny, operating with the instinctive emotional intelligence of something that was unmistakably a dog regardless of its construction, shifted his mechanical body and pressed his head gently against Kunta’s side. The gesture was so naturally canine, so immediately recognizable, that it was almost disarming.</p>
@@ -76,7 +76,7 @@ chapter = 256
 <p>Toward the back of the group, Rebecca and Daisy had positioned themselves closer to the doorway, their flashlights held close to their chests. Daisy’s eyes moved uncertainly between Kunta’s alien features—the faint luminescent patterning, the small curved horns, the inhuman pallor of her skin—and the rest of us. Rebecca was doing better at concealing her unease, but it was there in the careful stillness of her posture.</p>
 <p>"If either of you need to step out, that’s fine," I said to them.</p>
 <p>"I can handle this," Rebecca said quietly.</p>
-<p>I’d expected something sharper from her—a clipped retort, maybe a defensive glare. Instead her voice came out small and careful, stripped of its usual self-possession. She had never quite spoken to me in that register before. I filed it away without commenting.</p>
+<p>I’d expected something sharper from her—a clipped retort, maybe a defensive glare. Instead her voice came out small and careful, stripped of its usual selfpossession. She had never quite spoken to me in that register before. I filed it away without commenting.</p>
 <p>"I...I can too!" Daisy added quickly beside her, straightening slightly.</p>
 <p>"There is nothing to be frightened of," Cindy said reassuringly, gesturing toward Kunta with open hands. "She’s just a girl. She doesn’t look like a monster and she isn’t one. I think if everyone just takes a breath, we can have an actual conversation."</p>
 <p>"Cindy is right," Rachel said, smiling at Kunta. "She doesn’t seem malicious. Scared, maybe. I think there’s room for some kind of arrangement that benefits everyone."</p>

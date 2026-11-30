@@ -98,7 +98,7 @@ chapter = 378
 <p>"We’ll get them back," she said. "But later. Tonight comes first."</p>
 <p>That got everyone’s attention again.</p>
 <p>"So for now," she went on, "eat properly, get your head clear, and rest while you still can. We’ll need all of that more than nervous pacing." Then she gave us all a small smile. "And it’ll go well. I believe that."</p>
-<p>Sydney leaned back on her palms and tilted her head. "You hear the big sister?" She said, looking toward Rebecca and Daisy. "Time for you two to babysit Kunta and let the grown-ups handle the dirty work."</p>
+<p>Sydney leaned back on her palms and tilted her head. "You hear the big sister?" She said, looking toward Rebecca and Daisy. "Time for you two to babysit Kunta and let the grownups handle the dirty work."</p>
 <p>Rebecca groaned instantly. "Fuck off, Sydney."</p>
 <p>Then she pushed away from the wall and walked out before Sydney could make it worse.</p>
 <p>Daisy lingered a second longer, clearly not thrilled by any of it but too polite to throw anything back properly.</p>

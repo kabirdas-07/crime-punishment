@@ -29,8 +29,8 @@ chapter = 343
 <p>"How did your group all end up together?" Maribel asked beside me then. "Same school or something?"</p>
 <p>"Not exactly. I’m from a different school entirely. Christopher, Cindy, Mei, Rebecca and Daisy all went to Lexington Charter. And Rachel—" I smiled slightly. "You probably already know, but she’s Rebecca’s older sister."</p>
 <p>Maribel’s brow shifted. "Lexington Charter... that sounds familiar actually."</p>
-<p>"Private school. One of those serious, old-money institutions," I said. "They might not lead with it, but Christopher and the others come from significant families. The kind with weight behind their names."</p>
-<p>"I had a feeling," she said, nodding slowly. "What about the other one, the dark-haired one?"</p>
+<p>"Private school. One of those serious, oldmoney institutions," I said. "They might not lead with it, but Christopher and the others come from significant families. The kind with weight behind their names."</p>
+<p>"I had a feeling," she said, nodding slowly. "What about the other one, the darkhaired one?"</p>
 <p>I smiled a little at how she said it. She clearly had limited patience for Sydney’s particular brand of unpredictable energy, and it showed in the careful way she avoided using her name.</p>
 <p>"That’s Sydney," I said. "She was a year ahead of me at my school. We got out together when everything started."</p>
 <p>"Wasn’t Emily from your school too?" Maribel asked.</p>
@@ -43,7 +43,7 @@ chapter = 343
 <p>"Asking a woman her age is taboo," she said immediately.</p>
 <p>I glanced at her sideways. She didn’t look like someone who’d spent much time being precious about things like that, but alright.</p>
 <p>She shrugged a second later anyway.</p>
-<p>"Twenty-two. And yes, I was in college."</p>
+<p>"Twentytwo. And yes, I was in college."</p>
 <p>"Were you there when Atlantic City got hit?" I asked.</p>
 <p>"No. Thank God, no." Something moved briefly behind her eyes. "I never saw any of my classmates again after everything started. I don’t think many of them made it. Everything happened so fast, there was barely any warning, barely any time to process what was even occurring before it had already happened." She paused. "One day things were normal. Then they just weren’t, and they never were again."</p>
 <p>"Yeah," I said. "We were sold out. That’s the only honest way to say it. Handed over for the comfort of whoever had enough money and connections to buy themselves a way out."</p>

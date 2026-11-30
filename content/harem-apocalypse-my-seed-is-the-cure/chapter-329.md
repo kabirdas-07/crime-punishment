@@ -12,7 +12,7 @@ chapter = 329
 <p>Then I moved.</p>
 <p>I came at him straight the staring with a jab and Marlon leaned an inch to the right and it sailed past his cheek without him even lifting a hand. He looked at where my fist had gone, then looked back at me.</p>
 <p>"That’s it?" he said.</p>
-<p>I reset and threw a follow-up, a left cross with some real weight behind it and he simply stepped back, turned his hip, and my arm dragged through empty air. He hadn’t even properly moved. Just adjusted, small, like he’d read the punch before my shoulder had finished loading it.</p>
+<p>I reset and threw a followup, a left cross with some real weight behind it and he simply stepped back, turned his hip, and my arm dragged through empty air. He hadn’t even properly moved. Just adjusted, small, like he’d read the punch before my shoulder had finished loading it.</p>
 <p>"You telegraph everything," he said. "Every single thing you do, you announce it first. Your shoulder drops before you throw. Your weight shifts before you step. You are not fighting, boy, you are narrating."</p>
 <p>Narrating he says...</p>
 <p>I came at him again, faster this time, a combination of jab, cross, hook, trying to string them together before he could settle. He slipped the jab, rolled away from the cross, caught my hook arm at the wrist with one hand and redirected it so cleanly that my own momentum turned me sideways, stumbling half a step before I caught myself.</p>

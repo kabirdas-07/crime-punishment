@@ -16,7 +16,7 @@ chapter = 40
 <p>Sydney sighed. "You’re overthinking again, Ryan. You do this thing where you analyze every single decision, every word you speak, every action you take. It’s kind of endearing in a weird way, but if you keep questioning yourself like this, you won’t last long." She reached out and tapped my forehead with her index finger. "Maybe your body will survive, but your mind won’t."</p>
 <p>I looked at her, really looked at her, and saw the wisdom behind her blunt words. Sydney had always been the most pragmatic person I knew—sometimes ruthlessly so—but she was also usually right.</p>
 <p>"You are right," I admitted, managing a bitter smile. "I am thinking too much, aren’t I?"</p>
-<p>The truth was, I’d always been this way. Even before the virus, before my awakening, before everything went to hell, I had a tendency to second-guess myself into paralysis. It was probably why I’d never been particularly popular or successful with anything that required quick decisions or bold action.</p>
+<p>The truth was, I’d always been this way. Even before the virus, before my awakening, before everything went to hell, I had a tendency to secondguess myself into paralysis. It was probably why I’d never been particularly popular or successful with anything that required quick decisions or bold action.</p>
 <p>"Instead of focusing on the lives lost, focus on the lives saved by your twisted idea," Sydney said, grabbing my arm and turning me to face the rest of the room. "Look."</p>
 <p>I followed her gaze across the computer lab, taking in the faces of the twenty people who were still breathing because of the escape plan I’d improvised.</p>
 <p>Yeah she was right.</p>
@@ -38,7 +38,7 @@ chapter = 40
 <p>"Look, it’s the apocalypse," Sydney said. "We need to take care of ourselves first. Anyone who wants to risk their life trying to find transportation for people they barely know is welcome to do so, but don’t expect the rest of us to stick around and get eaten while you play Good Samaritan."</p>
 <p>I had to admire her directness. Sydney never bothered with social niceties or comforting lies. She said exactly what she thought, consequences be damned, and while it sometimes made her seem harsh, it also meant you always knew where you stood with her.</p>
 <p>"That’s... that’s right," Elena said quietly.</p>
-<p>Sydney’s sharp gaze fixed on me with laser-like intensity. "And I’m talking to you specifically, Ryan."</p>
+<p>Sydney’s sharp gaze fixed on me with laserlike intensity. "And I’m talking to you specifically, Ryan."</p>
 <p>"Me?" I blinked in surprise.</p>
 <p>"Yes, you." She crossed her arms and gave me the kind of look that suggested she could see right through any pretense I might try to put up. "You have this annoying hero complex that’s going to get you killed if you’re not careful. I can see it in your eyes—you’re already thinking about how to save everyone, aren’t you?"</p>
 <p>"W—What? I won’t," I said quickly.</p>

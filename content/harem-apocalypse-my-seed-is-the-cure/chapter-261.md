@@ -55,7 +55,7 @@ chapter = 261
 <p>I held it between my lips for a moment before lighting it, watching the small flame briefly illuminate the space around my hands before I snapped the lighter shut.</p>
 <p>The first drag hit me before I’d even fully exhaled—nicotine moving through my system. I felt it soften the edges of things almost immediately. The low, persistent tension behind my eyes eased by a fraction.</p>
 <p>God. That was real.</p>
-<p>Three days since my last one. Three days of a low-grade irritability I hadn’t fully admitted to myself was withdrawal, scratching away at the periphery of everything else I was dealing with. I hadn’t had the luxury of sitting with that particular discomfort when everything else was demanding attention, but I was aware of it.</p>
+<p>Three days since my last one. Three days of a lowgrade irritability I hadn’t fully admitted to myself was withdrawal, scratching away at the periphery of everything else I was dealing with. I hadn’t had the luxury of sitting with that particular discomfort when everything else was demanding attention, but I was aware of it.</p>
 <p>Now, leaning against this wall in the cool night air with smoke curling upward past my face, I remembered precisely why I had started in the first place.</p>
 <p>Addictive, I thought, not for the first time. Genuinely, stubbornly addictive. Some part of me registered the irony of that thought landing as observation rather than regret and decided to let it go.</p>
 <p>I tilted my head up.</p>

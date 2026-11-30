@@ -8,12 +8,12 @@ chapter = 319
 <p>"What do you mean, Mei rejected Ryan?"</p>
 <p>Christopher’s voice carried a mix of disbelief and amusement as he stood in the middle of his room, one arm halfway through the sleeve of his vest, eyes fixed on Sydney like she’d just told him the sky had turned green overnight.</p>
 <p>A full day had crawled by since the hostage exchange had failed as expected, since Mei had stood her ground in that tense moment and sent Ryan away telling her to not come for her. And yet, true to his stubborn nature, Ryan had already decided he wasn’t done. Mei’s rejection hadn’t stuck. Her words, don’t come for me had bounced right off him like everything else did. He’d made up his mind to go back into Brigantine himself and pull her out, whether she wanted it or not.</p>
-<p>Not long after, he’d left for the Boardwalk with Molly and Maribel, honoring the promise he’d made to Marlon about pulling his weight over the next few days. But before going, he’d laid the whole plan out, the broad strokes of his half-insane idea to slip into Brigantine and extract Mei directly. Everyone had heard it. Everyone had, with varying degrees of reluctance, agreed to it.</p>
+<p>Not long after, he’d left for the Boardwalk with Molly and Maribel, honoring the promise he’d made to Marlon about pulling his weight over the next few days. But before going, he’d laid the whole plan out, the broad strokes of his halfinsane idea to slip into Brigantine and extract Mei directly. Everyone had heard it. Everyone had, with varying degrees of reluctance, agreed to it.</p>
 <p>It was a crazy plan. The kind that only worked on paper and in desperate situations. Which, to be fair, this was.</p>
 <p>Sydney had shown up that morning to check on Christopher, who was healing at a pace that bordered on unreasonable for someone who’d taken the kind of hit he had. She’d barely stepped through the door before skipping past any conversation about the plan, and what happened there altogether, and launching straight into a detailed account of the conversation between Mei and Ryan. Her version of it, anyway since she wasn’t even there to witness it!</p>
 <p>"She did," Sydney nodded, letting out a long sigh like she was still processing it herself. "You should’ve been there, Christopher. Ryan walked up to her, cool as anything, telling her he was definitely coming to get her, like it was already decided and Mei just..." She paused, almost for dramatic effect. "She cried. Actual tears. Asking why that blockhead couldn’t understand her feelings."</p>
 <p>"Wait." Christopher stared at her. "For real?"</p>
-<p>He honestly couldn’t picture it. Mei crying. Mei saying something that embarrassingly honest out loud to Ryan’s face. The Mei he’d known, sharp-tongued, composed, the kind of person who’d rather swallow glass than show vulnerability didn’t line up with that image at all.</p>
+<p>He honestly couldn’t picture it. Mei crying. Mei saying something that embarrassingly honest out loud to Ryan’s face. The Mei he’d known, sharptongued, composed, the kind of person who’d rather swallow glass than show vulnerability didn’t line up with that image at all.</p>
 <p>"I am telling you, I was standing right there," Sydney said, her sigh deepening. "And you should’ve seen Ryan’s face when she slapped him. Told him she hated him. Told him not to come for her."</p>
 <p>"Okay, now I’m starting to doubt you," Christopher muttered, grimacing slightly as he wrestled the vest into place, his healing side still protesting the movement with a dull, nagging ache.</p>
 <p>"What is there to doubt?" Sydney threw her hands up. "Even an idiot could see Mei’s already on the first step of falling for him. She’s just not there yet, she’s fighting it."</p>
@@ -24,16 +24,16 @@ chapter = 319
 <p>"I’d bet on it," Christopher said flatly. "Which means if she does have feelings for Ryan, she’s not just dealing with her own pride, she’s dealing with that on top of it."</p>
 <p>Sydney went quiet for a moment, stroking her chin slowly. "Hm. So you’re saying she might be... positioning herself? Trying to find a spot?"</p>
 <p>Christopher turned to look at her. "Not everyone thinks the way you do, Sydney. Not everyone looks at a situation like that and sees an opportunity." He grabbed his jacket off the chair. "And honestly, Ryan wouldn’t have ended up tangled with multiple women if it weren’t for his Curing ability pulling people in. You know that. Half of this happened to him, not because of him, and he still loses sleep over Rachel, Elena, and Cindy. He hasn’t moved past any of that."</p>
-<p>Sydney clicked her tongue, shaking her head like she was watching someone leave money on the table. "That’s exactly what I mean. He’s a goody-two-shoes idiot. He’s got everything it takes, the ability, the presence, honestly the looks if you clean him up, and he doesn’t even realize it. Just stumbles around feeling guilty while half the women around him are quietly losing their minds. He should think about expanding his harem!"</p>
+<p>Sydney clicked her tongue, shaking her head like she was watching someone leave money on the table. "That’s exactly what I mean. He’s a goodytwoshoes idiot. He’s got everything it takes, the ability, the presence, honestly the looks if you clean him up, and he doesn’t even realize it. Just stumbles around feeling guilty while half the women around him are quietly losing their minds. He should think about expanding his harem!"</p>
 <p>Christopher stared at her speechless.</p>
 <p>She was, without question, built differently from everyone else he knew.</p>
 <p>"Thank god he isn’t like you," he said finally, grabbing the door handle. "And honestly? Thank god you weren’t born a man." He pulled the door open and stepped out into the corridor.</p>
 <p>"If I’d had his power and been a man?" Sydney followed right behind him, a wide grin spreading across her face. "Fifteen women. Easily. Probably more by now."</p>
 <p>"That says a lot about you," Christopher scoffed.</p>
-<p>Sydney snorted, then let the grin settle into something more self-satisfied. "Alright, alright. So, finally heading to go find your beloved Lucy?"</p>
+<p>Sydney snorted, then let the grin settle into something more selfsatisfied. "Alright, alright. So, finally heading to go find your beloved Lucy?"</p>
 <p>Christopher didn’t dignify that with a glance.</p>
 <p>"I still can’t believe Ryan actually told you to seduce her," Sydney continued, glowing with approval. "Honestly, I’m proud of him. Real growth."</p>
-<p>"He never said anything like that!" Christopher spun around mid-step to glare at her. "We’re just using the fact that she’s obsessed with her brother. That’s it. We leverage that, we get what we need. It’s manipulation, not—"</p>
+<p>"He never said anything like that!" Christopher spun around midstep to glare at her. "We’re just using the fact that she’s obsessed with her brother. That’s it. We leverage that, we get what we need. It’s manipulation, not—"</p>
 <p>"Manipulate whom?"</p>
 <p>The word landed like a stone dropped into still water.</p>
 <p>They both stopped.</p>
@@ -60,6 +60,6 @@ chapter = 319
 <p>The question landed. There was a brief, uncharacteristic pause from Sydney, just a beat too long.</p>
 <p>"He refused," she said, sighing. "Said he’d rather stay with that warrior girl." She sighed through her nose. "Maribel. Though honestly, give it a week. She’ll be head over heels and I’ll be completely unsurprised."</p>
 <p>Christopher paused on the last step, glancing back up at her. "Maribel? The one from that group?"</p>
-<p>"That’s the one," Sydney said, perking back up. "Funny enough, she’s cut from the same cloth as Lucy, that whole dangerous, intense, will-probably-hurt-you type." She gave him a pointed look. "You’d like her."</p>
+<p>"That’s the one," Sydney said, perking back up. "Funny enough, she’s cut from the same cloth as Lucy, that whole dangerous, intense, willprobablyhurtyou type." She gave him a pointed look. "You’d like her."</p>
 <p>Christopher turned back around and walked down.</p>
 <p>Some conversations, he’d learned, were best ended by simply removing yourself from them entirely.</p>

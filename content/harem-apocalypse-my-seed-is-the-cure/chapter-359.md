@@ -30,7 +30,7 @@ chapter = 359
 <p>My fingers reached the junction of her thighs and stopped just short of contact. I held still there for a moment, close enough that I could feel the heat radiating from her core, close enough that she would know the contact was coming.</p>
 <p>Then I touched her slit with the very lightest pressure of my fingertips.</p>
 <p>"Nunh!" Maribel let out a muffled sound immediately, her legs going rigid on either side of me, thighs tensing.</p>
-<p>I kept my touch impossibly gentle, barely there, like testing the surface of water. I spread her legs a little wider to give myself more room and angled my arm properly, then returned my index and middle fingers to her slit, stroking with feather-light pressure.</p>
+<p>I kept my touch impossibly gentle, barely there, like testing the surface of water. I spread her legs a little wider to give myself more room and angled my arm properly, then returned my index and middle fingers to her slit, stroking with featherlight pressure.</p>
 <p>"Hmm!" Another small sound escaped her, quickly suppressed.</p>
 <p>"Just relax your body," I said. "You’re holding everything tight. I need you to let go a little. I won’t do anything sudden."</p>
 <p>I waited patiently, my fingers resting but not moving.</p>
@@ -53,7 +53,7 @@ chapter = 359
 <p>"Still okay?" I asked her.</p>
 <p>There was a long pause. Then, almost imperceptibly, she gave a nod.</p>
 <p>Good. That was enough to continue.</p>
-<p>I worked slowly deeper, watching her face carefully, reading every micro-expression, the flicker of discomfort versus the involuntary softening of genuine arousal. I could feel the difference between her body tensing against me and relaxing around me, and I adjusted accordingly, always staying one step behind where her body was ready to go rather than one step ahead.</p>
+<p>I worked slowly deeper, watching her face carefully, reading every microexpression, the flicker of discomfort versus the involuntary softening of genuine arousal. I could feel the difference between her body tensing against me and relaxing around me, and I adjusted accordingly, always staying one step behind where her body was ready to go rather than one step ahead.</p>
 <p>"Haah... that’s... hmm..."</p>
 <p>Her sounds were changing to something more vulnerable unbecoming of Maribel’s confident voice that made immediately my cock twitch involuntarily inside my pants.</p>
 <p>Her hips moved again, another small involuntary shift, this time toward my hand rather than away.</p>

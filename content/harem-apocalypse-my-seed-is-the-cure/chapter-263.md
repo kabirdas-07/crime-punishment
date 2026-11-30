@@ -22,7 +22,7 @@ chapter = 263
 <p>"Am I?" I managed, my voice rough and unhurried with sleep. I turned my head toward the window.</p>
 <p>The light coming through the gap in the curtains was not the thin grey light of early morning. It was full, warm, and entirely unambiguous about the hour. The sun had been up for a meaningful amount of time. I had slept through most of the early part of the day without any awareness of doing so.</p>
 <p>"Oh," I exhaled, pressing the back of my hand over my eyes for a moment.</p>
-<p>"So," Sydney said conversationally above me, propping her chin on one hand, "let me make sure I’m understanding the situation correctly. Mei is currently locked up somewhere in Callighan’s place, alone and surrounded by people with no particular incentive to be kind to her—and meanwhile, our fearless leader is here achieving what appears to be the deepest and most restorative sleep of his entire post-apocalyptic life." She stroked her chin with exaggerated consideration. "I wonder what she would think of that."</p>
+<p>"So," Sydney said conversationally above me, propping her chin on one hand, "let me make sure I’m understanding the situation correctly. Mei is currently locked up somewhere in Callighan’s place, alone and surrounded by people with no particular incentive to be kind to her—and meanwhile, our fearless leader is here achieving what appears to be the deepest and most restorative sleep of his entire postapocalyptic life." She stroked her chin with exaggerated consideration. "I wonder what she would think of that."</p>
 <p>"You are genuinely terrible," I said, my voice still rough around the edges. "Do you know that?"</p>
 <p>"Isn’t that exactly why you love me, though?" Sydney replied, her grin widening.</p>
 <p>I didn’t have an immediate counter to that, which was its own kind of answer.</p>
@@ -57,7 +57,7 @@ chapter = 263
 <p>"That is enough," I said, pushing off her and sitting up. "You have successfully destroyed whatever moment we had. Congratulations. Impressive work."</p>
 <p>"Oh, come on..." Sydney sulked.</p>
 <p>I ignored her and reached for my shirt, pulling it on and beginning to button it. The morning light was doing its job of making the room’s accumulated dust extremely visible.</p>
-<p>I retrieved the half-empty water bottle from my bag and drank several long swallows, then poured a small amount into my palm and scrubbed it over my face, feeling the cold of it sharpen my edges back into something functional.</p>
+<p>I retrieved the halfempty water bottle from my bag and drank several long swallows, then poured a small amount into my palm and scrubbed it over my face, feeling the cold of it sharpen my edges back into something functional.</p>
 <p>The exhaustion from yesterday was still present but had receded to a manageable level. Some of it, I suspected, was the residue of the dream conversation—speaking with the white lady always left some quality of tiredness behind, as if the interaction cost something that sleep alone couldn’t fully replenish. The rest was simply the accumulated weight of the longest day I’d had in recent memory, finally collecting its debt.</p>
 <p>Or maybe that last day in Jackson Township was the longest...</p>
 <p>"Come on," Sydney’s voice arrived behind me, accompanied by the sensation of her arms wrapping around my back from behind, her chin finding a perch on my shoulder. "Just a little a bit, some quick sex!"</p>

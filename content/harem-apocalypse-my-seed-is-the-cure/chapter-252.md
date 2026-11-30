@@ -6,7 +6,7 @@ chapter = 252
 +++
 
 <p>"Don’t move a single muscle."</p>
-<p>My outstretched hand stopped mid-reach toward the glowing Starakian Matrix, fingers mere inches from its humming surface.</p>
+<p>My outstretched hand stopped midreach toward the glowing Starakian Matrix, fingers mere inches from its humming surface.</p>
 <p>I started to turn my head to identify who had discovered me, but immediately felt the distinct pressure of a gun muzzle pressed firmly against the back of my skull.</p>
 <p>"Didn’t you hear me the first time? I said don’t move," the voice repeated.</p>
 <p>That voice... I recognized it instantly from the corridor conversation I’d overheard just minutes ago.</p>
@@ -14,7 +14,7 @@ chapter = 252
 <p>It seemed she’d returned to this area and discovered my presence. Either through exceptional instinct, routine security checks, or simply bad luck on my part.</p>
 <p>Damn it. This complicated everything.</p>
 <p>"Stand up slowly," she said. "Keep your hands where I can see them."</p>
-<p>I complied carefully, rising from my crouched position with non-threatening movements—showing I understood the danger of having a firearm pointed at my head from point-blank range.</p>
+<p>I complied carefully, rising from my crouched position with nonthreatening movements—showing I understood the danger of having a firearm pointed at my head from pointblank range.</p>
 <p>"Raise your arms above your head."</p>
 <p>I raised both arms in the universal gesture of surrender, keeping my fingers spread and visible.</p>
 <p>"Now turn around. Slowly. Any sudden movement and I pull this trigger without hesitation."</p>
@@ -35,7 +35,7 @@ chapter = 252
 <p>In one fluid, I twisted her arm behind her back—applying exactly enough pressure to cause pain and force compliance without breaking bones—and maintained the hold strongly until she had no choice but to release her grip on the firearm.</p>
 <p>The gun clattered to the floor as I simultaneously wrapped my other arm around her throat, applying a controlled chokehold that compressed her carotid arteries—hard enough to prevent any loud cry for help that might alert nearby guards, but not so hard as to cause permanent damage.</p>
 <p>"Y...you..." Lucy choked out, her voice strangled and barely audible as she tried desperately to struggle free.</p>
-<p>She attempted to kick backward at my legs, to elbow my ribs, to break free through sheer force—but nothing worked against my Symbiote-enhanced strength and leverage advantage.</p>
+<p>She attempted to kick backward at my legs, to elbow my ribs, to break free through sheer force—but nothing worked against my Symbioteenhanced strength and leverage advantage.</p>
 <p>"I’m genuinely sorry about this," I said quietly near her ear, meaning it despite the necessity of my actions.</p>
 <p>Then I strengthened my hold on her neck, compressing the blood vessels supplying her brain until the oxygen deprivation forced her into unconsciousness.</p>
 <p>Her struggles gradually weakened, her movements becoming uncoordinated and sluggish, until finally her arms went completely limp and her eyes rolled back as consciousness fled.</p>
@@ -44,25 +44,25 @@ chapter = 252
 <p>I turned my attention immediately back to the Starakian Matrix device humming on its improvised stand.</p>
 <p>It wasn’t prohibitively large—maybe the size of a basketball. I could definitely fit it into my backpack if I rearranged the contents.</p>
 <p>I was obviously not going to miss this perfect opportunity to steal advanced Starakian technology.</p>
-<p>I reached out carefully and began disconnecting all the human-made wires that had been connected to various ports and interfaces on the cube’s surface—pulling out cables and unplugging connections as quickly as I could manage.</p>
+<p>I reached out carefully and began disconnecting all the humanmade wires that had been connected to various ports and interfaces on the cube’s surface—pulling out cables and unplugging connections as quickly as I could manage.</p>
 <p>But the instant I removed the final wire connecting the Matrix to the external power system, everything suddenly went completely dark.</p>
 <p>Every light in the building—the lamps in this room, the corridor illumination visible through the doorway, even the distant glow from other sections—all snuffed out simultaneously as if a master switch had been thrown.</p>
 <p>I turned around in shock, my eyes widening with surprise.</p>
-<p>Then I looked back down at the now-dormant Matrix cube in my hands.</p>
+<p>Then I looked back down at the nowdormant Matrix cube in my hands.</p>
 <p>"This thing was providing all the electricity for the entire place?"</p>
 <p>I stood frozen for a moment, genuinely shocked by that.</p>
 <p>What in the hell?</p>
-<p>That’s why the guards’ rounds had been so confident and well-lit. That’s why they’d been able to maintain such effective security. All of it depended on this single alien power source.</p>
+<p>That’s why the guards’ rounds had been so confident and welllit. That’s why they’d been able to maintain such effective security. All of it depended on this single alien power source.</p>
 <p>How the hell did they get this and understood this? Did Zakthar tell them maybe under threats?</p>
-<p>I shook off my surprise and quickly opened my backpack, removing some less-essential supplies to make room. I managed to fit the Matrix cube inside, though my backpack now bulged awkwardly in a distinctly cubic shape that would make it obvious I was carrying something unusual.</p>
+<p>I shook off my surprise and quickly opened my backpack, removing some lessessential supplies to make room. I managed to fit the Matrix cube inside, though my backpack now bulged awkwardly in a distinctly cubic shape that would make it obvious I was carrying something unusual.</p>
 <p>But that didn’t matter right now. Stealth was already compromised.</p>
 <p>Then I turned my attention to Lucy’s unconscious form.</p>
-<p>I picked up her dropped handgun from the floor—a quality 9mm pistol with what felt like a nearly-full magazine—and secured it in my belt.</p>
+<p>I picked up her dropped handgun from the floor—a quality 9mm pistol with what felt like a nearlyfull magazine—and secured it in my belt.</p>
 <p>Then I crouched down and carefully lifted Lucy’s limp body, draping her over my shoulder in a fireman’s carry.</p>
-<p>I wasn’t going to miss this opportunity to take a high-value hostage from Callighan’s group either—someone who clearly held significant authority in his command based on how those guards had spoken about her.</p>
+<p>I wasn’t going to miss this opportunity to take a highvalue hostage from Callighan’s group either—someone who clearly held significant authority in his command based on how those guards had spoken about her.</p>
 <p>I could be able to exchange her against Mei hopefully.</p>
 <p>Anyway, the sudden darkness was actually a perfect advantage for me specifically. My vision allowed me to see clearly in conditions that would leave normal humans essentially blind and helpless.</p>
-<p>Moving through the pitch-black building would be easier than trying to infiltrate while everything was illuminated.</p>
+<p>Moving through the pitchblack building would be easier than trying to infiltrate while everything was illuminated.</p>
 <p>I smiled with satisfaction at how circumstances had unexpectedly turned in my favor, then rushed toward the exit.</p>
 <p>I hadn’t found Mei yet but things hadn’t turned into utter disappointment as I expected at first.</p>
 <p>I moved quickly back through the connecting corridor toward the casino gaming room, my hearing picking up approaching footsteps and the bobbing beams of flashlights cutting through the darkness ahead.</p>
@@ -91,7 +91,7 @@ chapter = 252
 <p>The parking lot was right there, just a few hundred meters away across relatively open ground.</p>
 <p>I carefully tracked the erratic movements of flashlight beams sweeping through the darkness, waiting for the right moment when attention was focused elsewhere, then burst into a fast sprint toward the isolated parking area where Christopher and I had agreed to rendezvous.</p>
 <p>From the corner of my eye, I could see the guards who’d been searching through the marina boats for Christopher now retreating rapidly back toward the hotel’s illuminated gathering point. They weren’t foolish enough to remain scattered in the pitch darkness with a potential enemy outside.</p>
-<p>After a sustained, adrenaline-fueled run with Lucy’s unconscious weight bouncing on my shoulder, I finally reached the parking lot and immediately stopped, looking around frantically in the shadows.</p>
+<p>After a sustained, adrenalinefueled run with Lucy’s unconscious weight bouncing on my shoulder, I finally reached the parking lot and immediately stopped, looking around frantically in the shadows.</p>
 <p>"Christopher?" I whispered, calling out for him while trying to keep my voice low enough not to carry to distant guards.</p>
 <p>But I received no answer.</p>
 <p>Damn it. Don’t do this to me.</p>

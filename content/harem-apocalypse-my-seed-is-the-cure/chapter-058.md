@@ -12,7 +12,7 @@ chapter = 58
 <p>The car began to move, slowly navigating between the scattered debris and makeshift barriers that marked the community’s defensive perimeter. I continued watching until they reached the main road that would take them away from Jackson Township and back to our hiding place several miles away.</p>
 <p>But then, unexpectedly, the car came to a sudden stop.</p>
 <p>"Hm?"</p>
-<p>Had they forgotten something? Had the car broken down already? My mind immediately jumped to worst-case scenarios.</p>
+<p>Had they forgotten something? Had the car broken down already? My mind immediately jumped to worstcase scenarios.</p>
 <p>But then I saw the passenger door open, and to my complete shock, Rachel stepped out of the vehicle. The car idled for a moment, as if waiting to see if she would change her mind, before pulling away and continuing down the road without her.</p>
 <p>"Huh? R...Rachel?" I called out, genuinely dumbfounded by what I was witnessing.</p>
 <p>She turned toward me, her expression set with a determination I’d seen before but never quite like this. There was something different in her posture, a resolve that suggested this wasn’t a spontaneous decision but something she’d been planning since the moment I’d announced I was staying.</p>
@@ -45,14 +45,14 @@ chapter = 58
 <p>"W...We are!" Rachel replied, her face flushing with embarrassment as she realized how their conversation must have looked to outsiders. She quickly walked past me toward the building, clearly eager to escape the attention.</p>
 <p>I couldn’t help but laugh at her reaction and followed her inside.</p>
 <p>"What can we do to help you guys?" I asked Margaret as we rejoined the main group.</p>
-<p>Since we were going to be staying the night anyway, it seemed only right to contribute to the community’s defensive preparations. Besides, staying busy would help keep my mind off the various worst-case scenarios that kept trying to surface in my thoughts.</p>
+<p>Since we were going to be staying the night anyway, it seemed only right to contribute to the community’s defensive preparations. Besides, staying busy would help keep my mind off the various worstcase scenarios that kept trying to surface in my thoughts.</p>
 <p>Margaret’s face lit up with genuine appreciation. "If you’re willing, we could really use help filling the gap left in the southern perimeter after the barrier was destroyed. Several of our people are currently working in that area, trying to patch the hole with cars and whatever else we can find before nightfall."</p>
 <p>I nodded. "What about you, Rachel?"</p>
 <p>"I’ll help as well," she said without hesitation, already looking toward the area Margaret had indicated.</p>
 <p>With our roles decided, we followed Margaret through a series of corridors that led to the back of the main building. She guided us to another exit I hadn’t noticed during our earlier tour, and we stepped outside into the southern side of the Municipal Office of Jackson Township.</p>
 <p>The area was bustling with activity as community members worked frantically to address the security breach. But when I got my first good look at the damage, I felt my blood run cold.</p>
 <p>What kind of force could have caused this level of destruction?</p>
-<p>The barrier had originally been a typical chain-link fence reinforced with additional wire, concrete barriers, and metal plating—the kind of improvised fortification that had become standard in survivor communities. But now it looked like it had been hit by some kind of explosive device, or maybe struck by lightning. The metal was twisted and blackened, with edges that looked almost melted.</p>
+<p>The barrier had originally been a typical chainlink fence reinforced with additional wire, concrete barriers, and metal plating—the kind of improvised fortification that had become standard in survivor communities. But now it looked like it had been hit by some kind of explosive device, or maybe struck by lightning. The metal was twisted and blackened, with edges that looked almost melted.</p>
 <p>The destruction had created a gap that stretched for dozens of meters, leaving the community completely exposed from this direction. People were working desperately to fill the space—some were maneuvering abandoned cars into position to create a makeshift barrier, while others dragged concrete blocks, metal sheets, and anything else that might slow down an attacking force.</p>
 <p>But as I studied the damage more closely, what struck me most was the precision of the destruction. This wasn’t the random violence of desperate scavengers or the chaotic damage that infected creatures might cause. This was deliberate, and calculated.</p>
 <p>I desperately wanted to convince myself that this was all just some terrible coincidence—maybe another group of survivors with malicious intent, targeting this small haven out of desperation or cruelty. But the pattern was becoming too clear to ignore, too deliberate to dismiss.</p>
@@ -71,12 +71,12 @@ chapter = 58
 <p>Rachel stepped closer to me, and I could see the determination in her eyes despite the obvious danger.</p>
 <p>Mark’s eyebrows shot up in genuine surprise. "Are you guys serious? You’re actually willing to go out there?"</p>
 <p>I glanced at him, confused by his reaction. "Is there a problem?"</p>
-<p>He laughed, but there was no humor in it—just a bitter acknowledgment of the world’s harsh realities. "Most people hear ’go grab cars from infected-infested streets’ and suddenly remember they have somewhere else to be."</p>
+<p>He laughed, but there was no humor in it—just a bitter acknowledgment of the world’s harsh realities. "Most people hear ’go grab cars from infectedinfested streets’ and suddenly remember they have somewhere else to be."</p>
 <p>"We’re not most people," Rachel said quietly smiling.</p>
 <p>Mark studied us both again, this time with what might have been a hint of respect. "Alright then. Be my guests. Just don’t say I didn’t warn you when things get messy out there."</p>
 <p>The afternoon sun cast long shadows across the abandoned street as Rachel and I made our way toward the scattered vehicles.</p>
 <p>"How about this one?" Rachel asked, pointing to a small yellow car parked near a gas station about fifty yards from the community’s perimeter.</p>
-<p>I surveyed the car with a practiced eye. It was compact but sturdy-looking, with enough dents and scratches to show it had seen better days but was still intact enough to serve as part of their barrier. "Yeah, that should work. Let’s check it out."</p>
+<p>I surveyed the car with a practiced eye. It was compact but sturdylooking, with enough dents and scratches to show it had seen better days but was still intact enough to serve as part of their barrier. "Yeah, that should work. Let’s check it out."</p>
 <p>As we approached the vehicle, I spotted movement near the station’s small convenience store. Three infected shambled aimlessly between the fuel pumps, their torn clothing fluttering in the slight breeze. They hadn’t noticed us yet, but that wouldn’t last long.</p>
 <p>"I’ll handle them," I told Rachel, pulling my axe from my belt.</p>
 <p>She nodded and moved toward the car while I approached the infected.</p>
@@ -99,7 +99,7 @@ chapter = 58
 <p>Damn it.</p>
 <p>I sighed deeply, knowing she was right. She deserved to know, especially given what it meant for her own safety.</p>
 <p>"I guess you’re right," I admitted, leaning back against an empty shelf.</p>
-<p>The words I’d been dreading to speak hung in the air between us like a loaded weapon. There would be no going back after this, no more comfortable illusions or half-truths. Rachel was about to learn just how dangerous her association with me really was.</p>
+<p>The words I’d been dreading to speak hung in the air between us like a loaded weapon. There would be no going back after this, no more comfortable illusions or halftruths. Rachel was about to learn just how dangerous her association with me really was.</p>
 <p>"You remember when I told you about the Dullahan Virus—how it infected you that night?" I began, watching her face carefully.</p>
 <p>"Yes, I remember." She nodded, but I could see the wariness creeping into her eyes.</p>
 <p>I took a deep breath, steeling myself for her reaction. "The infected... they’re attracted to the virus."</p>

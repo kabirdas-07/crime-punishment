@@ -48,7 +48,7 @@ chapter = 73
 <p>This was exactly the kind of observation I’d been hoping no one would make, the kind of attention that could unravel the carefully maintained fiction that nothing unusual was happening between Elena and me.</p>
 <p>"W... wait, Daisy, you’re thinking too far—" I started to protest, but she was beyond listening now.</p>
 <p>"I... I thought you wanted to get strong for Elena because you like her!" The words burst out of her like a dam breaking, loud enough that I was certain everyone in the house could hear them.</p>
-<p>The silence that followed was deafening. Even the sizzling from Rachel’s pan seemed to quiet, as if the entire house was holding its breath. I could feel eyes on me from every direction—Rachel had gone completely still at the stove, her spatula suspended in mid-flip, while Rebecca stood frozen with an egg still in her hand, her expression shifting between surprise and something that looked almost like concern, concern not for me but toward Rachel’s weird reaction.</p>
+<p>The silence that followed was deafening. Even the sizzling from Rachel’s pan seemed to quiet, as if the entire house was holding its breath. I could feel eyes on me from every direction—Rachel had gone completely still at the stove, her spatula suspended in midflip, while Rebecca stood frozen with an egg still in her hand, her expression shifting between surprise and something that looked almost like concern, concern not for me but toward Rachel’s weird reaction.</p>
 <p>Liu Mei’s book had lowered just enough for me to see her eyes, dark and analytical, watching the scene unfold with the detached interest of a scientist observing an experiment. Even she seemed curious to see how I would handle this unexpected exposure.</p>
 <p>"T... That’s a misunderstanding," I managed to say, my voice sounding strained even to my own ears. "I was just..."</p>
 <p>I wanted to deny it outright, to insist that Elena and I were nothing more than fellow survivors thrown together by circumstances. But the words stuck in my throat, weighted down by the memory of the previous night, by the genuine connection we’d shared.</p>
@@ -62,7 +62,7 @@ chapter = 73
 <p>I loved Sydney and I loved Rachel.</p>
 <p>And Elena....similarly.</p>
 <p>The thought of anyone else being with her, of losing her to someone else, sent a possessive surge through me that I couldn’t deny.</p>
-<p>That could only be love, right? Maybe a weird, complicated, virus-influenced form of love, but still love nonetheless.</p>
+<p>That could only be love, right? Maybe a weird, complicated, virusinfluenced form of love, but still love nonetheless.</p>
 <p>Part of me knew I should sit down with all three of them—Sydney, Rachel, and Elena—and have an honest conversation about my feelings, about what was happening between us. But the very thought made my stomach clench with anxiety. I was chickening out, and I knew it. The discussion itself would be too fucked up, too complex.</p>
 <p>I needed to understand their thoughts about me first, needed to gauge where I stood before making any decisions that could change everything.</p>
 <p>"No... no, thank you for answering," Daisy said suddenly. "But if you really do like Elena, I will support you, Ryan!"</p>

@@ -44,7 +44,7 @@ chapter = 287
 <p>Cindy looked at it.</p>
 <p>Then she shivered and hit me in the chest with her open palm.</p>
 <p>I laughed lightly.</p>
-<p>"I’m sorry," I said, pulling her back into my arms before she could hit me again, wrapping both arms around her so she was held against me whether she liked it or not. "I genuinely am. I just, when I am having sex, I stop behaving on my normal settings and start doing things that I haven’t exactly pre-approved. I am a different person during sex."</p>
+<p>"I’m sorry," I said, pulling her back into my arms before she could hit me again, wrapping both arms around her so she was held against me whether she liked it or not. "I genuinely am. I just, when I am having sex, I stop behaving on my normal settings and start doing things that I haven’t exactly preapproved. I am a different person during sex."</p>
 <p>"You are exactly yourself during sex," she said. "That’s the whole point. That is the actual you, when you stop managing everything."</p>
 <p>I thought about that for a moment.</p>
 <p>"So the actual me is the very inconsiderate person who just casually attempted to have anal sex with you?"</p>

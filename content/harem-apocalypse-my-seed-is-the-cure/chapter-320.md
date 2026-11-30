@@ -76,7 +76,7 @@ chapter = 320
 <p>Cindy looked at the bag. She looked at Sydney. She thought briefly about taking the moral high ground.</p>
 <p>Then she reached in and took a handful.</p>
 <p>The crunch was really satisfying. She ate them without apology.</p>
-<p>Her eyes drifted over to Christopher, who was working his way steadily through the ravioli with the determination of a man who had been through enough in the last twenty-four hours that nobody was allowed to comment on his food choices.</p>
+<p>Her eyes drifted over to Christopher, who was working his way steadily through the ravioli with the determination of a man who had been through enough in the last twentyfour hours that nobody was allowed to comment on his food choices.</p>
 <p>"How are you doing, Christopher?" She asked, her voice shifting into something more concern. "You’re really okay to be moving around like this?"</p>
 <p>"I’m fine," he said. "Everyone keeps looking at me like I’m about to fall apart. I didn’t get shot, I’m fine."</p>
 <p>"You got hit by a Symbiote tentacle, Chris!" Sydney said, louder than necessary. "That is objectively worse than getting shot and everyone here knows it!"</p>

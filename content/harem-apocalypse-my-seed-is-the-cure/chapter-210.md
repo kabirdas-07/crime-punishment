@@ -19,7 +19,7 @@ chapter = 210
 <p>"Well, those aren’t really their houses," I pointed out, pulling the car to a stop near the edge of the gathered vehicles. "Not in any meaningful sense."</p>
 <p>There was an extremely high probability that the former residents of these homes were dead now—killed in the initial outbreak, transformed into Infected, or fallen victim to any number of other apocalyptic hazards. Moving into those houses, sleeping in beds that had belonged to the deceased, eating from their kitchens, living among their abandoned possessions—it would feel wrong. Awkward at best, deeply creepy at worst. Some psychological boundary that most people weren’t quite ready to cross yet.</p>
 <p>"From now on, no place is really going to belong to us in the way homes used to," I said. "You’d better get used to that idea. The concept of ownership, I mean...of having a space that’s truly yours—that’s a luxury from the old world."</p>
-<p>Ever since I’d lost my actual home roughly three months ago—god, had it really only been three months? It felt like years—I’d been forced to adjust to this new reality. I doubted I could ever recover that profound sensation of belonging, that deep-rooted feeling of security I’d experienced when living with my mom in our apartment.</p>
+<p>Ever since I’d lost my actual home roughly three months ago—god, had it really only been three months? It felt like years—I’d been forced to adjust to this new reality. I doubted I could ever recover that profound sensation of belonging, that deeprooted feeling of security I’d experienced when living with my mom in our apartment.</p>
 <p>But when we’d all been together in that house in Jackson Township—me, the girls, Christopher, all of us crammed into borrowed space—despite the strangeness of the arrangement, despite knowing it wasn’t really ours, it had felt closer to home than anywhere else since the beginning of that nightmare.</p>
 <p>I pulled the car to a complete stop in front of what had become the community’s central gathering area and killed the engine.</p>
 <p>"Stay there for a second," I said to Clara, already opening my door.</p>
@@ -35,11 +35,11 @@ chapter = 210
 <p>"Oh thank god, they’re finally back!"</p>
 <p>Sydney’s voice rang out across the street. I looked up to see her standing near one of the houses, a wide grin spreading across her face as she turned to Rachel, who was approaching with obvious worry etched into her features.</p>
 <p>"Told you, Rachel," Sydney continued. "Didn’t I say they’d be perfectly alright? You worry too much!"</p>
-<p>Rachel completely ignored Sydney’s self-congratulatory commentary, her focus entirely on us as she broke into a jog. "Ryan! Clara!" She called out, worried "Are you okay?"</p>
+<p>Rachel completely ignored Sydney’s selfcongratulatory commentary, her focus entirely on us as she broke into a jog. "Ryan! Clara!" She called out, worried "Are you okay?"</p>
 <p>"Better now, yes," Clara replied with a tired but genuine smile. "A bit worse for wear, but nothing that won’t heal."</p>
 <p>"Just take her straight to Ivy so she can—" I started to say.</p>
 <p>"There’s no need for that."</p>
-<p>I turned to see Ivy standing there, her ever-present white medical coat somehow still pristine despite the apocalyptic conditions we were living in. She looked exactly as composed as ever.</p>
+<p>I turned to see Ivy standing there, her everpresent white medical coat somehow still pristine despite the apocalyptic conditions we were living in. She looked exactly as composed as ever.</p>
 <p>"Ivy..." I called.</p>
 <p>She stared at me for a long moment, her eyes seeming to look directly through my soul.</p>
 <p>It seemed to last forever until her attention shifted to Clara, and I felt myself relax slightly.</p>
@@ -60,7 +60,7 @@ chapter = 210
 <p>"It’s getting worse, yes," he whispered directly into my ear. "Much worse. She’s fully committed to the superhero narrative now."</p>
 <p>Despite the absurdity of Sydney’s increasingly theatrical behavior, her words had triggered a different train of thought in my mind. That phrase about responsibility reminded me, oddly enough, of Emily—and the fact that I still needed to tell everyone about encountering her, about her current situation.</p>
 <p>"Save you from what?"</p>
-<p>We all stopped mid-stride and turned as one to see Wanda standing several yards away.</p>
+<p>We all stopped midstride and turned as one to see Wanda standing several yards away.</p>
 <p>She stood perfectly still, her posture rigid and defensive, arms crossed tightly across her chest. The afternoon sunlight caught her white hair, making it seem to glow even more bright, while her red eyes fixed on our group or rather me.</p>
 <p>"Are you sure you should be out here?" I asked before I could think better of it. "I mean... under direct sunlight like this?"</p>
 <p>The moment the words left my mouth, I knew I’d made a mistake. Wanda’s eyes narrowed.</p>
@@ -69,7 +69,7 @@ chapter = 210
 <p>"Well, she might be suffering from albinism or something similar, but that doesn’t mean she’s going to burst into flames in sunlight, you know?" Sydney interrupted. "I mean, yes, her face is extremely pale and she looks physically weak compared to most of us, but she can obviously tolerate sun exposure just fine! You can’t treat her like she’s some kind of fragile porcelain doll or vampire who’ll disintegrate if touched by daylight! That’s incredibly insensitive!"</p>
 <p>"Here she was, lecturing Ryan about being tactful," Cindy muttered, rolling her eyes.</p>
 <p>"Yeah, she just made the situation about a hundred times worse than Ryan’s original comment," Christopher added, wincing sympathetically.</p>
-<p>I looked back at Wanda and realized with sinking dread that her expression had indeed grown even more severe during Sydney’s well-intentioned but thoroughly misguided defense.</p>
+<p>I looked back at Wanda and realized with sinking dread that her expression had indeed grown even more severe during Sydney’s wellintentioned but thoroughly misguided defense.</p>
 <p>Without a word, she turned sharply on her heel and began walking away.</p>
 <p>"Wait," I called out, my legs carrying me forward before I’d consciously decided to move.</p>
 <p>I caught up to her in a few quick strides and reached out, my hand gently grasping her forearm to stop her retreat. She froze at the contact but didn’t turn to face me immediately.</p>

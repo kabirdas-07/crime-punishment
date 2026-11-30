@@ -12,7 +12,7 @@ chapter = 36
 <p>"As expected of you, Ryan," Sydney said, though her casual tone couldn’t mask the relief flickering in her eyes. "You survived this mess with Elena and came out unscathed." She didn’t seem surprised to see me, but I caught the way her rigid posture relaxed slightly when she confirmed we were both alive.</p>
 <p>"Yeah, it was difficult, but we made it through," I replied, my voice hoarser than I’d expected. "And that..." I paused, my attention caught by something unexpected. "Could it be?"</p>
 <p>My gaze fixed on the device Cindy was carefully adjusting—a complex array of dials, switches, and meters that looked like it belonged in a museum rather than a high school office.</p>
-<p>"Yeah," Cindy beamed at me, her face lighting up with a genuine smile. "It’s a short-wave radio, and it actually works."</p>
+<p>"Yeah," Cindy beamed at me, her face lighting up with a genuine smile. "It’s a shortwave radio, and it actually works."</p>
 <p>"Really?" Elena asked, hope blooming in her voice as she stepped forward eagerly. Too eagerly, perhaps—she winced slightly, a barely perceptible catch in her breath as a tender ache between her legs.</p>
 <p>Sydney’s eyebrows raised at Elena’s subtle grimace. "Are you okay?"</p>
 <p>"Ah... yes. Don’t worry about it," Elena replied quickly, color rising in her cheeks as she avoided my gaze. I felt a corresponding flush of heat in my own face.</p>
@@ -21,7 +21,7 @@ chapter = 36
 <p>"So you can actually send distress signals?" I asked, approaching Cindy while trying to push aside the lingering awareness of Elena’s proximity. The radio looked impossibly complex—dozens of knobs and switches that might as well have been hieroglyphics to me.</p>
 <p>"Yes, I’ve already transmitted on as many frequencies as possible, casting as wide a net as I can," Cindy explained, her fingers moving with across the controls. "I’ve been broadcasting our location and situation continuously."</p>
 <p>"Wow, you actually know how to operate this thing?" Jason asked, genuine admiration in his voice as he peered over her shoulder at the intimidating array of controls.</p>
-<p>I shared his amazement. The short-wave radio looked like something from a bygone era, all analog dials and mechanical switches. Most of the labels were faded or missing entirely, leaving only cryptic markings that spoke to decades of use.</p>
+<p>I shared his amazement. The shortwave radio looked like something from a bygone era, all analog dials and mechanical switches. Most of the labels were faded or missing entirely, leaving only cryptic markings that spoke to decades of use.</p>
 <p>"Yeah," Cindy said with a nostalgic smile that softened her usually serious expression. "My father had something similar in his workshop. He was... he was really into amateur radio when I was younger. Taught me the basics before..." She trailed off, her smile faltering slightly.</p>
 <p>"So now we just wait?" Sydney asked, breaking the momentary silence that had fallen over the group.</p>
 <p>"We wait, but we can’t assume anyone received our initial transmissions," Cindy replied, her focus returning to the task at hand. "The best strategy is to keep broadcasting on all available frequencies until someone—anyone—picks up our signal. If the whole world hasn’t gone to hell, there should be military installations or emergency services monitoring these bands."</p>
@@ -69,7 +69,7 @@ chapter = 36
 <p>"Y...yeah, I should probably go too," Elena said, raising her hand with obvious embarrassment.</p>
 <p>"I’ll join you as well," Sydney added pragmatically. "No point in being uncomfortable during what could be a long journey."</p>
 <p>"I think I’ll need to go after you girls," I admitted, glancing at Christopher who nodded in agreement.</p>
-<p>"Yeah, man," Christopher laughed/ "The fear kept me focused before, but now I really need to release all this built-up tension."</p>
+<p>"Yeah, man," Christopher laughed/ "The fear kept me focused before, but now I really need to release all this builtup tension."</p>
 <p>"Same here," Jason chuckled nervously, adjusting the strap of his backpack.</p>
 <p>"Let’s check the restroom first," I said, leading our small group out of the director’s office.</p>
 <p>The faculty restroom was indeed nearby, its location marked by a small brass nameplate that seemed absurdly formal given our current circumstances. Christopher and I took point, pushing open the door.</p>
@@ -78,7 +78,7 @@ chapter = 36
 <p>The sound of running water and muffled conversations filtered through the door, punctuated by occasional sighs of relief.</p>
 <p>When they emerged, looking somewhat refreshed despite everything, it was our turn to use the adjacent men’s room. Like its counterpart, it bore the signs of whatever chaos had erupted in the school, but it was blissfully vacant.</p>
 <p>We took our time, doing more than just addressing biological necessities. The running water felt like a benediction as we splashed it on our faces, washing away the grime and dried sweat that had accumulated during our ordeal. We refilled our water bottles with the lukewarm tap water, and Christopher and I even managed to rinse some of the blood and debris from our arms and hands.</p>
-<p>"God, I never thought I’d miss hot showers this much," Jason muttered, attempting to finger-comb his disheveled hair into some semblance of order.</p>
+<p>"God, I never thought I’d miss hot showers this much," Jason muttered, attempting to fingercomb his disheveled hair into some semblance of order.</p>
 <p>"We don’t know when we’ll get another chance to clean up properly," I replied, wringing out my shirt as best I could. The fabric was stained beyond repair, but at least it felt less oppressive against my skin.</p>
 <p>Once we’d all made ourselves as presentable as possible under the circumstances, we regrouped and made our way back toward the rooftop access.</p>
 <p>The conversation flowed more easily now, punctuated by the occasional nervous laugh or shared observation about our situation. Our little time together brought us quite closer and contrary to my classmates from my high school I felt more comfortable with these people.</p>
@@ -93,7 +93,7 @@ chapter = 36
 <p>"It’s just a bit of tenderness, Ryan. Nothing I can’t manage. I’m not about to become dead weight because of some temporary soreness...."</p>
 <p>"Good then," I said relieved.</p>
 <p>"Here I go," Christopher called out, taking several quick steps before launching himself across the gap with impressive form. He landed with a solid thud and a triumphant grin, immediately turning to wave us over.</p>
-<p>"Show-off," I muttered, but I was already positioning myself for my own jump. This time, I was determined to make it look effortless—no more embarrassing near-misses that would draw unwanted attention to my unusual physical capabilities.</p>
+<p>"Showoff," I muttered, but I was already positioning myself for my own jump. This time, I was determined to make it look effortless—no more embarrassing nearmisses that would draw unwanted attention to my unusual physical capabilities.</p>
 <p>I took a running start, my muscles coiling with carefully controlled power before I launched myself through the air. The sensation of flight lasted only seconds, but I had to consciously hold back to avoid overshooting the landing by a dangerous margin.</p>
 <p>"Damn, Ryan!" Christopher exclaimed as I landed with perfect balance. "It looked like you practically flew across. That was some serious hangtime."</p>
 <p>I shrugged, trying to appear nonchalant while internally cursing my lack of subtlety. "Must be all that adrenaline," I said, hoping he’d buy the explanation.</p>

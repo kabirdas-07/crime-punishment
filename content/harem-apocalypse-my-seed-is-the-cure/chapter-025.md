@@ -19,14 +19,14 @@ chapter = 25
 <p>I admired her focus even as my own stomach threatened to rebel. There was no time for weakness now.</p>
 <p>Four more infected remained between us and the stairwell. My heart hammered against my ribs as I assessed the situation. Four against one—with two civilians depending on me for protection. One wrong move, one moment of hesitation, and we’d all be dead.</p>
 <p>The worst part was knowing about my ace in the hole—my ability to freeze time for ten precious seconds. But it came with a brutal limitation: once used, I’d have to wait a full ten minutes before I could use it again. In a situation like this, where we might encounter multiple groups of infected, using it prematurely could doom us all later.</p>
-<p>Alright, I told myself, gripping the blood-slicked knife tighter. You can do this. You have to do this.</p>
+<p>Alright, I told myself, gripping the bloodslicked knife tighter. You can do this. You have to do this.</p>
 <p>The second infected was standing near an open classroom door, his head tilted at an unnatural angle as he stared at something only he could see. Instead of attempting another messy decapitation, I decided on a different approach.</p>
 <p>Moving like a shadow, I crept up behind him and drove my knife deep into his throat from behind. Before he could make a sound, I grabbed him by the shoulders and shoved him hard through the open classroom doorway, slamming the door shut behind him. The muffled thumps and scratches from the other side told me he was still active, but trapped.</p>
 <p>The third infected had begun to turn at the sound, his clouded eyes searching for the source of the disturbance. I didn’t give him the chance to focus.</p>
 <p>Racing forward, I grabbed his head in both hands and slammed it against the nearest door with all the force I could muster. The impact sent a shock through my arms—these things were unnaturally strong, their bodies seemingly immune to the normal limitations of human physiology.</p>
 <p>But I was stronger. I had to be.</p>
 <p>The infected struggled against my grip, his fingers clawing at my arms with surprising coordination. Black, putrid flesh hung in strips from his neck where the infection had taken hold. What had once been a fellow Lexington Charter student—someone who’d walked these same halls, attended the same classes, maybe even shared lunch in the cafeteria—was now nothing more than a predatory shell.</p>
-<p>I pressed my knee against his back for leverage and brought my knife up, sawing through the diseased flesh of his neck with mechanical precision. More blood sprayed across my already-stained clothes, but I pushed through the revulsion. This was survival, pure and simple.</p>
+<p>I pressed my knee against his back for leverage and brought my knife up, sawing through the diseased flesh of his neck with mechanical precision. More blood sprayed across my alreadystained clothes, but I pushed through the revulsion. This was survival, pure and simple.</p>
 <p>The wet sound of the blade cutting through vertebrae would haunt my dreams for years to come.</p>
 <p>When I turned back toward the corridor, my blood ran cold. The fourth infected—a girl who couldn’t have been older than a sophomore—was shambling directly toward us, her mouth open in a soundless moan that somehow managed to be more terrifying than any scream.</p>
 <p>"R...Ryan!" Alisha’s voice cracked with terror.</p>
@@ -45,7 +45,7 @@ chapter = 25
 <p>Elena didn’t hesitate. She raised the chair leg again, tears streaming down her face as she brought it down a second time, then a third. Each impact was accompanied by sounds that no human should ever have to hear, but she didn’t stop until the fingers finally relaxed their death grip on her sister’s ankle.</p>
 <p>"Move, move, move!" I shouted, grabbing both sisters and pushing them toward the stairwell.</p>
 <p>Behind us, the other three infected were closing in, their moans growing louder as they scented blood. We reached the stairs just as I heard the wet slapping of their feet against the linoleum floor.</p>
-<p>Alisha was limping slightly, her ankle already swelling from the infected’s grip and because she twisted it a little because of a quick movement, but she kept pace as we began our ascent. Elena was sobbing quietly, the broken chair leg still clutched in her white-knuckled grip, but she didn’t slow down.</p>
+<p>Alisha was limping slightly, her ankle already swelling from the infected’s grip and because she twisted it a little because of a quick movement, but she kept pace as we began our ascent. Elena was sobbing quietly, the broken chair leg still clutched in her whiteknuckled grip, but she didn’t slow down.</p>
 <p>"Almost there," I panted as we climbed up to the second floor.</p>
 <p>But seeing Alisha somewhat struggling to climb up I went toward her. "Lean on my shoulder." I saidK.</p>
 <p>Alisha looked at me and nodded.</p>
@@ -63,7 +63,7 @@ chapter = 25
 <p>The second floor corridor stretched before us.</p>
 <p>I spotted the first classroom door—Room 2A, according to the small placard beside it. Without hesitation, I grabbed the handle and pushed it open, praying we’d find it empty.</p>
 <p>Elena limped in behind me, her breathing labored from our flight up the stairs. She immediately moved to close the door, her hands shaking as she turned the lock with a soft click that sounded impossibly loud in the sudden quiet.</p>
-<p>But our relief was short-lived.</p>
+<p>But our relief was shortlived.</p>
 <p>"Grrr!"</p>
 <p>The low growl came from the shadows at the back of the classroom, followed immediately by three more. As my eyes adjusted to the dim lighting filtering through the windows, I saw them—four infected students who had been trapped in here since the initial outbreak.</p>
 <p>"Are you kidding me?" I muttered under my breath. We’d fled from one group of infected only to trap ourselves with another.</p>
@@ -76,9 +76,9 @@ chapter = 25
 <p>"I... I’m sorry about your head," she said, the words seeming to cause her physical pain. "I was scared and I—"</p>
 <p>I almost laughed at the timing. Here we were, facing down four infected in a locked classroom, and she was choosing now to apologize. But there was something touching about it too. It seemed that facing death was the only thing capable of humbling Elena’s pride, and beneath all that bluster, she really was a good person.</p>
 <p>"Don’t worry about it," I replied, raising my knife as the infected began to move toward us. "We all do stupid things when we’re scared."</p>
-<p>The first two infected reached us simultaneously, their movements uncoordinated but filled with predatory hunger. Elena raised her makeshift weapon while I made a split-second decision.</p>
+<p>The first two infected reached us simultaneously, their movements uncoordinated but filled with predatory hunger. Elena raised her makeshift weapon while I made a splitsecond decision.</p>
 <p>Time to use my ace in the hole.</p>
-<p>I activated my time-freeze ability, and suddenly the world went completely silent. The infected froze mid-stride, their grasping hands suspended in the air like grotesque statues. Elena’s chair leg was caught mid-swing, and even the dust motes in the air seemed to hang motionless.</p>
+<p>I activated my timefreeze ability, and suddenly the world went completely silent. The infected froze midstride, their grasping hands suspended in the air like grotesque statues. Elena’s chair leg was caught midswing, and even the dust motes in the air seemed to hang motionless.</p>
 <p>Ten seconds. That’s all I had.</p>
 <p>I moved with desperate efficiency, driving my knife deep into the skull of the infected directly in front of me. The blade penetrated with surprising ease—whatever process had reanimated these corpses had apparently made their bones more brittle. I grabbed the body and used it as a battering ram against the second infected, sending both creatures stumbling toward the window.</p>
 <p>With a grunt of effort, I hefted the first body and hurled it through the glass. The window exploded outward in a shower of crystalline fragments, and the infected disappeared into the courtyard below with a distant crash.</p>
@@ -95,7 +95,7 @@ chapter = 25
 <p>Tightening my grip around its throat, I pivoted and slammed the creature against the already damaged window. The remaining glass exploded outward, and I shoved the infected through the opening. It disappeared into the courtyard below.</p>
 <p>But when I turned back to help the sisters, my heart nearly stopped.</p>
 <p>The infected attacking Elena had managed to force her backward against a desk, its face mere inches from hers. Saliva dripped from its open mouth as it tried to bite down on her neck, held back only by Elena’s desperate hands pressed against its chest and Alisha’s grip on its shoulders.</p>
-<p>"Grra!" The infected let out another bone-chilling moan as I appeared behind it.</p>
+<p>"Grra!" The infected let out another bonechilling moan as I appeared behind it.</p>
 <p>Without hesitation, I drove my knife downward into the base of its skull, angling the blade upward into what remained of its brain. The infected’s movements immediately became sluggish, though it continued to emit weak groaning sounds.</p>
 <p>"Move away, Alisha," I said, and she immediately released her grip and stepped back.</p>
 <p>I wrapped my arm around the infected’s neck in a chokehold and began dragging it toward the broken window. The thing was deadweight now, but still dangerous—I could feel it trying to turn its head to bite my arm.</p>

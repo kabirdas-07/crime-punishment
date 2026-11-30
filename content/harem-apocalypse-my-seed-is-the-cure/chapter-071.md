@@ -1,5 +1,5 @@
 +++
-title = "Chapter 71: Stabilizing Elena [2] [R-18 Contents!]"
+title = "Chapter 71: Stabilizing Elena [2] [R18 Contents!]"
 weight = 71
 [extra]
 chapter = 71
@@ -19,7 +19,7 @@ chapter = 71
 <p>"Haaah—yes!!" Elena cried out, her hips bucking up, her back arching off the bed. She clung to me desperately, pressing my face tighter against her cunt as her body trembled uncontrollably. Another orgasm rippled through her, quick and sharp, leaving her thighs quivering around my head.</p>
 <p>I pulled back slowly, licking my lips, my face hot and flushed, breathing just as hard as she was. Elena lay sprawled on the bed, her hair plastered to her damp skin, her body trembling, her chest heaving as she tried to recover.</p>
 <p>God, she was beautiful like this. And right now, I wanted nothing more than to sink myself inside her.</p>
-<p>I stood and stripped my pants down, my cock springing free—hard, swollen, throbbing with need. The sight of her flushed body, her sweat-slick skin, and that wet, open pussy waiting for me made me groan.</p>
+<p>I stood and stripped my pants down, my cock springing free—hard, swollen, throbbing with need. The sight of her flushed body, her sweatslick skin, and that wet, open pussy waiting for me made me groan.</p>
 <p>"Elena," I whispered, brushing away the messy strands of blond hair sticking to her flushed face.</p>
 <p>Her teary eyes met mine, full of anticipation and something softer. She could barely nod, but she did, giving me silent permission.</p>
 <p>"I’m going in," I told her, my voice rough with restraint.</p>
@@ -47,8 +47,8 @@ chapter = 71
 <p>"Haaan! Y... yessss! Hhhhnnn! S...so deep!" Elena cried out, her moans spilling out. Her voice cracked with need, her face flushed crimson in the flickering candlelight.</p>
 <p>"Elena..." I groaned, my chest tightening as I shifted her legs upward. Carefully but firmly, I lifted her thighs and placed them on my shoulders. The new angle made her gasp sharply, her pussy tightening like a vice as I slid back inside.</p>
 <p>Then I drove into her again. And again.</p>
-<p>It felt different—better. My body surged forward like I was doing push-ups, but instead of strain, I was rewarded with pure, searing pleasure. Each thrust plunged deeper, filling her so completely that her cries turned into broken sobs of ecstasy.</p>
-<p>"Haaaahh! Haaahhh! O-ohhh g-god... haaahnnnn!" She moaned tearfully, her trembling hand rising instinctively toward her chest. Her fingers hovered over her bra, pressing against the curve of her breast as though needing to feel herself to believe what was happening.</p>
+<p>It felt different—better. My body surged forward like I was doing pushups, but instead of strain, I was rewarded with pure, searing pleasure. Each thrust plunged deeper, filling her so completely that her cries turned into broken sobs of ecstasy.</p>
+<p>"Haaaahh! Haaahhh! Oohhh ggod... haaahnnnn!" She moaned tearfully, her trembling hand rising instinctively toward her chest. Her fingers hovered over her bra, pressing against the curve of her breast as though needing to feel herself to believe what was happening.</p>
 <p>I leaned down, sliding the strap of her bra off one shoulder, then the other. The fabric slipped down slowly, revealing her bare breasts.</p>
 <p>My breath caught.</p>
 <p>"Fuck..." I whispered hoarsely. The sight almost made me spill inside her right there. They were perfect—full, compact, soft, glowing under the flickering candlelight.</p>
@@ -63,10 +63,10 @@ chapter = 71
 <p>Her eyes squeezed shut, her lips parting as another wave of moans burst free. "Haaaahhh!! Yessss... I—I feel gooood... sooo gooood!! Hhhhnnn!" She shouted, her voice breaking into a sob of pleasure.</p>
 <p>Her legs wrapped tightly around my shoulders, squeezing as though to hold me inside her forever. Her hips jerked beneath me, awkward and desperate, trying to match my rhythm, trying to meet every thrust despite how overwhelmed her body was.</p>
 <p>She was so beautiful.</p>
-<p>Even in her trembling, even in her flushed, tear-streaked face and the way her body shook beneath mine, Elena looked like something I could lose myself in forever. I wanted to keep her like this—panting, moaning, melting around me—for as long as I could.</p>
+<p>Even in her trembling, even in her flushed, tearstreaked face and the way her body shook beneath mine, Elena looked like something I could lose myself in forever. I wanted to keep her like this—panting, moaning, melting around me—for as long as I could.</p>
 <p>But my body betrayed me. The pressure coiled tighter and tighter inside me until I could hardly breathe. A groan ripped from my throat as I felt my control slipping.</p>
 <p>I slowed my thrusts, pushing deeper with each one, savoring the feel of her warm walls clutching me greedily. My lips trailed back to her chest, kissing her breasts, licking and sucking the soft skin until her back arched with pleasure.</p>
-<p>"Hnnmm! Yesss!" Elena gasped, her lips curving into a dazed, lust-drunk smile. Her eyes fluttered half-closed, her voice breathless and raw.</p>
+<p>"Hnnmm! Yesss!" Elena gasped, her lips curving into a dazed, lustdrunk smile. Her eyes fluttered halfclosed, her voice breathless and raw.</p>
 <p>I moved higher, kissing the curve of her neck, then her chin, before finally pressing my mouth to hers.</p>
 <p>"Hmmm~~" She whimpered into the kiss, her lips trembling but eager, kissing me back with tears shining in her eyes. Her arms rose shakily to cling to my shoulders.</p>
 <p>I deepened the kiss, tasting her moans as I picked up the pace again, thrusting faster, harder, each wet slap echoing in the candlelit room.</p>

@@ -28,7 +28,7 @@ chapter = 243
 <p>"Oh my God, I’m so terrified!" Sydney shouted dramatically, clasping her hands together in mocking fear. "Thank goodness we have Ryan with us! He’ll definitely beat the shit out of Brad if anything happens! My hero and protector!"</p>
 <p>Her theatrical performance earned genuine laughter from everyone nearby who’d heard the exchange.</p>
 <p>I knew I was definitely going to be hearing variations of that mocking praise until the absolute end of my life.</p>
-<p>"That’s right, yeah, just keep laughing at my expense," I scoffed good-naturedly, turning around to check inside the car we’d just positioned, searching for anything potentially useful in the interior.</p>
+<p>"That’s right, yeah, just keep laughing at my expense," I scoffed goodnaturedly, turning around to check inside the car we’d just positioned, searching for anything potentially useful in the interior.</p>
 <p>But before I could properly examine the vehicle, Sydney suddenly jumped onto my back without warning, wrapping her arms around my shoulders and pressing herself against me.</p>
 <p>"You know you’re really cute when you’re embarrassed and trying not to laugh?" She whispered directly into my ear, her breath warm against my skin.</p>
 <p>Then she bit down gently on my earlobe—not hard enough to cause pain, but with definite pressure.</p>
@@ -46,9 +46,9 @@ chapter = 243
 <p>"Alright, I think we’ve done enough fortification work on this section," I said, surveying our progress. "Let’s head back and grab the others who’ve been waiting at that intersection. They’ve been holding position alone long enough."</p>
 <p>"Do we really need all of us to go together just to collect them though?" Sydney asked. "Seems like overkill for a simple pickup."</p>
 <p>"No need for everyone," Martin’s voice came from behind us as he approached with a tired but satisfied smile. "I’ll go call them back. You’ve all been working hard enough."</p>
-<p>"You look absolutely horrible, Martin," Christopher said with a laugh, taking in Martin’s blood-splattered clothing and general disheveled appearance. "Like you went swimming in a pool of Infected blood."</p>
-<p>"Let’s hope you’re not hiding any bite wounds under that manly, blood-soaked exterior," Sydney added.</p>
-<p>Martin rolled his eyes at their teasing. "Any of you self-proclaimed supermen want to accompany me on this simple task?"</p>
+<p>"You look absolutely horrible, Martin," Christopher said with a laugh, taking in Martin’s bloodsplattered clothing and general disheveled appearance. "Like you went swimming in a pool of Infected blood."</p>
+<p>"Let’s hope you’re not hiding any bite wounds under that manly, bloodsoaked exterior," Sydney added.</p>
+<p>Martin rolled his eyes at their teasing. "Any of you selfproclaimed supermen want to accompany me on this simple task?"</p>
 <p>"I’m in," Christopher volunteered immediately with a grin, clearly not bothered by the blood or exhaustion.</p>
 <p>"He specifically asked for a superman, Chris," Sydney pointed out. "And you definitely don’t qualify for that category."</p>
 <p>"Fuck off, Sydney," Christopher snorted without any real heat. "At least I am offering help!"</p>
@@ -96,8 +96,8 @@ chapter = 243
 <p>We systematically collected sofas and other heavy furniture pieces from the rooms on the thirteenth floor, then carefully stacked them in front of the stairwell entrance like an elaborate Tetris puzzle. The goal was creating an obstacle substantial enough that wandering Infected would have tremendous difficulty pushing through, and even if they somehow managed to dislodge the barricade, they wouldn’t have an easy descent to the occupied floors below.</p>
 <p>After completing that fortification, we also took additional time to perform one more thorough verification sweep of the floors from the thirteenth down to the ground level.</p>
 <p>Brad’s earlier provocation genuinely hadn’t affected me emotionally, but he’d actually made a valid point beneath the antagonism. We were the ones who’d cleared the hotel and taken responsibility for declaring it safe. So I wanted to make absolutely certain we hadn’t missed any Infected during our initial sweeps, or that none had somehow slipped inside during our absence working outside.</p>
-<p>After roughly half an hour of careful searching and double-checking every potential hiding spot, we could confidently declare the occupied zone completely clean.</p>
+<p>After roughly half an hour of careful searching and doublechecking every potential hiding spot, we could confidently declare the occupied zone completely clean.</p>
 <p>We emerged from the hotel at perfect timing—just as the rest of our group was arriving back from their various positions. Multiple cars were now parked in an organized line in front of the hotel entrance, their occupants climbing out and gathering.</p>
 <p>But my attention was immediately caught by our distinctive camping van, also parked there among the other vehicles.</p>
-<p>Sydney was standing in front of it, apparently speaking to an extremely flustered-looking Rebecca, whose face was red and her body language agitated.</p>
+<p>Sydney was standing in front of it, apparently speaking to an extremely flusteredlooking Rebecca, whose face was red and her body language agitated.</p>
 <p>And beside them, Daisy was literally crying?</p>

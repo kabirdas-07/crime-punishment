@@ -5,17 +5,17 @@ weight = 23
 chapter = 23
 +++
 
-<p>Her school blouse was half-unbuttoned, revealing a glimpse of white lace underneath, and her hands were frozen mid-motion on the fabric. Her navy blue skirt was wrinkled, and her knee-high socks had fallen down to her ankles. She looked like she’d been in the process of changing clothes when I’d burst in.</p>
+<p>Her school blouse was halfunbuttoned, revealing a glimpse of white lace underneath, and her hands were frozen midmotion on the fabric. Her navy blue skirt was wrinkled, and her kneehigh socks had fallen down to her ankles. She looked like she’d been in the process of changing clothes when I’d burst in.</p>
 <p>For a moment, neither of us moved. The silence stretched between us, broken only by the distant moans of the infected and the sound of my own ragged breathing.</p>
 <p>I slowly averted my gaze, trying to give her some semblance of privacy in this awkward situation. That’s when I noticed the shadow moving in my peripheral vision—someone else was in the room with us.</p>
 <p>"Wait, Elena—" The blonde girl started to say.</p>
 <p>"Uh!" I managed to grunt, but it was too late.</p>
-<p>The second figure had already moved with deadly precision. Something hard and wooden connected with the side of my skull with a sickening crack. Pain exploded through my head like white-hot lightning, and the world tilted sideways before going completely black.</p>
+<p>The second figure had already moved with deadly precision. Something hard and wooden connected with the side of my skull with a sickening crack. Pain exploded through my head like whitehot lightning, and the world tilted sideways before going completely black.</p>
 <p>The last thing I heard was my own body hitting the floor.</p>
 <p>Consciousness returned slowly, like surfacing from deep, dark water. The first sensation was pain—a throbbing, pulsing agony that radiated from the left side of my head down through my neck and shoulders. I could feel something warm and sticky matting my hair, and the metallic taste of blood filled my mouth.</p>
 <p>I groaned softly, trying to focus my eyes. The world swam in and out of focus, shapes blurring together like watercolors in the rain. Gradually, two figures materialized before me, and for a moment, I thought the blow to my head had given me double vision.</p>
 <p>But no—there really were two of them.</p>
-<p>The girl I’d first encountered was still there, her ice-blonde hair now properly arranged and her blouse buttoned up. Her bright blue eyes watched me with a mixture of concern and embarrassment. But beside her stood another girl who looked almost identical—the same ice blonde hair, the same piercing blue eyes, the same delicate features that belonged on a magazine cover rather than in a zombie-infested school.</p>
+<p>The girl I’d first encountered was still there, her iceblonde hair now properly arranged and her blouse buttoned up. Her bright blue eyes watched me with a mixture of concern and embarrassment. But beside her stood another girl who looked almost identical—the same ice blonde hair, the same piercing blue eyes, the same delicate features that belonged on a magazine cover rather than in a zombieinfested school.</p>
 <p>The only difference was their hairstyles. The first girl had gathered her hair into a neat ponytail with a navy blue scrunchie. The second girl whom I caught in the middle of changing clothes wore her hair loose, cascading over her shoulders like a golden waterfall.</p>
 <p>Twins. Beautiful, identical twins.</p>
 <p>Even through the haze of pain and confusion, I couldn’t help but notice how stunning they both were. It seemed like ever since this nightmare had begun, I’d been surrounded by gorgeous women—Emily, Sydney, Rachel and Rebecca. Now these two had joined the collection of breathtaking survivors I’d somehow found myself connected to.</p>
@@ -26,7 +26,7 @@ chapter = 23
 <p>"Wait, he’s awake..." Alisha observed, her voice dropping to a whisper as she noticed my eyes focusing on them.</p>
 <p>Elena immediately raised the bloodied chair leg again, her knuckles white where she gripped it.</p>
 <p>I looked between them, trying to project calm despite the throbbing in my skull and the precarious situation I found myself in. My throat felt dry as sandpaper, and when I spoke, my voice came out as a raspy whisper.</p>
-<p>"Can you release me now..." I asked them, trying to keep my tone non-threatening despite the pain. "Please. I’m not infected—I’m just trying to survive, same as you."</p>
+<p>"Can you release me now..." I asked them, trying to keep my tone nonthreatening despite the pain. "Please. I’m not infected—I’m just trying to survive, same as you."</p>
 <p>"Do you think we’ll believe you?" Elena asked with a suspicious gaze. She raised the broken chair leg higher, her knuckles white against the splintered wood. The makeshift weapon trembled slightly in her grip—whether from fear or adrenaline, I couldn’t tell.</p>
 <p>"If I were infected, I would’ve already turned by now," I said, trying to keep my voice steady despite the throbbing pain in my skull. "Just release me. I need some water." My eyes drifted to my backpack, carelessly tossed aside near the overturned desk.</p>
 <p>Alisha—the one who seemed to be the voice of reason between the two sisters—nodded slowly as she approached my bag. Unlike Elena’s frantic energy, Alisha moved with the careful precision of someone who’d learned to think before acting. She rummaged through my things finally extracting my water bottle.</p>
@@ -44,11 +44,11 @@ chapter = 23
 <p>"Don’t!" Elena’s voice pitched higher, the chair leg raising again. "He could be infected, Alya!"</p>
 <p>That did it. The last thread of my composure snapped like a rubber band stretched too far.</p>
 <p>"I am not fucking infected, you idiot!" The words exploded from me, echoing off the classroom walls with surprising force.</p>
-<p>Elena froze mid-gesture, her mouth falling open in shock. Even Alisha blinked, taken aback by my sudden outburst.</p>
+<p>Elena froze midgesture, her mouth falling open in shock. Even Alisha blinked, taken aback by my sudden outburst.</p>
 <p>I sighed regretting right after to have let my emotions burst out like that.</p>
-<p>When Elena finally recovered, her face flushed red with anger. "W-what did you just say?"</p>
-<p>"I called you an idiot," I said, meeting her glare head-on. "You nearly killed me without even checking whether I was infected or not."</p>
-<p>"Y-you barged in here like one of those things!" Elena shot back, her voice rising. "What did you think I would do?"</p>
+<p>When Elena finally recovered, her face flushed red with anger. "Wwhat did you just say?"</p>
+<p>"I called you an idiot," I said, meeting her glare headon. "You nearly killed me without even checking whether I was infected or not."</p>
+<p>"Yyou barged in here like one of those things!" Elena shot back, her voice rising. "What did you think I would do?"</p>
 <p>"I was running from an infected, you idiot!" The word slipped out again, and I saw her face darken further.</p>
 <p>"Stop calling me an idiot!" Elena’s knuckles went white around the chair leg, and for a moment, I thought she might actually swing it.</p>
 <p>"Elena, calm down." Alisha glanced at her sister sternly. She sighed deeply before she turned back to me, her expression apologetic. "I’m sorry for my sister’s... aggressive behavior. But you have to understand—over the past two days, we’ve had dangerous people attack us. They saw this chaos as an opportunity to kidnap us or do... worse things."</p>
@@ -69,7 +69,7 @@ chapter = 23
 <p>"You said you came with friends?" Alisha’s voice broke through my wandering thoughts,. "Are they..." She trailed off, but the unspoken question hung heavy in the air between us. Dead. Infected. Gone.</p>
 <p>"No," I said quickly, shaking my head. "We got separated when one of the infected jumped me. They went ahead to the third floor while I got dragged down to the first. When I managed to escape, I ran into you two."</p>
 <p>"Third floor?" Alisha raised an eyebrow, something shifting in her expression.</p>
-<p>"Yeah, the library. It was the closest safe-looking spot we could find, and we figured we could barricade ourselves in there." I searched her face for any sign of what she was thinking. "It is safe, right?" The question came out more hopeful than I’d intended, tinged with the desperation I’d been trying to hide.</p>
+<p>"Yeah, the library. It was the closest safelooking spot we could find, and we figured we could barricade ourselves in there." I searched her face for any sign of what she was thinking. "It is safe, right?" The question came out more hopeful than I’d intended, tinged with the desperation I’d been trying to hide.</p>
 <p>The library had been our best guess, our last resort. If it wasn’t secure, Sydney and the others had walked into a trap...</p>
 <p>"No, it’s safe," Alisha said, and I felt my shoulders sag with relief. "Actually, it’s the only safe floor in the building. We and the others have been staying there ever since we cleared out the few infected that had gotten in."</p>
 <p>Wait. Others?</p>

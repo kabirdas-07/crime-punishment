@@ -36,7 +36,7 @@ chapter = 355
 <p>It started forward.</p>
 <p>I waited. Counted the steps. Let it commit to the angle, let it get close enough that there was no margin for error in either direction.</p>
 <p>Then I froze time.</p>
-<p>The world stopped mid-motion, the Hybrid suspended in its own forward lunge, one massive foot lifted, the air around it still. I stepped out from the alcove into the frozen silence and moved fast. I brought the hand axe down first in a deep vertical strike at the junction of neck and shoulder, driving it in hard, then pulled back and let the wind blades surge full through my right arm, dense, sharp, everything I had in one controlled release, and swung through the same line.</p>
+<p>The world stopped midmotion, the Hybrid suspended in its own forward lunge, one massive foot lifted, the air around it still. I stepped out from the alcove into the frozen silence and moved fast. I brought the hand axe down first in a deep vertical strike at the junction of neck and shoulder, driving it in hard, then pulled back and let the wind blades surge full through my right arm, dense, sharp, everything I had in one controlled release, and swung through the same line.</p>
 <p>The neck split cleanly despite the thickness of it. I stepped back, returned to Maribel’s side, and let time go.</p>
 <p>The world exhaled back into motion.</p>
 <p>For a half second nothing happened, just the Hybrid still moving forward on momentum it no longer had a head to direct.</p>
@@ -76,7 +76,7 @@ chapter = 355
 <p>And then Romero’s group came up through them, shoving through the Infected, weapons up. Romero himself turned the corner and his eyes found me across the corridor in less than a second. The smirk came back, the one that didn’t reach his eyes and his rifle swung up.</p>
 <p>I didn’t wait for him to pull the trigger.</p>
 <p>I drove my fist forward and released everything I had.</p>
-<p>The shockwave cracked through the corridor powerfully in a dense concussive burst that hit the air and everything in it simultaneously. The wind blades tore forward in a wide arc, shredding through the Infected clustered between us and catching Romero’s incoming fire mid-air, the bullets deflected and lost in the chaos. Bodies went back. Men stumbled. Romero’s group broke apart under the force of it, scrambling, and before they could regroup they turned and ran up the next flight of stairs.</p>
+<p>The shockwave cracked through the corridor powerfully in a dense concussive burst that hit the air and everything in it simultaneously. The wind blades tore forward in a wide arc, shredding through the Infected clustered between us and catching Romero’s incoming fire midair, the bullets deflected and lost in the chaos. Bodies went back. Men stumbled. Romero’s group broke apart under the force of it, scrambling, and before they could regroup they turned and ran up the next flight of stairs.</p>
 <p>The corridor went still.</p>
 <p>I stood there and felt exhaustion gripping at me. My vision held steady but my breath was coming harder than it should, and there was a greyness at the edges of my awareness that told me I’d drawn down further than I liked. The Time Freeze had already taken its share. That punch had taken most of what was left.</p>
 <p>Maybe I overdid as well to make sure the blades could blast away the bullets.</p>

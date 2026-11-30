@@ -27,7 +27,7 @@ chapter = 292
 <p>Lucy stiffened.</p>
 <p>"Was that a serious statement?" hH continued, the pleasantness thinning into something quieter and more direct. "Because the marines I know about, the real ones, the ones who actually stood for something, they wouldn’t have made it three weeks in Callighan’s setup before walking out or dying on principle. The fact that you’ve been there long enough to be doing his water work says something that your rank doesn’t cover."</p>
 <p>"You don’t know anything about me!" Lucy shouted out with a glare.</p>
-<p>"Thank God for that," Christopher said, with a brief, genuine-seeming smile. "I genuinely don’t want to. I don’t want your biography, I don’t want the backstory, I don’t want the version of events where everything you’ve done makes sense and Callighan’s group looks like the only available option." He settled back in his chair and picked the book back up. "I’m here because someone has to make sure you don’t find a way out of those ropes and turn this place into a problem. That’s it. That’s the full extent of my interest in you."</p>
+<p>"Thank God for that," Christopher said, with a brief, genuineseeming smile. "I genuinely don’t want to. I don’t want your biography, I don’t want the backstory, I don’t want the version of events where everything you’ve done makes sense and Callighan’s group looks like the only available option." He settled back in his chair and picked the book back up. "I’m here because someone has to make sure you don’t find a way out of those ropes and turn this place into a problem. That’s it. That’s the full extent of my interest in you."</p>
 <p>"I’ll tell you exactly what happens when my hands are free," Lucy said, with a threatening glare. "You’ll find out very quickly."</p>
 <p>Christopher raised both hands in a display of exaggerated fright, the book held between two fingers. "Terrifying. I’m rethinking my entire life."</p>
 <p>She held his gaze with the same glare.</p>
@@ -83,7 +83,7 @@ chapter = 292
 <p>The smile didn’t move. His grip didn’t tighten and his hand didn’t shake the slightest.</p>
 <p>She’d met boys with guns before. She’d met frightened teenagers playing at authority and men who needed you afraid of them to feel secure and every variation of false threat in between. She was good at reading the difference.</p>
 <p>This wasn’t any of those.</p>
-<p>She thought about the gray-eyed one again. The trembling in the walls, the feeling in the room when he’d looked at her. She’d assumed it was the boy himself that was wrong, and she’d assumed these ones around him were the ordinary kind of teenager.</p>
+<p>She thought about the grayeyed one again. The trembling in the walls, the feeling in the room when he’d looked at her. She’d assumed it was the boy himself that was wrong, and she’d assumed these ones around him were the ordinary kind of teenager.</p>
 <p>She was revising that.</p>
 <p>Be it Ryan or Christopher, clearly they didn’t seem normal at all.</p>
 <p>"Fine," she said. "I’ll be good."</p>

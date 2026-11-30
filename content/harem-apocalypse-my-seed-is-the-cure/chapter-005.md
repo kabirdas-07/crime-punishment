@@ -23,7 +23,7 @@ chapter = 5
 <p>I blinked rapidly, trying to orient myself. We were still in the storage closet, still surrounded by the musty smell of old cardboard and cleaning supplies and slightly our remnant of sex. But something was different.</p>
 <p>"How long was I out?" I asked. I tried to sit up, and Emily helped me, her hands gentle but trembling with excitement.</p>
 <p>"Look outside," she said, pointing toward the small window near the ceiling. "It’s night now."</p>
-<p>I followed her gaze and felt my stomach drop. The window that had shown bright afternoon sunlight when we’d first hidden in here now revealed the deep purple-black of night. Stars twinkled in the distance, and the pale glow of the moon cast everything in silver shadows.</p>
+<p>I followed her gaze and felt my stomach drop. The window that had shown bright afternoon sunlight when we’d first hidden in here now revealed the deep purpleblack of night. Stars twinkled in the distance, and the pale glow of the moon cast everything in silver shadows.</p>
 <p>"How is that possible?" I whispered, staring at the impossible passage of time. "We should be... we should be dead by now. Or worse."</p>
 <p>Emily’s hand found mine, her fingers intertwining with mine in a grip that was both desperate and relieved. "I don’t know. Maybe the bites weren’t as deep as we thought? Maybe we got lucky?"</p>
 <p>I looked down at my leg, rolling up my pant to examine the place where the infected had sunk its teeth into my flesh. Both Emily and I gasped at the same time.</p>
@@ -43,17 +43,17 @@ chapter = 5
 <p>"No," I said, opening my eyes to meet hers. "I don’t think it was just a dream. I think... I think something was trying to tell me something important. Something about what’s happening to the world, and maybe... maybe about what I’m supposed to do about it."</p>
 <p>Emily nodded slowly, and I could see the wheels turning in her mind. "If you’re right," she said, "if your... if what we did really did cure me, then that means..."</p>
 <p>"Wait, Emily," I said, my voice catching slightly as I stared at her in disbelief. "Are you actually believing me? About all of this?"</p>
-<p>The whole concept felt surreal—curing a zombie infection through sex and climax sounded like something straight out of a poorly written adult game, not reality. I half-expected her to start laughing at any moment, to tell me I was being ridiculous and that we needed to focus on the real world.</p>
+<p>The whole concept felt surreal—curing a zombie infection through sex and climax sounded like something straight out of a poorly written adult game, not reality. I halfexpected her to start laughing at any moment, to tell me I was being ridiculous and that we needed to focus on the real world.</p>
 <p>But Emily’s green eyes held mine with startling intensity, no trace of mockery or disbelief in them. "You believe it, don’t you?" she said softly. "And besides, how else do we explain this?" She gestured to her arm, where the vicious bite wound had transformed into nothing more than a faded scar. "Wounds like that don’t heal in a matter of hours, Ryan. Something extraordinary happened here."</p>
-<p>I felt the tension in my shoulders ease slightly. She was right—the physical evidence was undeniable. Whatever had happened between us, whatever that strange dream-voice had told me, the results were impossible to ignore.</p>
+<p>I felt the tension in my shoulders ease slightly. She was right—the physical evidence was undeniable. Whatever had happened between us, whatever that strange dreamvoice had told me, the results were impossible to ignore.</p>
 <p>"Right..." I nodded slowly, still trying to wrap my mind around it all.</p>
 <p>Without warning, Emily stepped forward and wrapped her arms around me, pulling me into a tight embrace that caught me completely off guard. Her body pressed against mine, warm and alive, and I could feel her heart beating rapidly against my chest.</p>
-<p>"E-Emily?" I stammered, my arms hovering uncertainly around her.</p>
+<p>"EEmily?" I stammered, my arms hovering uncertainly around her.</p>
 <p>"Thank you, Ryan," she whispered against my shoulder. "Thank you for saving me."</p>
 <p>Her words made something twist uncomfortably in my stomach. "I—I didn’t do anything," I protested weakly. "You were the one who suggested we... have sex. If anything, I should be thanking you for being willing to... with someone like me."</p>
 <p>Emily pulled back just enough to look at me, her hands still resting on my shoulders. "Don’t you dare belittle yourself like that," she said. "You had the key to this storage closet. If you hadn’t, we would have been caught by those things out there. You saved my life twice today."</p>
 <p>I ran a hand through my hair, still struggling to process everything. "Saving lives through sex," I muttered. "This is absolutely insane."</p>
-<p>A thoughtful expression crossed Emily’s face, and I could practically see the gears turning in her mind. "We’ll need to test the theory," she said matter-of-factly. "To make sure we’re right about how this works."</p>
+<p>A thoughtful expression crossed Emily’s face, and I could practically see the gears turning in her mind. "We’ll need to test the theory," she said matteroffactly. "To make sure we’re right about how this works."</p>
 <p>"What?" I felt my eyes widen in alarm. "No way. I’m not letting you get bitten again, Emily. Absolutely not."</p>
 <p>She reached out and poked my forehead gently, a small smile playing at her lips. "Not me, silly. With someone else. Since the voice specifically said ’seed’ and it apparently works through sexual contact, it probably only works on women." She paused, tilting her head thoughtfully. "Which is unfortunate...." She smirked slightly.</p>
 <p>"Hey," I said, catching her implication.</p>
@@ -74,7 +74,7 @@ chapter = 5
 <p>I clenched my fist, gritting my teeth against the pain as the mysterious marking continued to etch itself into my flesh. It felt like someone was carving directly into my bones, each line a brand that seared itself permanently into my very being.</p>
 <p>Finally, after what felt like an eternity, the burning sensation began to fade. The lines stopped moving, the pain receded to a dull throb, and I was left staring at the finished product.</p>
 <p>There, on my left hand, was a perfect black tattoo of an hourglass.</p>
-<p>The design was beautiful and somehow ancient-looking, with fine details that seemed to shift and shimmer when I moved my hand in the light. The glass chambers of the hourglass appeared to contain actual sand—dark particles that seemed to move and flow even though I knew it had to be an illusion.</p>
+<p>The design was beautiful and somehow ancientlooking, with fine details that seemed to shift and shimmer when I moved my hand in the light. The glass chambers of the hourglass appeared to contain actual sand—dark particles that seemed to move and flow even though I knew it had to be an illusion.</p>
 <p>"What the hell..." I whispered, running my fingers over the marking. It felt raised, like a real tattoo that had been there for years, but I could still remember the burning sensation of its creation just moments before.</p>
 <p>Emily leaned in closer, her face ghostly pale. The dim light couldn’t hide the tremble in her hands or the fear in her eyes.</p>
 <p>"R–Ryan?" She whispered. "What... what are you, exactly?"</p>

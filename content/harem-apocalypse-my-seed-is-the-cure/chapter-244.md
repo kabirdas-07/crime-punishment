@@ -22,7 +22,7 @@ chapter = 244
 <p>"R...Ryan..." Daisy’s small hand grasped my sleeve, stopping me as I started to turn away from the vehicle.</p>
 <p>"What happened to Mei?" I asked her directly, forcing my voice to stay calm despite the growing unease. "Just tell me what happened."</p>
 <p>"Ryan."</p>
-<p>Turning around, I saw Clara approaching with an extremely complicated expression on her face—something mixing sympathy, concern, and barely-contained anger.</p>
+<p>Turning around, I saw Clara approaching with an extremely complicated expression on her face—something mixing sympathy, concern, and barelycontained anger.</p>
 <p>She proceeded to tell us everything that had occurred during our absence—everything that had happened to the group we’d left positioned in that supposedly safe road intersection while we worked on clearing and securing the hotel area.</p>
 <p>A Symbiote Host named Gaspar had appeared without warning.</p>
 <p>He’d attacked their position with overwhelming force.</p>
@@ -58,7 +58,7 @@ chapter = 244
 <p>"No, you absolutely are not going to start this pattern again, Ryan," Sydney spoke up sharply, her voice taking on a serious, almost angry tone as she gave me an intense stare.</p>
 <p>I could sense it was a mixture of frustration with me trying to handle everything independently again, and also genuine concern about Mei’s disappearance. It wasn’t like Sydney and Mei were particularly close friends—they didn’t spend much time together or share deep emotional bonds. But obviously after three months of living together, sharing dangers and survival struggles, everyone in our group felt genuinely concerned when one of their own was taken.</p>
 <p>But that concern wasn’t the actual issue preventing group action.</p>
-<p>"I...I’ll come along too," Rebecca said suddenly, looking at me with red, tear-stained eyes. "It’s my fault this happened, and I need to help fix it. I should—"</p>
+<p>"I...I’ll come along too," Rebecca said suddenly, looking at me with red, tearstained eyes. "It’s my fault this happened, and I need to help fix it. I should—"</p>
 <p>"No," I cut her off, perhaps giving her too sharp and cold a look—one that immediately silenced her as she shut her mouth and shrank back slightly.</p>
 <p>I was extremely upset, and unfortunately that was bleeding through into my interactions regardless of whether people deserved that harshness.</p>
 <p>Not a single thing could end peacefully in this godforsaken world, could it?</p>
@@ -74,7 +74,7 @@ chapter = 244
 <p>"I have something that makes gaps in raw strength and ability completely irrelevant," I replied meaningfully, holding her gaze.</p>
 <p>The Time Freeze ability.</p>
 <p>I was obviously counting on that crucial advantage if I had to directly face Gaspar in a fight. It was the only edge I possessed that could potentially overcome a more experienced or powerful Symbiote Host.</p>
-<p>Sydney fell silent at my words, along with the others who understood exactly what I was referring to—Rachel, Cindy, and Christopher all knew about my time-manipulation capability and recognized I was planning to rely on it.</p>
+<p>Sydney fell silent at my words, along with the others who understood exactly what I was referring to—Rachel, Cindy, and Christopher all knew about my timemanipulation capability and recognized I was planning to rely on it.</p>
 <p>I genuinely didn’t want to take any unnecessary risks when facing another Symbiote Host with unknown capabilities. I already considered my own abilities provided by Dullahan to be strong and dangerous, so I didn’t even want to imagine what this Gaspar might be capable of with more experience and development.</p>
 <p>I would not take the risk of losing anyone else from our group. This situation was far too serious and the opponent too dangerous to gamble with other people’s lives.</p>
 <p>"And where are you even planning to look?!" Sydney asked, her voice rising stronger "Atlantic City is huge! You can’t just wander around hoping to stumble across him!"</p>

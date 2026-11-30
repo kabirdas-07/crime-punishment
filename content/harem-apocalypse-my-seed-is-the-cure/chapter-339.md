@@ -39,7 +39,7 @@ chapter = 339
 <p>"So I need you to know that you’re not carrying that alone," she said simply.</p>
 <p>"I know." I squeezed her hand. "I do."</p>
 <p>She nodded, but something in her expression shifted, a faint shadow, like a thought she wasn’t entirely comfortable with. "I’m sorry, though. For letting my feelings about Kunta cloud it. You’re right to think the way you do, always looking further ahead, accounting for things the rest of us want to believe aren’t problems yet." She paused. "In that way, Sydney and Christopher are much closer to how you think. I’m not."</p>
-<p>She said it without self-pity, just honestly, and it sat in the air between us.</p>
+<p>She said it without selfpity, just honestly, and it sat in the air between us.</p>
 <p>She wasn’t wrong. Sydney had always had that edge, a kind of strategic coldness she could switch on when the situation demanded it despite how always playful she was. And Christopher, after everything that happened in Jackson Township, after Mei getting taken, after watching Callighan’s reach extend further than any of us had expected, he’d changed pretty quickly as well for the better. The old approach wasn’t enough anymore and he knew it. He’d stopped pretending otherwise.</p>
 <p>"Rachel." I turned toward her. "I don’t need you to be like that. Not even a little." I smiled, wry enough that she’d know I meant it. "You’re the reason I don’t completely lose the plot. You keep just enough of the human side of this running that I don’t forget what we’re actually doing any of this for. I need that. Really."</p>
 <p>She laughed softly and reached up to poke me lightly on the side of the head. "Don’t get sentimental on me now."</p>
@@ -53,6 +53,6 @@ chapter = 339
 <p>"Yeah," I said. "Molly, Maribel, Shannon, back when we were scouting Atlantic City."</p>
 <p>"So how has life been, living over there on the Boardwalk?" She asked, curious.</p>
 <p>"Pretty good, honestly," I said.</p>
-<p>What I very much left out was Maribel running me ragged every morning the moment she’d figured out my strength had a higher ceiling than everyone else’s, treating me like a one-man construction crew with a smile on her face. Or Marlon, who had spent the better part of three days working out what felt like every personal grievance he’d ever had directly onto my body during sparring.</p>
+<p>What I very much left out was Maribel running me ragged every morning the moment she’d figured out my strength had a higher ceiling than everyone else’s, treating me like a oneman construction crew with a smile on her face. Or Marlon, who had spent the better part of three days working out what felt like every personal grievance he’d ever had directly onto my body during sparring.</p>
 <p>Pretty good, yeah...</p>
 <p>Well, at the very least I managed to make a lot of acquaintances and build some kind of trust with a lot of people there already.</p>

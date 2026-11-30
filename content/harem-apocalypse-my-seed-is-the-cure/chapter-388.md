@@ -48,7 +48,7 @@ chapter = 388
 <p>The corner of her mouth shifted just slightly.</p>
 <p>"Who do you think I am?"</p>
 <p>That got a faint smile out of me despite the tension.</p>
-<p>Lucy let her rifle hang against her back by its strap, freeing both hands. Then she reached to the pocket near her chest and pulled out a handgun. It looked close enough to my Beretta to register as the same family, though I knew it was a different model. Smooth, dark, well-kept.</p>
+<p>Lucy let her rifle hang against her back by its strap, freeing both hands. Then she reached to the pocket near her chest and pulled out a handgun. It looked close enough to my Beretta to register as the same family, though I knew it was a different model. Smooth, dark, wellkept.</p>
 <p>From another pocket she took a silencer and screwed it onto the barrel with careful movements, never rushing, never fumbling.</p>
 <p>Sydney and I stayed quiet and out of her way.</p>
 <p>Once the silencer was fixed in place, Lucy checked the grip, raised the weapon with both hands, and shifted her stance slightly toward the door.</p>
@@ -89,7 +89,7 @@ chapter = 388
 <p>I saw the green hair first.</p>
 <p>Then the slight pause in his hands.</p>
 <p>He turned.</p>
-<p>Gray-toned skin. Narrow face. Alien eyes. Familiar enough at once that my mouth opened before I even thought about it.</p>
+<p>Graytoned skin. Narrow face. Alien eyes. Familiar enough at once that my mouth opened before I even thought about it.</p>
 <p>"Zakthar..." I muttered.</p>
 <p>It was definitely him.</p>
 <p>At the sound of my surprised voice, a small smile touched his mouth.</p>

@@ -10,7 +10,7 @@ chapter = 293
 <p>"Wait a minute." He glanced sideways. "Rebecca, tie up her wrists."</p>
 <p>"What?" Lucy’s glare could’ve stripped paint off a wall.</p>
 <p>"Again?" Rebecca blinked at him, visibly confused.</p>
-<p>"Just tie them at the front, she won’t need her arms for what she’s gotta do," he said, keeping his voice even and his eyes locked on Lucy like she was a grenade with a loose pin. "Or are you telling me a grown-ass woman and a marine can’t squat behind a bush without full use of her hands?"</p>
+<p>"Just tie them at the front, she won’t need her arms for what she’s gotta do," he said, keeping his voice even and his eyes locked on Lucy like she was a grenade with a loose pin. "Or are you telling me a grownass woman and a marine can’t squat behind a bush without full use of her hands?"</p>
 <p>He got nothing back but a cold, flat stare that could’ve frozen the air between them.</p>
 <p>Rebecca hesitated, shifting her weight. "Is that even necessary?"</p>
 <p>Christopher let out a slow breath through his nose. The kind of sigh that carried a whole conversation in it.</p>
@@ -48,7 +48,7 @@ chapter = 293
 <p>The sarcasm was dry from Christopher.</p>
 <p>Lucy spun around, eyes blazing. "I need privacy!"</p>
 <p>"Privacy, hm..." Christopher murmured, more to himself than anyone else.</p>
-<p>His eyes swept the area. They landed on the backyard of a house sitting just off the path, half-swallowed by overgrown hedges and the kind of weedy neglect that came from months of nobody being home. It was messy, tucked away, and good enough.</p>
+<p>His eyes swept the area. They landed on the backyard of a house sitting just off the path, halfswallowed by overgrown hedges and the kind of weedy neglect that came from months of nobody being home. It was messy, tucked away, and good enough.</p>
 <p>"Here," he said, motioning with the barrel of his gun.</p>
 <p>Lucy moved ahead without a word. Rebecca and Christopher followed her through the gap in the low fence, stepping over a rusted garden chair that had long since tipped onto its side.</p>
 <p>They’d barely stopped walking when Lucy turned around and hit him with a look that could’ve curdled milk.</p>

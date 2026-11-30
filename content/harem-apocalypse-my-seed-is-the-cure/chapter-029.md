@@ -30,7 +30,7 @@ chapter = 29
 <p>I pressed on, knowing I had to drive the point home while I had their attention. "At best, if any of your parents do manage to show up, they’ll arrive in a single helicopter with room for maybe five people. The rest of you will be left here to rot."</p>
 <p>The words were harsh, deliberately so, but they had the desired effect. I watched the color drain from several faces as the brutal mathematics of survival began to sink in. Even Scott had stopped smirking, his expression growing more serious as he processed what I was saying.</p>
 <p>"Because unless one of your parents happens to have an entire military battalion at their disposal—complete with the firepower necessary to clear this entire campus of infected—you’re not all getting out of here alive. Not if you’re just sitting around waiting for someone else to save you."</p>
-<p>Truth be told, I wasn’t entirely certain of my own assessment. Maybe one of their parents really could pull off some kind of miraculous large-scale rescue operation. Stranger things had happened, especially when you were dealing with people who had the kind of wealth and connections these families possessed.</p>
+<p>Truth be told, I wasn’t entirely certain of my own assessment. Maybe one of their parents really could pull off some kind of miraculous largescale rescue operation. Stranger things had happened, especially when you were dealing with people who had the kind of wealth and connections these families possessed.</p>
 <p>But I wasn’t willing to gamble my life on that possibility. And more than that, I had a pretty good idea of how someone like Tobias would handle a situation where choices had to be made. Even if his father did show up with enough resources to save everyone, I could easily imagine Tobias whispering in daddy’s ear about how the "public school kid" wasn’t really worth the effort or the risk.</p>
 <p>No, I preferred to rely on myself. At least that way, if I died, it would be because of my own decisions rather than someone else’s prejudices.</p>
 <p>"What I’m proposing is dangerous," I sighed. "I’m not going to lie to you about that. I’m not even sure it’s going to work. But if it does work, if we manage to get that radio operational and establish contact with the outside world, then we might all be saved. All of us, not just the lucky few who make it into the helicopter."</p>
@@ -68,7 +68,7 @@ chapter = 29
 <p>She appeared to be in her late twenties, wearing a white coat.</p>
 <p>"My sister’s ankle is injured," Elena explained as Miss Ivy drew near. "Could you take a look at it? Make sure it’s not worse than we thought?"</p>
 <p>"Hmm." Miss Ivy nodded, her sharp eyes already assessing Alisha’s posture and the way she was favoring her left foot. "I can do that."</p>
-<p>Ah, so she was the school nurse. That explained the white coat and the no-nonsense attitude.</p>
+<p>Ah, so she was the school nurse. That explained the white coat and the nononsense attitude.</p>
 <p>Elena started to move away, but Alisha caught her arm before she could take more than a step. "Please," she whispered, and there was so much fear and love packed into that single word that it made me feel somewhat guilty.</p>
 <p>"I know," Elena replied, covering Alisha’s hand with her own. "I’ll be back, I promise. Don’t worry about me, sister."</p>
 <p>With that, she gently extracted herself from her sister’s grip and walked over to where Sydney was standing, presumably to introduce herself and get to know the person she’d be risking her life alongside or maybe the person who pissed off Scott this easily. I didn’t miss her smirk at Sydney’s reply.</p>
@@ -99,20 +99,20 @@ chapter = 29
 <p>"So it’s just the three of us then?" Sydney asked, glancing between Elena and me with obvious satisfaction.</p>
 <p>"I guess so—"</p>
 <p>"We’re coming as well."</p>
-<p>I stopped mid-sentence and turned around, surprised to see a couple I hadn’t noticed approaching before. The girl had medium-length blonde hair that fell just to her shoulders, cut in a practical style that framed her face nicely. The guy beside her had short dark brown hair.</p>
+<p>I stopped midsentence and turned around, surprised to see a couple I hadn’t noticed approaching before. The girl had mediumlength blonde hair that fell just to her shoulders, cut in a practical style that framed her face nicely. The guy beside her had short dark brown hair.</p>
 <p>Elena didn’t seem to recognize them, so they were probably from another class or year—which wasn’t really surprising.</p>
 <p>"I’m Cindy," the girl spoke first, extending her hand with a confident smile that didn’t quite hide the nervousness in her eyes. I shook her hand lightly.</p>
 <p>"Christopher," the guy added, nodding in acknowledgment.</p>
 <p>"You want to come with us?" I asked, wanting to make sure I’d understood correctly. The more volunteers we had, the better our chances, but I also didn’t want people joining on impulse without understanding what they were getting into.</p>
 <p>"Yeah," Christopher nodded.</p>
-<p>"Are you sure you can handle it?" I asked. "This isn’t just about jumping between buildings—though that’s dangerous enough. We might have to fight infected, navigate unfamiliar parts of the school, and deal with situations where split-second decisions mean the difference between life and death."</p>
+<p>"Are you sure you can handle it?" I asked. "This isn’t just about jumping between buildings—though that’s dangerous enough. We might have to fight infected, navigate unfamiliar parts of the school, and deal with situations where splitsecond decisions mean the difference between life and death."</p>
 <p>"We’re not cowards, you know?" Cindy replied with a laugh. "We didn’t survive these two days long by being helpless."</p>
 <p>"Yeah, and you’re right about one thing," Christopher nodded. "I can’t just sit here doing nothing while you guys are actually trying to find a way out of this nightmare. If there’s a chance to get out of here quicker, then we need to take it."</p>
 <p>I smiled. "Good, then—"</p>
 <p>"I... I will come as well."</p>
 <p>Once again, I was interrupted, but this time the shock of seeing who had spoken left me momentarily speechless.</p>
 <p>"Jason?"</p>
-<p>The frail-looking guy was standing a few feet away, his usually pale complexion even more waxen than usual, but there was something different in his posture—a kind of quiet determination I’d never seen from him before.</p>
+<p>The fraillooking guy was standing a few feet away, his usually pale complexion even more waxen than usual, but there was something different in his posture—a kind of quiet determination I’d never seen from him before.</p>
 <p>Rebecca, standing nearby, looked absolutely stunned, her mouth hanging slightly open as she stared at her classmate. She clearly didn’t expect this guy to offer to accompany in this suicide mission</p>
 <p>"If... if you’ll have me," Jason added quietly.</p>
 <p>"Are you sure you can handle this?" I asked, not unkindly but with obvious skepticism. Jason looked like a strong breeze might knock him over, and what we were planning would require physical stamina and mental toughness that I wasn’t sure he possessed.</p>

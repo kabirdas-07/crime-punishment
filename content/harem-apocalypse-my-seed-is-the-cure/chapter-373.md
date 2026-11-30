@@ -23,7 +23,7 @@ chapter = 373
 <p>Still nothing.</p>
 <p>I stepped back and glanced around the street, then back at the house.</p>
 <p>"I got the right one, right?" I muttered to myself.</p>
-<p>It matched what Carmen had said. The location, the size, the look of it. Unless there were two houses nearby that looked exactly the same and belonged to grumpy old ex-marines with daughters my age, this had to be the place.</p>
+<p>It matched what Carmen had said. The location, the size, the look of it. Unless there were two houses nearby that looked exactly the same and belonged to grumpy old exmarines with daughters my age, this had to be the place.</p>
 <p>Maybe they had both gone out.</p>
 <p>That thought hit me wrong right away.</p>
 <p>Oh no.</p>
@@ -72,7 +72,7 @@ chapter = 373
 <p>Before Marlon could keep going, Summer’s voice cut through the room.</p>
 <p>"Dad, God, stop bullying him already!"</p>
 <p>I looked up toward the stairs.</p>
-<p>Summer was coming down, slipping into a blue shirt as she moved, a bag already hanging from one shoulder. She looked half-ready to leave and half-annoyed at whatever expression was on her father’s face, and the second she came into full view I felt some of the tension go out of my shoulders.</p>
+<p>Summer was coming down, slipping into a blue shirt as she moved, a bag already hanging from one shoulder. She looked halfready to leave and halfannoyed at whatever expression was on her father’s face, and the second she came into full view I felt some of the tension go out of my shoulders.</p>
 <p>At least I hadn’t been too late.</p>
 <p>Marlon turned that stern look on Summer next.</p>
 <p>"So you knew this brat was coming to pick you up?" he asked, already sounding tired of the answer.</p>
@@ -82,7 +82,7 @@ chapter = 373
 <p>She turned and started toward the entrance like that settled it.</p>
 <p>Marlon’s eyes dropped to the bag on her shoulder.</p>
 <p>"Wait. Why are you taking a bag?"</p>
-<p>Summer stopped mid-step.</p>
+<p>Summer stopped midstep.</p>
 <p>For a second, even I felt the pause.</p>
 <p>Then she recovered fast. "I brought some books. In case he gets busy and I have to wait around."</p>
 <p>Marlon kept staring at her, clearly not convinced.</p>

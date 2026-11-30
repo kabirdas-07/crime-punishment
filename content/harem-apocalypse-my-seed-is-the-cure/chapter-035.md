@@ -8,14 +8,14 @@ chapter = 35
 <p>I glanced down at my right arm and gasped. There, wrapped around my forearm like a chain, was a tattoo that definitely hadn’t been there before. The design was complex and beautiful, all flowing lines and geometric patterns that seemed to shift and move when I wasn’t looking directly at them. It was a dark green hue flickering.</p>
 <p>What was happening to me? First the time manipulation, now this... whatever this was.</p>
 <p>What was I becoming actually?</p>
-<p>I flexed my fingers experimentally, half-expecting the tattoo to react somehow, but it remained still and silent. Still, I could feel it there, like a warm weight against my skin, and I had the distinct impression that this was only the beginning.</p>
+<p>I flexed my fingers experimentally, halfexpecting the tattoo to react somehow, but it remained still and silent. Still, I could feel it there, like a warm weight against my skin, and I had the distinct impression that this was only the beginning.</p>
 <p>Behind me, I heard the soft click of the storage room door opening.</p>
 <p>"Is everything okay?" Elena’s voice was small and worried. "I heard... sounds."</p>
 <p>I quickly pulled my sleeve down to cover the new tattoo, not wanting to frighten her any more than necessary. She’d been through enough already.</p>
 <p>"It’s fine," I said, turning to face her with what I hoped was a reassuring smile.</p>
 <p>But right after the world tilted sideways.</p>
 <p>My eyes widened in shock as a wave of agony crashed over me like a tsunami of fire. My knees buckled, and I hit the concrete floor hard, my vision swimming with dark spots that threatened to pull me under completely.</p>
-<p>My right arm—the one now adorned with that mysterious marks—felt like it was being dipped in molten lava. The pain was so intense, so all-consuming, that I couldn’t think, couldn’t breathe, couldn’t do anything except clutch at my arm and try not to scream.</p>
+<p>My right arm—the one now adorned with that mysterious marks—felt like it was being dipped in molten lava. The pain was so intense, so allconsuming, that I couldn’t think, couldn’t breathe, couldn’t do anything except clutch at my arm and try not to scream.</p>
 <p>"Ughhh!"</p>
 <p>I’d been hurt before—cuts, bruises, even a broken rib once—but this was different. This was pain that seemed to reach into my very soul and set it on fire.</p>
 <p>Through the haze of suffering, I was dimly aware of Elena rushing toward me, her face pale with concern and fear.</p>
@@ -79,7 +79,7 @@ chapter = 35
 <p>"Okay, let’s go," I said, standing up straighter, trying to refocus.</p>
 <p>I moved toward the heavy door leading to the director’s office floor and pushed it open. The metallic creak echoed slightly as I stepped through.</p>
 <p>The hallway beyond was eerily silent.</p>
-<p>I peered around, half-expecting something to lunge at us, but... nothing.</p>
+<p>I peered around, halfexpecting something to lunge at us, but... nothing.</p>
 <p>Blood stained the floor in dark, congealed pools, and deep gashes and dents lined the walls—clear signs of a struggle. But the space was empty.</p>
 <p>No Infected.</p>
 <p>"It’s clear," I murmured, stepping inside carefully, still on edge.</p>
@@ -103,7 +103,7 @@ chapter = 35
 <p>I waited until the Infected were just a few feet away—close enough that I could see the veins bulging beneath their grayish skin. Then I acted.</p>
 <p>Gripping Elena’s hand tightly, I froze time.</p>
 <p>Everything stopped.</p>
-<p>The snarls of the Infected faded into silence, their twisted faces frozen mid-roar.</p>
+<p>The snarls of the Infected faded into silence, their twisted faces frozen midroar.</p>
 <p>"Help me push them inside—now!" I said urgently.</p>
 <p>"Y...Yes!" Elena nodded, quickly understanding.</p>
 <p>Together, we shoved the first one inside the room. He toppled easily, unmoving like a statue. The second one went in with more effort. The third was halfway through the doorway when time tugged at me, trying to resume.</p>
@@ -111,7 +111,7 @@ chapter = 35
 <p>Inside, the muffled sounds of rage erupted from the other side of the door. I leaned against the wall, panting, sweat dripping down my brow.</p>
 <p>"That should do it..." I said, breathless but smiling.</p>
 <p>Elena looked at me with concern. "It’s exhausting you, using it... isn’t it?"</p>
-<p>"Yeah," I admitted, wiping my forehead, "but it’s still better than fighting three of those things head-on."</p>
+<p>"Yeah," I admitted, wiping my forehead, "but it’s still better than fighting three of those things headon."</p>
 <p>"Yes, maybe..." She muttered, her eyes still on me.</p>
 <p>I straightened, gathering what little energy I had left. "Come on, we’ve reached the office."</p>
 <p>We walked slowly to the director’s door. I hesitated for a second, heart pounding.</p>

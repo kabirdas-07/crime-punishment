@@ -41,7 +41,7 @@ chapter = 315
 <p>"Only sick people would choose to join a group with dangerous criminals," Mei said.</p>
 <p>"It wasn’t really a choice." The lightness in Caroline’s tone had faded now, replaced with something more tired. "It was either this or dying out there alone. And honestly, it was Lucy who found me. She’s nothing like the rest of them."</p>
 <p>Mei’s eyes shifted slightly at that. Lucy.</p>
-<p>Keith had talked about his sister constantly in the short time she’d known him, rambled, really, filling silences with stories about how she was different, how she was kind, how she had nothing to do with the worst of Callighan’s people. Mei had half-listened, assuming it was just a brother being loyal or maybe obsessed with his big sister.</p>
+<p>Keith had talked about his sister constantly in the short time she’d known him, rambled, really, filling silences with stories about how she was different, how she was kind, how she had nothing to do with the worst of Callighan’s people. Mei had halflistened, assuming it was just a brother being loyal or maybe obsessed with his big sister.</p>
 <p>Still. That didn’t make her any less cautious about the rest of them.</p>
 <p>"So what kind of group are you from?" Caroline asked, drifting a step closer, genuine curiosity pulling at her expression.</p>
 <p>Mei took a step back, water rising to her knee. "Why would I tell you that?"</p>
@@ -52,7 +52,7 @@ chapter = 315
 <p>"You know," Caroline said, pulling her own things from the ground and beginning to dress, "if you want to get back to your people, your friends, maybe the answer is having them join us." She said it lightly, like it was a reasonable suggestion.</p>
 <p>Mei didn’t respond.</p>
 <p>Join this group. She almost wanted to laugh. Ryan would last maybe thirty seconds before he threw a fist at Gaspar or Williams, probably both. Sydney would be worse. Rachel, Christopher, Cindy, none of them would stomach it for a moment. This group and her group existed on entirely different sides of a line that couldn’t be crossed.</p>
-<p>"And if you’re going to stay here long-term, you should be careful—"</p>
+<p>"And if you’re going to stay here longterm, you should be careful—"</p>
 <p>"I’m not staying here," Mei cut in, turning to fix her with a sharp look</p>
 <p>She grabbed the plastic bag, tucked her towel under her arm, and walked out.</p>
 <p>Audrey was waiting just outside, leaning against the barrier with her arms folded and that same lazy smirk she seemed to wear like a second skin.</p>
@@ -60,4 +60,4 @@ chapter = 315
 <p>She pushed off the wall and turned without waiting for a response. Mei followed, keeping pace.</p>
 <p>"Where are we going now?" She asked.</p>
 <p>Audrey tilted her head slightly, like she was deciding how much to give away. "Hm. If you’re lucky," she said, drawing the words out, "you might be back with your companions today."</p>
-<p>Mei stopped mid-step widening her eyes.</p>
+<p>Mei stopped midstep widening her eyes.</p>

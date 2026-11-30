@@ -47,7 +47,7 @@ chapter = 365
 <p>He was right.</p>
 <p>If they took some simple paddle boat and one of Callighan’s men noticed something was off, then came after them in a motorboat, it would be over before they’d even made real distance. Risky as it sounded, the faster option gave them a real chance to get away before anyone could react properly.</p>
 <p>"The problem is Audrey," Tommy went on.</p>
-<p>"Audrey? The short-haired woman?" Mei asked, immediately thinking of that woman, the one who looked like she’d been a criminal long before the world fell apart. Just another one of the dangerous people who had escaped that prison and ended up here with the rest of the psychos.</p>
+<p>"Audrey? The shorthaired woman?" Mei asked, immediately thinking of that woman, the one who looked like she’d been a criminal long before the world fell apart. Just another one of the dangerous people who had escaped that prison and ended up here with the rest of the psychos.</p>
 <p>"Yeah," Tommy said with a nod. "She’s always around there. The boats get used when they need to haul bigger supplies from across the lake, but mostly they use them to move faster between towns and grab anything untouched before someone else does."</p>
 <p>Mei slowed her hands against the dress.</p>
 <p>That made things worse.</p>
