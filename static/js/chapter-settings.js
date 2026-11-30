@@ -1,6 +1,6 @@
 /* Reading settings for phones.
    The site nav is hidden on chapter pages at <=768px, so the weight, size,
-   typeface, colour and blur controls live in a glass sheet here. Everything
+   typeface and colour controls live in a glass sheet here. Everything
    writes to the same storage keys the desktop buttons use and fires the same
    events the canvas layers listen for, which keeps a phone and a laptop on one
    set of preferences. */
@@ -34,6 +34,8 @@
     var weightBtns = panel.querySelectorAll('[data-weight-choice]');
     var sizeBtns = panel.querySelectorAll('[data-size-step]');
     var sizeOut = document.getElementById('cs-size-out');
+    var head = panel.querySelector('.cs-head');
+    var body = panel.querySelector('.cs-body');
 
     function store(key, value) {
       try { localStorage.setItem(key, String(value)); } catch (e) {}
@@ -120,6 +122,8 @@
 
     function open() {
       if (isOpen()) return;
+      panel.classList.remove('is-dragging');
+      panel.style.removeProperty('--cs-drag-y');
       panel.classList.add('is-open');
       scrim.classList.add('is-open');
       panel.setAttribute('aria-hidden', 'false');
@@ -134,14 +138,125 @@
 
     function close(returnFocus) {
       if (!isOpen()) return;
+      drag = null;
+      panel.classList.remove('is-dragging');
       panel.classList.remove('is-open');
       scrim.classList.remove('is-open');
       panel.setAttribute('aria-hidden', 'true');
       btn.setAttribute('aria-expanded', 'false');
       root.classList.remove('settings-open');
+      panel.style.removeProperty('--cs-drag-y');
       if (window.__lenis) window.__lenis.start();
       if (returnFocus !== false) btn.focus({ preventScroll: true });
     }
+
+    /* ── Sheet drag ──
+       The header is always a handle. The body joins in only when it is
+       scrolled to the top, so swiping the sheet down closes it without
+       fighting normal scrolling. */
+    var drag = null;
+    var suppressClick = 0;
+
+    function dragStart(y, x, source) {
+      drag = { y: y, x: x, dy: 0, source: source, started: Date.now(), active: false };
+    }
+
+    function dragMove(y, x, ev) {
+      if (!drag) return false;
+      var dy = y - drag.y;
+      var dx = x - drag.x;
+      if (!drag.active) {
+        if (dy < 8 || Math.abs(dx) > Math.abs(dy)) return false;
+        drag.active = true;
+        panel.classList.add('is-dragging');
+      }
+      if (ev && ev.cancelable) ev.preventDefault();
+      panel.style.setProperty('--cs-drag-y', dy + 'px');
+      drag.dy = dy;
+      return true;
+    }
+
+    function dragEnd() {
+      if (!drag) return;
+      var wasActive = drag.active;
+      var dy = drag.dy;
+      var velocity = dy / Math.max(1, Date.now() - drag.started);
+      drag = null;
+      panel.classList.remove('is-dragging');
+      if (!wasActive) return;
+      suppressClick = Date.now() + 350;
+      if (dy > 90 || (dy > 30 && velocity > 0.5)) {
+        panel.style.setProperty('--cs-drag-y', '105%');
+        window.setTimeout(function() {
+          close();
+          panel.style.removeProperty('--cs-drag-y');
+        }, 300);
+      } else {
+        panel.style.setProperty('--cs-drag-y', '0px');
+        window.setTimeout(function() {
+          if (!drag) panel.style.removeProperty('--cs-drag-y');
+        }, 300);
+      }
+    }
+
+    function isInteractive(target) {
+      return !!(target && target.closest && target.closest('button, a, input, [role="button"]'));
+    }
+
+    if (head) {
+      head.addEventListener('pointerdown', function(e) {
+        if (!isOpen() || e.button !== 0 || isInteractive(e.target)) return;
+        dragStart(e.clientY, e.clientX, 'head');
+        try { head.setPointerCapture(e.pointerId); } catch (err) {}
+      }, { signal: signal });
+
+      head.addEventListener('pointermove', function(e) {
+        if (!drag || drag.source !== 'head') return;
+        dragMove(e.clientY, e.clientX, e);
+      }, { signal: signal });
+
+      head.addEventListener('pointerup', function(e) {
+        if (!drag || drag.source !== 'head') return;
+        dragEnd();
+        try { head.releasePointerCapture(e.pointerId); } catch (err) {}
+      }, { signal: signal });
+
+      head.addEventListener('pointercancel', function() {
+        if (!drag || drag.source !== 'head') return;
+        dragEnd();
+      }, { signal: signal });
+    }
+
+    if (body) {
+      body.addEventListener('touchstart', function(e) {
+        if (!isOpen() || e.touches.length !== 1 || body.scrollTop > 0 || isInteractive(e.target)) return;
+        dragStart(e.touches[0].clientY, e.touches[0].clientX, 'body');
+      }, { passive: true, signal: signal });
+
+      body.addEventListener('touchmove', function(e) {
+        if (!drag || drag.source !== 'body' || e.touches.length !== 1) return;
+        var y = e.touches[0].clientY;
+        if (body.scrollTop > 0 || y < drag.y - 8) { drag = null; return; }
+        dragMove(y, e.touches[0].clientX, e);
+      }, { passive: false, signal: signal });
+
+      body.addEventListener('touchend', function() {
+        if (!drag || drag.source !== 'body') return;
+        dragEnd();
+      }, { passive: true, signal: signal });
+
+      body.addEventListener('touchcancel', function() {
+        if (!drag || drag.source !== 'body') return;
+        dragEnd();
+      }, { passive: true, signal: signal });
+    }
+
+    panel.addEventListener('click', function(e) {
+      if (Date.now() < suppressClick) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    }, { capture: true, signal: signal });
 
     setFont(root.getAttribute('data-font') || load('font') || 'iosevka', false);
     setTheme(root.getAttribute('data-theme') || load('theme') || 'safelight', false);

@@ -2250,14 +2250,18 @@ body.reading .chapter-body {
     box-shadow: 0 -24px 60px rgba(0, 0, 0, 0.55);
     opacity: 0;
     visibility: hidden;
-    transform: translateY(105%);
+    transform: translateY(calc(105% + var(--cs-drag-y, 0px)));
     transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.25s ease, visibility 0s linear 0.3s;
+    will-change: transform;
   }
   .chapter-settings.is-open {
     opacity: 1;
     visibility: visible;
-    transform: none;
+    transform: translateY(var(--cs-drag-y, 0px));
     transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.25s ease, visibility 0s;
+  }
+  .chapter-settings.is-dragging {
+    transition: none;
   }
   .chapter-settings:focus { outline: none; }
   /* The sheet's edge borrows the chapter bar's hairline instead of a flat
@@ -2282,7 +2286,11 @@ body.reading .chapter-body {
     flex: 0 0 auto;
     padding: 14px 20px 12px;
     touch-action: none;
+    cursor: grab;
+    -webkit-user-select: none;
+    user-select: none;
   }
+  .chapter-settings.is-dragging .cs-head { cursor: grabbing; }
   .cs-head::after {
     content: "";
     position: absolute;
