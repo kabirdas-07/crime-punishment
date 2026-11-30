@@ -1,5 +1,5 @@
 +++
-title = "Chapter 463: Forgotten *"
+title = "Chapter 463: Forgotten [R18]"
 weight = 463
 [extra]
 chapter = 463

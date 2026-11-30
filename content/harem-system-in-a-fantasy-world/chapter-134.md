@@ -1,5 +1,5 @@
 +++
-title = "Chapter 134: Body, Soul, And Everything In Between"
+title = "Chapter 134: Body, Soul, And Everything In Between [R18]"
 weight = 134
 [extra]
 chapter = 134

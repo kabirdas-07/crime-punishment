@@ -1,5 +1,5 @@
 +++
-title = "Chapter 2: A Kit Made To Conquer"
+title = "Chapter 2: A Kit Made To Conquer [R18]"
 weight = 2
 [extra]
 chapter = 2

@@ -1,5 +1,5 @@
 +++
-title = "Chapter 514: Leaving Dreadmoor Hollow"
+title = "Chapter 514: Leaving Dreadmoor Hollow [R18]"
 weight = 514
 [extra]
 chapter = 514

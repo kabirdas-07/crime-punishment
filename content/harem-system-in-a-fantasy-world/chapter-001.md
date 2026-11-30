@@ -1,5 +1,5 @@
 +++
-title = "Chapter 1: Harem System"
+title = "Chapter 1: Harem System [R18]"
 weight = 1
 [extra]
 chapter = 1

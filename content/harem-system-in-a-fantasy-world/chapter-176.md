@@ -1,5 +1,5 @@
 +++
-title = "Chapter 176: Dru’marok And Vel’dranor"
+title = "Chapter 176: Dru’marok And Vel’dranor [R18]"
 weight = 176
 [extra]
 chapter = 176

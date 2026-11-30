@@ -1,5 +1,5 @@
 +++
-title = "Chapter 743: Will I Get Pregnant After This? *"
+title = "Chapter 743: Will I Get Pregnant After This? [R18]"
 weight = 743
 [extra]
 chapter = 743

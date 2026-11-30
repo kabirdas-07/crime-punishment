@@ -1,5 +1,5 @@
 +++
-title = "Chapter 645: First Night In The Legacy World Ii"
+title = "Chapter 645: First Night In The Legacy World II"
 weight = 645
 [extra]
 chapter = 645
