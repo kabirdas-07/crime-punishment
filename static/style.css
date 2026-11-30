@@ -5023,91 +5023,6 @@ body.chapter-page .chapter-head::after {
   text-transform: uppercase;
 }
 
-/* ── Chapter discovery: filter, order, count ── */
-.chapter-toolbar {
-  display: none;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin: -8px 0 18px;
-}
-.chapter-toolbar.is-ready { display: flex; }
-.chapter-search {
-  flex: 1 1 240px;
-  min-width: 0;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 10px;
-  background: var(--glass-bg);
-  border: 1px solid color-mix(in srgb, var(--fg) 14%, transparent);
-  box-shadow: var(--glass-shadow), var(--glass-bevel-top);
-}
-.chapter-search-sym {
-  color: var(--accent);
-  font-weight: 800;
-  line-height: 1;
-}
-.chapter-search input {
-  width: 100%;
-  min-width: 0;
-  padding: 2px 0;
-  border: 0;
-  outline: 0;
-  background: none;
-  color: var(--fg);
-  font: inherit;
-  font-size: var(--text-xs);
-  letter-spacing: 0.04em;
-}
-.chapter-search input::placeholder {
-  color: var(--fg-muted);
-  opacity: 0.85;
-}
-.chapter-sort {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 7px 11px;
-  background: var(--glass-bg);
-  border: 1px solid color-mix(in srgb, var(--fg) 14%, transparent);
-  box-shadow: var(--glass-shadow), var(--glass-bevel-top);
-  color: var(--fg-dim);
-  font: inherit;
-  font-size: 0.6875rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
-}
-.chapter-sort:hover,
-.chapter-sort:focus-visible {
-  color: var(--accent);
-  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
-}
-.chapter-sort-arrow { color: var(--accent); }
-.chapter-result-count {
-  margin-left: auto;
-  color: var(--fg-muted);
-  font-size: 0.625rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  font-variant-numeric: tabular-nums;
-  font-feature-settings: "tnum" 1;
-}
-.chapter-empty {
-  margin: 20px 0;
-  color: var(--fg-muted);
-  font-size: var(--text-xs);
-  text-align: center;
-}
-@media (max-width: 640px) {
-  .chapter-search { flex-basis: 100%; }
-  .chapter-result-count { margin-left: 0; }
-}
-
 .chapter-bar-title {
   display: flex;
   align-items: baseline;
@@ -5399,9 +5314,6 @@ nav.top .logo,
 .studio-btn,
 .dict-submit,
 .dict-retry,
-.chapter-search,
-.chapter-sort,
-.chapter-search input,
 button,
 input,
 textarea,

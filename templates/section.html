@@ -102,14 +102,6 @@
       {% endif %}
     </span>
   </div>
-  {% if list_count > 24 %}
-  <div class="chapter-toolbar" data-chapter-toolbar>
-    <button type="button" class="chapter-sort" data-chapter-sort aria-pressed="false" title="Reverse chapter order">
-      <span data-chapter-sort-label>oldest first</span><span class="chapter-sort-arrow" aria-hidden="true" data-chapter-sort-arrow>↑</span>
-    </button>
-    <span class="chapter-result-count" data-chapter-count aria-live="polite">{{ list_count }} shown</span>
-  </div>
-  {% endif %}
   <div class="chapter-grid{% if list_count > 100 %} chapter-grid--long{% endif %}">
     {% if section.subsections %}
       {% for sub in section.subsections | sort %}
@@ -152,6 +144,5 @@
       {% endfor %}
     {% endif %}
   </div>
-  <p class="chapter-empty" data-chapter-empty hidden>no chapters match that filter.</p>
 </section>
 {% endblock content %}
