@@ -68,8 +68,8 @@ link on reading pages) are capped at `--content-w-read` (760px). This is a
 **fixed px width on purpose**: all three reading fonts are monospace but have
 different advance widths, so a px cap is what holds the *character* count
 stable while cycling fonts. Measured at 760px: maple 65, iosevka 74.6,
-space 63.7 chars/line — all inside the 45–75 band. At 790px Iosevka already
-breaks the 75 ceiling. Do not widen this to `--content-w-wide` (1100px =
+pragmasevka ~72 chars/line — all inside the 45–75 band. At 790px Iosevka
+already breaks the 75 ceiling. Do not widen this to `--content-w-wide` (1100px =
 95 chars, well past the point where readers skip lines).
 
 Wrapping:

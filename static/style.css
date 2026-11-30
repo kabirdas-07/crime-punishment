@@ -34,26 +34,6 @@
   font-weight: 400; font-style: italic; font-display: swap;
 }
 @font-face {
-  font-family: "Space Mono";
-  src: url("/fonts/SpaceMono-Regular.woff2") format("woff2");
-  font-weight: 400; font-style: normal; font-display: block;
-}
-@font-face {
-  font-family: "Space Mono";
-  src: url("/fonts/SpaceMono-Bold.woff2") format("woff2");
-  font-weight: 700; font-style: normal; font-display: block;
-}
-@font-face {
-  font-family: "Space Mono";
-  src: url("/fonts/SpaceMono-Italic.woff2") format("woff2");
-  font-weight: 400; font-style: italic; font-display: swap;
-}
-@font-face {
-  font-family: "Space Mono";
-  src: url("/fonts/SpaceMono-BoldItalic.woff2") format("woff2");
-  font-weight: 700; font-style: italic; font-display: swap;
-}
-@font-face {
   font-family: "Pragmasevka NF";
   src: url("/fonts/PragmasevkaNF-Regular.woff2") format("woff2");
   font-weight: 400; font-style: normal; font-display: block;
@@ -72,37 +52,6 @@
   font-family: "Pragmasevka NF";
   src: url("/fonts/PragmasevkaNF-BoldItalic.woff2") format("woff2");
   font-weight: 700; font-style: italic; font-display: swap;
-}
-
-@font-face {
-  font-family: "Atkinson Hyperlegible";
-  src: url("/fonts/AtkinsonHyperlegible-Regular.woff2") format("woff2");
-  font-weight: 400; font-style: normal; font-display: block;
-}
-@font-face {
-  font-family: "Atkinson Hyperlegible";
-  src: url("/fonts/AtkinsonHyperlegible-Bold.woff2") format("woff2");
-  font-weight: 700; font-style: normal; font-display: block;
-}
-@font-face {
-  font-family: "Atkinson Hyperlegible";
-  src: url("/fonts/AtkinsonHyperlegible-Italic.woff2") format("woff2");
-  font-weight: 400; font-style: italic; font-display: swap;
-}
-@font-face {
-  font-family: "Atkinson Hyperlegible";
-  src: url("/fonts/AtkinsonHyperlegible-BoldItalic.woff2") format("woff2");
-  font-weight: 700; font-style: italic; font-display: swap;
-}
-@font-face {
-  font-family: "Literata";
-  src: url("/fonts/Literata-VF.woff2") format("woff2");
-  font-weight: 200 900; font-style: normal; font-display: block;
-}
-@font-face {
-  font-family: "Literata";
-  src: url("/fonts/Literata-Italic-VF.woff2") format("woff2");
-  font-weight: 200 900; font-style: italic; font-display: swap;
 }
 
 /* Smooth scrolling with sticky header offset */
@@ -183,9 +132,9 @@ html.lenis, html.lenis body { height: auto; }
   --content-w: 720px;
   --content-w-wide: 1100px;
   --content-w-list: 960px;
-  /* Reading measure. The monospace faces stay inside 64–75 chars/line at
-     this fixed px width. The proportional faces override the width below so
-     Atkinson and Literata keep a similar measure. */
+  /* Reading measure. The three monospace faces stay inside 64–75 chars/line
+     at this fixed px width (measured: maple 65, iosevka 74.6, pragmasevka
+     ~72). Going wider breaks the 75 ceiling on Iosevka. */
   --content-w-read: 760px;
   /* ── Motion & physics tokens (emil-design-eng & extract-design-system) ── */
   --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
@@ -277,8 +226,8 @@ html.lenis, html.lenis body { height: auto; }
   --logo-ring-d: var(--accent-bright);
 }
 
-/* Iosevka runs small, and the other monospace faces match its companions
-   here, so the root scales up under those (Iosevka a touch more). */
+/* Iosevka runs small, and Maple and Pragmasevka match its companions here —
+   so the root scales up under those fonts (Iosevka a touch more). */
 html[data-font="maple"] {
   font-size: 110%;
 }
@@ -287,27 +236,10 @@ html[data-font="iosevka"] {
   --font-mono: "Iosevka", monospace;
   --font-read: "Iosevka", monospace;
 }
-html[data-font="space"] {
-  font-size: 110%;
-  --font-mono: "Space Mono", monospace;
-  --font-read: "Space Mono", monospace;
-}
 html[data-font="pragmasevka"] {
   font-size: 110%;
   --font-mono: "Pragmasevka NF", monospace;
   --font-read: "Pragmasevka NF", monospace;
-}
-html[data-font="atkinson"] {
-  font-size: 110%;
-  --content-w-read: 620px;
-  --font-mono: "Atkinson Hyperlegible", sans-serif;
-  --font-read: "Atkinson Hyperlegible", sans-serif;
-}
-html[data-font="literata"] {
-  font-size: 110%;
-  --content-w-read: 660px;
-  --font-mono: "Literata", serif;
-  --font-read: "Literata", serif;
 }
 
 /* Themes: amber, zeel, safelight, tungsten, nyctophobia, ocean, toxic. */
@@ -1752,8 +1684,8 @@ html.grid-live body:has(#grid-canvas)::before { opacity: 0; }
   word-break: break-word;
 }
 /* Reading prose sits one step heavier than the UI: regular reads thin across a
-   long column, bold shouts. None of the reading faces ship a medium, so the
-   weight is synthesised with a hairline stroke — the advance widths and
+   long column, bold shouts. None of the three reading faces ship a medium, so
+   the weight is synthesised with a hairline stroke — the advance widths and
    therefore the line breaks stay exactly as they are. */
 body.reading .chapter-body {
   -webkit-text-stroke: 0.35px currentColor;
@@ -2516,10 +2448,7 @@ body.reading .chapter-body {
   .cs-faces button[aria-pressed="true"] span { color: var(--accent); }
   .cs-faces button[data-font-choice="maple"] b { font-family: "Maple Mono NF", monospace; }
   .cs-faces button[data-font-choice="iosevka"] b { font-family: "Iosevka", monospace; }
-  .cs-faces button[data-font-choice="space"] b { font-family: "Space Mono", monospace; }
   .cs-faces button[data-font-choice="pragmasevka"] b { font-family: "Pragmasevka NF", monospace; }
-  .cs-faces button[data-font-choice="atkinson"] b { font-family: "Atkinson Hyperlegible", sans-serif; }
-  .cs-faces button[data-font-choice="literata"] b { font-family: "Literata", serif; }
 
   /* Theme rows: two columns of labelled glass buttons. */
   .cs-themes {
