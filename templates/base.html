@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="nyctrophilia" data-font="iosevka">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,17 +10,30 @@
     var params = null;
     try { params = new URLSearchParams(window.location.search); } catch (e) {}
     var get = function (key) { return params ? params.get(key) : null; };
-    var themes = ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctophobia', 'toxic'];
+    var DEFAULT_THEME = 'nyctrophilia';
+    var DEFAULT_FONT = 'iosevka';
+    var themes = ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctrophilia', 'toxic'];
     window.__THEMES__ = themes;
+    try {
+      if (localStorage.getItem('viyoga-defaults-20261201') !== '1') {
+        localStorage.setItem('theme', DEFAULT_THEME);
+        localStorage.setItem('font', DEFAULT_FONT);
+        localStorage.setItem('viyoga-defaults-20261201', '1');
+      }
+    } catch (e) {}
     var theme = get('theme');
     if (!theme) { try { theme = localStorage.getItem('theme'); } catch (e) {} }
     if (theme === 'mallow') theme = 'zeel';
-    if (themes.indexOf(theme) < 0) theme = 'safelight';
+    if (theme === 'nyctophobia') {
+      theme = DEFAULT_THEME;
+      try { localStorage.setItem('theme', theme); } catch (e) {}
+    }
+    if (themes.indexOf(theme) < 0) theme = DEFAULT_THEME;
     root.setAttribute('data-theme', theme);
     var fonts = ['maple', 'iosevka', 'pragmasevka'];
     var font = get('font');
     if (!font) { try { font = localStorage.getItem('font'); } catch (e) {} }
-    if (fonts.indexOf(font) < 0) font = 'iosevka';
+    if (fonts.indexOf(font) < 0) font = DEFAULT_FONT;
     root.setAttribute('data-font', font);
     var files = {
       maple: ['MapleMono-NF-Regular.woff2', 'MapleMono-NF-Bold.woff2'],
@@ -50,7 +63,7 @@
     apply();
   };</script>
   <title>{% block title %}{{ config.title }}{% endblock title %}</title>
-  <link rel="stylesheet" href="/style.css?v=20261201b">
+  <link rel="stylesheet" href="/style.css?v=20261201c">
   <link rel="icon" href="/favicon.svg?v=20261125a" type="image/svg+xml">
   <link rel="alternate icon" href="/favicon.ico?v=20261125a">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261125a">
@@ -92,16 +105,16 @@
 <script defer src="/js/smooth.js?v=20261128a"></script>
 <script defer src="/js/page-lifecycle.js?v=20261127a"></script>
 <script defer src="/js/copy.js?v=20261127a"></script>
-<script defer src="/js/theme.js?v=20261128b"></script>
+<script defer src="/js/theme.js?v=20261201a"></script>
 <script defer src="/js/font.js?v=20261129c"></script>
 <script defer src="/js/anim.js?v=20261128a"></script>
 <script defer src="/js/spotlight.js?v=20261128a"></script>
 <script defer src="/js/flue.js?v=20261128g"></script>
 {% block extrascripts %}<script defer src="/js/grid.js?v=20261201a"></script>{% endblock extrascripts %}
-<script defer src="/js/chapter-settings.js?v=20261129f"></script>
+<script defer src="/js/chapter-settings.js?v=20261201a"></script>
 <script defer src="/js/chapter-bar.js?v=20261127a"></script>
 <script defer src="/js/home.js?v=20261201a"></script>
-<script defer src="/js/tao-hover.js?v=20261128a"></script>
+<script defer src="/js/tao-hover.js?v=20261201a"></script>
 <script defer src="/js/reading-progress.js?v=20261127a"></script>
 <script defer src="/js/perf-hud.js?v=20261126a"></script>
 <script defer src="/js/vendor/swup/Swup.umd.js?v=4.10.0"></script>

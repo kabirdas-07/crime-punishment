@@ -87,7 +87,7 @@ html.lenis, html.lenis body { height: auto; }
   box-sizing: border-box;
 }
 
-/* ── Base: amber (fallback when JS disabled, matches default theme) ── */
+/* ── Base: amber token fallback (overridden by data-theme) ── */
 :root {
   --bg: #000000;
   --bg-elev: #0A0603;
@@ -242,7 +242,7 @@ html[data-font="pragmasevka"] {
   --font-read: "Pragmasevka NF", monospace;
 }
 
-/* Themes: amber, zeel, safelight, tungsten, nyctophobia, ocean, toxic. */
+/* Themes: amber, zeel, safelight, tungsten, nyctrophilia, ocean, toxic. */
 :root {
   --cat-dark: #6B2A0E;
   --cat-mid: #B24A1A;
@@ -468,7 +468,8 @@ html[data-theme="tungsten"] {
   --cat-light: #F2F5FA;
 }
 
-/* ── nyctophobia — fear of the dark — near-black blue cut by salmon and christmas red. ── */
+/* ── nyctrophilia — love of the dark — near-black blue cut by salmon and christmas red. ── */
+html[data-theme="nyctrophilia"],
 html[data-theme="nyctophobia"] {
   --bg: #000000;
   --bg-elev: #06090E;
@@ -2550,6 +2551,7 @@ body.reading .chapter-body {
   .cs-themes button[data-theme-choice="safelight"]   { --sw-ink: #FF4D6A; }
   .cs-themes button[data-theme-choice="tungsten"]    { --sw-ink: #F2F5FA; }
   .cs-themes button[data-theme-choice="ocean"]       { --sw-ink: #38BDF8; }
+  .cs-themes button[data-theme-choice="nyctrophilia"],
   .cs-themes button[data-theme-choice="nyctophobia"] { --sw-ink: #EA5562; }
   .cs-themes button[data-theme-choice="toxic"]       { --sw-ink: #E8F11C; }
 

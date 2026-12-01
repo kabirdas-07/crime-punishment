@@ -67,11 +67,11 @@ Plus a set of personal notes and chapters.
 
 ### Design
 
-Five themes (amber, mallow, safelight, tungsten, nyctophobia) and three
-monospace fonts (maple, iosevka, space), all driven by CSS custom properties and
-persisted to `localStorage`. The mobile layout is deliberately simpler than the
-desktop one — it drops the frosted panels entirely and reads as plain text on the
-grid.
+Seven themes (amber, zeel, safelight, tungsten, ocean, nyctrophilia, toxic) and
+three monospace fonts (maple, iosevka, pragmasevka), all driven by CSS custom
+properties and persisted to `localStorage`. The mobile layout is deliberately
+simpler than the desktop one — it drops the frosted panels entirely and reads as
+plain text on the grid.
 
 ---
 

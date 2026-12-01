@@ -49,7 +49,7 @@
       glow: '#FFFFFF',
       border: 'rgba(10, 10, 12, 0.9)'
     },
-    'nyctophobia': {
+    'nyctrophilia': {
       accent: '#EA5562',
       accent2: '#FB8076',
       glow: '#F6D7D4',

@@ -6,9 +6,14 @@
   // this file can never reject a newly added theme.
   var VALID = (window.__THEMES__ && window.__THEMES__.length)
     ? window.__THEMES__.slice()
-    : ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctophobia', 'toxic'];
-  var DEF = 'safelight';
+    : ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctrophilia', 'toxic'];
+  var DEF = 'nyctrophilia';
   var current = html.getAttribute('data-theme') || DEF;
+  if (current === 'nyctophobia') {
+    current = DEF;
+    html.setAttribute('data-theme', current);
+    try { localStorage.setItem('theme', current); } catch (e) {}
+  }
   if (VALID.indexOf(current) < 0) {
     current = DEF;
     html.setAttribute('data-theme', current);

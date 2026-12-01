@@ -22,7 +22,7 @@
     var FONTS = ['maple', 'iosevka', 'pragmasevka'];
     var THEMES = (window.__THEMES__ && window.__THEMES__.length)
       ? window.__THEMES__.slice()
-      : ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctophobia', 'toxic'];
+      : ['amber', 'zeel', 'safelight', 'tungsten', 'ocean', 'nyctrophilia', 'toxic'];
     var WEIGHTS = {
       regular: { weight: '400', stroke: '0.35px' },
       medium: { weight: '400', stroke: '0.7px' },
@@ -84,7 +84,8 @@
       }
     }
     function setTheme(name, announce) {
-      if (THEMES.indexOf(name) < 0) name = 'safelight';
+      if (name === 'nyctophobia') name = 'nyctrophilia';
+      if (THEMES.indexOf(name) < 0) name = 'nyctrophilia';
       (window.__themeSwap || function (fn) { fn(); })(function () {
         root.setAttribute('data-theme', name);
         store('theme', name);
@@ -259,7 +260,7 @@
     }, { capture: true, signal: signal });
 
     setFont(root.getAttribute('data-font') || load('font') || 'iosevka', false);
-    setTheme(root.getAttribute('data-theme') || load('theme') || 'safelight', false);
+    setTheme(root.getAttribute('data-theme') || load('theme') || 'nyctrophilia', false);
     setWeight(load('rweight') || 'regular', false);
     paintSize();
 
