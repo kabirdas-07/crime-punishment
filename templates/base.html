@@ -50,20 +50,7 @@
     apply();
   };</script>
   <title>{% block title %}{{ config.title }}{% endblock title %}</title>
-  <link rel="stylesheet" href="/style.css?v=20261201a">
-  <script>(function(){
-    var root = document.documentElement;
-    try {
-      if (!localStorage.getItem('viyoga-intro-seen') &&
-          (location.pathname === '/' || location.pathname === '/index.html') &&
-          !window.matchMedia('(prefers-reduced-motion: reduce)').matches &&
-          !/[?&]nointro(?:[=&]|$)/.test(location.search)) {
-        root.classList.add('intro-pending');
-        try { localStorage.setItem('viyoga-intro-seen', '1'); } catch (e) {}
-        setTimeout(function(){ root.classList.remove('intro-pending'); }, 3200);
-      }
-    } catch (e) {}
-  })();</script>
+  <link rel="stylesheet" href="/style.css?v=20261201b">
   <link rel="icon" href="/favicon.svg?v=20261125a" type="image/svg+xml">
   <link rel="alternate icon" href="/favicon.ico?v=20261125a">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261125a">
@@ -73,13 +60,6 @@
 {% block head %}{% endblock head %}
 </head>
 <body class="{% block body_class %}{% endblock body_class %}">
-<div class="intro" id="intro" aria-hidden="true">
-  <div class="intro-inner">
-    <div class="intro-orbit"><span class="intro-planet"></span></div>
-    <div class="intro-word"><span style="--i:0">~</span><span style="--i:1">v</span><span style="--i:2">i</span><span style="--i:3">y</span><span style="--i:4">o</span><span style="--i:5">g</span><span style="--i:6">a</span></div>
-    <div class="intro-line"></div>
-  </div>
-</div>
 <div id="scroll-bar" aria-hidden="true"></div>
 {% block canvas %}<canvas id="flue-canvas" aria-hidden="true"></canvas>
 <canvas id="grid-canvas"></canvas>{% endblock canvas %}
@@ -129,24 +109,5 @@
 <script defer src="/js/vendor/swup-plugins/head.umd.js?v=2.3.1"></script>
 <script defer src="/js/vendor/swup-plugins/body-class.umd.js?v=3.3.0"></script>
 <script defer src="/js/router.js?v=20261127a"></script>
-<script>(function(){
-  var root = document.documentElement;
-  var intro = document.getElementById('intro');
-  if (!intro || !root.classList.contains('intro-pending')) return;
-  var done = false;
-  function end() {
-    if (done) return;
-    done = true;
-    root.classList.add('intro-leaving');
-    try { localStorage.setItem('viyoga-intro-seen', '1'); } catch (e) {}
-    setTimeout(function(){
-      root.classList.remove('intro-pending', 'intro-leaving');
-      if (intro.parentNode) intro.parentNode.removeChild(intro);
-    }, 400);
-  }
-  setTimeout(end, 1750);
-  intro.addEventListener('pointerdown', end, { once: true });
-  window.addEventListener('keydown', end, { once: true });
-})();</script>
 </body>
 </html>
