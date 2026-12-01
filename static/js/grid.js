@@ -206,7 +206,7 @@
     const now = performance.now();
     const elapsed = Math.min(now - lastFrame, 50);
     lastFrame = now;
-    if (document.hidden || document.documentElement.classList.contains('is-scrolling')) return;
+    if (document.hidden || document.documentElement.classList.contains('is-scrolling') || document.documentElement.classList.contains('is-typing')) return;
     clock += elapsed;
     for (let i = 0; i < pts.length; i++) {
       const p = pts[i];

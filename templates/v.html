@@ -30,8 +30,10 @@
                ░  ░    ░ ░</pre>
       <div class="tagline" aria-label="{{ config.description }}">
         <span class="dollar" aria-hidden="true">$</span>
-        <span class="typewriter" id="typewriter" data-text="{{ config.description }}" aria-hidden="true">{{ config.description }}</span>
-        <span class="cursor" id="cursor" aria-hidden="true"></span>
+        <span class="typewriter-wrap">
+          <span class="typewriter" id="typewriter" data-text="{{ config.description }}" aria-hidden="true">{{ config.description }}</span>
+          <span class="cursor" id="cursor" aria-hidden="true"></span>
+        </span>
         <noscript><style>.typewriter{width:auto!important}</style></noscript>
       </div>
       <div class="cursor-row" id="cursor-row" aria-hidden="true"></div>

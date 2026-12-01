@@ -1195,6 +1195,7 @@ html.grid-live body:has(#grid-canvas)::before { opacity: 0; }
   display: block;
   width: 0.6em; height: 1em;
   margin: 6px auto 0;
+  transition: none;
 }
 /* Pre-reserved second row for the finished cursor: always exactly
    cursor-height + gap, so the terminal never grows on completion. */
@@ -1208,6 +1209,12 @@ html.grid-live body:has(#grid-canvas)::before { opacity: 0; }
 @keyframes blink { 50% { opacity: 0; } }
 
 /* ── Typewriter ── */
+.typewriter-wrap {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  min-width: 0;
+}
 .typewriter {
   display: inline-block;
   overflow: hidden;
@@ -1215,6 +1222,33 @@ html.grid-live body:has(#grid-canvas)::before { opacity: 0; }
   max-width: 100%;
   min-width: 0; /* allow shrinking inside the flex container */
   text-overflow: ellipsis;
+}
+/* Only lift the cursor out of flow once JS is actively typing; the no-JS
+   fallback keeps it as a normal inline element after the full tagline. */
+.typewriter-wrap.is-typing > .cursor {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  margin-left: 0;
+  transform: translate3d(0, -50%, 0);
+  will-change: transform;
+  pointer-events: none;
+}
+.tw-char {
+  display: inline-block;
+  white-space: pre;
+  vertical-align: baseline;
+  opacity: 0;
+  transform: translate3d(0, 0.18em, 0);
+  transition: opacity 120ms linear, transform 120ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tw-char.is-on {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .tw-char,
+  .typewriter-wrap.is-typing > .cursor { transition: none; }
 }
 
 /* ── Section headers & tactile plates ── */
