@@ -242,7 +242,7 @@ html[data-font="pragmasevka"] {
   --font-read: "Pragmasevka NF", monospace;
 }
 
-/* Themes: amber, zeel, safelight, tungsten, nyctrophilia, ocean, toxic. */
+/* Themes: amber, zeel, safelight, tungsten, nyctrophilia, ocean, toxic, caelus. */
 :root {
   --cat-dark: #6B2A0E;
   --cat-mid: #B24A1A;
@@ -622,6 +622,59 @@ html[data-theme="toxic"] {
   --cat-mid: #02A054;
   --cat-base: #06F4B9;
   --cat-light: #CEFFEA;
+}
+
+/* ── caelus — dacctal's warm dusk: charcoal ground, peach and amber light,
+   with a cool blue/cyan counterpoint. Palette lifted 1:1 from the caelus
+   dotfiles theme (foot/nvim/gliver/waybar). ── */
+html[data-theme="caelus"] {
+  --bg: #0f0f0f;
+  --bg-elev: #141514;
+  --fg: #f4decd;
+  --fg-dim: #b6b69a;
+  --accent: #ef934d;
+  --accent-2: #efbf71;
+  --glass: rgba(39, 42, 40, .48);
+  --glass-hi: rgba(59, 64, 60, .64);
+  --line: rgba(239, 147, 77, .18);
+  --line-hi: rgba(244, 181, 133, .46);
+  --sheen: rgba(244, 222, 205, .07);
+  --grid: rgba(239, 147, 77, .07);
+  --glow: rgba(239, 147, 77, .30);
+  --halo-a: rgba(239, 147, 77, .14);
+  --halo-b: rgba(241, 110, 101, .10);
+  --blur: 16px;
+  --sat: 140%;
+  --bg-panel: #141514;
+  --bg-panel-alt: #1e1f1e;
+  --bg-glow: #0a0a0a;
+  --bg-core: #0f0f0f;
+  --fg-muted: #888e7b;
+  --border: var(--line);
+  --border-strong: var(--line-hi);
+  --accent-bright: #f4b585;
+  --accent-soft: #ef968f;
+  --accent-dim: #a8642e;
+  --link: #71b4d6;
+  --link-hover: #b0d4e8;
+  --focus-ring: #ef934d;
+  --grid-fade: #0f0f0f;
+  --grid-line: rgba(239, 147, 77, .09);
+  --grid-dot: rgba(239, 147, 77, .30);
+  --bar-a: #ef934d;
+  --bar-b: #f16e65;
+  --bar-c: #efbf71;
+  --orange: #ef934d;
+  --orange-deep: #a8642e;
+  --red: #f16e65;
+  --red-deep: #b0483f;
+  --cyan: #7ec9a3;
+  --cyan-deep: #3f7a5c;
+  --yellow: #efbf71;
+  --cat-dark: #5a3a22;
+  --cat-mid: #a8642e;
+  --cat-base: #ef934d;
+  --cat-light: #f4b585;
 }
 
 /* ── Scrollbar ── */
@@ -2554,6 +2607,7 @@ body.reading .chapter-body {
   .cs-themes button[data-theme-choice="nyctrophilia"],
   .cs-themes button[data-theme-choice="nyctophobia"] { --sw-ink: #EA5562; }
   .cs-themes button[data-theme-choice="toxic"]       { --sw-ink: #E8F11C; }
+  .cs-themes button[data-theme-choice="caelus"]      { --sw-ink: #ef934d; }
 
   .cs-faces button:focus-visible,
   .cs-themes button:focus-visible {
