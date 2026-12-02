@@ -95,7 +95,7 @@
       cursor.style.transform = 'translate3d(0, -50%, 0)';
     }
 
-    var msPerChar = 45;
+    var msPerChar = 90;
     var fadeMs = 120;
     var spans = [];
     var positions = [];
