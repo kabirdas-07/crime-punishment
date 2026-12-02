@@ -1,0 +1,50 @@
++++
+title = "Chapter 33: Exhibition [R18]"
+weight = 33
+[extra]
+chapter = 33
++++
+
+<p>Amon spent the whole night shitting on kids with foul mouths, he started to enjoy this, and if he had known about this before, he would have just taken a part-time job so he could spend the rest of his day trolling little kids online.</p>
+<p>He looked at the time and realized that it was time for him to head to work, he got up and snapped his finger which suddenly got rid of all the dust on his body and it also warped the clothes he was wearing into something completely new, the t-shirt turned into a formal shirt and his jeans turned into cotton pants that matched the shirt.</p>
+<p>He charged his phone which was at 20% without even using the charger within a few seconds, he then put it in his pocket and walked out of his apartment, then walked down the stairs.</p>
+<p>As he walked down he saw Megan standing next to her door, he didn't know if she had just come out or she has been waiting for him.</p>
+<p>Megan saw Amon walk down the stairs causing a smile to automatically appear on her face, Amon looked at her with his lustful eyes and checked out her figure, he still couldn't believe this woman is a mother of an 18-year-old beautiful daughter, she still looks like she is in her 20s because of the shape she is in.</p>
+<p>Amon didn't show any emotions and walked towards Megan and got really close to her, Megan had to lift her head to look up to meet his eyes.</p>
+<p>"Did you touch yourself?" Amon asked as he held her chin with his thumb and index finger to which Megan shook her head denying it.</p>
+<p>"Good, I hope you keep up with it, I don't like to be disappointed". Amon got very close to Megan's ears and whispered causing Megan to quiver.</p>
+<p>"I won't disappoint you". She answered back as she let Amon's hand feel her body, his one hand was on her ass while his other hand squeezed her breast, Megan closed her eyes and enjoyed the sensation, she even forgot that they are outside and anyone can see them right now.</p>
+<p>Amon stopped playing with her and decided to leave, he didn't say a word to her and just walked away leaving Megan wanting for more, every time Amon touched her she felt very horny, she just wished Amon would pin her against the wall and fuck her, she didn't even care if someone sees them.</p>
+<p>She desperately wanted Amon to fuck her, seeing Amon just leave again without giving her what she wanted, caused her to get frustrated. She then took a deep breath and calmed down, she really wanted to relieve herself but Amon's words kept ringing in her mind, she felt completely powerless right now.</p>
+<p>Knowing she couldn't do anything right now, she decided to just go to work and get some advice from Shera, maybe she might be able to help her.</p>
+<p>Amon entered the subway station and took the train to work, the train was as packed as usual, there are people going to work and students heading to school.</p>
+<p>Amon pushed his way into the train and stood in front of the door, the door soon shut and the train started to move, after traveling for a few minutes the train stopped again and more people got in and to Amon's surprise, a familiar face walked in right in front of him.</p>
+<p>It's the sweet innocent-looking girl Anna, when Anna saw Amon as soon as the door of the train opened, she froze. She didn't expect to meet him here again, she then lowered her head and walked in, Amon pushed a few people who were standing behind him to make some space for Anna.</p>
+<p>Anna then stood right in front of him with her back turned towards him, the door closed and the train was on the move again.</p>
+<p>With the train complete being crowded with people, Anna was almost pressed against the door but with Amon standing right behind her, she was not pinned against the door, even if people tried to push Amon they felt like they are pushing a wall, some people just gave up as they didn't want to confront this muscular but handsome looking man.</p>
+<p>Amon looked at Anna, he couldn't see her expression because she was not facing him but he could see her fidget as she waited in anticipation.</p>
+<p>'This little pervert'. Amon thought and smirked, he then grabbed both of her shoulders with his hands, Anna flinched as she felt his hands, Amon then slowly lowered them down and grabbed her breasts and started to fondle them, for her body size her breasts are on the bigger side, many women would love to have breasts like her.</p>
+<p>Being the young girl that she is, her breasts are firm and nice to grab, Anna let out a moan as she felt her breasts being squeezed.</p>
+<p>Her moan attracted the attention of two people around them, both are men in their mid-forties who seem to be office workers. When they heard the moan they looked at the young girl standing in front of the big man beside them, then they noticed this man was groping this young girl.</p>
+<p>They thought that she is getting molested but they noticed that the young girl is not resisting at all, then they thought that she was frozen from shock but seeing how Amon looked, they were intimidated, they heard her moan again and they felt something was fishy.</p>
+<p>Then they finally noticed that the girl was actually fingering herself while she was being groped by this man, they were shocked by this, they didn't know what to do but seeing this scene made them hard.</p>
+<p>Their dick started to get erect inside their pants, Amon, of course, noticed the two middle-aged men were looking at him but he didn't care, he decided to have more fun and started to unbutton Anna's shirt exposing her bra, he then pulled them down to reveal her soft peaks.</p>
+<p>The two middle-aged men's eyes almost popped out as they saw her breasts, they felt their dicks pushing against their pants but they couldn't do anything but just watch.</p>
+<p>Amon then started to play with Anna's exposed breasts and then pinched her nipples, he twisted and pulled them making Anna moan louder but she was quick enough to cover her mouth to muffle her moans, as for the middle-aged men, they just watched as the young girl enjoyed herself.</p>
+<p>Amon was done playing with her breasts so he brought his left hand down towards her pussy and pushed her hands to the side inserting two of his fingers inside her small tight pussy, he then used two fingers of his right hand and shoved it deep inside her mouth so she could suck on them.</p>
+<p>He started to finger her aggressively while Anna sucked on his fingers, the two middle-aged men were shocked again, they didn't know how far these two will take this, they were extremely horny right now and if not for Amon's massive stature, they might have made an advance and take advantage of Anna as well.</p>
+<p>They could hear the splashing sound of Amon's finger inside her pussy, they even moved in closer to block the view as they wanted to watch the whole thing and not get caught and within a few minutes, Anna started to squirt.</p>
+<p>Anna's whole body quivered as she started to squirt out her pussy juice, by now the two middle-aged men couldn't get their eyes of Anna, they imagined themselves with Anna replacing Amon in their mind, they also started to rub their penis over their pants with their hands.</p>
+<p>Anna found it hard to stand after squirting, luckily for her Amon was holding her but Amon was not done, there is still time and he wanted to do more.</p>
+<p>He lowered his head towards her ears and whispered something into it, hearing Amon's words stunned Anna but she was not going to reject him.</p>
+<p>The middle-aged men also wanted to know what Amon said to her but before they could figure it out, they saw Anna turn around and face Amon with her exposed breasts, this is the first time the middle-aged men are getting a full front view of her breasts and they couldn't help but drool over it.</p>
+<p>They then saw her get on her knees and unbutton Amon's pants and take out his cock, they were shocked by her action but what shocked them, even more, was the size of Amon's cock.</p>
+<p>'Is that a dick or someone's forearm?' They both questioned as they saw Anna start to suck on it, they were surprised that this girl can even suck that log but their surprise didn't end, they saw her taking the whole thing down her throat without gagging.</p>
+<p>They looked at her innocent face and couldn't help but be fooled by it, this girl is the same age as their daughters, this girl looks as innocent as them but right now this girl is taking a huge cock whole down her throat in public right in front of them, they couldn't help but imagine their own daughters doing this with someone else.</p>
+<p>As Anna started to suck on Amon's massive cock she realized that she was being watched by two men who are standing right beside Amon, she then looked at Amon and saw a smirk on his face, she then looked at the two middle-aged men and made eye contact with them while she continued to suck on his cock.</p>
+<p>She was afraid that these men would call them out but this also excited her, being watched as Amon forced her to suck his cock in public transport in front of people.</p>
+<p>This made the two men almost cum in their pants but they controlled themselves, the look this girl was giving to them while sucking on a man's cock was something that almost made them lose control.</p>
+<p>They continued to watch the show, Anna continued to suck on the massive cock until Amon was done, he released a massive load down her throat and removed his cock from her mouth, Anna then began to clean it with her tongue and then put it back inside his pants.</p>
+<p>She then got up and licked her lips, buttoned her shirt, and looked at the two men beside Amon once again before turning her back to them.</p>
+<p>Amon just smirked, the whole ride Amon had his arms on Anna's breasts as he continued to fondle them till the very last stop.</p>
+<p>Amon and Anna got off and didn't say anything and went their own ways, Amon won't be teaching in high school today, today will be his very first class in college and he wanted to see what awaits him in college.</p>
