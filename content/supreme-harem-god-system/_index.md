@@ -1,5 +1,5 @@
 +++
-title = "Supreme Harem God System"
+title = "Supreme Harem God System [R18]"
 sort_by = "weight"
 render = true
 [extra]
