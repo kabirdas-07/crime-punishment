@@ -1,5 +1,5 @@
 +++
-title = "My Family Is Too Lewd After Reuniting"
+title = "My Family Is Too Lewd After Reuniting [R18]"
 sort_by = "weight"
 render = true
 [extra]

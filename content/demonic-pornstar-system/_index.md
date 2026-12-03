@@ -1,5 +1,5 @@
 +++
-title = "Demonic Pornstar System"
+title = "Demonic Pornstar System [R18]"
 sort_by = "weight"
 render = true
 [extra]

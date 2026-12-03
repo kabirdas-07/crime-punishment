@@ -1,5 +1,5 @@
 +++
-title = "Lust System Harem Of Beautiful Women"
+title = "Lust System Harem Of Beautiful Women [R18]"
 sort_by = "weight"
 render = true
 [extra]

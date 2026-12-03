@@ -1,5 +1,5 @@
 +++
-title = "The Golden Lord has a perverted SSS-rank summoning system!"
+title = "The Golden Lord has a perverted SSS-rank summoning system! [R18]"
 sort_by = "weight"
 render = true
 [extra]

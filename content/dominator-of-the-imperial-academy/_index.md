@@ -1,5 +1,5 @@
 +++
-title = "Dominator Of The Imperial Academy"
+title = "Dominator Of The Imperial Academy [R18]"
 sort_by = "weight"
 render = true
 [extra]

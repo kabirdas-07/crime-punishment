@@ -1,5 +1,5 @@
 +++
-title = "Evil MC's NTR Harem"
+title = "Evil MC's NTR Harem [R18]"
 sort_by = "weight"
 render = true
 [extra]

@@ -1,5 +1,5 @@
 +++
-title = "Ascendant Path of a Lustful Vampire"
+title = "Ascendant Path of a Lustful Vampire [R18]"
 sort_by = "weight"
 render = true
 [extra]

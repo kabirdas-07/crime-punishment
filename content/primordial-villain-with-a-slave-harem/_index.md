@@ -1,5 +1,5 @@
 +++
-title = "Primordial Villain with a Slave Harem"
+title = "Primordial Villain with a Slave Harem [R18]"
 sort_by = "weight"
 render = true
 [extra]

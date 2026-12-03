@@ -1,5 +1,5 @@
 +++
-title = "System Distributing Villain: Guide to Conquering Heroines' Hearts!"
+title = "System Distributing Villain: Guide to Conquering Heroines' Hearts! [R18]"
 sort_by = "weight"
 render = true
 [extra]

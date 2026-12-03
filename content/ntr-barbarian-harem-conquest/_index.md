@@ -1,5 +1,5 @@
 +++
-title = "NTR Barbarian Harem Conquest"
+title = "NTR Barbarian Harem Conquest [R18]"
 sort_by = "weight"
 render = true
 [extra]

@@ -1,5 +1,5 @@
 +++
-title = "MILF Chronicles: The Married Women of This World Won't Leave Me Alone."
+title = "MILF Chronicles: The Married Women of This World Won't Leave Me Alone. [R18]"
 sort_by = "weight"
 render = true
 [extra]

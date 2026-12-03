@@ -1,5 +1,5 @@
 +++
-title = "Primordial Chaos Dragon Tower: Harem System"
+title = "Primordial Chaos Dragon Tower: Harem System [R18]"
 sort_by = "weight"
 render = true
 [extra]

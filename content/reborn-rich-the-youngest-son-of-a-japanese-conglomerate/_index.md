@@ -1,5 +1,5 @@
 +++
-title = "Reborn Rich: The Youngest Son of a Japanese Conglomerate"
+title = "Reborn Rich: The Youngest Son of a Japanese Conglomerate [R18]"
 sort_by = "weight"
 render = true
 [extra]

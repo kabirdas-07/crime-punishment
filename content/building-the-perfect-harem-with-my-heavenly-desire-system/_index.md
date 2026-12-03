@@ -1,5 +1,5 @@
 +++
-title = "Building The Perfect Harem With My Heavenly Desire System"
+title = "Building The Perfect Harem With My Heavenly Desire System [R18]"
 sort_by = "weight"
 render = true
 [extra]

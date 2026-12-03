@@ -1,5 +1,5 @@
 +++
-title = "Harem Apocalypse: My Seed Is The Cure?!"
+title = "Harem Apocalypse: My Seed Is The Cure?! [R18]"
 sort_by = "weight"
 render = true
 [extra]

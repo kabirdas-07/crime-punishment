@@ -1,5 +1,5 @@
 +++
-title = "Strongest Necromancer System"
+title = "Strongest Necromancer System [R18]"
 sort_by = "weight"
 render = true
 [extra]

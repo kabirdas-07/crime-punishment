@@ -1,5 +1,5 @@
 +++
-title = "Apprentice Witch Rehabilitation Support Department"
+title = "Apprentice Witch Rehabilitation Support Department [R18]"
 sort_by = "weight"
 render = true
 [extra]
